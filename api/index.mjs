@@ -58,6 +58,14 @@ export default function handler(req, res) {
   if (pathname === '/api/auth/discord/status' || pathname === '/api/auth/google/status') {
     return sendJson(res, 200, { ok: true, configured: false, mode: 'public-readonly' })
   }
+  if (pathname === '/api/auth/providers/status') {
+    return sendJson(res, 200, {
+      ok: true,
+      discord: { configured: false },
+      google: { configured: false },
+      mode: 'public-readonly',
+    })
+  }
   if (pathname === '/api/v1/public/supporters') {
     return sendJson(
       res,
