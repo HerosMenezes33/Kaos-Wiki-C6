@@ -1,0 +1,575 @@
+{
+  "generatedAt": "2026-12-16T03:02:29.810Z",
+  "chronicle": "Lineage II Interlude C6",
+  "status": "blocked_missing_client_and_commercial_license",
+  "honestyPolicy": "Métricas estritamente separadas por entidade e por modelo único: identificado != recuperado != renderizado != carregado != verificado != aprovado comercialmente. ZERO chutes por semelhança de nome, ZERO placeholders ou ícones contados como retratos.",
+  "entities": {
+    "total": 6472,
+    "monstersCommon": 2927,
+    "raidBosses": 223,
+    "npcsNonMonster": 3322
+  },
+  "models": {
+    "totalUniqueModelsCatalogWide": null,
+    "modelsIdentifiedFromClientNpcgrp": 0,
+    "uniqueModelsIdentifiedFromClientNpcgrp": 0,
+    "texturesIdentifiedFromClientNpcgrp": 0,
+    "entitiesUnidentifiedNeedingClientNpcgrp": 6472,
+    "legacyLocalPhysicalFiles": 38,
+    "legacyLocalUniqueVisualHashes": 35,
+    "duplicateBinaryGroupsCount": 3,
+    "duplicateBinaryGroups": [
+      {
+        "sha256": "d293724e5ae43be7d93b75fcebdc36af9c10de334c9722cf0c5e2cdd653ed69d",
+        "canonicalNpcId": 20312,
+        "members": [
+          {
+            "npcId": 20312,
+            "name": "Rakeclaw Imp Hunter",
+            "file": "20312.webp",
+            "bytes": 17880,
+            "dimensions": "600x750"
+          },
+          {
+            "npcId": 20313,
+            "name": "Rakeclaw Imp Chieftain",
+            "file": "20313.webp",
+            "bytes": 17880,
+            "dimensions": "600x750"
+          }
+        ]
+      },
+      {
+        "sha256": "1ae7eb133471c5e892cd5b3c52efed58abdc8f207fa43f1586f720b17eba501c",
+        "canonicalNpcId": 20550,
+        "members": [
+          {
+            "npcId": 20550,
+            "name": "Guardian Basilisk",
+            "file": "20550.webp",
+            "bytes": 16032,
+            "dimensions": "600x450"
+          },
+          {
+            "npcId": 20573,
+            "name": "Tarlk Basilisk",
+            "file": "20573.webp",
+            "bytes": 16032,
+            "dimensions": "600x450"
+          }
+        ]
+      },
+      {
+        "sha256": "77aa02015c9096d2e1697eab8c006f54cd183d08006f46a100a4a9f760481a7a",
+        "canonicalNpcId": 22097,
+        "members": [
+          {
+            "npcId": 22097,
+            "name": "Lost Yeti",
+            "file": "22097.webp",
+            "bytes": 25740,
+            "dimensions": "600x750"
+          },
+          {
+            "npcId": 22098,
+            "name": "Frost Yeti",
+            "file": "22098.webp",
+            "bytes": 25740,
+            "dimensions": "600x750"
+          }
+        ]
+      }
+    ],
+    "nameSimilarityGuessesRemoved": 7,
+    "nameSimilarityGuessesActive": 0
+  },
+  "pipelineStages": {
+    "entitiesTotal": 6472,
+    "modelsIdentified": 0,
+    "texturesIdentified": 0,
+    "physicalFilesRecoveredOnDisk": 38,
+    "corruptedPhysicalFiles": 0,
+    "portraitsProducedWebp": 38,
+    "entitiesMappedToPhysicalPortrait": 38,
+    "entitiesMappedByExactFile": 38,
+    "entitiesMappedByProvenModelShare": 0,
+    "verifiedCanonicalIdCorrespondence": 38,
+    "commerciallyApprovedLicensed": 0,
+    "legacyLocalPendingCommercialReview": 38,
+    "licenseBlockedExternalSources": 5,
+    "entitiesStillWithoutImages": 6434,
+    "physicalPortraitCoveragePct": 0.59,
+    "monstersCommonPortraitCoveragePct": 1.3,
+    "commercialLicenseCoveragePct": 0
+  },
+  "byBucket": {
+    "monster": {
+      "total": 2927,
+      "identifiedModel": 0,
+      "recoveredPortrait": 38,
+      "commerciallyApproved": 0,
+      "missing": 2889
+    },
+    "raid_boss": {
+      "total": 223,
+      "identifiedModel": 0,
+      "recoveredPortrait": 0,
+      "commerciallyApproved": 0,
+      "missing": 223
+    },
+    "npc": {
+      "total": 3322,
+      "identifiedModel": 0,
+      "recoveredPortrait": 0,
+      "commerciallyApproved": 0,
+      "missing": 3322
+    }
+  },
+  "keltirAndFoxAudit": [
+    {
+      "npcId": 20530,
+      "name": "Young Red Keltir",
+      "level": 1,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20531,
+      "name": "Young Prairie Keltir",
+      "level": 1,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20545,
+      "name": "Young Keltir",
+      "level": 1,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20532,
+      "name": "Brown Keltir",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20533,
+      "name": "Longtail Keltir",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20534,
+      "name": "Red Keltir",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20535,
+      "name": "Prairie Keltir",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20116,
+      "name": "Fox",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20309,
+      "name": "Brown Fox",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20337,
+      "name": "Longtail Fox",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20391,
+      "name": "Red Fox",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20465,
+      "name": "Prairie Fox",
+      "level": 2,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20119,
+      "name": "Elder Fox",
+      "level": 3,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    },
+    {
+      "npcId": 20440,
+      "name": "Elder Brown Fox",
+      "level": 3,
+      "entityBucket": "monster",
+      "collisionMetadataOnly": {
+        "radius": 9.5,
+        "height": 10,
+        "rHand": 0,
+        "lHand": 0
+      },
+      "modelId": null,
+      "mesh": null,
+      "textures": [],
+      "variantKey": null,
+      "scale": 1,
+      "portraitFile": null,
+      "modelIdentificationStatus": "unidentified_needs_client_npcgrp",
+      "assetRecoveryStatus": "missing_blocked_no_client_or_license",
+      "licenseStatus": "blocked_copyright_or_missing",
+      "note": "Semelhança nominal (Keltir/Fox) e mesma colisão (radius=9.5, height=10) NÃO comprovam mesh/textura idênticos. Aguardando npcgrp.txt do cliente Interlude C6 do proprietário."
+    }
+  ],
+  "representativeLocalModels": [
+    {
+      "npcId": 20035,
+      "name": "Tracker Skeleton",
+      "level": 17,
+      "portraitFile": "/assets/monsters/20035.webp",
+      "dimensions": "600x750",
+      "bytes": 13708,
+      "sha256Prefix": "d8a689f09fe7",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20043,
+      "name": "Arachnid Tracker",
+      "level": 19,
+      "portraitFile": "/assets/monsters/20043.webp",
+      "dimensions": "600x750",
+      "bytes": 66274,
+      "sha256Prefix": "d0e079feb928",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20044,
+      "name": "Lirein Elder",
+      "level": 19,
+      "portraitFile": "/assets/monsters/20044.webp",
+      "dimensions": "600x750",
+      "bytes": 14148,
+      "sha256Prefix": "acc1d864b730",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20048,
+      "name": "Lesser Succubus",
+      "level": 20,
+      "portraitFile": "/assets/monsters/20048.webp",
+      "dimensions": "600x450",
+      "bytes": 9746,
+      "sha256Prefix": "5e82b0172751",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20054,
+      "name": "Ruin Spartoi",
+      "level": 21,
+      "portraitFile": "/assets/monsters/20054.webp",
+      "dimensions": "600x750",
+      "bytes": 9316,
+      "sha256Prefix": "ef3da433f99b",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20088,
+      "name": "Ant Warrior Captain",
+      "level": 36,
+      "portraitFile": "/assets/monsters/20088.webp",
+      "dimensions": "600x450",
+      "bytes": 6588,
+      "sha256Prefix": "e88532b7c8db",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20135,
+      "name": "Alligator",
+      "level": 40,
+      "portraitFile": "/assets/monsters/20135.webp",
+      "dimensions": "600x450",
+      "bytes": 9024,
+      "sha256Prefix": "6e231612a966",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20232,
+      "name": "Marsh Stakato Soldier",
+      "level": 33,
+      "portraitFile": "/assets/monsters/20232.webp",
+      "dimensions": "600x750",
+      "bytes": 21582,
+      "sha256Prefix": "69b19b03ec31",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20292,
+      "name": "Enku Orc Shaman",
+      "level": 20,
+      "portraitFile": "/assets/monsters/20292.webp",
+      "dimensions": "600x750",
+      "bytes": 17478,
+      "sha256Prefix": "69e0e5b840a6",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20307,
+      "name": "Garum Werewolf",
+      "level": 9,
+      "portraitFile": "/assets/monsters/20307.webp",
+      "dimensions": "600x750",
+      "bytes": 17300,
+      "sha256Prefix": "557c664515c7",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20312,
+      "name": "Rakeclaw Imp Hunter",
+      "level": 7,
+      "portraitFile": "/assets/monsters/20312.webp",
+      "dimensions": "600x750",
+      "bytes": 17880,
+      "sha256Prefix": "d293724e5ae4",
+      "licenseStatus": "legacy_needs_commercial_review"
+    },
+    {
+      "npcId": 20326,
+      "name": "Goblin Scout",
+      "level": 8,
+      "portraitFile": "/assets/monsters/20326.webp",
+      "dimensions": "600x750",
+      "bytes": 16394,
+      "sha256Prefix": "ad53191645d3",
+      "licenseStatus": "legacy_needs_commercial_review"
+    }
+  ],
+  "corruptedFiles": [],
+  "rejectedIngestFiles": [],
+  "blockersAndOwnerChecklist": {
+    "isBlockedFor100Pct": true,
+    "exactBlockers": [
+      "Cliente Lineage II Interlude C6 não está instalado em C:, D:, E: ou F: (ausência de system/npcgrp.dat, animations/LineageMonsters*.ukx e systextures/LineageMonstersTex*.utx).",
+      "Fontes públicas com retratos 3D (l2elo.com, l2interlude.com, l2-servera.com) possuem copyright próprio e/ou propriedade intelectual da NCSoft sem licença de redistribuição comercial.",
+      "Os 38 arquivos WebP locais existentes (35 modelos binários únicos) são legado v3 (l2interlude.com) preservados para manter /side (Recipes Crafter) com 0% de regressão visual, mas exigem revisão/substituição comercial antes de publicação comercial."
+    ],
+    "whatOwnerMustSupplyToUnlock100Pct": [
+      "1. Fornecer o arquivo `npcgrp.txt` (exportado em TSV a partir do `system/npcgrp.dat` do cliente Interlude C6 legítimo via L2FileEdit/L2ClientDat) e rodar: `node scripts/creature-asset-pipeline.mjs --ingest-npcgrp <caminho/npcgrp.txt>` para identificar 100% dos modelos únicos (mesh + textures + variant + scale) das 6.472 entidades.",
+      "2. Fornecer retratos WebP padronizados (capturados/renderizados legitimamente do cliente Interlude C6 via UE Viewer / Blender headless ou capturas próprias in-game com enquadramento neutro, nomeados `<NPC_ID>.webp`) em uma pasta local e rodar: `node scripts/creature-asset-pipeline.mjs --ingest-renders <pasta> --license commercially_approved --source owner-interlude-c6-render` (a pipeline deduplica automaticamente por SHA-256 e propaga para todos os NPCs com mesh+textures+scale comprovadamente idênticos).",
+      "3. Confirmar licença/autorização comercial para assets derivados do cliente Lineage II antes de publicação pública/comercial."
+    ]
+  }
+}

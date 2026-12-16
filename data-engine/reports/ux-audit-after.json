@@ -1,0 +1,213 @@
+{
+  "auditedAt": "2026-12-13T08:14:10.357Z",
+  "routes": [
+    {
+      "route": "/portal",
+      "loadMs": 719,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/side",
+      "loadMs": 680,
+      "errors": [],
+      "headerControls": 16,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/search",
+      "loadMs": 593,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/monsters",
+      "loadMs": 614,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/items",
+      "loadMs": 564,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/quests",
+      "loadMs": 567,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/sets",
+      "loadMs": 578,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/workshop",
+      "loadMs": 548,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/simulator",
+      "loadMs": 563,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/craft",
+      "loadMs": 578,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/craft/market",
+      "loadMs": 549,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/farm",
+      "loadMs": 548,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/map",
+      "loadMs": 545,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/graph",
+      "loadMs": 577,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/raids",
+      "loadMs": 582,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/companion",
+      "loadMs": 588,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/clan",
+      "loadMs": 550,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": []
+    },
+    {
+      "route": "/admin",
+      "loadMs": 563,
+      "errors": [],
+      "headerControls": 9,
+      "headerHeight": 62,
+      "overflowX": false,
+      "jargon": [
+        "server/kaos-server.mjs",
+        "VITE_"
+      ]
+    }
+  ],
+  "viewports": [
+    {
+      "name": "laptop-1366",
+      "width": 1366,
+      "height": 768,
+      "overflowX": false,
+      "headerHeight": 62,
+      "headerControls": 9
+    },
+    {
+      "name": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "overflowX": false,
+      "headerHeight": 88,
+      "headerControls": 9
+    },
+    {
+      "name": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "overflowX": false,
+      "headerHeight": 182,
+      "headerControls": 9
+    }
+  ],
+  "roles": [],
+  "journeysAfter": {
+    "searchToAction": {
+      "clicks": 1,
+      "fields": 1,
+      "ms": 936,
+      "directContextualActionsVisible": 42
+    },
+    "clanWebhookSetup": {
+      "blocked": false,
+      "sessionPersistedAcrossReload": true,
+      "clicksToRealEntityPreview": 3,
+      "exportedDiscohookJsonChars": 841,
+      "headerControlsAuthenticated": 10,
+      "ms": 2508
+    }
+  }
+}

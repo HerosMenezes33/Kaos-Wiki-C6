@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-12-13T07:08:50.354Z",
+  "publicApiSamples": {
+    "soulCrystalStatus": 400,
+    "soulCrystalKeys": [
+      "status"
+    ],
+    "soulCrystalPreview": "{\"status\":400}",
+    "xpStatus": 200,
+    "xpKeys": [
+      "meta",
+      "range",
+      "count",
+      "levels"
+    ],
+    "xpPreview": "{\"meta\":{\"apiVersion\":\"1.0\",\"chronicle\":\"Interlude\",\"provenance\":{\"chronicle\":\"Interlude\",\"datasetId\":\"IL-REF-2026.08.1\",\"source\":\"Interlude server datapack and game client files\",\"summary\":[\"Per-level and cumulative experience values.\",\"Normalized and checked by L2Tools against the source files.\"],\"technicalBasis\":\"Game server/datapack files and game-client files, normalized into chronicle-specific reference datasets\",\"fieldLineage\":\"Chronicle-scoped progression table with deterministic cumulative-value checks\",\"displayMode\":\"Per-level and cumulative experience values\",\"formulaSet\":\"xp-table-il@1.0\",\"evidenceStatus\":\"Documented retail-oriented lineage · normalized and validation-checked by L2Tools\",\"lastReviewed\":\"2026-08-26\"},\"methodologyUrl\":\"https://l2tools.org/methodology\",\"correctionsUrl\":\"https://l2tools.org/corrections\"},\"range\":{\"fromLevel\":1,\"toLevel\":1},\"count\":1,\"levels\":[{\"level\":1,\"experienceToNextLevel\":\"68\",\"cumulativeExperience\":\"0\",\"lastModified\":\"2026-03-28T23:35:09.269Z\"}]}"
+  },
+  "buildForge": {
+    "controls": {
+      "btns": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Load build",
+        "Save build",
+        "Share build",
+        "Use as my build",
+        "Dark FighterDark Elf · Base class · Dark FighterChange",
+        "Add buffs",
+        "Male",
+        "Female",
+        "Weapon",
+        "HeHelmet",
+        "ChChest",
+        "LeLegs",
+        "GlGloves",
+        "BoBoots",
+        "Offhand",
+        "NeNecklace",
+        "EaEarring #1",
+        "EaEarring #2",
+        "RiRing #1",
+        "RiRing #2",
+        "Reset view",
+        "Idle",
+        "Attack",
+        "Walk",
+        "Run",
+        "Keep as build A",
+        "Edit buffs & toggles",
+        "1% · Mobius",
+        "Clear gear",
+        "All bonuses0",
+        "Passives0",
+        "Buffs & toggles0",
+        "Debuffs0",
+        "Set bonuses0",
+        "Dyes0",
+        "Jewelry0",
+        "Weapon SA0",
+        "Buffs & toggles"
+      ],
+      "tabs": [
+        "Buffs & toggles",
+        "Dyes",
+        "Skills",
+        "Details",
+        "Inventory",
+        "Compare classes",
+        "Cost"
+      ]
+    },
+    "textSample": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nInterlude Char Builder\n\nChoose your class, equip your character and watch your stats change.\n\nLoad build\nSave build\nShare build\nUse as my build\n\nBuilds are saved to your account, optionally for one of your characters. Share a link to open them on another device.\n\nClass\nDark Fighter\nDark Elf · Base class · Dark Fighter\nChange\nLevel\niLevel\n11\n+10 lv\nActive buffs\n0\nAdd buffs\nDark Elf · LEVEL 1\nDark Fighter\nMale\nFemale\nWeapon\nHe\nHelmet\nCh\nChest\nLe\nLegs\nGl\nGloves\nBo\nBoots\nOffhand\nNe\nNecklace\nEa\nEarring #1\nEa\nEarring #2\nRi\nRing #1\nRi\nRing #2\nReset view\n\nLeft drag: rotate · Right drag: move · Scroll: zoom\nSelect a slot to equip\n\nSkill animations & effects\nClick to play\n\nNo skill preview available for this class and level yet.\n\nIdle\nAttack\nWalk\nRun\n\nSpeed follows your build · Atk. Spd. 341 · Casting Spd. 226\n\nAll skills & details\n\nCHARACTER STATS\n\nAt a glance\nLIVE\nGear score\n100\nDetails & compare A/B\n\nFinal values. Total gain/loss in parentheses is already included.\n\nCP\n42\nHP\n107\nMP\n39\nP. Atk.\n4\nM. Atk.\n3\nP. Def.\n72\nM. Def.\n47\nAccuracy\n36\nEvasion\n35\nCritical\n≈ 4.5%\n45\nCrit Dmg\n5\nAtk. Spd.\n341\nCasting Spd.\n226\nSpeed\n139\nM. Critical\n1% · Mobius\n10\nATTRIBUTES\nSTR\n41\nDEX\n34\nCON\n32\nINT\n25\nWIT\n12\nMEN\n26\nExplore all bonus gains\n↓\n\n0 / 12 slots equipped\n\nYOUR EQUIPMENT\n\nFilter the complete sets below, or click a slot beside the character to choose one item.\n\nEquipment Sets\n\nChoose a grade and armor type to find a set. Click any slot on the character to edit one item.\n\nClear gear\nSet grade\nAll grades\nArmor type\nAll armor types\nSet\nNone\n\nWHAT YOUR BONUSES ADD\n\nBonus impact\nSame class · Same level · Same conditions\nAll bonuses\n0\nPassives\n0\nBuffs & toggles\n0\nDebuffs\n0\nSet bonuses\n0\nDyes\n0\nJewelry\n0\nWeapon SA\n0\n\nYour build compared with passives, buffs, toggles, debuffs, dyes, jewelry, armor set effects and weapon bonuses removed together. Weapon and armor base stats and enchantments are retained.\n\nNo calculated stat changes from this category in your current build.\n\nEach gain is measured on your current build. Multipliers, attribute caps and duplicate effects interact, so individual contributions do not add up. Conditional effects and resistances are described in the sources. Hover an equipped item to see its complete contribution.\n\nBuffs & toggles\nDyes\nSkills\nDetails\nInventory\nCompare classes\nCost\nBuff quick select\nBUFF PLANNER\nSame effect. Your choice of buff.\n\nChoose a variant and level. Alt + click an active buff to remove it.\n\n0\nactive buffs\nYour selection\n0\nClear\n\nYour buff bar is empty. Choose an icon or a level below to start.\n\nClassic buffs\n57\nDances\n13\nSongs\n14\nClan buffs\n17\nAny support\nSelected only\nAll effects\n57\nOffense\n10\nDefense\n10\nUtility\n37\n57 families\n\nEvery level stays editable. Switching variants keeps the same bonus when available.\n\nOFFENSE\nPhysical attack · Greater Might\nOff\nGreater Might\nSingle target · Prophet\nLv 1\n+4%\nLv 2\n+7%\nLv 3\n+10%\nDetails\nOFFENSE\nPhysical attack · Might\nOff\nMight\nSingle target · Elder · Prophet · Shillien Elder\nLv 1\n+8%\nLv 2\n+12%\nLv 3\n+15%\nDet"
+  },
+  "teleportCost": {
+    "textSample": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nTOOL · INTERLUDE\n\nTeleport Cost Calculator\n\nCompare teleport costs or plan a walking route with optimized SOE returns on the Interlude map.\n\nTeleport comparison\nWalking + SOE · no Gatekeepers\nDEPARTURE\nAbandoned Camp\nDESTINATION\nTown of Aden\nINTERLUDE TP DISCOUNT\n-50%\nEurope/Paris · 22:00-00:59\nSTARTS IN\n13:51:19\nTOTAL TRAVEL COST\nCopy link\n\n19 800\nAdena\n\nAbandoned Camp\nAden\n\n≈ 14 min 24 s\n\n3 steps\nCheapest\nIncludes walking\n\nCOMPARE ROUTES\n\nCheapest route (no SOE)\n19 800\n3 steps · walking · \n≈ 14 min 24 s\nFewest teleports\n52 000\n2 steps · walking · \n≈ 14 min 19 s\nCheapest + SOE\n22 020\n7 steps · SOE · \n≈ 1 min 35 s\nSOE + walking\n2 200\n11 steps · walking · SOE · \n≈ 34 min 16 s\nNo Gatekeepers\nWalking route\nRoads and paths\n\nStay on roads and paths where possible, even when the route is longer. Known SOE tricks, including swimming, are preserved.\n\nCharacter race for SOE\nHuman\n\nRegular SOE, without karma. Elf and Dark Elf returns depend on race.\n\nTravel time settings\nInterlude map\nSOE zones\nTerrain barriers\nDrag: pan · Wheel: zoom\nTerrain map\nWalk animation: Off\nFull map 3D\nExplore Aden\nAbandoned Camp\nAbandoned Coal Mines\nAlligator Island\nAncient Battleground\nAntharas' Lair\nBee Hive\nBlazing Swamp\nBreka's Stronghold\nCave of Trials\nColiseum\nCruma Marshlands\nCrypts of Disgrace\nDark Elf Village\nDen of Evil\nDevil's Isle\nDragon Valley\nDwarven Village\nEastern Mining Zone\nElven Forest\nElven Fortress\nElven Ruins\nElven Village\nFellmere Harvesting Grounds\nField of Silence\nField of Whispers\nFields of Massacre\nForest of the Dead\nForgotten Temple\nForsaken Plains\nFortress of Resistance\nFrozen Labyrinth\nFrozen Waterfalls\nGarden of Eva\nGiran Castle\nGiran Harbor\nGludin Village\nHardin's Academy\nHeine\nHot Springs\nHunters Village\nImmortal Plateau, Northern Region\nImmortal Plateau, Southern Region\nIvory Tower\nKetra Orc Outpost\nLangk Lizardmen Dwellings\nMithril Mines\nMonastery of Silence\nObelisk of Victory\nOrc Barracks\nOrc Village\nOutlaw Forest\nPavel Ruins\nPlains of Dion\nPlains of the Lizardmen\nPlunderous Plains\nRed Rock Ridge\nRuins of Agony\nRuins of Despair\nRune Township\nSea of Spores\nSeal of Shilen\nSilent Valley\nSinging Waterfall\nSkyshadow Meadow\nSpider Nest\nSwamp of Screams\nSwampland\nTalking Island Village\nTalking Island, Western Territory\nTanor Canyon\nThe Ant Nest\nThe Dark Forest\nThe Enchanted Valley\nThe Forest of Mirrors\nThe Neutral Zone\nTower of Insolence\nTown of Aden\nTown of Dion\nTown of Gludio\nTown of Goddard\nTown of Oren\nTown of Schuttgart\nValley of Saints\nVarka Silenos Village\nWall of Argos\nWastela"
+  },
+  "ssCraftCost": {
+    "textSample": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nWORKSHOP · INTERLUDE\n\nSoulshot & Spiritshot Calculator\n\nPlan your shots, price your materials and see what each shot really costs.\n\nAll tools\n1\nPlan your craft\nSoulshot\nSS · Physical attacks\nSpiritshot\nSPS · Magic attacks\nBlessed Spiritshot\nBSPS · Stronger magic\nWeapon grade\nMatch your weapon's grade.\n1 crystal\n+\n3 Soul Ore\n156 shots\nOne craft · 40 MP\nTarget quantity\nHow much will it cost?\nAdena budget\nHow many can I make?\nMy crystals\nUse crystals I already own\nCrystals + budget\nUse mine, buy the rest\nHow many shots do you need?\nshots\n2\nSet your material prices\nSoul Ore\nOre unit price\nAdena\nSUGGESTED SOURCE\nHelvetia\nGiran Castle Town\n275\nAdena\nUse\nCrystal: D-Grade\nCrystal unit price\nAdena\nPaid for every crystal you use.\nSUGGESTED SOURCE\nAssassin Knife\n743 crystals / item · 449,900 Adena\n606\nAdena / cry\nUse\nWorkshop fee per craft\nAdena\n\nNPC references use the shop city; equipment uses Giran Castle Town and the toolbar tax (0%). Entered prices stay as you set them.\n\n3\nYour craft estimate\nSoulshot: D-grade\nTarget quantity\nCOST / SHOT\n9.17\nAdena\nShots produced\n1,092 \nTotal craft cost\n10,017 \n\n7 full crafts · 92 extra shots\n\nIf you owned the crystals\nCost per shot\n5.29 Adena\nOre and fees only\nAdena needed\n5,775 Adena\nSaves 4,242 Adena\nMaterials to buy\nSoul Ore\n275 Adena each\n21 TO BUY\n5,775 Adena\nCrystal: D-Grade\n606 Adena each\n7 TO BUY\n4,242 Adena\nWorkshop\n7 crafts × 0 Adena\n0 \nCrafting MP 280\nShot weight 3,276\nSale price per shot\nAdena\nEstimated batch profit\nProfit\nProfit & ROI\nShare this estimate\n\nSELLING YOUR SHOTS\n\nProfit & materials\nComplete your estimate\nAll crystals bought\n\nProfit and ROI count every material bought: ore, crystals and fees.\n\nAdd a valid sale price to see revenue, profit, ROI and the maximum crystal price you can afford.\n\nTotal output\n1,092\n7 full crafts\nTotal weight 3,276 · MP 280\nTotal cost\n10,017 Adena\nCost / shot 9.17\nWorkshop fees 0 Adena\nRevenue\n— Adena\n1,092 shots × — Adena\nBreak-even / shot 9.17\nMargin\n—\n— Adena\nProfit / shot — Adena\nRevenue − total cost\nROI\n—\nReturn multiplier —\nProfit ÷ invested Adena\nNet cry cost\n—\n— Adena / cry\nMaximum crystal price at break-even\nCurrent 606 · difference —\nSoul Ore\n21 units · 5,775 Adena\nCrystal: D-Grade\n7 units · 4,242 Adena\nWorkshop\n7 crafts · 0 Adena\n\nBreak-even sale price\n10  / shot\n\nHow to read margin, ROI and net cry cost\nCompare crystal sources\nOptional · equipment, exchanges and your market references\nNo-grade shots\nBuy from an NPC · no crafting recipe\n\nInterlude recipes: SS, SPS and BSPS in grades D through"
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 2,
+  "assetClass": "l2servera_portal_covers",
+  "separatedFromOriginalEntityAssets": true,
+  "policyNote": "Capas dos 12 cards principais do Portal (/portal) atualizadas na etapa P0.01 utilizando assets fiéis ao Lineage II Interlude C6 extraídos localmente do acervo L2Servera (D:/KAOS-Research), substituindo integralmente as capas genéricas anteriores. O 12º card (Mapa de Aden) preserva o mapa calibrado oficial existente.",
+  "generatedAt": "2026-12-15T05:09:07.808094+00:00",
+  "covers": [
+    {
+      "id": "quests",
+      "module": "Quests",
+      "route": "/quests",
+      "path": "/assets/portal-covers/cover-quests.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/09/quests-card.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\71806c70ea40901e0858eb6a.webp",
+      "isInGameScreenshot": false,
+      "description": "Personagens de Lineage II consultando mapa de missão na floresta (asset L2Servera)",
+      "alt": "Capa do módulo Quests — personagens Lineage II Interlude consultando mapa de missão",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 20%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "e079621a3386b77b8fa9376fc50af77dd6ff406cb2dc9e51740eae0c73dc0d99",
+      "representedEntities": [
+        "Quests Interlude C6",
+        "NPCs iniciais",
+        "Jornada de missões"
+      ],
+      "validated": true
+    },
+    {
+      "id": "monsters",
+      "module": "Monstros",
+      "route": "/monsters",
+      "path": "/assets/portal-covers/cover-monsters.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/subhubs/epic-bosses-tile.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\509c09f9e1d851c0d6d39590.webp",
+      "isInGameScreenshot": false,
+      "description": "Valakas, dragão de fogo icônico do Lineage II Interlude C6 (asset L2Servera)",
+      "alt": "Capa do módulo Monstros — Valakas e criaturas do bestiário Interlude C6",
+      "dimensions": {
+        "width": 800,
+        "height": 450
+      },
+      "focalPoint": "center 32%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "f8e723531c1494362ea487b93ad7875f5436b8af7bd963663624262ac69c1370",
+      "representedEntities": [
+        "Bestiário Interlude C6",
+        "Monstros",
+        "Raid Bosses",
+        "Grand Bosses"
+      ],
+      "validated": true
+    },
+    {
+      "id": "sets",
+      "module": "Armor Sets",
+      "route": "/sets",
+      "path": "/assets/portal-covers/cover-sets.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/subhubs/item-sets-tile.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\c9854014d5ac103591d8432d.webp",
+      "isInGameScreenshot": false,
+      "description": "Personagens das raças de Lineage II vestindo conjuntos completos Heavy, Light e Robe (asset L2Servera)",
+      "alt": "Capa do módulo Armor Sets — personagens vestindo conjuntos completos Interlude C6",
+      "dimensions": {
+        "width": 800,
+        "height": 450
+      },
+      "focalPoint": "center 18%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "de6f80b7db3fa028f898cf5e4f0d785608b23d26173c1e6aadfb351121178c1d",
+      "representedEntities": [
+        "Imperial Crusader",
+        "Draconic Leather",
+        "Major Arcana",
+        "Sets NG–S"
+      ],
+      "validated": true
+    },
+    {
+      "id": "mechanics",
+      "module": "Mecânicas",
+      "route": "/mechanics",
+      "path": "/assets/portal-covers/cover-mechanics.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/11/enchant-card.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\extraction\\assets\\images\\enchant-card__9c6c3f3a93.webp",
+      "isInGameScreenshot": false,
+      "description": "Arcana Mace, pergaminhos de Enchant e os 5 cristais oficiais de Grade Interlude C6 (asset L2Servera)",
+      "alt": "Capa do módulo Mecânicas — Arcana Mace, Enchant Scrolls e cristais Interlude C6",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 52%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "f703a00a7cb2c10eb73de1ea7dda2c62c54208e08b190ac3b9729120b24d0b53",
+      "representedEntities": [
+        "Enchant",
+        "Augmentation",
+        "Fórmulas C6",
+        "Calculadoras"
+      ],
+      "validated": true
+    },
+    {
+      "id": "items",
+      "module": "Itens & Monstros — Enciclopédia C6",
+      "route": "/encyclopedia",
+      "path": "/assets/portal-covers/cover-items.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/09/items-card-hero.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\32214066236819d0fa3d7921.webp",
+      "isInGameScreenshot": false,
+      "description": "Anã examinando peitorais e equipamentos clássicos do Lineage II Interlude C6 (asset L2Servera)",
+      "alt": "Capa do módulo Itens & Monstros — Enciclopédia C6 com equipamentos originais",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 24%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "8a908ed67de1d87d581cacdda64e17114a656a1aa7e1a2743a146d36fb989b2b",
+      "representedEntities": [
+        "Armas",
+        "Armaduras",
+        "Joias Épicas",
+        "Materiais",
+        "Trocas",
+        "Bosses",
+        "NPCs"
+      ],
+      "validated": true
+    },
+    {
+      "id": "professions",
+      "module": "Skills & Classes",
+      "route": "/skills",
+      "path": "/assets/portal-covers/cover-skills.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/09/skill-desc-card-hero.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\f8454874be6cacd51c2c24d6.webp",
+      "isInGameScreenshot": false,
+      "description": "Maga Humana com Arcana Mace conjurando habilidade de fogo no Lineage II (asset L2Servera)",
+      "alt": "Capa do módulo Skills & Classes — maga conjurando habilidade Interlude C6",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 18%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "26571d5dc2114e1c221afdcd55e945a034759c067e14a2eda1000532d5fc3148",
+      "representedEntities": [
+        "89 Classes C6",
+        "Habilidades Ativas/Passivas/Buffs",
+        "Árvore de Transferências"
+      ],
+      "validated": true
+    },
+    {
+      "id": "workshop",
+      "module": "Craft Workshop",
+      "route": "/workshop",
+      "path": "/assets/portal-covers/cover-workshop.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/11/dual-weapon-craft-card.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\extraction\\assets\\images\\dual-weapon-craft-card__d52fb7dd0c.webp",
+      "isInGameScreenshot": false,
+      "description": "Anão Warsmith trabalhando na forja com bigorna, martelo e espadas forjadas (asset L2Servera)",
+      "alt": "Capa do módulo Craft Workshop — Warsmith forjando armas na oficina",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 24%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "00eecbb0570f13a9cf2b11d0e78d2778574ee988e65fd5cb01b1c108c5c273c4",
+      "representedEntities": [
+        "Warsmith",
+        "Receitas C6",
+        "Grafo de Crafting"
+      ],
+      "validated": true
+    },
+    {
+      "id": "simulator",
+      "module": "Character Simulator",
+      "route": "/simulator",
+      "path": "/assets/portal-covers/cover-simulator.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/sv-media/skills-races/elf-fighter.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\76d6df394fafeca27369ac0f.webp",
+      "isInGameScreenshot": false,
+      "description": "Elfo equipado com Draconic Leather Armor e Draconic Bow na praça de Aden (asset L2Servera)",
+      "alt": "Capa do módulo Character Simulator — personagem equipado com Draconic Set e Draconic Bow",
+      "dimensions": {
+        "width": 960,
+        "height": 600
+      },
+      "focalPoint": "center 16%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "69820e29d10cecb9fe433bbc3ac050b4f335e6534269b78a9173aa62d09364d1",
+      "representedEntities": [
+        "Formula Engine C6",
+        "Equipamentos",
+        "Buffs & Dyes",
+        "Build A vs B"
+      ],
+      "validated": true
+    },
+    {
+      "id": "subclass",
+      "module": "Subclass",
+      "route": "/quests/fate-s-whisper",
+      "path": "/assets/portal-covers/cover-subclass.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/11/lore-insolence-siege-cover.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\extraction\\assets\\images\\lore-insolence-siege-cover__f0db099ee2.webp",
+      "isInGameScreenshot": false,
+      "description": "Imperador Baium e Anjos no topo da Tower of Insolence (asset L2Servera)",
+      "alt": "Capa do módulo Subclass — Baium e Tower of Insolence",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 22%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "17fbedf94bf80e034268585829eb1d3ba4204050bf2e6d9c67de14387490499b",
+      "representedEntities": [
+        "Fate's Whisper (#234)",
+        "Mimir's Elixir (#235)",
+        "Cabrio",
+        "Tower of Insolence"
+      ],
+      "validated": true
+    },
+    {
+      "id": "noblesse",
+      "module": "Noblesse",
+      "route": "/quests/noblesse",
+      "path": "/assets/portal-covers/cover-noblesse.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/11/lore-saints-valley-cover.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\extraction\\assets\\images\\lore-saints-valley-cover__f319b0f628.webp",
+      "isInGameScreenshot": false,
+      "description": "Personagem Noblesse com o cálice sagrado em Valley of Saints (asset L2Servera)",
+      "alt": "Capa do módulo Noblesse — jornada em Valley of Saints",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 20%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "072f65880214f3ef0caffe263c59dbc8baf6131c9d5e5a282ccabbcb2c2a9fff",
+      "representedEntities": [
+        "Possessor of a Precious Soul (#241–#247)",
+        "Flame of Splendor Barakiel",
+        "Valley of Saints"
+      ],
+      "validated": true
+    },
+    {
+      "id": "servers",
+      "module": "Servidores",
+      "route": "/servers",
+      "path": "/assets/portal-covers/cover-servers.webp",
+      "assetClass": "l2servera_interlude_portal_cover",
+      "source": "l2-servera-extracted-local",
+      "sourceUrl": "https://l2-servera.com/wp-content/uploads/2026/09/servera-card.webp",
+      "sourceLocalPath": "D:\\KAOS-Research\\L2Servera-Local\\original\\87b8dd900c748c0a3b7fc992.webp",
+      "isInGameScreenshot": false,
+      "description": "Tela clássica de seleção de servidores Lineage II com personagem Elfa (asset L2Servera)",
+      "alt": "Capa do módulo Servidores — seleção de servidores Lineage II",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "focalPoint": "center 22%",
+      "license": "l2-servera-research-reference-commercial-review-pending",
+      "sha256": "cda78f9c6556172af7741d49194c6cce993919a873cb71523ae649988d77b46d",
+      "representedEntities": [
+        "Servidores Interlude C6",
+        "Rates & Crônicas",
+        "Comunidade"
+      ],
+      "validated": true
+    },
+    {
+      "id": "map",
+      "module": "Mapa de Aden",
+      "route": "/map",
+      "path": "/assets/maps/aden-interlude.jpg",
+      "assetClass": "preserved_world_map_cover",
+      "source": "kaos-local-authorized-map",
+      "isInGameScreenshot": false,
+      "description": "Mapa calibrado oficial do continente de Aden (Interlude C6) preservado integralmente",
+      "alt": "Capa preservada do módulo Mapa de Aden — mapa oficial Interlude C6",
+      "dimensions": {
+        "width": 906,
+        "height": 1310
+      },
+      "focalPoint": "center 50%",
+      "license": "authorized-local",
+      "sha256": "a192bff4498607fbcf37af30cc93fda4f0531b74e6ba4c7b35fda06356d0de13",
+      "representedEntities": [
+        "Mapa Interativo de Aden",
+        "Cidades",
+        "Dungeons",
+        "Spawns C6"
+      ],
+      "validated": true
+    }
+  ]
+}

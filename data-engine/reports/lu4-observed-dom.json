@@ -1,0 +1,348 @@
+{
+  "observedAt": "2026-12-13T05:02:34.291Z",
+  "target": "https://access.112312312.xyz/craft",
+  "lu4Craft": {
+    "title": "Мастерская крафта",
+    "url": "https://access.112312312.xyz/craft",
+    "headings": [
+      "Мастерская крафта",
+      "Парное оружие · кузнец",
+      "Выбор предметов",
+      "Сначала выбери грейд",
+      "Стоимость крафта",
+      "Стоимость крафта",
+      "Сравнение крафта сосок",
+      "Добавь несколько рецептов",
+      "Список необходимых покупок",
+      "Добавить рецепт",
+      "Склад ресурсов",
+      "Обмен складом"
+    ],
+    "buttons": [
+      "Мультирецепт",
+      "Парное Оружие",
+      "Ресурсы",
+      "Заряды",
+      "Алхимия",
+      "Склад",
+      "Оружие",
+      "Доспехи",
+      "Бижутерия",
+      "Очистить мультирецепт",
+      "Склад",
+      "−",
+      "+",
+      "Показать всю схему",
+      "Свернуть",
+      "NG",
+      "D",
+      "C",
+      "B",
+      "A",
+      "Свернуть",
+      "Очистить цены и запасы",
+      "Взять со склада",
+      "Вычесть со склада",
+      "Сохранить текущий расчёт",
+      "Загрузить",
+      "Удалить",
+      "Экспорт",
+      "Импорт",
+      "Сравнить",
+      "Очистить мультирецепт",
+      "Открыть в отдельном окне",
+      "Закрыть",
+      "Поделиться / загрузить склад",
+      "Закрыть",
+      "Скопировать мой склад",
+      "Скачать мой TXT",
+      "Вставить из буфера",
+      "Загрузить TXT",
+      "Заполнить склад из текста",
+      "Повторить загрузку"
+    ],
+    "links": [],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "search",
+        "placeholder": "Название предмета или ID"
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": "аден / шт."
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": null,
+        "placeholder": "Например, покупка части ресурсов"
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "file",
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "placeholder": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "search",
+        "placeholder": "Название предмета или ID"
+      },
+      {
+        "tag": "input",
+        "type": "search",
+        "placeholder": "Название ресурса или ID"
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "placeholder": null
+      },
+      {
+        "tag": "input",
+        "type": "file",
+        "placeholder": null
+      }
+    ],
+    "hasCanvas": 0,
+    "hasSvg": 1,
+    "bodyTextSample": "Мастерская крафта\nRU\nEN\nМультирецепт\nПарное Оружие\nРесурсы\nЗаряды\nАлхимия\nСклад\nОружие\nДоспехи\nБижутерия\nГрейд\nВсе грейды\nNG\nD\nC\nB\nA\nОчистить мультирецепт\nПодсветить незаполненные\n−\n—\n+\nПоказать всю схему\n\nДобавлено изделий: 0. Найдено рецептов: 0. Клик по рецепту справа добавляет его к общему расчёту.\n\nВыбор предметов\nСвернуть\nСначала выбери грейд\n\nБлупринт появится только после выбора конкретного рецепта или сета.\n\nNG\nD\nC\nB\nA\nСценарии · сохранить, сравнить и поделиться\nСоставляющие → готовое изделие · разные цвета стрелок — разные направления расхода одного ресурса · зажми ЛКМ на фоне — двигать схему · колёсико — масштаб · клик выделяет связи · состав рецепта — при наведении\n✓ Рассчитано / есть · ◐ Частично · Не заполнено\nОчистить мультирецепт\nДобавь несколько рецептов\n\nНайди предметы через поиск и добавь их из списка справа. У всех рецептов будут общий блупринт, запасы, список покупок и стоимость. Для одного изделия выбирается один вариант рецепта.\n\nДобавить рецепт\n\nПодходящих рецептов нет."
+  },
+  "observedRequests": [
+    {
+      "url": "https://access.112312312.xyz/craft",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/etc_coal_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/alchemy-icons/lu4_alchemy_ui_cauldron_v1.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/accessary_ring_of_black_ore_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/br_cash_soulshot_s_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/dual_dagger_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/armor_t76_ul_i02.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/etc_recipe_red_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/weapon_dragon_slayer_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/icons/etc_box_of_adventure_1_i00.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/alchemy.css?v=workshop-20261015",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/blueprint.css?v=branch-colors-20261113",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/blueprint.js?v=branch-colors-20261113",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/fonts/noto-sans-cyrillic.woff2",
+      "status": 200,
+      "contentType": "font/woff2"
+    },
+    {
+      "url": "https://access.112312312.xyz/combat/fonts/noto-sans-latin.woff2",
+      "status": 200,
+      "contentType": "font/woff2"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/graph.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/tooltip.js?v=game-style-20261002",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/math.js?v=dual-ms-20261005",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/scenarios.js?v=dual-ms-20261005",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/statistics.js?v=partial-statistics-20261005",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft-blueprint/selection.js?v=jewelry-necklace-names-20261005",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6926ab33ce9ca5d",
+      "status": 302,
+      "contentType": ""
+    },
+    {
+      "url": "https://access.112312312.xyz/cdn-cgi/rum?",
+      "status": 204,
+      "contentType": "text/plain"
+    },
+    {
+      "url": "https://access.112312312.xyz/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a6926ab33ce9ca5d",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.8684572654635234:1797132921:B6LwstCRVT5-c11yAYNqcfECh-ZyznpT6aNr2LyJ0Vw/a6926ab33ce9ca5d",
+      "status": 200,
+      "contentType": "text/plain; charset=UTF-8"
+    },
+    {
+      "url": "https://access.112312312.xyz/craft/catalog",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8"
+    }
+  ]
+}

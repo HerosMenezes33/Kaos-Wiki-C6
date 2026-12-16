@@ -1,0 +1,81 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build:public",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.mjs": {
+      "memory": 1024,
+      "maxDuration": 15,
+      "includeFiles": "{database/kaos-public-c6.sqlite,database/public-cache/**,src/data/**,public/assets/3d-pilot/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/assets/icon/:file*",
+      "destination": "/assets/l2-icons/:file*"
+    },
+    {
+      "source": "/api/assets/creature/:file*",
+      "destination": "/assets/creatures/:file*"
+    },
+    {
+      "source": "/api/3d-assets/:file*",
+      "destination": "/assets/3d-pilot/:file*"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.mjs"
+    },
+    {
+      "source": "/((?!api/|assets/|data/|favicon\\.ico|robots\\.txt|sitemap\\.xml).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/embed/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors *"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/((?!embed/).*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2638 @@
+{
+  "schemaVersion": 1,
+  "standard": "KAOS Full Localization Standard",
+  "generatedAt": "2026-12-15T07:54:52.962578+00:00",
+  "count": 129,
+  "topics": {
+    "Combate & Fórmulas": {
+      "pt": "Combate & Fórmulas",
+      "en": "Combat & Formulas",
+      "ru": "Бой и формулы",
+      "es": "Combate y Fórmulas"
+    },
+    "Enchant, Craft & Equipamentos": {
+      "pt": "Enchant, Craft & Equipamentos",
+      "en": "Enchant, Craft & Equipment",
+      "ru": "Заточка, крафт и экипировка",
+      "es": "Enchant, Craft y Equipamiento"
+    },
+    "Olimpíadas, Hero & Subclass": {
+      "pt": "Olimpíadas, Hero & Subclass",
+      "en": "Olympiad, Hero & Subclass",
+      "ru": "Олимпиада, Герои и Сабкласс",
+      "es": "Olimpiadas, Héroe y Subclase"
+    },
+    "Seven Signs, Manor & Rift": {
+      "pt": "Seven Signs, Manor & Rift",
+      "en": "Seven Signs, Manor & Rift",
+      "ru": "Семь Печатей, Манор и Рифт",
+      "es": "Seven Signs, Manor y Rift"
+    },
+    "Sistemas Gerais": {
+      "pt": "Sistemas Gerais",
+      "en": "General Systems",
+      "ru": "Общие системы",
+      "es": "Sistemas Generales"
+    },
+    "Clãs, Castelos & Sieges": {
+      "pt": "Clãs, Castelos & Sieges",
+      "en": "Clans, Castles & Sieges",
+      "ru": "Кланы, замки и осады",
+      "es": "Clanes, Castillos y Asedios"
+    },
+    "Economia, EXP & Farm": {
+      "pt": "Economia, EXP & Farm",
+      "en": "Economy, EXP & Farm",
+      "ru": "Экономика, опыт и фарм",
+      "es": "Economía, EXP y Farm"
+    },
+    "Pets & Mounts": {
+      "pt": "Pets & Mounts",
+      "en": "Pets & Mounts",
+      "ru": "Питомцы и ездовые",
+      "es": "Mascotas y Monturas"
+    }
+  },
+  "bySlug": {
+    "debaffy": {
+      "title": {
+        "pt": "Mecânica de Debuffs em Lineage II",
+        "en": "Debuffs in Lineage 2",
+        "ru": "Дебаффы в Lineage 2",
+        "es": "Debuffs en Lineage II"
+      },
+      "excerpt": {
+        "pt": "\"Resisted\" is the most common message in battle e the most common source of debate. In reality, the server doesn't roll a single die: it takes the base Habilidade Chance e runs it through seven multipliers, squeezing the",
+        "en": "\"Resisted\" is the most common message in battle and the most common source of debate. In reality, the server doesn't roll a single die: it takes the base skill chance and runs it through seven multipliers, squeezing the ",
+        "ru": "«Сопротивился» — самая частая надпись в бою и самый частый повод для спора. На деле сервер не бросает один кубик: он берёт базовый шанс умения и последовательно прогоняет его через семь множителей, а результат зажимает м",
+        "es": "\"Resisted\" is the most common message in battle y the most common source of debate. In reality, the server doesn't roll a single die: it takes the base Habilidad Probabilidad y runs it through seven multipliers, squeezin"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "adventurer-guid": {
+      "title": {
+        "pt": "Treasure Hunter/Adventurer Guia Completo",
+        "en": "Treasure Hunter/Adventurer Complete Guide",
+        "ru": "Полное руководство по ТХ (Treasure Hunter/Adventurer) — Гайд",
+        "es": "Treasure Hunter/Adventurer Guía Completa"
+      },
+      "excerpt": {
+        "pt": "Treasure Hunter/Adventurer Guia Completo",
+        "en": "Treasure Hunter/Adventurer Complete Guide",
+        "ru": "Справка Treasure Hunter (TH) – это один из самых опасных кинжальщиков (Dagger Classes) в Lineage 2. Он сочетает высокую мобильность, уклонение и мощные криты, делая его смертоносным противником в PvP и PvE. Эта статья дл",
+        "es": "Treasure Hunter/Adventurer Guía Completa"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "sa-lineage-2": {
+      "title": {
+        "pt": "Como Upar Soul Crystal (SA) — Quest Enhance Your Weapon",
+        "en": "How and where to sharpen CA in Lineage 2? — Enhance Your Weapon quest: completion",
+        "ru": "Как и где точить СА в Lineage 2? — Квест Enhance Your Weapon",
+        "es": "How y donde to subir Soul Crystal (SA) en Lineage II? — Enhance Your Arma quest: completion"
+      },
+      "excerpt": {
+        "pt": "Reference! The minimum Nível to complete the quest is 40. no Lineage II Interlude C6 insert SA (Special Ability) Adding a Arma allows you to enhance it com additional Efeitos, such as increased dano, Velocidade de Ataque",
+        "en": "Reference! The minimum level to complete the quest is 40. In Lineage 2 Interlude insert SA (Special Ability) Adding a weapon allows you to enhance it with additional effects, such as increased damage, attack speed, or ad",
+        "ru": "Справка! Минимальный уровень для прохождения квеста — 40. В Lineage 2 Interlude вставка SA (Special Ability) в оружие позволяет усилить его дополнительными эффектами, такими как увеличение урона, скорости атаки или допол",
+        "es": "Reference! The minimum Nivel to complete the quest is 40. en Lineage II Interlude C6 insert SA (Special Ability) Adding a Arma allows you to enhance it con additional Efectos, such as increased daño, Velocidad de Ataque "
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "olymp-sa-buff": {
+      "title": {
+        "pt": "Armas de Buff para Olimpíadas (SA Buff) — Guia Interlude C6",
+        "en": "SA Buff Weapons Review",
+        "ru": "Оружие для баффа на олимпиаде (SA Buff)",
+        "es": "SA Buff Armas Review"
+      },
+      "excerpt": {
+        "pt": "Help There are apenas two Buffs disponível em the Olympics depending on your class. For a warrior, it's Haste e Wind Walk, for the magician Acumen e Wind Walk. além disso, at the Olympiad you can buff any self-Buffs, b",
+        "en": "Help There are only two buffs available at the Olympics depending on your class. For a warrior, it's Haste and Wind Walk, for the magician Acumen and Wind Walk. In addition, at the Olympiad you can buff any self-buffs, b",
+        "ru": "Справка На олимпиаде доступно только два баффа в зависимости от вашего класса. Для воина это Haste и Wind Walk, для мага Acumen и Wind Walk. Помимо этого на олимпиаде можно бафать любые селф-баффы, баффы от лс (Life Ston",
+        "es": "Help There are solo two Buffs disponible en the Olympics depending on your class. For a warrior, it's Haste y Wind Walk, for the magician Acumen y Wind Walk. además, at the Olympiad you can buff any self-Buffs, b"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "enchant": {
+      "title": {
+        "pt": "Item sharpening em Lineage II",
+        "en": "Sharpening of items",
+        "ru": "Заточка вещей в Lineage 2",
+        "es": "Sharpening of Objetos"
+      },
+      "excerpt": {
+        "pt": "Enchantment aumenta the stats of Armas e Armadura. The first three Níveis are free, após que a lottery begins, e the Preço of losing is the item itself. Below is an explanation of how este works in Interlude, alo",
+        "en": "Enchantment increases the stats of weapons and armor. The first three levels are free, after which a lottery begins, and the price of losing is the item itself. Below is an explanation of how this works in Interlude, alo",
+        "ru": "Заточка (Enchant) поднимает характеристики оружия и брони. Первые три уровня даются даром, дальше начинается лотерея, а цена проигрыша — сама вещь. Ниже разобрано, как это устроено в Interlude, и стоит калькулятор: он по",
+        "es": "Enchantment aumenta the stats of Armas y Armadura. The first three Niveles are free, después de which a lottery begins, y the Precio of losing is the item itself. Below is an explanation of how this works in Interlude, a"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "epic-jewerly": {
+      "title": {
+        "pt": "Joias Épicas (Epic Jewelry) e seus Atributos",
+        "en": "Epic jewelry in Lineage 2 and its characteristics",
+        "ru": "Эпик бижутерия в Lineage 2 и ее характеристики",
+        "es": "Joyas Épicas en Lineage II y its Características"
+      },
+      "excerpt": {
+        "pt": "Hello, friends! Joias Épicas no Lineage II is a rare e powerful accessory obtained by defeating epic raid bosses. estes Itens not apenas provide high magical protection, but também provide additional Bônus que significan",
+        "en": "Hello, friends! Epic jewelry in Lineage 2 is a rare and powerful accessory obtained by defeating epic raid bosses. These items not only provide high magical protection, but also provide additional bonuses that significan",
+        "ru": "Привет, друзья! Эпик бижутерия в Lineage 2 представляет собой редкие и мощные аксессуары, получаемые при победе над эпическими рейд-боссами. Эти предметы не только обеспечивают высокую магическую защиту, но и предоставля",
+        "es": "Hello, friends! Joyas Épicas en Lineage II is a rare y powerful accessory obtained by defeating epic raid bosses. These Objetos not solo provide high magical protection, but también provide additional Bonificaciones that"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "recipe-soski": {
+      "title": {
+        "pt": "Recipes de Soulshots e Spiritshots no Lineage II — Onde Fazer Spoil",
+        "en": "Soulshot & Spiritshot Recipes in Lineage 2: spoil in pictures",
+        "ru": "Рецепты на соски в Lineage 2: Спойл в картинках",
+        "es": "Soulshot & Spiritshot Recetas en Lineage II: spoil in pictures"
+      },
+      "excerpt": {
+        "pt": "Soulshot & Spiritshot Receitas no Lineage II: spoil in pictures",
+        "en": "Soulshot & Spiritshot Recipes in Lineage 2: spoil in pictures",
+        "ru": "Справка В этой статье мы разберем как добыть рецепты на соски. Мы будем говорить в одной статье сразу о двух видах сосок Soulshots, Spiritshots и Blessed Spiritshots , а так же рецептов для них. Мы не будем показывать вс",
+        "es": "Soulshot & Spiritshot Recetas en Lineage II: spoil in pictures"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "resurse-v-lineage-2": {
+      "title": {
+        "pt": "Materiais e Recursos no Lineage II — Craft e Obtenção",
+        "en": "Resources in Lineage 2 and their crafting",
+        "ru": "Ресурсы в Lineage 2 и их крафт",
+        "es": "Recursos / Materiales en Lineage II y their Fabricación"
+      },
+      "excerpt": {
+        "pt": "Recursos / Materiais no Lineage II e their Fabricação",
+        "en": "Resources in Lineage 2 and their crafting",
+        "ru": "Справка В этой статье мы расскажем о всех ресурсах в Lineage 2 которые используются для крафта (создания) доспехов, оружия и бижутерии. Здесь будут присутствовать ресурсы которые можно выбить/заспойлить с мобов и те ресу",
+        "es": "Recursos / Materiales en Lineage II y their Fabricación"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "enchant-skill-interlude": {
+      "title": {
+        "pt": "Skill enchantment chances em Lineage II Interlude Chronicles",
+        "en": "Skill enchantment chance in Interlude Chronicles",
+        "ru": "Шанс заточки умений в хрониках Interlude Lineage 2",
+        "es": "Habilidad enchantment Probabilidad in Interlude Chronicles"
+      },
+      "excerpt": {
+        "pt": "Reference! The Chance of Habilidade enhancement in Interlude Chronicles no Lineage II depends primarily on your personagem's Nível. In este article, we provide a table com the figures e explain why your personagem in the",
+        "en": "Reference! The chance of skill enhancement in Interlude Chronicles in Lineage 2 depends primarily on your character's level. In this article, we provide a table with the figures and explain why your character in the game",
+        "ru": "Справка! Шанс заточки умений в хрониках Interlude Lineage 2 в первую очередь зависит от уровня вашего персонажа. В этой статье мы приводим таблицу с цифрами и обьясняем почему ваш персонаж в игре должен быть не ниже 80 у",
+        "es": "Reference! The Probabilidad of Habilidad enhancement in Interlude Chronicles en Lineage II depends primarily on your personaje's Nivel. In this article, we provide a table con the figures y explain why your personaje in "
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "soul-crystal-mechanics": {
+      "title": {
+        "pt": "Soul Crystal (SA) Leveling Mechanics em Lineage II",
+        "en": "Soul Crystal (SA) Leveling Mechanics in Lineage 2",
+        "ru": "Механика прокачки Soul Crystal (SA) в Lineage 2",
+        "es": "Soul Crystal (SA) Leveling Mechanics en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Soul Crystal - an item que is used to upgrade Special Ability (SA) For Armas: the blacksmith inserts a leveled crystal of the desired color e stage into the Arma—according to multicell insertions, estes are stages",
+        "en": "Soul Crystal - an item that is used to upgrade Special Ability (SA) For weapons: the blacksmith inserts a leveled crystal of the desired color and stage into the weapon—according to multicell insertions, these are stages",
+        "ru": "Soul Crystal (Кристалл души) — предмет, которым прокачивают Special Ability (SA) для оружия: кузнец вставляет в оружие прокачанный кристалл нужного цвета и стадии — по мультиселлам вставки это стадии 5–10 у обычного кузн",
+        "es": "Soul Crystal - an item that is used to upgrade Special Ability (SA) For Armas: the blacksmith inserts a leveled crystal of the desired color y stage into the Arma—according to multicell insertions, these are stages"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "dual-weapon-craft": {
+      "title": {
+        "pt": "Todas as Dual Swords (Interlude C6)",
+        "en": "All dual swords (duals) Lineage 2 Interlude",
+        "ru": "Все парные мечи (дуалы) Lineage 2 Interlude",
+        "es": "Todas las Espadas Duales (duals) Lineage II Interlude C6"
+      },
+      "excerpt": {
+        "pt": "Espadas Duplas don't drop de Monstros ou appear in the shop: they're crafted de two regular Espadas at the blacksmith. Each Grade de D to S has a Receita—there are 116 possible crafts in total.",
+        "en": "Dual swords don't drop from monsters or appear in the shop: they're crafted from two regular swords at the blacksmith. Each grade from D to S has a recipe—there are 116 possible crafts in total.",
+        "ru": "Парные мечи (дуал) не падают с монстров и не лежат в лавке: их собирают из двух обычных мечей у кузнеца. Рецепт есть у каждого грейда от D до S — всего 116 сборок.",
+        "es": "Espadas Duales don't drop de Monstruos o appear in the shop: they're crafted de two regular Espadas at the blacksmith. Each Grado de D to S has a Receta—there are 116 possible crafts in total."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "mammon-weapon-exchange": {
+      "title": {
+        "pt": "Troca de Armas no Blacksmith of Mammon",
+        "en": "Exchange weapons at the Blacksmith of Mammon",
+        "ru": "Обмен оружия у Кузнеца Маммона",
+        "es": "Intercambio Armas at the Blacksmith of Mammon"
+      },
+      "excerpt": {
+        "pt": "Mammon's Blacksmith exchanges the Arma for one of equal value - sem surcharge There are 2,810 lines in the list, but the rule is simple: Armas are divided into 20 groups by cost, e within its group, any gun can",
+        "en": "Mammon's Blacksmith exchanges the weapon for one of equal value - without surcharge There are 2,810 lines in the list, but the rule is simple: weapons are divided into 20 groups by cost, and within its group, any gun can",
+        "ru": "Кузнец Маммона меняет оружие на равноценное — без доплаты . Строк в списке 2 810, но правило простое: оружие делится на 20 групп по стоимости, и внутри своей группы любой ствол меняется на любой другой.",
+        "es": "Mammon's Blacksmith exchanges the Arma for one of equal value - sin surcharge There are 2,810 lines in the list, but the rule is simple: Armas are divided into 20 groups by cost, y within its group, any gun can"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "buff-in-lineage": {
+      "title": {
+        "pt": "Todos os Buffs no Lineage II — Efeitos e Atributos",
+        "en": "All buffs in Lineage 2 and their statistics",
+        "ru": "Все баффы в Lineage 2 и их статистика",
+        "es": "Todos los Buffs en Lineage II y their statistics"
+      },
+      "excerpt": {
+        "pt": "Todos os Buffs no Lineage II e their statistics",
+        "en": "All buffs in Lineage 2 and their statistics",
+        "ru": "Здесь собраны все положительные эффекты, которые в Lineage 2 можно наложить на другого персонажа — 142 умений: баффы жрецов и пророков, хоралы, песни и танцы, клановые благословения, кубики, баффы призванных существ и пр",
+        "es": "Todos los Buffs en Lineage II y their statistics"
+      },
+      "topic": {
+        "pt": "Olimpíadas, Hero & Subclass",
+        "en": "Olympiad, Hero & Subclass",
+        "ru": "Олимпиада, Герои и Сабкласс",
+        "es": "Olimpiadas, Héroe y Subclase"
+      }
+    },
+    "heal-mechanics": {
+      "title": {
+        "pt": "Healing mechanics em Lineage II",
+        "en": "Healing mechanics in Lineage 2",
+        "ru": "Механика лечения в Lineage 2",
+        "es": "Mecánica de Curación en Lineage II"
+      },
+      "excerpt": {
+        "pt": "There are two common cliches about healing: \"healing depende de magical ataque\" e \"shots heal twice as much.\" Neither is true. We analyzed the calculations line by line in the server code: ability Poder provides almost",
+        "en": "There are two common cliches about healing: \"healing depends on magical attack\" and \"shots heal twice as much.\" Neither is true. We analyzed the calculations line by line in the server code: ability power provides almost",
+        "ru": "Про лечение принято думать двумя штампами: «хил зависит от магической атаки» и «под шотами лечишь вдвое лучше». Ни то, ни другое не верно. Мы разобрали расчёт по строчкам серверного кода: сила умения даёт почти всё, маги",
+        "es": "There are two common cliches about healing: \"healing depende de magical ataque\" y \"shots heal twice as much.\" Neither is true. We analyzed the calculations line by line in the server code: ability Poder provides almost"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "ancient-adena-gajd": {
+      "title": {
+        "pt": "Como Conseguir Ancient Adena no Lineage II — Guia Completo",
+        "en": "How to Earn Ancient Adena in Lineage 2? — Guide",
+        "ru": "Как заработать на Ancient Adena в Lineage 2? — Гайд",
+        "es": "Cómo Earn Ancient Adena en Lineage II? — Guide"
+      },
+      "excerpt": {
+        "pt": "Help Ancient Adena (AA) is a special currency no Lineage II, obtained through Seven Signs e used to buy rare Itens, upgrades e Troca for regular adena. In este guide, we will analyze the main ways of farming e ea",
+        "en": "Help Ancient Adena (AA) is a special currency in Lineage 2, obtained through Seven Signs and used to buy rare items, upgrades and exchange for regular adena. In this guide, we will analyze the main ways of farming and ea",
+        "ru": "Справка Ancient Adena (AA) – это особая валюта в Lineage 2, получаемая через Seven Signs и используемая для покупки редких предметов, улучшений и обмена на обычную адену. В этом гайде разберем основные способы фарма и за",
+        "es": "Help Ancient Adena (AA) is a special currency en Lineage II, obtained through Seven Signs y used to buy rare Objetos, upgrades y Intercambio for regular adena. In this guide, we will analyze the main ways of farming y ea"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "all-sets-intelude": {
+      "title": {
+        "pt": "Todos os Armor Sets do Lineage II Interlude C6 e seus Bônus",
+        "en": "Lineage 2 Armor Sets – A Quick Guide to Bonuses and Parts",
+        "ru": "Все сеты брони в Lineage 2 Interlude и их характеристики",
+        "es": "Lineage II Armadura Sets – A Quick Guide to Bonificaciones y Parts"
+      },
+      "excerpt": {
+        "pt": "Reference! This page contains Armadura sets de NG to S-Grade. Each set is listed com its component composition, P. Def./weight, e set Bônus (including Escudo e +6 options). Scroll down e choose the set you need—i",
+        "en": "Reference! This page contains armor sets from NG to S-grade. Each set is listed with its component composition, P. Def./weight, and set bonuses (including shield and +6 options). Scroll down and choose the set you need—i",
+        "ru": "Справка! На этой странице собраны сетовые доспехи от NG до S-grade. Для каждого набора указаны состав частей, P. Def/вес и сет-бонусы (включая опции со щитом и при +6). Пролистай ниже и выбери нужный сет — удобно и нагля",
+        "es": "Reference! This page contains Armadura sets de NG to S-Grado. Each set is listed con its component composition, P. Def./weight, y set Bonificaciones (including Escudo y +6 options). Scroll down y choose the set you need—"
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    },
+    "attack-speed-lineage-2": {
+      "title": {
+        "pt": "Attack speed em Lineage II",
+        "en": "Attack speed in Lineage 2",
+        "ru": "Скорость атаки в Lineage 2",
+        "es": "Velocidad de Ataque (Atk. Spd) en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Velocidade de Ataque (Atk. Spd) is a number in the personagem window, e almost no one understands what it means. It not interest not beats per second : the game divides the constant value by it e gets a pause entre hits.",
+        "en": "Attack speed is a number in the character window, and almost no one understands what it means. It not interest not beats per second : the game divides the constant value by it and gets a pause between hits. Below is the ",
+        "ru": "Скорость атаки — это число в окне персонажа, и почти никто не понимает, что оно означает. Оно не проценты и не удары в секунду : игра делит на него постоянную величину и получает паузу между ударами. Ниже — вся цепочка о",
+        "es": "Velocidad de Ataque (Atk. Spd) is a number in the personaje window, y almost no one understands what it means. It not interest not beats per second : the game divides the constant value by it y gets a pause entre hits. B"
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    },
+    "clan-skills": {
+      "title": {
+        "pt": "Habilidades de Clã (Clan Skills) em Lineage II",
+        "en": "Clan Skills in Lineage 2: Description",
+        "ru": "Клановые умения в Lineage 2 (Clan Skills)",
+        "es": "Clan Habilidades en Lineage II: Descripción"
+      },
+      "excerpt": {
+        "pt": "Clan Habilidades no Lineage II: Descrição",
+        "en": "Clan Skills in Lineage 2: Description",
+        "ru": "Справка Клановые умения в Lineage 2 – это пассивные способности, которые автоматически распространяются на всех членов клана. Их действие зависит от ранга персонажа в клане и может усиливать характеристики, повышать усто",
+        "es": "Clan Habilidades en Lineage II: Descripción"
+      },
+      "topic": {
+        "pt": "Clãs, Castelos & Sieges",
+        "en": "Clans, Castles & Sieges",
+        "ru": "Кланы, замки и осады",
+        "es": "Clanes, Castillos y Asedios"
+      }
+    },
+    "lineage2-rangs": {
+      "title": {
+        "pt": "Lineage II Player Ranks: Ranking System Explained",
+        "en": "Lineage 2 Player Ranks: Ranking System Explained",
+        "ru": "Ранги игроков в Lineage 2: объяснение системы рангов",
+        "es": "Lineage II jugador Ranks: Ranking System Explained"
+      },
+      "excerpt": {
+        "pt": "Your rank is a number de 0 to 8 calculated automatically by the game. You don't choose ou buy it: it's based on your Nível do Clã e your position within it. Your rank is visible in the personagem window e in the targe",
+        "en": "Your rank is a number from 0 to 8 calculated automatically by the game. You don't choose or buy it: it's based on your clan level and your position within it. Your rank is visible in the character window and in the targe",
+        "ru": "Ранг — это число от 0 до 8, которое игра пересчитывает сама. Вы его не выбираете и не покупаете: он складывается из уровня вашего клана и должности, которую вы в нём занимаете. Ранг виден в окне персонажа и в окне цели, ",
+        "es": "Your rank is a number de 0 to 8 calculated automatically by the game. You don't choose o buy it: it's based on your Nivel del Clan y your position within it. Your rank is visible in the personaje window y in the targe"
+      },
+      "topic": {
+        "pt": "Clãs, Castelos & Sieges",
+        "en": "Clans, Castles & Sieges",
+        "ru": "Кланы, замки и осады",
+        "es": "Clanes, Castillos y Asedios"
+      }
+    },
+    "start-choice-lineage-2": {
+      "title": {
+        "pt": "Com Qual Classe Começar em Lineage II?",
+        "en": "Who Should I Start Playing Lineage 2? — A Beginner's Guide",
+        "ru": "Кем начать играть в Lineage 2?",
+        "es": "Who Should I Start Playing Lineage II? — A Beginner's Guide"
+      },
+      "excerpt": {
+        "pt": "Who Should I Start Playing Lineage II? — A Beginner's Guide",
+        "en": "Who Should I Start Playing Lineage 2? — A Beginner's Guide",
+        "ru": "Справка Выбор класса — один из самых важных шагов в Lineage 2. Он определяет не только стиль игры, но и твою роль в группе, эффективность в PvE и PvP, а также скорость прокачки. Вот краткое руководство, чтобы помочь тебе",
+        "es": "Who Should I Start Playing Lineage II? — A Beginner's Guide"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "lineage-2-dark-attack": {
+      "title": {
+        "pt": "Dark Magic em Lineage II — Dark Attack",
+        "en": "Dark Magic in Lineage 2 — Dark Attack: Analysis",
+        "ru": "Тёмная магия в Lineage 2 — Dark Attack",
+        "es": "Dark Magic en Lineage II — Dark ataque: Analysis"
+      },
+      "excerpt": {
+        "pt": "Hello wanderer! Lineage II features various types of dano, including dark attacks. Dark magic in Lineage is dano related to gloomy magic, primarily used by necromancers e dark elves. We'll explore que Habilidades are r",
+        "en": "Hello wanderer! Lineage 2 features various types of damage, including dark attacks. Dark magic in Lineage is damage related to gloomy magic, primarily used by necromancers and dark elves. We'll explore which skills are r",
+        "ru": "Привет странник! В Lineage 2 существуют различные типы урона, включая тёмные атаки (Dark Attack). Тёмная магия в Lineage — это урон, связанный с мрачной магией, который в основном используют некроманты и тёмные эльфы. Мы",
+        "es": "Hello wanderer! Lineage II features various types of daño, including dark attacks. Dark magic in Lineage is daño related to gloomy magic, primarily used by necromancers y dark elves. We'll explore which Habilidades are r"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "luchshie-klassy": {
+      "title": {
+        "pt": "Classes em Lineage II",
+        "en": "Best classes in Lineage 2",
+        "ru": "Классы в Lineage 2",
+        "es": "Best Clases en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Best Classes no Lineage II",
+        "en": "Best classes in Lineage 2",
+        "ru": "Классы в Lineage 2",
+        "es": "Best Clases en Lineage II"
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    },
+    "gajd-zaken": {
+      "title": {
+        "pt": "Guia: Como Derrotar Zaken em Lineage II",
+        "en": "Tactics, mechanics, key mistakes",
+        "ru": "Гайд: Как убить Закена (Zaken) в Lineage 2",
+        "es": "Tactics, mechanics, key mistakes"
+      },
+      "excerpt": {
+        "pt": "Tactics, mechanics, key mistakes",
+        "en": "Tactics, mechanics, key mistakes",
+        "ru": "Справка В этом гайде ты узнаешь как убить закена, какое собирать пати, как найти его на корабле. Мы разберем тактику, механики закена и ключевые ошибки при рейде на закена. Уровень Raid Boss Zaken — 60, с него падает эпи",
+        "es": "Tactics, mechanics, key mistakes"
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    },
+    "kak-zarabotat-na-soskah": {
+      "title": {
+        "pt": "Como Lucrar com Soulshots e Spiritshots em Lineage II: Guia Completo",
+        "en": "How to Make Adena with Soulshots & Spiritshots in Lineage 2: Complete Guide",
+        "ru": "Как заработать на сосках в Lineage 2: Полное руководство",
+        "es": "Cómo Make Adena con Soulshots & Spiritshots en Lineage II: Guía Completa"
+      },
+      "excerpt": {
+        "pt": "anagement In the world of Lineage II, pacifiers (Soulshots e Spiritshots) are the main resource que aumenta the effectiveness of combat operations. They are needed by everyone, de beginners to top Clãs, que make",
+        "en": "anagement In the world of Lineage 2, pacifiers (Soulshots and Spiritshots) are the main resource that increases the effectiveness of combat operations. They are needed by everyone, from beginners to top clans, which make",
+        "ru": "Руководство В мире Lineage 2 соски (Soulshots и Spiritshots) — это основной ресурс, повышающий эффективность боевых действий. Они нужны всем, от начинающих игроков до топовых кланов, что делает их постоянным и надежным т",
+        "es": "anagement In the world of Lineage II, pacifiers (Soulshots y Spiritshots) are the main resource that aumenta the effectiveness of combat operations. They are needed by everyone, de beginners to top Clanes, which make"
+      },
+      "topic": {
+        "pt": "Clãs, Castelos & Sieges",
+        "en": "Clans, Castles & Sieges",
+        "ru": "Кланы, замки и осады",
+        "es": "Clanes, Castillos y Asedios"
+      }
+    },
+    "lineage-2-lags": {
+      "title": {
+        "pt": "Como Reduzir Lag e Aumentar o FPS no Lineage II — Guia Completo",
+        "en": "How to remove lags and increase FPS in Lineage 2: Complete guide",
+        "ru": "Как убрать лаги и повысить FPS в Lineage 2: Полный гайд",
+        "es": "Cómo remove lags y increase FPS en Lineage II: Guía Completa"
+      },
+      "excerpt": {
+        "pt": "Help In este article, we will analyze todos the methods que will help you figure out Como remove lags e increase FPS no Lineage II. Lineage II is a cult MMORPG, but despite its popularity, the game can suffer de low F",
+        "en": "Help In this article, we will analyze all the methods that will help you figure out how to remove lags and increase FPS in Lineage 2. Lineage 2 is a cult MMORPG, but despite its popularity, the game can suffer from low F",
+        "ru": "Справка В этой статье разберём все способы, которые помогут вам разобраться в том, как убрать лаги и повысить FPS в Lineage 2. Lineage 2 — это культовая MMORPG, но, несмотря на свою популярность, игра может страдать от н",
+        "es": "Help In this article, we will analyze todos the methods that will help you figure out Cómo remove lags y increase FPS en Lineage II. Lineage II is a cult MMORPG, but despite its popularity, the game can suffer de low F"
+      },
+      "topic": {
+        "pt": "Clãs, Castelos & Sieges",
+        "en": "Clans, Castles & Sieges",
+        "ru": "Кланы, замки и осады",
+        "es": "Clanes, Castillos y Asedios"
+      }
+    },
+    "command-channel": {
+      "title": {
+        "pt": "Lineage II Command Channel",
+        "en": "Command Channel in Lineage 2:",
+        "ru": "Командный канал в Lineage 2 — Command Channel",
+        "es": "Command Channel en Lineage II:"
+      },
+      "excerpt": {
+        "pt": "Reference! Command Channel (CC) is a mechanic for uniting multiple groups (parties) into one large raid squad. It is used to kill epic bosses, complete raids, sieges, e coordinate mass battles.",
+        "en": "Reference! Command Channel (CC) is a mechanic for uniting multiple groups (parties) into one large raid squad. It is used to kill epic bosses, complete raids, sieges, and coordinate mass battles.",
+        "ru": "Справка! Командный канал (Command Channel, CC) – это механика для объединения нескольких групп (партий) в один большой рейдовый отряд. Он используется для убийства эпик-боссов, прохождения рейдов, осад и координации масс",
+        "es": "Reference! Command Channel (CC) is a mechanic for uniting multiple groups (parties) into one large raid squad. It is used to kill epic bosses, complete raids, sieges, y coordinate mass battles."
+      },
+      "topic": {
+        "pt": "Clãs, Castelos & Sieges",
+        "en": "Clans, Castles & Sieges",
+        "ru": "Кланы, замки и осады",
+        "es": "Clanes, Castillos y Asedios"
+      }
+    },
+    "accuracy-evasion-lineage-2": {
+      "title": {
+        "pt": "Precisão (Accuracy) e Evasão (Evasion) no Lineage II",
+        "en": "Accuracy and Evasion in Lineage 2",
+        "ru": "Точность и уклонение в Lineage 2",
+        "es": "Precisión (Accuracy) y Evasión (Evasion) en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Precisão (Accuracy) e Evasão (Evasion) are the very first layer of combat: until a blow lands, neither defesa, Escudo, nor resistance matter. Moreover, both values ​​are not stored anywhere—the game calculates them on th",
+        "en": "Accuracy and evasion are the very first layer of combat: until a blow lands, neither defense, shield, nor resistance matter. Moreover, both values ​​are not stored anywhere—the game calculates them on the fly from agilit",
+        "ru": "Точность и уклонение — самый первый слой боя: пока удар не попал, ни защита, ни щит, ни сопротивления значения не имеют. При этом обе величины нигде не хранятся — игра считает их на лету из ловкости и уровня. Ниже разобр",
+        "es": "Precisión (Accuracy) y Evasión (Evasion) are the very first layer of combat: until a blow lands, neither defesa, Escudo, nor resistance matter. Moreover, both values ​​are not stored anywhere—the game calculates them on "
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "self-buffs-lineage-2": {
+      "title": {
+        "pt": "Todos os Self-Buffs no Lineage II e seus Atributos",
+        "en": "All self-buffs in Lineage 2 and their characteristics",
+        "ru": "Все селф баффы в Lineage 2 и их характеристики",
+        "es": "Todos los Self-Buffs en Lineage II y their Características"
+      },
+      "excerpt": {
+        "pt": "A self-buff is a buff que a personagem applies apenas on myself You can't request it de a buffer ou share it com a group: either the Habilidade is in your tree, ou it's not. All 112 of estes Habilidades are collected her",
+        "en": "A self-buff is a buff that a character applies only on myself You can't request it from a buffer or share it with a group: either the skill is in your tree, or it's not. All 112 of these skills are collected here: stance",
+        "ru": "Селф-бафф — это усиление, которое персонаж вешает только на себя . Его нельзя попросить у бафера и нельзя передать в группу: либо умение есть в вашем дереве, либо его нет. Здесь собраны все 112 таких умений: стойки, боев",
+        "es": "A self-buff is a buff that a personaje applies solo on myself You can't request it de a buffer o share it con a group: either the Habilidad is in your tree, o it's not. All 112 of these Habilidades are collected here: st"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "pole-area-attack-lineage-2": {
+      "title": {
+        "pt": "Area Spear Strike em Lineage II",
+        "en": "Area Spear Strike in Lineage 2",
+        "ru": "Площадной удар копьём в Lineage 2",
+        "es": "Area Spear Strike en Lineage II"
+      },
+      "excerpt": {
+        "pt": "The spear is the apenas Arma in the game whose normal strike hits multiple targets at once. The mechanics seem simple, but almost everything about it works differently than you might think: the number of targets isn't de",
+        "en": "The spear is the only weapon in the game whose normal strike hits multiple targets at once. The mechanics seem simple, but almost everything about it works differently than you might think: the number of targets isn't de",
+        "ru": "Копьё — единственное оружие в игре, чей обычный удар задевает несколько целей сразу. Механика выглядит простой, но почти всё в ней устроено не так, как принято думать: число целей берётся не из умений варлорда, зона отме",
+        "es": "The spear is the solo Arma in the game whose normal strike hits multiple targets at once. The mechanics seem simple, but almost everything about it works differently than you might think: the number of targets isn't de"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "basics-class": {
+      "title": {
+        "pt": "Basic Character Parameters em Lineage II",
+        "en": "Basic Character Parameters in Lineage 2",
+        "ru": "Базовые параметры персонажей в Lineage 2",
+        "es": "Atributos Base de Personajes en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Atributos Base dos Personagens no Lineage II",
+        "en": "Basic Character Parameters in Lineage 2",
+        "ru": "Шесть характеристик задаются при создании персонажа и с уровнем не растут. Но почти всё, что вы видите в окне состояния, — не они сами, а посчитанные из них величины. Разбираем по файлам игры: какие значения базовые, как",
+        "es": "Atributos Base de Personajes en Lineage II"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "chance-enchant-skills": {
+      "title": {
+        "pt": "Chance de Encantamento de Skills por Nível no Lineage II",
+        "en": "Skill Enchantment Chance: Introduction",
+        "ru": "Шанс заточки умений в зависимости от уровня Lineage 2",
+        "es": "Habilidad Enchantment Probabilidad: Introduction"
+      },
+      "excerpt": {
+        "pt": "Reference! This article provides a Guia Completo to Habilidade upgrading no Lineage II: success rate tables for the 2nd, 3rd, e 4th professions at Níveis 76–99. Clear tables, a clear structure, e a mobile version help yo",
+        "en": "Reference! This article provides a complete guide to skill upgrading in Lineage 2: success rate tables for the 2nd, 3rd, and 4th professions at levels 76–99. Clear tables, a clear structure, and a mobile version help you",
+        "ru": "Справка! В этой статье представлен полный справочник по заточке умений в Lineage 2: таблицы шанса успеха для 2-й, 3-й и 4-й профессий на уровнях 76–99. Наглядные таблицы, понятная структура и мобильная версия помогают мо",
+        "es": "Reference! This article provides a Guía Completa to Habilidad upgrading en Lineage II: success rate tables for the 2nd, 3rd, y 4th professions at Niveles 76–99. Clear tables, a clear structure, y a mobile version help yo"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "skill-cleanse": {
+      "title": {
+        "pt": "Cleanse Descrição da Skill em Lineage II",
+        "en": "Cleanse skill description in Lineage 2",
+        "ru": "Умение Cleanse (Очищение) в Lineage 2 — описание",
+        "es": "Cleanse Descripción de Habilidad en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Help Cleanse is an Ativa Habilidade available to Cardinal healers (3rd class Bishop) no Lineage II. It is used to remove negative Efeitos de allies durante PvP/PvE combat.",
+        "en": "Help Cleanse is an active skill available to Cardinal healers (3rd class Bishop) in Lineage 2. It is used to remove negative effects from allies during PvP/PvE combat.",
+        "ru": "Справка Cleanse – это активное умение, доступное целителям Cardinal (3 профессия Bishop) в Lineage 2. Оно используется для снятия негативных эффектов с союзников во время боя в PvP/PvE.",
+        "es": "Help Cleanse is an Activa Habilidad available to Cardinal healers (3rd class Bishop) en Lineage II. It is used to remove negative Efectos de allies durante PvP/PvE combat."
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "curse-death-link-formulas": {
+      "title": {
+        "pt": "Combate & Fórmulas: Curse Death Link (KDL) - skill analysis",
+        "en": "Curse Death Link (KDL) - skill analysis",
+        "ru": "Curse Death Link (КДЛ) — разбор умения",
+        "es": "Curse Death Link (KDL) - Habilidad analysis"
+      },
+      "excerpt": {
+        "pt": "There's one thing everyone knows about Death Link: \"the lower your HP, the harder it hits.\" That's true, but behind que phrase lies a specific number, e it's este number que determines quando the Habilidade actually make",
+        "en": "There's one thing everyone knows about Death Link: \"the lower your HP, the harder it hits.\" That's true, but behind that phrase lies a specific number, and it's this number that determines when the skill actually makes s",
+        "ru": "Про Death Link знают одно: «чем меньше HP, тем больнее бьёт». Это правда, но за фразой прячется конкретное число, и именно оно определяет, когда умение вообще имеет смысл нажимать. Мы разобрали серверный код игры и доста",
+        "es": "There's one thing everyone knows about Death Link: \"the lower your HP, the harder it hits.\" That's true, but behind that phrase lies a specific number, y it's this number that determines cuando the Habilidad actually mak"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "field-of-massacre": {
+      "title": {
+        "pt": "Field of Massacre — Descrição Completa da Localização",
+        "en": "Field of Battle",
+        "ru": "Локация Field of Massacre (Поле Брани)",
+        "es": "Field of Battle"
+      },
+      "excerpt": {
+        "pt": "Field of Battle",
+        "en": "Field of Battle",
+        "ru": "Поле Брани (Fields of Massacre) — охотничье угодье в регионе Аден. Здесь водится 27 монстров с 55 по 79 уровень, а также 5 рейд-боссов. Ниже — полный список обитателей со ссылками на карточки: у каждого расписаны характе",
+        "es": "Field of Battle"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "stigma-of-shilen": {
+      "title": {
+        "pt": "Skill Stigma of Shilen — Análise Completa",
+        "en": "Stigma of Shilen skill",
+        "ru": "Умение Stigma of Shilen — полный разбор",
+        "es": "Stigma of Shilen Habilidad"
+      },
+      "excerpt": {
+        "pt": "Client Descrição of the Habilidade: “durante 30 segundos reduz melee Arma defesa by N \". Number N grows com Habilidade Nível: 16 at Nível 1, 40 at Nível 4 e 54 at 11 Nível. The goal is one. Cast Alcance: 600 at Nível 1, ",
+        "en": "Client description of the skill: “During 30 seconds reduces melee weapon defense by N \". Number N grows with skill level: 16 at level 1, 40 at level 4 and 54 at 11 level. The goal is one. Cast range: 600 at level 1, 900 ",
+        "ru": "Клиентское описание умения: «В течение 30 сек. ослабляет защиту от оружия ближнего боя на N ». Число N растёт с уровнем умения: 16 на 1 уровне, 40 на 4 уровне и 54 на 11 уровне. Цель одна. Дальность каста: 600 на 1 уровн",
+        "es": "Client Descripción of the Habilidad: “durante 30 segundos reduce melee Arma defesa by N \". Number N grows con Habilidad Nivel: 16 at Nivel 1, 40 at Nivel 4 y 54 at 11 Nivel. The goal is one. Cast Alcance: 600 at Nivel 1,"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "the-cemetery": {
+      "title": {
+        "pt": "The Cemetery — Descrição Completa da Localização",
+        "en": "Cemetery",
+        "ru": "Локация The Cemetery (Кладбище) — Полное описание",
+        "es": "Cemetery"
+      },
+      "excerpt": {
+        "pt": "Cemetery (The Cemetery) is a hunting ground in the Aden region. It is home to 22 Monstro com 49 on 69 Nível, as well as 4 Raid boss. Below is a full list of raid bosses com links to their cards: each one has their stat",
+        "en": "Cemetery (The Cemetery) is a hunting ground in the Aden region. It is home to 22 monster with 49 on 69 level, as well as 4 Raid boss. Below is a full list of raid bosses with links to their cards: each one has their stat",
+        "ru": "Кладбище (The Cemetery) — охотничье угодье в регионе Аден. Здесь водится 22 монстра с 49 по 69 уровень, а также 4 рейд-босса. Ниже — полный список обитателей со ссылками на карточки: у каждого расписаны характеристики, у",
+        "es": "Cemetery (The Cemetery) is a hunting ground in the Aden region. It is home to 22 Monstruo con 49 on 69 Nivel, as well as 4 Raid boss. Below is a full list of raid bosses con links to their cards: each one has their stat"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "critical-damage-lineage-2": {
+      "title": {
+        "pt": "Acerto Crítico (Critical Hit) no Lineage II — Chance e Dano",
+        "en": "Critical Hit in Lineage 2: Chance and Damage",
+        "ru": "Критический удар в Lineage 2: шанс и урон",
+        "es": "Critical Hit en Lineage II: Probabilidad y daño"
+      },
+      "excerpt": {
+        "pt": "Critical hit is two independent values: how often does it happen How many times harder does it hit? They are calculated using different formulas, collected de different sources, e confusion entre them is the source",
+        "en": "Critical hit is two independent values: how often does it happen How many times harder does it hit? They are calculated using different formulas, collected from different sources, and confusion between them is the source",
+        "ru": "Критический удар — это две независимые величины: как часто он случается и во сколько раз бьёт сильнее . Считаются они по разным формулам, набираются из разных источников, и путаница между ними — источник большинства неве",
+        "es": "Critical hit is two independent values: how often does it happen How many times harder does it hit? They are calculated using different formulas, collected de different sources, y confusion entre them is the source"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "cursed-weapon": {
+      "title": {
+        "pt": "Cursed Weapon em Lineage II — Zariche/Akamanah",
+        "en": "Cursed weapons in Lineage 2 – Zariche and Akamanah",
+        "ru": "Проклятое оружие в Lineage 2 — Zariche/Akamanah",
+        "es": "Cursed Armas en Lineage II – Zariche y Akamanah"
+      },
+      "excerpt": {
+        "pt": "Cursed Armas no Lineage II – Zariche e Akamanah",
+        "en": "Cursed weapons in Lineage 2 – Zariche and Akamanah",
+        "ru": "Demonic Sword Zariche и Blood Sword Akamanah — два предмета, появление которых видит весь сервер: небо краснеет, землю трясёт, и в чат уходит объявление с названием области. Их владелец перестаёт быть обычным игроком: он",
+        "es": "Cursed Armas en Lineage II – Zariche y Akamanah"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "debaff-hot-springs": {
+      "title": {
+        "pt": "Debuffs de Hot Springs (Malaria, Cholera, Flu e Rheumatism) no Lineage II",
+        "en": "Debuffs in Hot Springs: An Overview",
+        "ru": "Дебаффы в Hot Springs (ХС) Lineage 2",
+        "es": "Debuffs in Hot Springs: An Descripción General"
+      },
+      "excerpt": {
+        "pt": "Debuffs in Hot Springs: An Visão Geral",
+        "en": "Debuffs in Hot Springs: An Overview",
+        "ru": "Справка В Hot Springs (телепорт из Town of Goddart) в Lineage 2 действует несколько уникальных дебаффов, которые накладываются на персонажей при атаке монстров в этой зоне. Дебаффы в Hot Springs имитируют влияние горячих",
+        "es": "Debuffs in Hot Springs: An Descripción General"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "drop-penalty": {
+      "title": {
+        "pt": "Drop penalty em Lineage II",
+        "en": "Drop penalty in Lineage 2",
+        "ru": "Штраф на дроп в Lineage 2",
+        "es": "Penalización de Drop en Lineage II"
+      },
+      "excerpt": {
+        "pt": "\"estes mobs don't drop drops\" is almost always not a matter of bad luck, but rather a Nível difference. The Recompensa calculations involve a multiplier que reduz loot quando a jogador is too overpowered for the Alvo. Le",
+        "en": "\"These mobs don't drop drops\" is almost always not a matter of bad luck, but rather a level difference. The reward calculations involve a multiplier that reduces loot when a player is too overpowered for the target. Let'",
+        "ru": "«С этих мобов не сыпет» — почти всегда не про невезение, а про разницу уровней. В расчёте наград сидит множитель, который режет добычу, когда игрок слишком перекачан для цели. Разбираем его по коду: где начинается штраф,",
+        "es": "\"These mobs don't drop drops\" is almost always not a matter of bad luck, but rather a Nivel difference. The Recompensa calculations involve a multiplier that reduce loot cuando a jugador is too overpowered for the Objeti"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "fishing-skills": {
+      "title": {
+        "pt": "Fishing Skills em Lineage II",
+        "en": "Fishing skills in Lineage 2: description",
+        "ru": "Рыболовные умения в Lineage 2",
+        "es": "Habilidades de Pesca en Lineage II: Descripción"
+      },
+      "excerpt": {
+        "pt": "Habilidades de Pesca (Pesca (Fishing)) no Lineage II: Descrição",
+        "en": "Fishing skills in Lineage 2: description",
+        "ru": "Справка! В этой статье мы разберем все рыболовные умения в Lineage 2, здесь представлены актуальные таблицы и вся необходимая информация которую нужно знать для того, чтобы эффективно бустить своего персонажа с помощью р",
+        "es": "Habilidades de Pesca en Lineage II: Descripción"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "mage-damage": {
+      "title": {
+        "pt": "How Spiritshot/Blessed Spiritshot Affects Magic Damage em Lineage II",
+        "en": "Magical Damage in Lineage 2",
+        "ru": "Как Spiritshot/Blessed Spiritshot влияет на магический урон в Lineage 2",
+        "es": "Magical daño en Lineage II"
+      },
+      "excerpt": {
+        "pt": "The formula for magic dano is short e generally known. But what follows is something rarely written about: the order of the multipliers is just as crucial as the numbers themselves. A Escudo in magic is checked insid",
+        "en": "The formula for magic damage is short and generally known. But what follows is something rarely written about: the order of the multipliers is just as crucial as the numbers themselves. A shield in magic is checked insid",
+        "ru": "Формула магического урона короткая, и её обычно знают. А вот дальше начинается то, о чём почти не пишут: порядок множителей решает не меньше, чем сами числа. Щит в магии проверяется наизнанку, стихия у большинства заклин",
+        "es": "The formula for magic daño is short y generally known. But what follows is something rarely written about: the order of the multipliers is just as crucial as the numbers themselves. A Escudo in magic is checked insid"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "drop-system": {
+      "title": {
+        "pt": "Como Funciona o Sistema de Drop e Recompensas no Lineage II",
+        "en": "How does the reward (drop) system work in Lineage 2?",
+        "ru": "Как работает система наград (дропа) в Lineage 2",
+        "es": "How does the Recompensa (drop) system work en Lineage II?"
+      },
+      "excerpt": {
+        "pt": "Drops no Lineage II aren't a single roll of the dice. Each Monstro's Recompensa list is divided into independent groups, each group having its own Chance of triggering, e within each group, a second roulette wheel spins,",
+        "en": "Drops in Lineage 2 aren't a single roll of the dice. Each monster's reward list is divided into independent groups, each group having its own chance of triggering, and within each group, a second roulette wheel spins, se",
+        "ru": "Дроп в Lineage 2 — не один бросок кубика. У каждого монстра список наград разбит на независимые группы, у группы свой шанс сработать, а внутри неё крутится вторая рулетка, которая выбирает ровно один предмет. Поверх этог",
+        "es": "Drops en Lineage II aren't a single roll of the dice. Each Monstruo's Recompensa list is divided into independent groups, each group having its own Probabilidad of triggering, y within each group, a second roulette wheel"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "stana-lineage-2-guide": {
+      "title": {
+        "pt": "Como se Proteger contra Stun no Lineage II",
+        "en": "How to protect yourself from stun in Lineage 2?",
+        "ru": "Как защититься от стана в Lineage 2?",
+        "es": "Cómo protect yourself de stun en Lineage II?"
+      },
+      "excerpt": {
+        "pt": "A stun completely disables a personagem: it interrupts an ataque, interrupts a cast, stops a run, e prevents a single button press. In combat, a single stun can decide the outcome more often than a difference in equipme",
+        "en": "A stun completely disables a character: it interrupts an attack, interrupts a cast, stops a run, and prevents a single button press. In combat, a single stun can decide the outcome more often than a difference in equipme",
+        "ru": "Стан выключает персонажа целиком: обрывает начатый удар, сбивает каст, останавливает бег и не даёт нажать ни одну кнопку. В бою один прошедший стан решает исход чаще, чем разница в экипировке. Хорошая новость в том, что ",
+        "es": "A stun completely disables a personaje: it interrupts an ataque, interrupts a cast, stops a run, y prevents a single button press. In combat, a single stun can decide the outcome more often than a difference in equipme"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "base-stats": {
+      "title": {
+        "pt": "Limites Máximos de Atributos do Personagem em Lineage II",
+        "en": "Maximum stat limits",
+        "ru": "Максимальные лимиты характеристик персонажа в Lineage 2",
+        "es": "Maximum stat limits"
+      },
+      "excerpt": {
+        "pt": "Reference! In este article we will talk about such Características as magical/Ataque Físico (P.Atk), physical/magical Velocidade de Ataque (Atk. Spd), etc. O que é the maximum boost in the game for personagem Característ",
+        "en": "Reference! In this article we will talk about such characteristics as magical/physical attack, physical/magical attack speed, etc. What is the maximum boost in the game for character characteristics?",
+        "ru": "Справка! В этой статье мы поговорим о таких характеристиках как магическая/физическая атака, скорость атаки физической/магической и т.д. Какой все таки существует максимальный буст в игре по характеристикам персонажа.",
+        "es": "Reference! In this article we will talk about such Características as magical/Ataque Físico (P.Atk), physical/magical Velocidad de Ataque (Atk. Spd), etc. Qué es the maximum boost in the game for personaje Característica"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "makrosy": {
+      "title": {
+        "pt": "Macros e Comandos Úteis no Lineage II",
+        "en": "Macros and commands in Lineage 2",
+        "ru": "Макросы и команды в Lineage 2",
+        "es": "Macros y Comandos en Lineage II"
+      },
+      "excerpt": {
+        "pt": "A macro is a chain of commands que a personagem executes com a single press: Alvo, ataque, use a Habilidade, equip an item, ou chat. Everything is configured in-game; no third-party programs are required. Below are the e",
+        "en": "A macro is a chain of commands that a character executes with a single press: target, attack, use a skill, equip an item, or chat. Everything is configured in-game; no third-party programs are required. Below are the exa",
+        "ru": "Макрос — это цепочка команд, которую персонаж выполняет по одному нажатию: взять цель, ударить, применить умение, надеть вещь, написать в чат. Настраивается всё в игре, никаких сторонних программ не нужно. Ниже — точные ",
+        "es": "A macro is a chain of commands that a personaje executes con a single press: Objetivo, ataque, use a Habilidad, equip an item, o chat. Everything is configured in-game; no third-party programs are required. Below are the"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "skill-mirage": {
+      "title": {
+        "pt": "Skill Mirage (Treasure Hunter / Adventurer) no Lineage II",
+        "en": "Mirage Skill Description",
+        "ru": "Умение Мираж у ТХ в Lineage 2 — Mirage Skill",
+        "es": "Mirage Descripción de Habilidad"
+      },
+      "excerpt": {
+        "pt": "Help Habilidade Mirage is a powerful mental self-buff for the Adventurer profession (3rd TH profession) no Lineage II. It cancels the Alvo of enemies attacking you.",
+        "en": "Help Skill Mirage is a powerful mental self-buff for the Adventurer profession (3rd TH profession) in Lineage 2. It cancels the target of enemies attacking you.",
+        "ru": "Справка Умение Mirage — это мощный усиливающий ментальный селф-бафф у профессии Adventurer (3профессия ТХ) в игре Lineage 2. Он отменяет цель у атакующих вас противников.",
+        "es": "Help Habilidad Mirage is a powerful mental self-buff for the Adventurer profession (3rd TH profession) en Lineage II. It cancels the Objetivo of enemies attacking you."
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "skill-salvation": {
+      "title": {
+        "pt": "Salvation (Feather) Descrição da Skill em Lineage II",
+        "en": "Salvation (Feather) Skill Description",
+        "ru": "Умение Salvation (Перо) в Lineage 2 — описание",
+        "es": "Salvation (Feather) Descripción de Habilidad"
+      },
+      "excerpt": {
+        "pt": "Salvation (Feather) Descrição da Habilidade",
+        "en": "Salvation (Feather) Skill Description",
+        "ru": "Справка Умение Salvation — это мощный бафф в игре Lineage 2, который используется для воскрешения персонажа с полным восстановлением опыта и положительных эффектов, а так же восстанавливает часть HP.",
+        "es": "Salvation (Feather) Descripción de Habilidad"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "shield-defence-lineage-2": {
+      "title": {
+        "pt": "Defesa de Escudo (Shield Defense), Bloqueio e Evasão no Lineage II",
+        "en": "Shield Defense, Block, and Evasion in Lineage 2",
+        "ru": "Защита щитом, блок и уклонение в Lineage 2",
+        "es": "Defensa de Escudo, Bloqueo y Evasión en Lineage II"
+      },
+      "excerpt": {
+        "pt": "defesa no Lineage II isn't a single number, but several independent layers. A blow might not land at todos, might hit a Escudo, might be reflected back, ou might be nullified by a separate Habilidade—e todos of estes are",
+        "en": "Defense in Lineage 2 isn't a single number, but several independent layers. A blow might not land at all, might hit a shield, might be reflected back, or might be nullified by a separate skill—and all of these are calcul",
+        "ru": "Защита в Lineage 2 — это не одна цифра, а несколько независимых слоёв. Удар может не дойти вовсе, может уткнуться в щит, может быть отражён обратно или обнулён отдельным умением — и всё это считается по разным правилам. ",
+        "es": "defesa en Lineage II isn't a single number, but several independent layers. A blow might not land at todos, might hit a Escudo, might be reflected back, o might be nullified by a separate Habilidad—y todos of these are c"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "soulshots-spiritshots": {
+      "title": {
+        "pt": "Soulshots e Spiritshots em Lineage II",
+        "en": "Soulshots and Spiritshots in Lineage 2",
+        "ru": "Соулшоты и спиритшоты в Lineage 2",
+        "es": "Soulshots y Spiritshots en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Shots are the easiest way to increase dano: load your Arma, hit, e the dano aumenta. But Physical e magical shots work differently , e the difference entre them is much greater than is commonly thought. B",
+        "en": "Shots are the easiest way to increase damage: load your weapon, hit, and the damage increases. But Physical and magical shots work differently , and the difference between them is much greater than is commonly thought. B",
+        "ru": "Шоты — самый простой способ поднять урон: зарядил оружие, ударил, урон вырос. Но физические и магические шоты работают по-разному , и разница между ними куда больше, чем принято думать. Ниже — что именно шот умножает и в",
+        "es": "Shots are the easiest way to increase daño: load your Arma, hit, y the daño aumenta. But Physical y magical shots work differently , y the difference entre them is much greater than is commonly thought. B"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "wit-in-lineage-2": {
+      "title": {
+        "pt": "O que é o Atributo WIT no Lineage II",
+        "en": "What is WIT in Lineage 2",
+        "ru": "Что такое WIT в Lineage 2",
+        "es": "Qué es WIT en Lineage II"
+      },
+      "excerpt": {
+        "pt": "WIT is the stat que's the subject of most speculation: it's said to speed up Habilidade cooldowns, protect against Debuffs, e much more. We've reviewed every place in the server code onde WIT is mentioned. There are exac",
+        "en": "WIT is the stat that's the subject of most speculation: it's said to speed up skill cooldowns, protect against debuffs, and much more. We've reviewed every place in the server code where WIT is mentioned. There are exact",
+        "ru": "WIT — характеристика, вокруг которой больше всего домыслов: ей приписывают и ускорение отката умений, и защиту от дебафов, и много чего ещё. Мы прошли по всем местам серверного кода, где WIT вообще упоминается. Их оказал",
+        "es": "WIT is the stat that's the subject of most speculation: it's said to speed up Habilidad cooldowns, protect against Debuffs, y much more. We've reviewed every place in the server code donde WIT is mentioned. There are exa"
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "skill-zealot": {
+      "title": {
+        "pt": "Skill Zealot no Lineage II — Descrição Completa",
+        "en": "Zealot Skill: Description",
+        "ru": "Умение Zealot в Lineage 2- полное описание",
+        "es": "Zealot Habilidad: Descripción"
+      },
+      "excerpt": {
+        "pt": "Reference! Zealot no Lineage II. This is an Ativa self-buff for Destroyer/Tyrant que provides a powerful boost.",
+        "en": "Reference! Zealot in Lineage 2. This is an active self-buff for Destroyer/Tyrant that provides a powerful boost.",
+        "ru": "Справка! Zealot в Lineage 2. Это активный селф-бафф у Destroyer/Tyrant, который даёт мощный буст.",
+        "es": "Reference! Zealot en Lineage II. This is an Activa self-buff for Destroyer/Tyrant that provides a powerful boost."
+      },
+      "topic": {
+        "pt": "Combate & Fórmulas",
+        "en": "Combat & Formulas",
+        "ru": "Бой и формулы",
+        "es": "Combate y Fórmulas"
+      }
+    },
+    "gajd-spoil-40-50": {
+      "title": {
+        "pt": "Guia de Bounty Hunter: Onde Fazer Spoil do Nível 40 ao 50",
+        "en": "Spoiler Guide: Where to Spoil Level 40-50: Location Overview",
+        "ru": "Гайд по спойлеру: где спойлить 40-50 уровень?",
+        "es": "Spoiler Guide: Dónde hacer Spoil Nivel 40-50: Ubicación Descripción General"
+      },
+      "excerpt": {
+        "pt": "Hello, friends! In este article, we will analyze the spoiler guide: (Bounty Hunter) de Nível 40 to 50. We will tell you what, in our opinion, is the most promising to do at estes Níveis, que mobs are worth spoiling t",
+        "en": "Hello, friends! In this article, we will analyze the spoiler guide: (Bounty Hunter) from level 40 to 50. We will tell you what, in our opinion, is the most promising to do at these levels, which mobs are worth spoiling t",
+        "ru": "Привет, друзья! В этой статье мы разберем гайд по спойлеру: (Bounty Hunter) с 40 до 50 уровня. Мы расскажем о том, чем на наш взгляд перспективнее всего заняться на этих уровня, каких мобов стоит поспойлить, чтобы стать ",
+        "es": "Hello, friends! In this article, we will analyze the spoiler guide: (Bounty Hunter) de Nivel 40 to 50. We will tell you what, in our opinion, is the most promising to do at these Niveles, which mobs are worth spoiling t"
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "gear-exchange-merchants": {
+      "title": {
+        "pt": "Troca de Equipamentos com Mercadores (Blacksmith of Mammon e Luxury)",
+        "en": "Exchange equipment with merchants",
+        "ru": "Обмен снаряжения у торговцев",
+        "es": "Intercambio equipment con Comerciantes"
+      },
+      "excerpt": {
+        "pt": "Os comerciantes de armas e armaduras das vilas iniciais e Gludin permitem trocar equipamentos iniciais (No-Grade e D-Grade) por outros de valor equivalente ou superior pagando apenas a diferença em Adena. Na prática, ess",
+        "en": "Os comerciantes de armas e armaduras das vilas iniciais e Gludin permitem trocar equipamentos iniciais (No-Grade e D-Grade) por outros de valor equivalente ou superior pagando apenas a diferença em Adena. Na prática, ess",
+        "ru": "Os comerciantes de armas e armaduras das vilas iniciais e Gludin permitem trocar equipamentos iniciais (No-Grade e D-Grade) por outros de valor equivalente ou superior pagando apenas a diferença em Adena. Na prática, ess",
+        "es": "Os comerciantes de armas e armaduras das vilas iniciais e Gludin permitem trocar equipamentos iniciais (No-Grado e D-Grado) por outros de valor equivalente ou superior pagando apenas a diferença em Adena. Na prática, ess"
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "gde-spoilit-kozhu-leather": {
+      "title": {
+        "pt": "Onde Fazer Spoil de leather — Leather",
+        "en": "Where to spoil Leather",
+        "ru": "Где спойлить кожу — Leather",
+        "es": "Dónde hacer Spoil Leather"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Leather : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Zaken's Elite Guard , 50 lvl: 83,1% .",
+        "en": "Full list of mobs that are removed from Leather : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Zaken's Elite Guard , 50 lvl: 83,1% .",
+        "ru": "Полный список мобов, с которых снимается Leather : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Zaken’s Elite Guard , 50 ур.: 83,1 % .",
+        "es": "Full list of mobs that are removed de Leather : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Zaken's Elite Guard , 50 lvl: 83,1% ."
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "rasy": {
+      "title": {
+        "pt": "Raças no Lineage II: Como Escolher a Melhor Opção",
+        "en": "Races in Lineage 2: what are they?",
+        "ru": "Расы в Lineage 2: как выбрать?",
+        "es": "Razas en Lineage II: what are they?"
+      },
+      "excerpt": {
+        "pt": "Raças no Lineage II: what are they?",
+        "en": "Races in Lineage 2: what are they?",
+        "ru": "Расы в Lineage 2: как выбрать?",
+        "es": "Razas en Lineage II: what are they?"
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "gajd-bounty-hunter": {
+      "title": {
+        "pt": "Guia Completo de Spoiler (Bounty Hunter) — Níveis 1 a 80",
+        "en": "Spoiler Guide (Bounty Hunter): Basic Stats",
+        "ru": "Гайд по спойлеру (Bounty Hunter) — Полное руководство 1-80 уровень",
+        "es": "Spoiler Guide (Bounty Hunter): Basic Stats"
+      },
+      "excerpt": {
+        "pt": "Spoiler Guide (Bounty Hunter): Basic Stats",
+        "en": "Spoiler Guide (Bounty Hunter): Basic Stats",
+        "ru": "Справка! Bounty Hunter (спойлер) или Fortune Seeker — это уникальный класс гнома, специализирующийся на спойле — способности выбивать редкие материалы и ресурсы с монстров. Этот персонаж не только полезен для клана и кра",
+        "es": "Spoiler Guide (Bounty Hunter): Basic Stats"
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "chto-spoilit-50-60": {
+      "title": {
+        "pt": "Onde Fazer Spoil do Nível 50 ao 60 no Lineage II",
+        "en": "What to spoil at level 50–60",
+        "ru": "Что спойлить на 50-60 уровне в Lineage 2",
+        "es": "What to spoil at Nivel 50–60"
+      },
+      "excerpt": {
+        "pt": "The 50-60 lane is the most inconvenient in a spoiler's life: places onde you can really spoil by oneself There aren't many, e the best hunting grounds are occupied by groups. Here's a breakdown of onde to go alone, w",
+        "en": "The 50-60 lane is the most inconvenient in a spoiler's life: places where you can really spoil by oneself There aren't many, and the best hunting grounds are occupied by groups. Here's a breakdown of where to go alone, w",
+        "ru": "Полоса 50–60 — самая неудобная в жизни спойлера: мест, где реально спойлить в одиночку , немного, а лучшие угодья заняты группами. Здесь разобрано, куда идти одному, что там падает и с каким шансом — и за чем в конкретно",
+        "es": "The 50-60 lane is the most inconvenient in a spoiler's life: places donde you can really spoil by oneself There aren't many, y the best hunting grounds are occupied by groups. Here's a breakdown of donde to go alone, w"
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "chto-spoilit-60-70": {
+      "title": {
+        "pt": "Onde Fazer Spoil do Nível 60 ao 70 no Lineage II",
+        "en": "What to spoil at level 60–70",
+        "ru": "Что спойлить на 60-70 уровне в Lineage 2",
+        "es": "What to spoil at Nivel 60–70"
+      },
+      "excerpt": {
+        "pt": "At Nível 60, spoiling ceases to be a way to earn money for your first set e becomes a Fabricação activity: it provides Recursos / Materiais for A-Grade gear, pieces e Receitas for top-tier gear, e enchantments. Below are",
+        "en": "At level 60, spoiling ceases to be a way to earn money for your first set and becomes a crafting activity: it provides resources for A-grade gear, pieces and recipes for top-tier gear, and enchantments. Below are the gui",
+        "ru": "С 60 уровня спойл перестаёт быть способом заработать на первый комплект и становится ремеслом: отсюда идут ресурсы под A-грейд, куски и рецепты на топовую экипировку, заточки. Ниже — куда идти одному, за чем именно и ско",
+        "es": "At Nivel 60, spoiling ceases to be a way to earn money for your first set y becomes a Fabricación activity: it provides Recursos / Materiales for A-Grado gear, pieces y Recetas for top-tier gear, y enchantments. Below ar"
+      },
+      "topic": {
+        "pt": "Economia, EXP & Farm",
+        "en": "Economy, EXP & Farm",
+        "ru": "Экономика, опыт и фарм",
+        "es": "Economía, EXP y Farm"
+      }
+    },
+    "spoil-alpen-buffalo": {
+      "title": {
+        "pt": "Alpen Buffalo Farm Spoiler - Lineage II Table",
+        "en": "Alpen Buffalo Spoiler: Bull Types",
+        "ru": "Спойл Alpen Buffalo на ферме — Таблица Lineage 2",
+        "es": "Alpen Buffalo Spoiler: Bull Types"
+      },
+      "excerpt": {
+        "pt": "Alpen Buffalo Spoiler: Bull Types",
+        "en": "Alpen Buffalo Spoiler: Bull Types",
+        "ru": "Справка! Моб Alpen Buffalo обитает в локации Ферма Диких Животных (Beast Farm), и изначально там встречается только одна его форма — Alpen Buffalo A. Все остальные разновидности этих быков не появляются сами по себе: их ",
+        "es": "Alpen Buffalo Spoiler: Bull Types"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "spoil-alpen-cougar": {
+      "title": {
+        "pt": "Tabela de Spoil em Alpen Cougar (Beast Farm) — Lineage II",
+        "en": "Alpen Cougar Spoiler: Tiger Types",
+        "ru": "Спойл Alpen Cougar на ферме — таблица Lineage 2",
+        "es": "Alpen Cougar Spoiler: Tiger Types"
+      },
+      "excerpt": {
+        "pt": "Reference! The Alpen Cougar mob lives in the Beast Farm Localização, e initially there is apenas one of its forms - Alpen Cougar A. All other varieties of estes tigers do not appear on their own: they can apenas be obtai",
+        "en": "Reference! The Alpen Cougar mob lives in the Beast Farm location, and initially there is only one of its forms - Alpen Cougar A. All other varieties of these tigers do not appear on their own: they can only be obtained t",
+        "ru": "Справка! Моб Alpen Cougar обитает в локации Ферма Диких Животных (Beast Farm), и изначально там встречается только одна его форма — Alpen Cougar A. Все остальные разновидности этих тигров не появляются сами по себе: их м",
+        "es": "Reference! The Alpen Cougar mob lives in the Beast Farm Ubicación, y initially there is solo one of its forms - Alpen Cougar A. All other varieties of these tigers do not appear on their own: they can solo be obtained t"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gajd-spoil-1-20": {
+      "title": {
+        "pt": "Guia de Bounty Hunter: Onde Fazer Spoil do Nível 1 ao 20",
+        "en": "Bounty Hunter Guide: Where to Spoil Level 1-20",
+        "ru": "Гайд по спойлеру: где спойлить 1-20 уровень",
+        "es": "Bounty Hunter Guide: Dónde hacer Spoil Nivel 1-20"
+      },
+      "excerpt": {
+        "pt": "Hello, friends! In este article, we will analyze the path of a gnome up to Nível 20. We will tell you what, in our opinion, is the most promising thing to do in order to quickly earn money at the start e move on more e",
+        "en": "Hello, friends! In this article, we will analyze the path of a gnome up to level 20. We will tell you what, in our opinion, is the most promising thing to do in order to quickly earn money at the start and move on more e",
+        "ru": "Привет, друзья! В этой статье мы разберем путь гнома до 20 уровня. Мы расскажем о том, чем на наш взгляд перспективнее всего заняться для того, чтобы быстро заработать на старте и легче двигаться дальше.",
+        "es": "Hello, friends! In this article, we will analyze the path of a gnome up to Nivel 20. We will tell you what, in our opinion, is the most promising thing to do in order to quickly earn money at the start y move on more e"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gajd-spoil-30-40": {
+      "title": {
+        "pt": "Guia de Bounty Hunter: Onde Fazer Spoil do Nível 30 ao 40",
+        "en": "Bounty Hunter Guide: Where to Spoil Level 30-40",
+        "ru": "Гайд по спойлеру: где спойлить 30-40 уровень",
+        "es": "Bounty Hunter Guide: Dónde hacer Spoil Nivel 30-40"
+      },
+      "excerpt": {
+        "pt": "Hello, friends! In este article, we will analyze the guide to the spoiler (Scavenger) de Nível 30 to 40. We will tell you what, in our opinion, is the most promising to do at estes Níveis, que mobs are worth spoiling",
+        "en": "Hello, friends! In this article, we will analyze the guide to the spoiler (Scavenger) from level 30 to 40. We will tell you what, in our opinion, is the most promising to do at these levels, which mobs are worth spoiling",
+        "ru": "Привет, друзья! В этой статье мы разберем гайд по спойлеру (Scavenger) с 30 до 40 уровня. Мы расскажем о том, чем на наш взгляд перспективнее всего заняться на этих уровня, каких мобов стоит поспойлить, чтобы стать богач",
+        "es": "Hello, friends! In this article, we will analyze the guide to the spoiler (Scavenger) de Nivel 30 to 40. We will tell you what, in our opinion, is the most promising to do at these Niveles, which mobs are worth spoiling"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "spoil-20-30lvl": {
+      "title": {
+        "pt": "Guia de Bounty Hunter: Onde Fazer Spoil do Nível 20 ao 30",
+        "en": "Bounty Hunter guide: where to spoil level 20-30?",
+        "ru": "Гайд по спойлеру: где спойлить 20-30 уровень?",
+        "es": "Bounty Hunter guide: Dónde hacer Spoil Nivel 20-30?"
+      },
+      "excerpt": {
+        "pt": "Hello, friends! In este article, we will analyze the path of the spoiler (Scavenger) de Nível 20 to 30. We will tell you what, in our opinion, is the most promising thing to do in order to earn money at the start, to f",
+        "en": "Hello, friends! In this article, we will analyze the path of the spoiler (Scavenger) from level 20 to 30. We will tell you what, in our opinion, is the most promising thing to do in order to earn money at the start, to f",
+        "ru": "Привет, друзья! В этой статье мы разберем путь спойлера (Scavenger) с 20 до 30 уровня. Мы расскажем о том, чем на наш взгляд перспективнее всего заняться для того, чтобы заработать на старте, чтобы облегчить свое дальней",
+        "es": "Hello, friends! In this article, we will analyze the path of the spoiler (Scavenger) de Nivel 20 to 30. We will tell you what, in our opinion, is the most promising thing to do in order to earn money at the start, to f"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "klany": {
+      "title": {
+        "pt": "Clans em Lineage II",
+        "en": "Clans in Lineage 2: how to create?",
+        "ru": "Кланы в Lineage 2",
+        "es": "Clanes en Lineage II: Cómo create?"
+      },
+      "excerpt": {
+        "pt": "Clãs no Lineage II: Como create?",
+        "en": "Clans in Lineage 2: how to create?",
+        "ru": "Кланы в Lineage 2",
+        "es": "Clanes en Lineage II: Cómo create?"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "destroyer-olympiad-gajd": {
+      "title": {
+        "pt": "Guia de Destroyer (Titan) na Olympiad do Lineage II",
+        "en": "Destroyer at the Olympics: Guide",
+        "ru": "Дестроер на Олимпиаде Lineage 2: Гайд",
+        "es": "Destroyer at the Olympics: Guide"
+      },
+      "excerpt": {
+        "pt": "Help In este article, we will analyze the key mechanics, tactics e strategies que will help you dominate the Olympic arena as a Destroyer (Titan) e earn the coveted glory points!",
+        "en": "Help In this article, we will analyze the key mechanics, tactics and strategies that will help you dominate the Olympic arena as a Destroyer (Titan) and earn the coveted glory points!",
+        "ru": "Справка В этой статье мы разберем ключевые механики, тактики и стратегии, которые помогут вам доминировать играя за Destroyer (Titan) на олимпийской арене и зарабатывать заветные очки славы!",
+        "es": "Help In this article, we will analyze the key mechanics, tactics y strategies that will help you dominate the Olympic arena as a Destroyer (Titan) y earn the coveted glory points!"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "alpen-cougar-o-21503": {
+      "title": {
+        "pt": "Enchant, Craft & Equipamentos: Alpen Cougar 69 lvl",
+        "en": "Alpine Cougar",
+        "ru": "Alpen Cougar 69 lvl",
+        "es": "Alpine Cougar"
+      },
+      "excerpt": {
+        "pt": "The Alpine puma roams among the snow-capped ridges e rocky valleys of the Alps, its thick coat keeping it warm even in the harshest high-altitude frosts. Aggressive by nature, it guards its hunting grounds jealously, a",
+        "en": "The Alpine puma roams among the snow-capped ridges and rocky valleys of the Alps, its thick coat keeping it warm even in the harshest high-altitude frosts. Aggressive by nature, it guards its hunting grounds jealously, a",
+        "ru": "Среди заснеженных гряд и каменистых ложбин Альп бродит альпийская пума, чья толстая шкура хранит тепло в самые лютые морозы высокогорья. Зверь по натуре своей агрессивен и оберегает охотничьи угодья ревностно, бросаясь н",
+        "es": "The Alpine puma roams among the snow-capped ridges y rocky valleys of the Alps, its thick coat keeping it warm even in the harshest high-altitude frosts. Aggressive by nature, it guards its hunting grounds jealously, a"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "clan-halls": {
+      "title": {
+        "pt": "Enchant, Craft & Equipamentos: Clan Halls",
+        "en": "Clan Halls",
+        "ru": "Клан-холлы",
+        "es": "Clan Halls"
+      },
+      "excerpt": {
+        "pt": "The clã hall is the clã's base: a place com its own teleports, Buffs, shop, e health regeneration. There are a total of 44 Most of it is played out at auction, but 6 They cannot be bought for any Quantidade of money - t",
+        "en": "The clan hall is the clan's base: a place with its own teleports, buffs, shop, and health regeneration. There are a total of 44 Most of it is played out at auction, but 6 They cannot be bought for any amount of money - t",
+        "ru": "Клан-холл — это база клана: место со своими телепортами, бафами, лавкой и восстановлением здоровья. Всего их 44 . Большинство разыгрывается на торгах, но 6 нельзя купить ни за какие деньги — их берут только боем, и кажды",
+        "es": "The clan hall is the clan's base: a place con its own teleports, Buffs, shop, y health regeneration. There are a total of 44 Most of it is played out at auction, but 6 They cannot be bought for any Cantidad of money - t"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "queen-ant": {
+      "title": {
+        "pt": "Enchant, Craft & Equipamentos: Epic raid boss AK (Queen Ant) — Queen Ant",
+        "en": "Queen Ant: Description",
+        "ru": "Эпический рейдбосс АК (Королева Муравьёв) — Queen Ant",
+        "es": "Queen Ant: Descripción"
+      },
+      "excerpt": {
+        "pt": "Reference! Queen Ant is one of the most famous e first epic raid bosses in the world of Lineage II, intended for jogadores of about Nível 40. In este guide, you will learn Onde encontrar her, Como prepare for the campaig",
+        "en": "Reference! Queen Ant is one of the most famous and first epic raid bosses in the world of Lineage 2, intended for players of about level 40. In this guide, you will learn where to find her, how to prepare for the campaig",
+        "ru": "Справка! Королева Муравьёв (Queen Ant) — один из самых известных и первых эпических рейдбоссов в мире Lineage 2, предназначенный для игроков примерно 40 уровня. В этом руководстве вы узнаете, где её найти, как подготовит",
+        "es": "Reference! Queen Ant is one of the most famous y first epic raid bosses in the world of Lineage II, intended for jugadores of about Nivel 40. In this guide, you will learn Dónde encontrar her, Cómo prepare for the campai"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "reczepty-na-resursy": {
+      "title": {
+        "pt": "Recipes de Materiais Compostos no Lineage II — Onde Fazer Spoil",
+        "en": "Recipes for resources l2: spoil in pictures lvl 1-20",
+        "ru": "Рецепты на ресурсы л2: спойл в картинках",
+        "es": "Recetas for Recursos / Materiales l2: spoil in pictures lvl 1-20"
+      },
+      "excerpt": {
+        "pt": "Receitas for Recursos / Materiais l2: spoil in pictures lvl 1-20",
+        "en": "Recipes for resources l2: spoil in pictures lvl 1-20",
+        "ru": "Рецепты на ресурсы л2: спойл в картинках",
+        "es": "Recetas for Recursos / Materiales l2: spoil in pictures lvl 1-20"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "mammon-merchant-shop": {
+      "title": {
+        "pt": "Enchant, Craft & Equipamentos: Mammon's Merchant's Shop",
+        "en": "Mammon's Merchant's Shop",
+        "ru": "Лавка Торговца Маммона",
+        "es": "Mammon's Comerciante's Shop"
+      },
+      "excerpt": {
+        "pt": "Mammon's Comerciante sells Itens unavailable in regular shops, charging Ancient Adena for them e Blank Scrolls for Enchantment Scrolls. There are 73 Itens, com prices ranging de 6,000 to 500,000 AA.",
+        "en": "Mammon's Merchant sells items unavailable in regular shops, charging Ancient Adena for them and Blank Scrolls for Enchantment Scrolls. There are 73 items, with prices ranging from 6,000 to 500,000 AA.",
+        "ru": "Торговец Маммона продаёт то, чего нет в обычных лавках, и берёт за это Ancient Adena, а за свитки заточки — ещё и чистые свитки (Blank Scroll). Позиций 73, цена от 6 000 до 500 000 AA.",
+        "es": "Mammon's Comerciante sells Objetos unavailable in regular shops, charging Ancient Adena for them y Blank Scrolls for Enchantment Scrolls. There are 73 Objetos, con prices ranging de 6,000 to 500,000 AA."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "pet-gear-upgrade": {
+      "title": {
+        "pt": "Equipamentos de Pet: Troca e Aprimoramento",
+        "en": "Pet equipment",
+        "ru": "Снаряжение питомца: обмен и улучшение",
+        "es": "Pet equipment"
+      },
+      "excerpt": {
+        "pt": "Pet equipment cannot be sharpened ou crafted; it is exchanged at the Beastmaster's. A fang ou collar can be upgraded one tier using gemstones e adena (54 variants), while the dragon's e dragon's Armadura can be swapped",
+        "en": "Pet equipment cannot be sharpened or crafted; it is exchanged at the Beastmaster's. A fang or collar can be upgraded one tier using gemstones and adena (54 variants), while the dragon's and dragon's armor can be swapped ",
+        "ru": "Снаряжение питомцев не точится и не крафтится — его меняют у смотрителя зверей. Клык или ошейник поднимают на ступень выше за гемстоуны и адену (54 вариантов), а броню дракончика и Дракона переставляют туда-обратно (24).",
+        "es": "Pet equipment cannot be sharpened o crafted; it is exchanged at the Beastmaster's. A fang o collar can be upgraded one tier using gemstones y adena (54 variants), while the dragon's y dragon's Armadura can be swapped"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "sealed-armor-a-s": {
+      "title": {
+        "pt": "Armaduras Seladas (Sealed Armor) Grade A e S — Remoção de Selo",
+        "en": "Sealed armor of A and S grade",
+        "ru": "Запечатанные доспехи A и S грейда",
+        "es": "Sealed Armadura of A y S Grado"
+      },
+      "excerpt": {
+        "pt": "A- e S-Grade Armadura e Joias drop e are crafted sealed. The seal can be removed by the Blacksmith of Mammon in the Catacombs for Ancient Adena—após que the item can be sharpened e worn as a set.",
+        "en": "A- and S-grade armor and jewelry drop and are crafted sealed. The seal can be removed by the Blacksmith of Mammon in the Catacombs for Ancient Adena—after which the item can be sharpened and worn as a set.",
+        "ru": "Доспехи и бижутерия A и S грейда выпадают и крафтятся запечатанными (Sealed). Печать снимает Кузнец Маммона в Катакомбах за Ancient Adena — после этого вещь можно точить и носить в комплекте.",
+        "es": "A- y S-Grado Armadura y Joyas drop y are crafted sealed. The seal can be removed by the Blacksmith of Mammon in the Catacombs for Ancient Adena—después de which the item can be sharpened y worn as a set."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gde-spoilit-drevesnyj-ugol-charcoal": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Charcoal (Carvão) — Guia Interlude C6",
+        "en": "Where to buy charcoal — Charcoal",
+        "ru": "Где спойлить древесный уголь — Charcoal",
+        "es": "Dónde comprar charcoal — Charcoal"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Charcoal : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Roxide Cohort , 29 lvl: 91,9% .",
+        "en": "Full list of mobs that are removed from Charcoal : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Roxide Cohort , 29 lvl: 91,9% .",
+        "ru": "Полный список мобов, с которых снимается Charcoal : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Roxide Cohort , 29 ур.: 91,9 % .",
+        "es": "Full list of mobs that are removed de Charcoal : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Roxide Cohort , 29 lvl: 91,9% ."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "fishing": {
+      "title": {
+        "pt": "Fishing em Lineage II (Fishing)",
+        "en": "Fishing in Lineage 2: the beginning",
+        "ru": "Рыбалка в Lineage 2 (Fishing)",
+        "es": "Pesca (Fishing) en Lineage II: the beginning"
+      },
+      "excerpt": {
+        "pt": "atenção! Friends! We're excited to share com you que we've written an in-depth article about Habilidades de Pesca (Pesca (Fishing)). Habilidades de Pesca (Pesca (Fishing)) no Lineage II — here's a detailed breakdown of e",
+        "en": "Attention! Friends! We're excited to share with you that we've written an in-depth article about fishing skills. Fishing skills in Lineage 2 — here's a detailed breakdown of each skill, including cost, requirements, and ",
+        "ru": "Внимание! Друзья! Рады с вами поделиться, тем, что мы написали углубленную статью о рыболовных навыках. Рыболовные умения в Lineage 2 — здесь подробный разбор каждого умения, стоимость, требования и все что нужно, а так ",
+        "es": "atención! Friends! We're excited to share con you that we've written an in-depth article about Habilidades de Pesca. Habilidades de Pesca en Lineage II — here's a detailed breakdown of each Habilidad, including cost, Req"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "mir-lineage-2": {
+      "title": {
+        "pt": "Jogabilidade e Mundo de Lineage II",
+        "en": "Gameplay and the world of Lineage 2: Immersion in a virtual epic",
+        "ru": "Геймплей и мир Lineage 2",
+        "es": "Gameplay y the world of Lineage II: Immersion in a virtual epic"
+      },
+      "excerpt": {
+        "pt": "Gameplay e the world of Lineage II: Immersion in a virtual epic",
+        "en": "Gameplay and the world of Lineage 2: Immersion in a virtual epic",
+        "ru": "Геймплей и мир Lineage 2",
+        "es": "Gameplay y the world of Lineage II: Immersion in a virtual epic"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "beast-farm-buff": {
+      "title": {
+        "pt": "Lineage II Beast Farm Buff",
+        "en": "Farm Pet Buff",
+        "ru": "Бафф питомцев на ферме Lineage 2 — Beast Farm Buff",
+        "es": "Farm Pet Buff"
+      },
+      "excerpt": {
+        "pt": "Help In este article, we will talk about que pets are best to tame quando farming e spoiling the Beast Farm Localização. We will tell you que ones heal better e what positive Efeitos they impose.",
+        "en": "Help In this article, we will talk about which pets are best to tame when farming and spoiling the Beast Farm location. We will tell you which ones heal better and what positive effects they impose.",
+        "ru": "Справка В этой статье мы поговорим о том, каких питомцев лучше приручать при фарме и спойле локации Beast Farm. Расскажем о том какие лучше лечат и какие положительные эффекты они накладывают.",
+        "es": "Help In this article, we will talk about which pets are best to tame cuando farming y spoiling the Beast Farm Ubicación. We will tell you which ones heal better y what positive Efectos they impose."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "pvp-lineage-2": {
+      "title": {
+        "pt": "Lineage II Guia de PvP: Estratégias, Táticas, Classes e Equipamentos",
+        "en": "Lineage 2 PvP Guide",
+        "ru": "Гайд по PvP в Lineage 2: стратегии, тактики, выбор класса и экипировки",
+        "es": "Lineage II PvP Guide"
+      },
+      "excerpt": {
+        "pt": "Lineage II PvP Guide",
+        "en": "Lineage 2 PvP Guide",
+        "ru": "Гайд по PvP в Lineage 2: стратегии, тактики, выбор класса и экипировки",
+        "es": "Lineage II PvP Guide"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "manor": {
+      "title": {
+        "pt": "Sistema de Manor no Lineage II — Mecânica e Guia Completo",
+        "en": "Manor in Lineage 2",
+        "ru": "Манор в Lineage 2 — Механики и полный разбор",
+        "es": "Manor en Lineage II"
+      },
+      "excerpt": {
+        "pt": "Manor no Lineage II",
+        "en": "Manor in Lineage 2",
+        "ru": "Манор — это сельское хозяйство Lineage 2 и способ получать материалы прямо с обычной охоты, доступный любому классу. Вы покупаете семя у управляющего манором, сеете его на живого монстра, убиваете и собираете урожай, а п",
+        "es": "Manor en Lineage II"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gde-spoilit-kl-crafted-leather": {
+      "title": {
+        "pt": "Onde Fazer Spoil de KL — Crafted Leather",
+        "en": "Where to spoil KL — Crafted Leather",
+        "ru": "Где спойлить КЛ — Crafted Leather",
+        "es": "Dónde hacer Spoil KL — Crafted Leather"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Crafted Leather : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Leader of Offering , 78 lvl: 91,3% .",
+        "en": "Full list of mobs that are removed from Crafted Leather : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Leader of Offering , 78 lvl: 91,3% .",
+        "ru": "Полный список мобов, с которых снимается Crafted Leather : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Leader of Offering , 78 ур.: 91,3 % .",
+        "es": "Full list of mobs that are removed de Crafted Leather : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Leader of Offering , 78 lvl: 91,3% ."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gde-spoilit-stal-steel": {
+      "title": {
+        "pt": "Onde Fazer Spoil de steel — Steel",
+        "en": "Where to spoil steel — Steel",
+        "ru": "Где спойлить сталь — Steel",
+        "es": "Dónde hacer Spoil steel — Steel"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Steel : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Forbidden Path Invader Soldier , 60 lvl: 42,8% .",
+        "en": "Full list of mobs that are removed from Steel : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Forbidden Path Invader Soldier , 60 lvl: 42,8% .",
+        "ru": "Полный список мобов, с которых снимается Steel : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Forbidden Path Invader Soldier , 60 ур.: 42,8 % .",
+        "es": "Full list of mobs that are removed de Steel : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Forbidden Path Invader Soldier , 60 lvl: 42,8% ."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gde-spoilit-shkuru-animal-skin": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Animal Skin — Guia Interlude C6",
+        "en": "Where to find spoilers for Animal Skin",
+        "ru": "Где спойлить шкуру — Animal Skin",
+        "es": "Dónde hacer Spoil de Animal Skin"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Animal skin : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Cave Servant Captain , 49 lvl: 92,3% .",
+        "en": "Full list of mobs that are removed from Animal skin : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Cave Servant Captain , 49 lvl: 92,3% .",
+        "ru": "Полный список мобов, с которых снимается Animal Skin : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Cave Servant Captain , 49 ур.: 92,3 % .",
+        "es": "Full list of mobs that are removed de Animal skin : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Cave Servant Captain , 49 lvl: 92,3% ."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gde-spoilit-stebel-stem": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Stem — Guia Interlude C6",
+        "en": "Where to spoil the stem - Stem",
+        "ru": "Где спойлить стебель — Stem",
+        "es": "Dónde hacer Spoil the stem - Stem"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Stem : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Sairon's Doll , 53 lvl: 94,3% .",
+        "en": "Full list of mobs that are removed from Stem : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Sairon's Doll , 53 lvl: 94,3% .",
+        "ru": "Полный список мобов, с которых снимается Stem : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Sairon’s Doll , 53 ур.: 94,3 % .",
+        "es": "Full list of mobs that are removed de Stem : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Sairon's Doll , 53 lvl: 94,3% ."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "gde-spoilit-lak-varnish": {
+      "title": {
+        "pt": "Onde Fazer Spoil de varnish — Varnish",
+        "en": "Where to spoil varnish — Varnish",
+        "ru": "Где спойлить лак — Varnish",
+        "es": "Dónde hacer Spoil varnish — Varnish"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Varnish : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Enchanted Stone Golem , 42 lvl: 94,0% .",
+        "en": "Full list of mobs that are removed from Varnish : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Enchanted Stone Golem , 42 lvl: 94,0% .",
+        "ru": "Полный список мобов, с которых снимается Varnish : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Enchanted Stone Golem , 42 ур.: 94,0 % .",
+        "es": "Full list of mobs that are removed de Varnish : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Enchanted Stone Golem , 42 lvl: 94,0% ."
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "dyes-and-symbols": {
+      "title": {
+        "pt": "Dyes e Símbolos (Tatuagens) no Lineage II — Guia Completo",
+        "en": "Paints and tattoos in Lineage 2 — Dyes and Symbols",
+        "ru": "Краски и татуировки в Lineage 2 — Dyes and Symbols",
+        "es": "Dyes y Tatuajes (Symbols) en Lineage II — Dyes y Symbols"
+      },
+      "excerpt": {
+        "pt": "A personagem's basic stats—STR, CON, DEX, INT, MEN, WIT—don't scale com Nível. The apenas way to directly improve them is com symbols, também known as tattoos: a dye raises one stat e lowers another. It sounds simple, bu",
+        "en": "A character's basic stats—STR, CON, DEX, INT, MEN, WIT—don't scale with level. The only way to directly improve them is with symbols, also known as tattoos: a dye raises one stat and lowers another. It sounds simple, but",
+        "ru": "Базовые характеристики персонажа — STR, CON, DEX, INT, MEN, WIT — не растут с уровнем. Единственный способ подвинуть их напрямую — символы, они же татуировки: краска (Dye) поднимает одну характеристику и опускает другую.",
+        "es": "A personaje's basic stats—STR, CON, DEX, INT, MEN, WIT—don't scale con Nivel. The solo way to directly improve them is con symbols, también known as tattoos: a dye raises one stat y lowers another. It sounds simple, but"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "raid-boss": {
+      "title": {
+        "pt": "Raid Bosses em Lineage II",
+        "en": "1. Raid bosses in Lineage 2: what are they like",
+        "ru": "Рейд-боссы в Lineage 2",
+        "es": "1. Raid bosses en Lineage II: what are they like"
+      },
+      "excerpt": {
+        "pt": "1. Raid bosses no Lineage II: what are they like",
+        "en": "1. Raid bosses in Lineage 2: what are they like",
+        "ru": "Рейд-боссы в Lineage 2",
+        "es": "1. Raid bosses en Lineage II: what are they like"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "enchanting-skills": {
+      "title": {
+        "pt": "Sistema de Enchant Skills em Lineage II",
+        "en": "Sharpening skills in Lineage 2: what do you need for sharpening?",
+        "ru": "Заточка скиллов (Enchanting Skills) в Lineage 2",
+        "es": "Sharpening Habilidades en Lineage II: what do you need for sharpening?"
+      },
+      "excerpt": {
+        "pt": "Sharpening Habilidades no Lineage II: what do you need for sharpening?",
+        "en": "Sharpening skills in Lineage 2: what do you need for sharpening?",
+        "ru": "Заточка скиллов (Enchanting Skills) в Lineage 2",
+        "es": "Sharpening Habilidades en Lineage II: what do you need for sharpening?"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "tatoo-limit": {
+      "title": {
+        "pt": "Tattoo Restriction em Lineage II",
+        "en": "Tattoo Restrictions in Lineage 2: Rules Reviewed",
+        "ru": "Ограничение татуировок в Lineage 2",
+        "es": "Tattoo Restrictions en Lineage II: Rules Reviewed"
+      },
+      "excerpt": {
+        "pt": "Tattoo Restrictions no Lineage II: Rules Reviewed",
+        "en": "Tattoo Restrictions in Lineage 2: Rules Reviewed",
+        "ru": "Справка! Многие игроки знают, что этот параметр можно усилить с помощью татуировок (Henna). Однако существует жёсткое ограничение, встроенное в исходный код игры.",
+        "es": "Tattoo Restrictions en Lineage II: Rules Reviewed"
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "augmentation": {
+      "title": {
+        "pt": "Weapon Sistema de Augmentation",
+        "en": "Weapon augmentation",
+        "ru": "Weapon augmentation",
+        "es": "Augmentation de Armas (Life Stones)"
+      },
+      "excerpt": {
+        "pt": "Augmentation (Augmentation, ou \"remelting\" in the game) is the implantation of a Life Stone into a Arma. The Arma gains a stat boost e, com a small Chance, também a Habilidade: either Ativa, triggered in combat, ou perm",
+        "en": "Augmentation (Augmentation, or \"remelting\" in the game) is the implantation of a Life Stone into a weapon. The weapon gains a stat boost and, with a small chance, also a skill: either active, triggered in combat, or perm",
+        "ru": "Augmentation (Augmentation, or \"remelting\" in the game) is the implantation of a Life Stone into a weapon. The weapon gains a stat boost and, with a small chance, also a skill: either active, triggered in combat, or perm",
+        "es": "Augmentation (Augmentation, o \"remelting\" in the game) is the implantation of a Life Stone into a Arma. The Arma gains a stat boost y, con a small Probabilidad, también a Habilidad: either Activa, triggered in combat, o "
+      },
+      "topic": {
+        "pt": "Enchant, Craft & Equipamentos",
+        "en": "Enchant, Craft & Equipment",
+        "ru": "Заточка, крафт и экипировка",
+        "es": "Enchant, Craft y Equipamiento"
+      }
+    },
+    "hero-skills": {
+      "title": {
+        "pt": "Habilidades de Hero das Olimpíadas (Hero Skills) em Lineage II",
+        "en": "Olympiad Hero Skills in Lineage 2 — Hero Skills: Description",
+        "ru": "Умения героя Олимпиады в Lineage 2 — Hero Skills",
+        "es": "Habilidades de Héroe de Olimpiadas en Lineage II — Hero Habilidades: Descripción"
+      },
+      "excerpt": {
+        "pt": "Habilidades de Herói das Olimpíadas no Lineage II — Hero Habilidades: Descrição",
+        "en": "Olympiad Hero Skills in Lineage 2 — Hero Skills: Description",
+        "ru": "Справка Герои Олимпиады получают уникальные умения (Hero Skills), которые делают их сильнее в PvP и массовых сражениях. Эти способности доступны только победителям Олимпиады и действуют в течение месяца, пока титул Героя",
+        "es": "Habilidades de Héroe de Olimpiadas en Lineage II — Hero Habilidades: Descripción"
+      },
+      "topic": {
+        "pt": "Olimpíadas, Hero & Subclass",
+        "en": "Olympiad, Hero & Subclass",
+        "ru": "Олимпиада, Герои и Сабкласс",
+        "es": "Olimpiadas, Héroe y Subclase"
+      }
+    },
+    "hero-weapons": {
+      "title": {
+        "pt": "Hero Weapons em Lineage II",
+        "en": "Heroes' weapons in Lineage 2: description",
+        "ru": "Оружие героев в Lineage 2 — Hero Weapons",
+        "es": "Heroes' Armas en Lineage II: Descripción"
+      },
+      "excerpt": {
+        "pt": "Heroes' Armas no Lineage II: Descrição",
+        "en": "Heroes' weapons in Lineage 2: description",
+        "ru": "Справка! Оружие героев в Lineage 2 — это уникальное снаряжение, которое получают герои, то есть игроки, занявшие первое место в олимпиаде в своём классе. Эти предметы не только обладают сильными характеристиками, но и ви",
+        "es": "Heroes' Armas en Lineage II: Descripción"
+      },
+      "topic": {
+        "pt": "Olimpíadas, Hero & Subclass",
+        "en": "Olympiad, Hero & Subclass",
+        "ru": "Олимпиада, Герои и Сабкласс",
+        "es": "Olimpiadas, Héroe y Subclase"
+      }
+    },
+    "gde-spoilit-serebryanyj-slitok-silver-nugget": {
+      "title": {
+        "pt": "Onde Fazer Spoil de a Silver Nugget",
+        "en": "Where to Spoil a Silver Nugget",
+        "ru": "Где спойлить серебряный слиток — Silver Nugget",
+        "es": "Dónde hacer Spoil a Silver Nugget"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Silver Nugget : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Gigantic Flyer , 47 lvl: 68,0% .",
+        "en": "Full list of mobs that are removed from Silver Nugget : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Gigantic Flyer , 47 lvl: 68,0% .",
+        "ru": "Полный список мобов, с которых снимается Silver Nugget : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Gigantic Flyer , 47 ур.: 68,0 % .",
+        "es": "Full list of mobs that are removed de Silver Nugget : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Gigantic Flyer , 47 lvl: 68,0% ."
+      },
+      "topic": {
+        "pt": "Olimpíadas, Hero & Subclass",
+        "en": "Olympiad, Hero & Subclass",
+        "ru": "Олимпиада, Герои и Сабкласс",
+        "es": "Olimpiadas, Héroe y Subclase"
+      }
+    },
+    "pvp-i-pve": {
+      "title": {
+        "pt": "PvP e PvE no Lineage II — Regras, Karma e Combate",
+        "en": "PvP and PvE in the world of Lineage 2",
+        "ru": "PvP и PvE в Lineage 2",
+        "es": "PvP y PvE in the world of Lineage II"
+      },
+      "excerpt": {
+        "pt": "PvP e PvE in the world of Lineage II",
+        "en": "PvP and PvE in the world of Lineage 2",
+        "ru": "PvP и PvE в Lineage 2",
+        "es": "PvP y PvE in the world of Lineage II"
+      },
+      "topic": {
+        "pt": "Olimpíadas, Hero & Subclass",
+        "en": "Olympiad, Hero & Subclass",
+        "ru": "Олимпиада, Герои и Сабкласс",
+        "es": "Olimpiadas, Héroe y Subclase"
+      }
+    },
+    "sealed-gloves-boots-b": {
+      "title": {
+        "pt": "Remoção de Selo (Unseal) em Luvas e Botas Grade B — Guia Interlude C6",
+        "en": "Printing on grade B gloves and boots",
+        "ru": "Печать на перчатках и сапогах B грейда",
+        "es": "Unseal de Guantes y Botas Grado B"
+      },
+      "excerpt": {
+        "pt": "Grade B Luvas e Botas arrive sealed: as long as the seal is intact, the item is not considered part of the set. The blacksmith will break the seal for free e replace it for free—24 options each way.",
+        "en": "Grade B gloves and boots arrive sealed: as long as the seal is intact, the item is not considered part of the set. The blacksmith will break the seal for free and replace it for free—24 options each way.",
+        "ru": "Перчатки и сапоги B грейда приходят запечатанными: пока печать цела, вещь не считается частью комплекта. Кузнец ломает печать бесплатно и так же бесплатно ставит её обратно — 24 варианта в каждую сторону.",
+        "es": "Grado B Guantes y Botas arrive sealed: as long as the seal is intact, the item is not considered part of the set. The blacksmith will break the seal for free y replace it for free—24 options each way."
+      },
+      "topic": {
+        "pt": "Pets & Mounts",
+        "en": "Pets & Mounts",
+        "ru": "Питомцы и ездовые",
+        "es": "Mascotas y Monturas"
+      }
+    },
+    "castle-siege": {
+      "title": {
+        "pt": "Castle Sieges em Lineage II",
+        "en": "Castle Sieges in Lineage 2: General Information",
+        "ru": "Осады замков в Lineage 2 — Castle Siege",
+        "es": "Asedios de Castillos en Lineage II: General Information"
+      },
+      "excerpt": {
+        "pt": "Help Sieges de Castelos are one of the most epic e exciting aspects of Lineage II. estes are large-scale PvP battles entre Clãs, onde some defend the castelo, while others try to capture it. In este guide, we will analyz",
+        "en": "Help Castle sieges are one of the most epic and exciting aspects of Lineage 2. These are large-scale PvP battles between clans, where some defend the castle, while others try to capture it. In this guide, we will analyze",
+        "ru": "Справка Осады замков — один из самых эпичных и захватывающих аспектов Lineage 2. Это масштабные PvP-сражения между кланами, где одни защищают замок, а другие пытаются его захватить. В этом гайде разберем механику осад, п",
+        "es": "Help Asedios de Castillos are one of the most epic y exciting aspects of Lineage II. These are large-scale PvP battles entre Clanes, donde some defend the castillo, while others try to capture it. In this guide, we will "
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "destroyer-guide": {
+      "title": {
+        "pt": "Guia Completo de Destroyer (Titan) no Lineage II Interlude",
+        "en": "Complete Guide to Destroyer (Destroyer/Titan)",
+        "ru": "Полное руководство по дестру (Destroyer/Titan) — Гайд",
+        "es": "Guía Completa to Destroyer (Destroyer/Titan)"
+      },
+      "excerpt": {
+        "pt": "Help Destroyer (Destroyer) ou Titan is a powerful warrior in the world of Lineage II, possessing high Ataque Físico (P.Atk) e a significant Quantidade of health. He is effective in both PvE e PvP due to his unique Habili",
+        "en": "Help Destroyer (Destroyer) or Titan is a powerful warrior in the world of Lineage 2, possessing high physical attack and a significant amount of health. He is effective in both PvE and PvP due to his unique skills and ab",
+        "ru": "Справка Destroyer (Разрушитель) или Titan — это мощный воин в мире Lineage 2, обладающий высокой физической атакой и значительным запасом здоровья. Он эффективен как в PvE, так и в PvP благодаря своим уникальным умениям ",
+        "es": "Help Destroyer (Destroyer) o Titan is a powerful warrior in the world of Lineage II, possessing high Ataque Físico (P.Atk) y a significant Cantidad of health. He is effective in both PvE y PvP due to his unique Habilidad"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "kak-nastroit-manor-vladelcu-zamka": {
+      "title": {
+        "pt": "Como Configurar o Sistema de Manor para Donos de Castelo",
+        "en": "How to set up a manor for a castle owner",
+        "ru": "Как настроить манор владельцу замка в Lineage 2",
+        "es": "Cómo set up a manor for a castillo owner"
+      },
+      "excerpt": {
+        "pt": "This page is about the manor de the outside owner of the castelo : onde to approach, what to enter in the settings screens, e what happens if you make a mistake in the numbers. How the manor is structured, what to so",
+        "en": "This page is about the manor from the outside owner of the castle : where to approach, what to enter in the settings screens, and what happens if you make a mistake in the numbers. How the manor is structured, what to so",
+        "ru": "Эта страница — про манор со стороны владельца замка : куда подходить, что вводить в экранах настройки и что произойдёт, если ошибиться в числах. Как манор устроен вообще, что сеять и сколько плодов даёт монстр — в общем ",
+        "es": "This page is about the manor de the outside owner of the castillo : donde to approach, what to enter in the settings screens, y what happens if you make a mistake in the numbers. How the manor is structured, what to so"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-pletenyj-len-braided-hemp": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Braided Hemp",
+        "en": "Where to Spoil Braided Hemp",
+        "ru": "Где спойлить плетёный лён — Braided Hemp",
+        "es": "Dónde hacer Spoil Braided Hemp"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Braided Hemp : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Grave Sentinel , 35 lvl: 74,0% .",
+        "en": "Full list of mobs that are removed from Braided Hemp : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Grave Sentinel , 35 lvl: 74,0% .",
+        "ru": "Полный список мобов, с которых снимается Braided Hemp : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Grave Sentinel , 35 ур.: 74,0 % .",
+        "es": "Full list of mobs that are removed de Braided Hemp : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Grave Sentinel , 35 lvl: 74,0% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-dmp-durable-metal-plate": {
+      "title": {
+        "pt": "Onde Fazer Spoil de DMP — Durable Metal Plate",
+        "en": "Where to spoil DMP — Durable Metal Plate",
+        "ru": "Где спойлить ДМП — Durable Metal Plate",
+        "es": "Dónde hacer Spoil DMP — Durable Metal Plate"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Durable Metal Plate : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Platinum Tribe Overlord , 71 lvl: 16,6%",
+        "en": "Full list of mobs that are removed from Durable Metal Plate : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Platinum Tribe Overlord , 71 lvl: 16,6% ",
+        "ru": "Полный список мобов, с которых снимается Durable Metal Plate : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Platinum Tribe Overlord , 71 ур.: 16,6 % .",
+        "es": "Full list of mobs that are removed de Durable Metal Plate : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Platinum Tribe Overlord , 71 lvl: 16,6"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-hgs-high-grade-suede": {
+      "title": {
+        "pt": "Onde Fazer Spoil de HGS - High Grade Suede",
+        "en": "Where to spoil HGS - High Grade Suede",
+        "ru": "Где спойлить ХГС — High Grade Suede",
+        "es": "Dónde hacer Spoil HGS - High Grado Suede"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de High Grade Suede : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Imperial Commander , 78 lvl: 85,3% .",
+        "en": "Full list of mobs that are removed from High Grade Suede : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Imperial Commander , 78 lvl: 85,3% .",
+        "ru": "Полный список мобов, с которых снимается High Grade Suede : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Imperial Commander , 78 ур.: 85,3 % .",
+        "es": "Full list of mobs that are removed de High Grado Suede : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Imperial Commander , 78 lvl: 85,3% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-metallicheskuyu-nit-metallic-thread": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Metallic Thread",
+        "en": "Where to Spoil Metallic Thread",
+        "ru": "Где спойлить металлическую нить — Metallic Thread",
+        "es": "Dónde hacer Spoil Metallic Thread"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Metallic Thread : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Elroki , 80 lvl: 75,0% .",
+        "en": "Full list of mobs that are removed from Metallic Thread : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Elroki , 80 lvl: 75,0% .",
+        "ru": "Полный список мобов, с которых снимается Metallic Thread : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Elroki , 80 ур.: 75,0 % .",
+        "es": "Full list of mobs that are removed de Metallic Thread : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Elroki , 80 lvl: 75,0% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-mifrilovuyu-rudu-mithril-ore": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Mithril Ore",
+        "en": "Where to Spoil Mithril Ore",
+        "ru": "Где спойлить мифриловую руду — Mithril Ore",
+        "es": "Dónde hacer Spoil Mithril Ore"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Mithril Ore : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Frost Buffalo , 61 lvl: 93,9% .",
+        "en": "Full list of mobs that are removed from Mithril Ore : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Frost Buffalo , 61 lvl: 93,9% .",
+        "ru": "Полный список мобов, с которых снимается Mithril Ore : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Frost Buffalo , 61 ур.: 93,9 % .",
+        "es": "Full list of mobs that are removed de Mithril Ore : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Frost Buffalo , 61 lvl: 93,9% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-tons-thons": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Thons",
+        "en": "Where to spoil Thons",
+        "ru": "Где спойлить тонс — Thons",
+        "es": "Dónde hacer Spoil Thons"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Thons : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Blazing Ifrit , 78 lvl: 68,5% .",
+        "en": "Full list of mobs that are removed from Thons : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Blazing Ifrit , 78 lvl: 68,5% .",
+        "ru": "Полный список мобов, с которых снимается Thons : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Blazing Ifrit , 78 ур.: 68,5 % .",
+        "es": "Full list of mobs that are removed de Thons : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Blazing Ifrit , 78 lvl: 68,5% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-prochnyj-shnurok-compound-braid": {
+      "title": {
+        "pt": "Onde Fazer Spoil de a Durable Braid — Compound Braid",
+        "en": "Where to Spoil a Durable Braid — Compound Braid",
+        "ru": "Где спойлить прочный шнурок — Compound Braid",
+        "es": "Dónde hacer Spoil a Durable Braid — Compound Braid"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Compound Braid : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Bloody Sniper , 71 lvl: 63,7% .",
+        "en": "Full list of mobs that are removed from Compound Braid : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Bloody Sniper , 71 lvl: 63,7% .",
+        "ru": "Полный список мобов, с которых снимается Compound Braid : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Bloody Sniper , 71 ур.: 63,7 % .",
+        "es": "Full list of mobs that are removed de Compound Braid : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Bloody Sniper , 71 lvl: 63,7% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-adamantitovyj-slitok-adamantite-nugget": {
+      "title": {
+        "pt": "Onde Fazer Spoil de an Adamantite Nugget",
+        "en": "Where to Spoil an Adamantite Nugget",
+        "ru": "Где спойлить адамантитовый слиток — Adamantite Nugget",
+        "es": "Dónde hacer Spoil an Adamantite Nugget"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Adamantite Nugget : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Seer of Blood , 78 lvl: 77,4% .",
+        "en": "Full list of mobs that are removed from Adamantite Nugget : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Seer of Blood , 78 lvl: 77,4% .",
+        "ru": "Полный список мобов, с которых снимается Adamantite Nugget : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Seer of Blood , 78 ур.: 77,4 % .",
+        "es": "Full list of mobs that are removed de Adamantite Nugget : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Seer of Blood , 78 lvl: 77,4% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-sinij-mold-mold-hardener": {
+      "title": {
+        "pt": "Onde Fazer Spoil de blue mold - Mold Hardener",
+        "en": "Where to spoil blue mold - Mold Hardener",
+        "ru": "Где спойлить синий молд — Mold Hardener",
+        "es": "Dónde hacer Spoil blue mold - Mold Hardener"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Mold Hardener : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Imperial Commander , 78 lvl: 17,8% .",
+        "en": "Full list of mobs that are removed from Mold Hardener : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Imperial Commander , 78 lvl: 17,8% .",
+        "ru": "Полный список мобов, с которых снимается Mold Hardener : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Imperial Commander , 78 ур.: 17,8 % .",
+        "es": "Full list of mobs that are removed de Mold Hardener : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Imperial Commander , 78 lvl: 17,8% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-kosti-animal-bone": {
+      "title": {
+        "pt": "Onde Fazer Spoil de bones — Animal Bone",
+        "en": "Where to find spoilers for Animal Bone",
+        "ru": "Где спойлить кости — Animal Bone",
+        "es": "Dónde hacer Spoil de Animal Bone"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Animal Bone : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Catacomb Scavenger Bat , 31 lvl: 93,5% .",
+        "en": "Full list of mobs that are removed from Animal Bone : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Catacomb Scavenger Bat , 31 lvl: 93,5% .",
+        "ru": "Полный список мобов, с которых снимается Animal Bone : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Catacomb Scavenger Bat , 31 ур.: 93,5 % .",
+        "es": "Full list of mobs that are removed de Animal Bone : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Catacomb Scavenger Bat , 31 lvl: 93,5% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-kamennyj-ugol-coal": {
+      "title": {
+        "pt": "Onde Fazer Spoil de coal — Coal",
+        "en": "Where to spoil coal — Coal",
+        "ru": "Где спойлить каменный уголь — Coal",
+        "es": "Dónde hacer Spoil coal — Coal"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Coal : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Otherworldly Invader Soldier , 35 lvl: 88,7% .",
+        "en": "Full list of mobs that are removed from Coal : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Otherworldly Invader Soldier , 35 lvl: 88,7% .",
+        "ru": "Полный список мобов, с которых снимается Coal : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Otherworldly Invader Soldier , 35 ур.: 88,7 % .",
+        "es": "Full list of mobs that are removed de Coal : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Otherworldly Invader Soldier , 35 lvl: 88,7% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-zheleznuyu-rudu-iron-ore": {
+      "title": {
+        "pt": "Onde Fazer Spoil de iron ore — Iron Ore",
+        "en": "Where to spoil iron ore — Iron Ore",
+        "ru": "Где спойлить железную руду — Iron Ore",
+        "es": "Dónde hacer Spoil iron ore — Iron Ore"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Iron Ore : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Zaken's High Grade Watchman , 45 lvl: 94,6% .",
+        "en": "Full list of mobs that are removed from Iron Ore : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Zaken's High Grade Watchman , 45 lvl: 94,6% .",
+        "ru": "Полный список мобов, с которых снимается Iron Ore : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Zaken’s High Grade Watchman , 45 ур.: 94,6 % .",
+        "es": "Full list of mobs that are removed de Iron Ore : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Zaken's High Grado Watchman , 45 lvl: 94,6% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-kukes-cokes": {
+      "title": {
+        "pt": "Onde Fazer Spoil de kukes — Cokes",
+        "en": "Where to spoil kukes — Cokes",
+        "ru": "Где спойлить кукес — Cokes",
+        "es": "Dónde hacer Spoil kukes — Cokes"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Cokes : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Timak Orc Troop Leader , 45 lvl: 26,1% .",
+        "en": "Full list of mobs that are removed from Cokes : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Timak Orc Troop Leader , 45 lvl: 26,1% .",
+        "ru": "Полный список мобов, с которых снимается Cokes : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Timak Orc Troop Leader , 45 ур.: 26,1 % .",
+        "es": "Full list of mobs that are removed de Cokes : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Timak Orc Troop Leader , 45 lvl: 26,1% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-orehi-oriharukon-ore": {
+      "title": {
+        "pt": "Onde Fazer Spoil de nuts — Oriharukon Ore",
+        "en": "Where to spoil nuts — Oriharukon Ore",
+        "ru": "Где спойлить орехи — Oriharukon Ore",
+        "es": "Dónde hacer Spoil nuts — Oriharukon Ore"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Oriharukon Ore : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Dark Omen Invader Shaman , 73 lvl: 50,5% .",
+        "en": "Full list of mobs that are removed from Oriharukon Ore : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Dark Omen Invader Shaman , 73 lvl: 50,5% .",
+        "ru": "Полный список мобов, с которых снимается Oriharukon Ore : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Dark Omen Invader Shaman , 73 ур.: 50,5 % .",
+        "es": "Full list of mobs that are removed de Oriharukon Ore : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Dark Omen Invader Shaman , 73 lvl: 50,5% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-zamshu-suede": {
+      "title": {
+        "pt": "Onde Fazer Spoil de suede — Suede",
+        "en": "Where to spoil suede — Suede",
+        "ru": "Где спойлить замшу — Suede",
+        "es": "Dónde hacer Spoil suede — Suede"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Suede : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Blade Stakato , 41 lvl: 91,6% .",
+        "en": "Full list of mobs that are removed from Suede : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Blade Stakato , 41 lvl: 91,6% .",
+        "ru": "Полный список мобов, с которых снимается Suede : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Blade Stakato , 41 ур.: 91,6 % .",
+        "es": "Full list of mobs that are removed de Suede : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Blade Stakato , 41 lvl: 91,6% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-krasnyj-mold-mold-glue": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Mold Glue — Guia Interlude C6",
+        "en": "Where to spoil the red mold — Mold Glue",
+        "ru": "Где спойлить красный молд — Mold Glue",
+        "es": "Dónde hacer Spoil the red mold — Mold Glue"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Mold Glue : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Executor of Sacrificial Offerings , 78 lvl: 84,4%",
+        "en": "Full list of mobs that are removed from Mold Glue : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Executor of Sacrificial Offerings , 78 lvl: 84,4% ",
+        "ru": "Полный список мобов, с которых снимается Mold Glue : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Executor of Sacrificial Offerings , 78 ур.: 84,4 % .",
+        "es": "Full list of mobs that are removed de Mold Glue : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Executor of Sacrificial Offerings , 78 lvl: 84,4"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-verevku-cord": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Cord — Guia Interlude C6",
+        "en": "Where to spoil the rope - Cord",
+        "ru": "Где спойлить верёвку — Cord",
+        "es": "Dónde hacer Spoil the rope - Cord"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Corduroy : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Taik Orc Seeker , 52 lvl: 94,4% .",
+        "en": "Full list of mobs that are removed from Corduroy : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Taik Orc Seeker , 52 lvl: 94,4% .",
+        "ru": "Полный список мобов, с которых снимается Cord : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Taik Orc Seeker , 52 ур.: 94,4 % .",
+        "es": "Full list of mobs that are removed de Corduroy : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Taik Orc Seeker , 52 lvl: 94,4% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-nitki-thread": {
+      "title": {
+        "pt": "Onde Fazer Spoil de threads — Thread",
+        "en": "Where to spoil threads — Thread",
+        "ru": "Где спойлить нитки — Thread",
+        "es": "Dónde hacer Spoil threads — Thread"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Thread : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Tanor Silenos Warrior , 46 lvl: 89,8% .",
+        "en": "Full list of mobs that are removed from Thread : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Tanor Silenos Warrior , 46 lvl: 89,8% .",
+        "ru": "Полный список мобов, с которых снимается Thread : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Tanor Silenos Warrior , 46 ур.: 89,8 % .",
+        "es": "Full list of mobs that are removed de Thread : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Tanor Silenos Warrior , 46 lvl: 89,8% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-zheltyj-mold-mold-lubricant": {
+      "title": {
+        "pt": "Onde Fazer Spoil de yellow mold — Mold Lubricant",
+        "en": "Where to spoil yellow mold — Mold Lubricant",
+        "ru": "Где спойлить жёлтый молд — Mold Lubricant",
+        "es": "Dónde hacer Spoil yellow mold — Mold Lubricant"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Mold Lubricant : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Messenger Invader Warrior , 78 lvl: 38,8% .",
+        "en": "Full list of mobs that are removed from Mold Lubricant : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Messenger Invader Warrior , 78 lvl: 38,8% .",
+        "ru": "Полный список мобов, с которых снимается Mold Lubricant : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Messenger Invader Warrior , 78 ур.: 38,8 % .",
+        "es": "Full list of mobs that are removed de Mold Lubricant : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Messenger Invader Warrior , 78 lvl: 38,8% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "castles": {
+      "title": {
+        "pt": "Seven Signs, Manor & Rift: Locks",
+        "en": "Locks",
+        "ru": "Замки",
+        "es": "Castillos"
+      },
+      "excerpt": {
+        "pt": "A castelo is the highest Nível of clã real estate. It cannot be bought for any Quantidade of money: a castelo is taken by siege e held by siege. In return, the clã receives something no clã hall can offer— city ​​trade t",
+        "en": "A castle is the highest level of clan real estate. It cannot be bought for any amount of money: a castle is taken by siege and held by siege. In return, the clan receives something no clan hall can offer— city ​​trade ta",
+        "ru": "Замок — высшая ступень клановой недвижимости. Его нельзя купить ни за какие деньги: замок берут осадой и удерживают тоже осадой. Взамен клан получает то, чего не даёт ни один клан-холл, — налог с городской торговли .",
+        "es": "A castillo is the highest Nivel of clan real estate. It cannot be bought for any Cantidad of money: a castillo is taken by siege y held by siege. In return, the clan receives something no clan hall can offer— city ​​trad"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "buff-mental-shield-full-review": {
+      "title": {
+        "pt": "Buff Mental Shield — Análise Completa de Resistências",
+        "en": "Mental Shield Buff – A Complete Breakdown",
+        "ru": "Бафф Mental Shield — полный разбор",
+        "es": "Mental Escudo Buff – A Complete Breakdown"
+      },
+      "excerpt": {
+        "pt": "Mental Escudo Buff – A Complete Breakdown",
+        "en": "Mental Shield Buff – A Complete Breakdown",
+        "ru": "Mental Shield — единственный бафф в игре, который поднимает сразу три показателя сопротивления: удержанию, сну и ментальным эффектам. Всё остальное закрывает эти семейства по частям. Ниже — что именно он покрывает, чего ",
+        "es": "Mental Escudo Buff – A Complete Breakdown"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "mammon-weapon-upgrade": {
+      "title": {
+        "pt": "Aprimoramento e Troca de Armas no Blacksmith of Mammon",
+        "en": "Upgrading weapons at the Blacksmith of Mammon",
+        "ru": "Улучшение оружия у Кузнеца Маммона",
+        "es": "Upgrading Armas at the Blacksmith of Mammon"
+      },
+      "excerpt": {
+        "pt": "Mammon's Blacksmith takes Armas up a notch com Ancient Adena: the old barrel is taken away e replaced com a more expensive one. There are 519 variants, com prices ranging de 192,000 to 2,196,000 AA.",
+        "en": "Mammon's Blacksmith takes weapons up a notch with Ancient Adena: the old barrel is taken away and replaced with a more expensive one. There are 519 variants, with prices ranging from 192,000 to 2,196,000 AA.",
+        "ru": "Кузнец Маммона поднимает оружие на ступень выше за Ancient Adena: старый ствол забирают, взамен дают более дорогой. Вариантов 519, цена от 192 000 до 2 196 000 AA.",
+        "es": "Mammon's Blacksmith takes Armas up a notch con Ancient Adena: the old barrel is taken away y replaced con a more expensive one. There are 519 variants, con prices ranging de 192,000 to 2,196,000 AA."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-metallicheskoe-volokno-metallic-fiber": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Metallic Fiber — Guia Interlude C6",
+        "en": "Where to Spray Metallic Fiber",
+        "ru": "Где спойлить металлическое волокно — Metallic Fiber",
+        "es": "Dónde hacer Spoil de Metallic Fiber"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Metallic Fiber : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Ketra Orc Warrior , 78 lvl: 93,2% .",
+        "en": "Full list of mobs that are removed from Metallic Fiber : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Ketra Orc Warrior , 78 lvl: 93,2% .",
+        "ru": "Полный список мобов, с которых снимается Metallic Fiber : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Ketra Orc Warrior , 78 ур.: 93,2 % .",
+        "es": "Full list of mobs that are removed de Metallic Fiber : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Ketra Orc Warrior , 78 lvl: 93,2% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-otverditel-metalla-metal-hardener": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Metal Hardener — Guia Interlude C6",
+        "en": "Where to find metal hardener",
+        "ru": "Где спойлить отвердитель металла — Metal Hardener",
+        "es": "Dónde encontrar metal hardener"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Metal Hardener : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Messenger Angel , 70 lvl: 71,6% .",
+        "en": "Full list of mobs that are removed from Metal Hardener : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Messenger Angel , 70 lvl: 71,6% .",
+        "ru": "Полный список мобов, с которых снимается Metal Hardener : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Messenger Angel , 70 ур.: 71,6 % .",
+        "es": "Full list of mobs that are removed de Metal Hardener : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Messenger Angel , 70 lvl: 71,6% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-azof-asofe": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Asofe — Guia Interlude C6",
+        "en": "Where to find spoilers for Asofe",
+        "ru": "Где спойлить азоф — Asofe",
+        "es": "Dónde hacer Spoil de Asofe"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Asof : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Messenger Invader Shaman , 78 lvl: 33,4% .",
+        "en": "Full list of mobs that are removed from Asof : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Messenger Invader Shaman , 78 lvl: 33,4% .",
+        "ru": "Полный список мобов, с которых снимается Asofe : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Messenger Invader Shaman , 78 ур.: 33,4 % .",
+        "es": "Full list of mobs that are removed de Asof : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Messenger Invader Shaman , 78 lvl: 33,4% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-coarse-bone-powder": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Coarse Bone Powder — Guia Interlude C6",
+        "en": "Where to find spoilers for Coarse Bone Powder",
+        "ru": "Где спойлить Coarse Bone Powder",
+        "es": "Dónde hacer Spoil de Coarse Bone Powder"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Coarse Bone Powder : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Elder Lost Watcher , 54 lvl: 85,3% .",
+        "en": "Full list of mobs that are removed from Coarse Bone Powder : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Elder Lost Watcher , 54 lvl: 85,3% .",
+        "ru": "Полный список мобов, с которых снимается Coarse Bone Powder : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Elder Lost Watcher , 54 ур.: 85,3 % .",
+        "es": "Full list of mobs that are removed de Coarse Bone Powder : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Elder Lost Watcher , 54 lvl: 85,3% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-enriyu-enria": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Enria — Guia Interlude C6",
+        "en": "Where to find spoilers for Enria — Enria",
+        "ru": "Где спойлить энрию — Enria",
+        "es": "Dónde hacer Spoil de Enria — Enria"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Enria : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Tyrannosaurus , 80 lvl: 30,0% .",
+        "en": "Full list of mobs that are removed from Enria : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Tyrannosaurus , 80 lvl: 30,0% .",
+        "ru": "Полный список мобов, с которых снимается Enria : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Tyrannosaurus , 80 ур.: 30,0 % .",
+        "es": "Full list of mobs that are removed de Enria : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Tyrannosaurus , 80 lvl: 30,0% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "gde-spoilit-sop-stone-of-purity": {
+      "title": {
+        "pt": "Onde Fazer Spoil de Stone of Purity (SOP) — Guia Interlude C6",
+        "en": "Where to find spoilers for Stone of Purity",
+        "ru": "Где спойлить СОП — Stone of Purity",
+        "es": "Dónde hacer Spoil de Stone of Purity"
+      },
+      "excerpt": {
+        "pt": "Full list of mobs que are removed de Stone of Purity : the Chance of an item ending up in spoiler, e what Nível of spoiler is needed for each. The most generous source is Disciples of Punishment , 75 lvl: 94,6% .",
+        "en": "Full list of mobs that are removed from Stone of Purity : the chance of an item ending up in spoiler, and what level of spoiler is needed for each. The most generous source is Disciples of Punishment , 75 lvl: 94,6% .",
+        "ru": "Полный список мобов, с которых снимается Stone of Purity : шанс, что предмет окажется в спойле, и какой уровень Spoil нужен под каждого. Самый щедрый источник — Disciples of Punishment , 75 ур.: 94,6 % .",
+        "es": "Full list of mobs that are removed de Stone of Purity : the Probabilidad of an item ending up in spoiler, y what Nivel of spoiler is needed for each. The most generous source is Disciples of Punishment , 75 lvl: 94,6% ."
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "seven-sings": {
+      "title": {
+        "pt": "Seven Sings em Lineage II",
+        "en": "Seven Seals in Lineage 2 — Seven Signs: Registration",
+        "ru": "Семь печатей в Lineage 2 — Seven Sings",
+        "es": "Seven Seals en Lineage II — Seven Signs: Registration"
+      },
+      "excerpt": {
+        "pt": "Please note: Seven Signs is an in-game event que involves a clash entre two opposing factions ( Revolutionary Army of Dusk (Army of Sunset) e Lords of Dawn (Lords of Dawn). Each jogador chooses the side they wish to",
+        "en": "Please note: Seven Signs is an in-game event that involves a clash between two opposing factions ( Revolutionary Army of Dusk (Army of Sunset) and Lords of Dawn (Lords of Dawn). Each player chooses the side they wish to ",
+        "ru": "Обратите внимание! Seven Sings представляет собой внутриигровой евент, предполагающий столкновение двух противоборствующих фракций ( Revolutionary Army of Dusk (Армия Заката) и Lords of Dawn (Лорды Рассвета). Каждый игро",
+        "es": "Please note: Seven Signs is an in-game event that involves a clash entre two opposing factions ( Revolutionary Army of Dusk (Army of Sunset) y Lords of Dawn (Lords of Dawn). Each jugador chooses the side they wish to"
+      },
+      "topic": {
+        "pt": "Seven Signs, Manor & Rift",
+        "en": "Seven Signs, Manor & Rift",
+        "ru": "Семь Печатей, Манор и Рифт",
+        "es": "Seven Signs, Manor y Rift"
+      }
+    },
+    "aggro-lineage-2": {
+      "title": {
+        "pt": "Aggro em Lineage II: How a Monster Chooses a Target",
+        "en": "Aggro in Lineage 2: How a Monster Chooses a Target",
+        "ru": "Агро в Lineage 2: как монстр выбирает цель",
+        "es": "Aggro en Lineage II: How a Monstruo Chooses a Objetivo"
+      },
+      "excerpt": {
+        "pt": "Why does the boss abandon the tank e go healer? Why does a Nível 80 Monstro barely notice dano, while a Nível 20 Monstro notices it instantly? Why? Bladedancer gathers half the raid on himself sem hitting even on",
+        "en": "Why does the boss abandon the tank and go healer? Why does a level 80 monster barely notice damage, while a level 20 monster notices it instantly? Why? Bladedancer gathers half the raid on himself without hitting even on",
+        "ru": "Почему босс бросает танка и уходит в хилера? Почему монстр 80 уровня почти не замечает урона, а двадцатого — замечает мгновенно? Почему Bladedancer собирает на себя половину рейда, ни разу не ударив? Всё это одна система",
+        "es": "Why does the boss abandon the tank y go healer? Why does a Nivel 80 Monstruo barely notice daño, while a Nivel 20 Monstruo notices it instantly? Why? Bladedancer gathers half the raid on himself sin hitting even on"
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    },
+    "monster-position": {
+      "title": {
+        "pt": "Monster Positions Around a Player em Lineage II – Analysis",
+        "en": "Position of monsters around the player in Lineage 2",
+        "ru": "Позиция монстров вокруг игрока в Lineage 2 — Разбор",
+        "es": "Position of Monstruos around the jugador en Lineage II"
+      },
+      "excerpt": {
+        "pt": "\"Get behind someone\" is advice everyone has heard. But what exactly counts as \"behind them,\" how narrow the side is, e what each position actually does—todos of este isn't spelled out in the Habilidade descriptions. Let'",
+        "en": "\"Get behind someone\" is advice everyone has heard. But what exactly counts as \"behind them,\" how narrow the side is, and what each position actually does—all of this isn't spelled out in the skill descriptions. Let's bre",
+        "ru": "«Зайди за спину» — совет, который слышал каждый. Но что именно считается спиной, насколько узок бок и что конкретно даёт каждое положение — в описаниях умений не написано нигде. Разбираем по коду: точная геометрия сектор",
+        "es": "\"Get behind someone\" is advice everyone has heard. But what exactly counts as \"behind them,\" how narrow the side is, y what each position actually does—todos of this isn't spelled out in the Habilidad descriptions. Let's"
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    },
+    "vicious-stance": {
+      "title": {
+        "pt": "Vicious Stance - Lineage II",
+        "en": "Vicious Stance skill",
+        "ru": "Умение Vicious Stance — Lineage 2",
+        "es": "Vicious Stance Habilidad"
+      },
+      "excerpt": {
+        "pt": "A toggle Habilidade que aumenta Dano Crítico. It sounds simple, but it actually works three different ways: com a dagger strike, the Bônus is multiplied sixfold, com regular physical abilities, it doesn't work at todos,",
+        "en": "A toggle skill that increases critical damage. It sounds simple, but it actually works three different ways: with a dagger strike, the bonus is multiplied sixfold, with regular physical abilities, it doesn't work at all,",
+        "ru": "Переключаемое умение, которое усиливает критический урон. Звучит просто, но в расчёте оно ведёт себя тремя разными способами: на кинжальном ударе прибавка умножается ещё в шесть раз, на обычных физических умениях не рабо",
+        "es": "A toggle Habilidad that aumenta Daño Crítico. It sounds simple, but it actually works three different ways: con a dagger strike, the Bonificación is multiplied sixfold, con regular physical abilities, it doesn't work at "
+      },
+      "topic": {
+        "pt": "Sistemas Gerais",
+        "en": "General Systems",
+        "ru": "Общие системы",
+        "es": "Sistemas Generales"
+      }
+    }
+  }
+}

@@ -1,0 +1,3424 @@
+{
+  "generatedAt": "2026-12-15T06:34:35.972912+00:00",
+  "summary": {
+    "totalReconciledQuests": 341,
+    "totalSourceQuestPosts": 367,
+    "questsMatchedToSource": 317,
+    "questsWithStepIllustrations": 147,
+    "totalStepImagesMigratedLocally": 1465,
+    "totalStepImagesMissingInLocalMirror": 69,
+    "uniqueQuestMediaFiles": 655
+  },
+  "quests": [
+    {
+      "questId": 1,
+      "slug": "letters-of-love",
+      "nameEn": "Letters of Love",
+      "matchedSourcePostId": 4082,
+      "stepsCount": 4,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 2,
+      "slug": "what-women-want",
+      "nameEn": "What Women Want",
+      "matchedSourcePostId": 3879,
+      "stepsCount": 5,
+      "stepImagesMigrated": 6,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 3,
+      "slug": "will-the-seal-be-broken",
+      "nameEn": "Will the Seal be Broken?",
+      "matchedSourcePostId": 5655,
+      "stepsCount": 2,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 4,
+      "slug": "long-live-the-pa-agrio-lord",
+      "nameEn": "Long live the Pa'agrio Lord!",
+      "matchedSourcePostId": 38795,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 5,
+      "slug": "miner-s-favor",
+      "nameEn": "Miner's Favor",
+      "matchedSourcePostId": 38114,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 6,
+      "slug": "step-into-the-future",
+      "nameEn": "Step into the Future",
+      "matchedSourcePostId": 4094,
+      "stepsCount": 3,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 7,
+      "slug": "a-trip-begins",
+      "nameEn": "A Trip Begins",
+      "matchedSourcePostId": 3924,
+      "stepsCount": 3,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 8,
+      "slug": "an-adventure-begins",
+      "nameEn": "An Adventure Begins",
+      "matchedSourcePostId": 5577,
+      "stepsCount": 3,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 9,
+      "slug": "into-the-city-of-humans",
+      "nameEn": "Into the City of Humans",
+      "matchedSourcePostId": 38810,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 10,
+      "slug": "into-the-world",
+      "nameEn": "Into the World",
+      "matchedSourcePostId": 38115,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 11,
+      "slug": "secret-meeting-with-ketra-orcs",
+      "nameEn": "Secret Meeting With Ketra Orcs",
+      "matchedSourcePostId": 51142,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 12,
+      "slug": "secret-meeting-with-varka-silenos",
+      "nameEn": "Secret Meeting With Varka Silenos",
+      "matchedSourcePostId": 51147,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 13,
+      "slug": "parcel-delivery",
+      "nameEn": "Parcel Delivery",
+      "matchedSourcePostId": 51148,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 14,
+      "slug": "whereabouts-of-the-archaeologist",
+      "nameEn": "Whereabouts of the Archaeologist",
+      "matchedSourcePostId": 51150,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 15,
+      "slug": "sweet-whispers",
+      "nameEn": "Sweet Whispers",
+      "matchedSourcePostId": 51152,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 16,
+      "slug": "the-coming-darkness",
+      "nameEn": "The Coming Darkness",
+      "matchedSourcePostId": 51153,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 17,
+      "slug": "light-and-darkness",
+      "nameEn": "Light and Darkness",
+      "matchedSourcePostId": 51156,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 18,
+      "slug": "meeting-with-the-golden-ram",
+      "nameEn": "Meeting with the Golden Ram",
+      "matchedSourcePostId": 51165,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 19,
+      "slug": "go-to-the-pastureland",
+      "nameEn": "Go to the Pastureland!",
+      "matchedSourcePostId": 51167,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 20,
+      "slug": "bring-up-with-love",
+      "nameEn": "Bring Up With Love",
+      "matchedSourcePostId": 51176,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 21,
+      "slug": "hidden-truth",
+      "nameEn": "Hidden Truth",
+      "matchedSourcePostId": 51180,
+      "stepsCount": 7,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 22,
+      "slug": "tragedy-in-von-hellmann-forest",
+      "nameEn": "Tragedy in von Hellmann Forest",
+      "matchedSourcePostId": 51183,
+      "stepsCount": 16,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 23,
+      "slug": "lidia-s-heart",
+      "nameEn": "Lidia's Heart",
+      "matchedSourcePostId": 51192,
+      "stepsCount": 10,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 24,
+      "slug": "inhabitants-of-the-forest-of-the-dead",
+      "nameEn": "Inhabitants of the Forest of the Dead",
+      "matchedSourcePostId": 51199,
+      "stepsCount": 11,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 25,
+      "slug": "hiding-behind-the-truth",
+      "nameEn": "Hiding Behind the Truth",
+      "matchedSourcePostId": 51208,
+      "stepsCount": 18,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 27,
+      "slug": "chest-caught-with-a-bait-of-wind",
+      "nameEn": "Chest caught with a bait of wind",
+      "matchedSourcePostId": 50227,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 28,
+      "slug": "chest-caught-with-a-bait-of-icy-air",
+      "nameEn": "Chest caught with a bait of icy air",
+      "matchedSourcePostId": 50228,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 29,
+      "slug": "chest-caught-with-a-bait-of-earth",
+      "nameEn": "Chest caught with a bait of earth",
+      "matchedSourcePostId": 50229,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 30,
+      "slug": "chest-caught-with-a-bait-of-fire",
+      "nameEn": "Chest caught with a bait of fire",
+      "matchedSourcePostId": 50230,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 31,
+      "slug": "secret-buried-in-the-swamp",
+      "nameEn": "Secret Buried in the Swamp",
+      "matchedSourcePostId": 51219,
+      "stepsCount": 7,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 32,
+      "slug": "an-obvious-lie",
+      "nameEn": "An Obvious Lie",
+      "matchedSourcePostId": 51221,
+      "stepsCount": 8,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 21,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 33,
+      "slug": "make-a-pair-of-dress-shoes",
+      "nameEn": "Make a Pair of Dress Shoes",
+      "matchedSourcePostId": 846,
+      "stepsCount": 5,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 34,
+      "slug": "in-search-of-cloth",
+      "nameEn": "In Search of Cloth",
+      "matchedSourcePostId": 831,
+      "stepsCount": 6,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 35,
+      "slug": "find-glittering-jewelry",
+      "nameEn": "Find Glittering Jewelry",
+      "matchedSourcePostId": 837,
+      "stepsCount": 4,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 36,
+      "slug": "make-a-sewing-kit",
+      "nameEn": "Make a Sewing Kit",
+      "matchedSourcePostId": 841,
+      "stepsCount": 3,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 37,
+      "slug": "make-formal-wear",
+      "nameEn": "Make Formal Wear",
+      "matchedSourcePostId": 801,
+      "stepsCount": 7,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 38,
+      "slug": "dragon-fangs",
+      "nameEn": "Dragon Fangs",
+      "matchedSourcePostId": 38133,
+      "stepsCount": 7,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 4,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 39,
+      "slug": "red-eyed-invaders",
+      "nameEn": "Red-Eyed Invaders",
+      "matchedSourcePostId": 38138,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 42,
+      "slug": "help-the-uncle",
+      "nameEn": "Help the Uncle!",
+      "matchedSourcePostId": 49575,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 43,
+      "slug": "help-the-sister",
+      "nameEn": "Help the Sister!",
+      "matchedSourcePostId": 49570,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 44,
+      "slug": "help-the-son",
+      "nameEn": "Help the Son!",
+      "matchedSourcePostId": 49569,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 45,
+      "slug": "to-talking-island",
+      "nameEn": "To Talking Island",
+      "matchedSourcePostId": 4102,
+      "stepsCount": 6,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 46,
+      "slug": "once-more-in-the-arms-of-the-mother-tree",
+      "nameEn": "Once More In the Arms of the Mother Tree",
+      "matchedSourcePostId": 3929,
+      "stepsCount": 6,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 47,
+      "slug": "into-the-dark-forest",
+      "nameEn": "Into the Dark Forest",
+      "matchedSourcePostId": 5583,
+      "stepsCount": 6,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 48,
+      "slug": "to-the-immortal-plateau",
+      "nameEn": "To the Immortal Plateau",
+      "matchedSourcePostId": 38811,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 49,
+      "slug": "the-road-home",
+      "nameEn": "The Road Home",
+      "matchedSourcePostId": 38116,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 50,
+      "slug": "lanosco-s-special-bait",
+      "nameEn": "Lanosco's Special Bait",
+      "matchedSourcePostId": 49567,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 51,
+      "slug": "o-fulle-s-special-bait",
+      "nameEn": "O'Fulle's Special Bait",
+      "matchedSourcePostId": 49568,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 52,
+      "slug": "willie-s-special-bait",
+      "nameEn": "Willie's Special Bait",
+      "matchedSourcePostId": 50233,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 53,
+      "slug": "linnaues-special-bait",
+      "nameEn": "Linnaues' Special Bait",
+      "matchedSourcePostId": 50234,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 70,
+      "slug": "saga-of-the-phoenix-knight",
+      "nameEn": "Saga of the Phoenix Knight",
+      "matchedSourcePostId": 5067,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 71,
+      "slug": "saga-of-eva-s-templar",
+      "nameEn": "Saga of Eva's Templar",
+      "matchedSourcePostId": 4766,
+      "stepsCount": 20,
+      "stepImagesMigrated": 18,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 72,
+      "slug": "saga-of-the-sword-muse",
+      "nameEn": "Saga of the Sword Muse",
+      "matchedSourcePostId": 4794,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 73,
+      "slug": "saga-of-the-duelist",
+      "nameEn": "Saga of the Duelist",
+      "matchedSourcePostId": 5041,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 74,
+      "slug": "saga-of-the-dreadnought",
+      "nameEn": "Saga of the Dreadnought",
+      "matchedSourcePostId": 5085,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 75,
+      "slug": "saga-of-the-titan",
+      "nameEn": "Saga of the Titan",
+      "matchedSourcePostId": 5424,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 76,
+      "slug": "saga-of-the-grand-khavatari",
+      "nameEn": "Saga of the Grand Khavatari",
+      "matchedSourcePostId": 5385,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 77,
+      "slug": "saga-of-the-dominator",
+      "nameEn": "Saga of the Dominator",
+      "matchedSourcePostId": 5474,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 78,
+      "slug": "saga-of-the-doomcryer",
+      "nameEn": "Saga of the Doomcryer",
+      "matchedSourcePostId": 5485,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 79,
+      "slug": "saga-of-the-adventurer",
+      "nameEn": "Saga of the Adventurer",
+      "matchedSourcePostId": 5132,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 80,
+      "slug": "saga-of-the-wind-rider",
+      "nameEn": "Saga of the Wind Rider",
+      "matchedSourcePostId": 4845,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 81,
+      "slug": "saga-of-the-ghost-hunter",
+      "nameEn": "Saga of the Ghost Hunter",
+      "matchedSourcePostId": 5195,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 82,
+      "slug": "saga-of-the-sagittarius",
+      "nameEn": "Saga of the Sagittarius",
+      "matchedSourcePostId": 5106,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 83,
+      "slug": "saga-of-the-moonlight-sentinel",
+      "nameEn": "Saga of the Moonlight Sentinel",
+      "matchedSourcePostId": 4826,
+      "stepsCount": 20,
+      "stepImagesMigrated": 18,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 84,
+      "slug": "saga-of-the-ghost-sentinel",
+      "nameEn": "Saga of the Ghost Sentinel",
+      "matchedSourcePostId": 5214,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 85,
+      "slug": "saga-of-the-cardinal",
+      "nameEn": "Saga of the Cardinal",
+      "matchedSourcePostId": 4950,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 86,
+      "slug": "saga-of-the-hierophant",
+      "nameEn": "Saga of the Hierophant",
+      "matchedSourcePostId": 4935,
+      "stepsCount": 20,
+      "stepImagesMigrated": 18,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 87,
+      "slug": "saga-of-eva-s-saint",
+      "nameEn": "Saga of Eva's Saint",
+      "matchedSourcePostId": 4909,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 88,
+      "slug": "saga-of-the-archmage",
+      "nameEn": "Saga of the Archmage",
+      "matchedSourcePostId": 4966,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 89,
+      "slug": "saga-of-the-mystic-muse",
+      "nameEn": "Saga of the Mystic Muse",
+      "matchedSourcePostId": 4877,
+      "stepsCount": 20,
+      "stepImagesMigrated": 18,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 90,
+      "slug": "saga-of-the-storm-screamer",
+      "nameEn": "Saga of the Storm Screamer",
+      "matchedSourcePostId": 5158,
+      "stepsCount": 20,
+      "stepImagesMigrated": 18,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 91,
+      "slug": "saga-of-the-arcana-lord",
+      "nameEn": "Saga of the Arcana Lord",
+      "matchedSourcePostId": 5001,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 92,
+      "slug": "saga-of-the-elemental-master",
+      "nameEn": "Saga of the Elemental Master",
+      "matchedSourcePostId": 4893,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 93,
+      "slug": "saga-of-the-spectral-master",
+      "nameEn": "Saga of the Spectral Master",
+      "matchedSourcePostId": 5286,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 94,
+      "slug": "saga-of-the-soultaker",
+      "nameEn": "Saga of the Soultaker",
+      "matchedSourcePostId": 4987,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 95,
+      "slug": "saga-of-the-hell-knight",
+      "nameEn": "Saga of the Hell Knight",
+      "matchedSourcePostId": 5117,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 13
+    },
+    {
+      "questId": 96,
+      "slug": "saga-of-the-spectral-dancer",
+      "nameEn": "Saga of the Spectral Dancer",
+      "matchedSourcePostId": 5172,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 97,
+      "slug": "saga-of-the-shillien-templar",
+      "nameEn": "Saga of the Shillien Templar",
+      "matchedSourcePostId": 4716,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 98,
+      "slug": "saga-of-the-shillien-saint",
+      "nameEn": "Saga of the Shillien Saint",
+      "matchedSourcePostId": 5320,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 99,
+      "slug": "saga-of-the-fortune-seeker",
+      "nameEn": "Saga of the Fortune Seeker",
+      "matchedSourcePostId": 5459,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 100,
+      "slug": "saga-of-the-maestro",
+      "nameEn": "Saga of the Maestro",
+      "matchedSourcePostId": 5443,
+      "stepsCount": 20,
+      "stepImagesMigrated": 19,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 101,
+      "slug": "sword-of-solidarity",
+      "nameEn": "Sword of Solidarity",
+      "matchedSourcePostId": 4139,
+      "stepsCount": 5,
+      "stepImagesMigrated": 6,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 102,
+      "slug": "sea-of-spores-fever",
+      "nameEn": "Sea of Spores Fever",
+      "matchedSourcePostId": 3858,
+      "stepsCount": 6,
+      "stepImagesMigrated": 10,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 103,
+      "slug": "spirit-of-craftsman",
+      "nameEn": "Spirit of Craftsman",
+      "matchedSourcePostId": 5615,
+      "stepsCount": 8,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 8
+    },
+    {
+      "questId": 104,
+      "slug": "spirit-of-mirrors",
+      "nameEn": "Spirit of Mirrors",
+      "matchedSourcePostId": 4181,
+      "stepsCount": 3,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 2,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 105,
+      "slug": "skirmish-with-the-orcs",
+      "nameEn": "Skirmish with the Orcs",
+      "matchedSourcePostId": 3835,
+      "stepsCount": 4,
+      "stepImagesMigrated": 10,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 106,
+      "slug": "forgotten-truth",
+      "nameEn": "Forgotten Truth",
+      "matchedSourcePostId": 40184,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 107,
+      "slug": "merciless-punishment",
+      "nameEn": "Merciless Punishment",
+      "matchedSourcePostId": 38812,
+      "stepsCount": 7,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 108,
+      "slug": "jumble-tumble-diamond-fuss",
+      "nameEn": "Jumble, Tumble, Diamond Fuss",
+      "matchedSourcePostId": 38121,
+      "stepsCount": 12,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 109,
+      "slug": "in-search-of-the-nest",
+      "nameEn": "In Search of the Nest",
+      "matchedSourcePostId": 6451,
+      "stepsCount": 3,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 110,
+      "slug": "to-the-primeval-isle",
+      "nameEn": "To the Primeval Isle",
+      "matchedSourcePostId": 51385,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 111,
+      "slug": "elrokian-hunter-s-proof",
+      "nameEn": "Elrokian Hunter's Proof",
+      "matchedSourcePostId": 51387,
+      "stepsCount": 12,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 112,
+      "slug": "walk-of-fate",
+      "nameEn": "Walk of Fate",
+      "matchedSourcePostId": 38139,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 113,
+      "slug": "status-of-the-beacon-tower",
+      "nameEn": "Status of the Beacon Tower",
+      "matchedSourcePostId": 49527,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 114,
+      "slug": "resurrection-of-an-old-manager",
+      "nameEn": "Resurrection of an Old Manager",
+      "matchedSourcePostId": 51339,
+      "stepsCount": 27,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 115,
+      "slug": "the-other-side-of-truth",
+      "nameEn": "The Other Side of Truth",
+      "matchedSourcePostId": 51356,
+      "stepsCount": 12,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 116,
+      "slug": "beyond-the-hills-of-winter",
+      "nameEn": "Beyond the Hills of Winter",
+      "matchedSourcePostId": 49472,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 117,
+      "slug": "the-ocean-of-distant-stars",
+      "nameEn": "The Ocean of Distant Stars",
+      "matchedSourcePostId": 50288,
+      "stepsCount": 10,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 118,
+      "slug": "to-lead-and-be-led",
+      "nameEn": "To Lead and Be Led",
+      "matchedSourcePostId": 38134,
+      "stepsCount": 8,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 119,
+      "slug": "last-imperial-prince",
+      "nameEn": "Last Imperial Prince",
+      "matchedSourcePostId": 51362,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 120,
+      "slug": "pavel-s-research",
+      "nameEn": "Pavel's Research",
+      "matchedSourcePostId": 51347,
+      "stepsCount": 25,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 121,
+      "slug": "pavel-the-giant",
+      "nameEn": "Pavel the Giant",
+      "matchedSourcePostId": 51345,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 122,
+      "slug": "ominous-news",
+      "nameEn": "Ominous News",
+      "matchedSourcePostId": 38140,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 123,
+      "slug": "the-leader-and-the-follower",
+      "nameEn": "The Leader and the Follower",
+      "matchedSourcePostId": 38135,
+      "stepsCount": 8,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 124,
+      "slug": "meeting-the-elroki",
+      "nameEn": "Meeting the Elroki",
+      "matchedSourcePostId": 51395,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 125,
+      "slug": "the-name-of-evil-1",
+      "nameEn": "The Name of Evil - 1",
+      "matchedSourcePostId": 51398,
+      "stepsCount": 8,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 126,
+      "slug": "the-name-of-evil-2",
+      "nameEn": "The Name of Evil - 2",
+      "matchedSourcePostId": 51403,
+      "stepsCount": 23,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 151,
+      "slug": "cure-for-fever-disease",
+      "nameEn": "Cure for Fever Disease",
+      "matchedSourcePostId": 4193,
+      "stepsCount": 3,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 152,
+      "slug": "shards-of-golem",
+      "nameEn": "Shards of Golem",
+      "matchedSourcePostId": 4172,
+      "stepsCount": 4,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 153,
+      "slug": "deliver-goods",
+      "nameEn": "Deliver Goods",
+      "matchedSourcePostId": 4054,
+      "stepsCount": 2,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 154,
+      "slug": "sacrifice-to-the-sea",
+      "nameEn": "Sacrifice to the Sea",
+      "matchedSourcePostId": 4071,
+      "stepsCount": 4,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 155,
+      "slug": "find-sir-windawood",
+      "nameEn": "Find Sir Windawood",
+      "matchedSourcePostId": 4113,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 156,
+      "slug": "millennium-love",
+      "nameEn": "Millennium Love",
+      "matchedSourcePostId": 38124,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 157,
+      "slug": "recover-smuggled-goods",
+      "nameEn": "Recover Smuggled Goods",
+      "matchedSourcePostId": 4120,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 2,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 158,
+      "slug": "seed-of-evil",
+      "nameEn": "Seed of Evil",
+      "matchedSourcePostId": 4238,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 159,
+      "slug": "protect-the-water-source",
+      "nameEn": "Protect the Water Source",
+      "matchedSourcePostId": 3962,
+      "stepsCount": 4,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 160,
+      "slug": "nerupa-s-request",
+      "nameEn": "Nerupa's Request",
+      "matchedSourcePostId": 3905,
+      "stepsCount": 4,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 161,
+      "slug": "fruit-of-the-mothertree",
+      "nameEn": "Fruit of the Mothertree",
+      "matchedSourcePostId": 3890,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 162,
+      "slug": "curse-of-the-underground-fortress",
+      "nameEn": "Curse of the Underground Fortress",
+      "matchedSourcePostId": 3970,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 163,
+      "slug": "legacy-of-the-poet",
+      "nameEn": "Legacy of the Poet",
+      "matchedSourcePostId": 3955,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 164,
+      "slug": "blood-fiend",
+      "nameEn": "Blood Fiend",
+      "matchedSourcePostId": 4000,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 165,
+      "slug": "shilen-s-hunt",
+      "nameEn": "Shilen's Hunt",
+      "matchedSourcePostId": 5556,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 166,
+      "slug": "mass-of-darkness",
+      "nameEn": "Mass of Darkness",
+      "matchedSourcePostId": 5527,
+      "stepsCount": 2,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 167,
+      "slug": "dwarven-kinship",
+      "nameEn": "Dwarven Kinship",
+      "matchedSourcePostId": 5650,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 168,
+      "slug": "deliver-supplies",
+      "nameEn": "Deliver Supplies",
+      "matchedSourcePostId": 5564,
+      "stepsCount": 4,
+      "stepImagesMigrated": 6,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 169,
+      "slug": "offspring-of-nightmares",
+      "nameEn": "Offspring of Nightmares",
+      "matchedSourcePostId": 5642,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 170,
+      "slug": "dangerous-seduction",
+      "nameEn": "Dangerous Seduction",
+      "matchedSourcePostId": 5673,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 171,
+      "slug": "acts-of-evil",
+      "nameEn": "Acts of Evil",
+      "matchedSourcePostId": 51371,
+      "stepsCount": 11,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 211,
+      "slug": "trial-of-the-challenger",
+      "nameEn": "Trial of the Challenger",
+      "matchedSourcePostId": null,
+      "stepsCount": 10,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 212,
+      "slug": "trial-of-duty",
+      "nameEn": "Trial of Duty",
+      "matchedSourcePostId": null,
+      "stepsCount": 18,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 213,
+      "slug": "trial-of-the-seeker",
+      "nameEn": "Trial of the Seeker",
+      "matchedSourcePostId": null,
+      "stepsCount": 17,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 214,
+      "slug": "trial-of-the-scholar",
+      "nameEn": "Trial Of The Scholar",
+      "matchedSourcePostId": null,
+      "stepsCount": 31,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 215,
+      "slug": "trial-of-the-pilgrim",
+      "nameEn": "Trial of the Pilgrim",
+      "matchedSourcePostId": null,
+      "stepsCount": 17,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 216,
+      "slug": "trial-of-the-guildsman",
+      "nameEn": "Trial of the Guildsman",
+      "matchedSourcePostId": null,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 217,
+      "slug": "testimony-of-trust",
+      "nameEn": "Testimony of Trust",
+      "matchedSourcePostId": null,
+      "stepsCount": 23,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 218,
+      "slug": "testimony-of-life",
+      "nameEn": "Testimony of Life",
+      "matchedSourcePostId": null,
+      "stepsCount": 21,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 219,
+      "slug": "testimony-of-fate",
+      "nameEn": "Testimony of Fate",
+      "matchedSourcePostId": null,
+      "stepsCount": 18,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 220,
+      "slug": "testimony-of-glory",
+      "nameEn": "Testimony Of Glory",
+      "matchedSourcePostId": null,
+      "stepsCount": 11,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 221,
+      "slug": "testimony-of-prosperity",
+      "nameEn": "Testimony Of Prosperity",
+      "matchedSourcePostId": null,
+      "stepsCount": 9,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 222,
+      "slug": "test-of-the-duelist",
+      "nameEn": "Test of the Duelist",
+      "matchedSourcePostId": null,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 223,
+      "slug": "test-of-the-champion",
+      "nameEn": "Test of the Champion",
+      "matchedSourcePostId": null,
+      "stepsCount": 14,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 224,
+      "slug": "test-of-sagittarius",
+      "nameEn": "Test Of Sagittarius",
+      "matchedSourcePostId": null,
+      "stepsCount": 14,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 225,
+      "slug": "test-of-the-searcher",
+      "nameEn": "Test of the Searcher",
+      "matchedSourcePostId": null,
+      "stepsCount": 19,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 226,
+      "slug": "test-of-the-healer",
+      "nameEn": "Test of the Healer",
+      "matchedSourcePostId": null,
+      "stepsCount": 23,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 227,
+      "slug": "test-of-the-reformer",
+      "nameEn": "Test Of The Reformer",
+      "matchedSourcePostId": null,
+      "stepsCount": 20,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 228,
+      "slug": "test-of-magus",
+      "nameEn": "Test Of Magus",
+      "matchedSourcePostId": null,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 229,
+      "slug": "test-of-witchcraft",
+      "nameEn": "Test Of Witchcraft",
+      "matchedSourcePostId": null,
+      "stepsCount": 10,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 230,
+      "slug": "test-of-the-summoner",
+      "nameEn": "Test of the Summoner",
+      "matchedSourcePostId": null,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 231,
+      "slug": "test-of-the-maestro",
+      "nameEn": "Test Of The Maestro",
+      "matchedSourcePostId": null,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 232,
+      "slug": "test-of-the-lord",
+      "nameEn": "Test of the Lord",
+      "matchedSourcePostId": null,
+      "stepsCount": 7,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 233,
+      "slug": "test-of-the-war-spirit",
+      "nameEn": "Test of the War Spirit",
+      "matchedSourcePostId": null,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 234,
+      "slug": "fate-s-whispers",
+      "nameEn": "Fate's Whispers",
+      "matchedSourcePostId": 7045,
+      "stepsCount": 10,
+      "stepImagesMigrated": 16,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 10
+    },
+    {
+      "questId": 235,
+      "slug": "mimir-s-elixir",
+      "nameEn": "Mimir's Elixir",
+      "matchedSourcePostId": 7104,
+      "stepsCount": 8,
+      "stepImagesMigrated": 11,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 8
+    },
+    {
+      "questId": 241,
+      "slug": "possessor-of-a-precious-soul-1",
+      "nameEn": "Possessor of a Precious Soul - 1",
+      "matchedSourcePostId": 3358,
+      "stepsCount": 21,
+      "stepImagesMigrated": 43,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 21
+    },
+    {
+      "questId": 242,
+      "slug": "possessor-of-a-precious-soul-2",
+      "nameEn": "Possessor of a Precious Soul - 2",
+      "matchedSourcePostId": 3358,
+      "stepsCount": 11,
+      "stepImagesMigrated": 39,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 11
+    },
+    {
+      "questId": 246,
+      "slug": "possessor-of-a-precious-soul-3",
+      "nameEn": "Possessor of a Precious Soul - 3",
+      "matchedSourcePostId": 3358,
+      "stepsCount": 6,
+      "stepImagesMigrated": 37,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 247,
+      "slug": "possessor-of-a-precious-soul-4",
+      "nameEn": "Possessor of a Precious Soul - 4",
+      "matchedSourcePostId": 3358,
+      "stepsCount": 2,
+      "stepImagesMigrated": 33,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 257,
+      "slug": "the-guard-is-busy",
+      "nameEn": "The Guard Is Busy",
+      "matchedSourcePostId": 4127,
+      "stepsCount": 1,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 258,
+      "slug": "bring-wolf-pelts",
+      "nameEn": "Bring Wolf Pelts",
+      "matchedSourcePostId": 4105,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 259,
+      "slug": "rancher-s-plea",
+      "nameEn": "Rancher's Plea",
+      "matchedSourcePostId": 4202,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 1,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 260,
+      "slug": "hunt-the-orcs",
+      "nameEn": "Hunt the Orcs",
+      "matchedSourcePostId": 3823,
+      "stepsCount": 1,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 261,
+      "slug": "collector-s-dream",
+      "nameEn": "Collector's Dream",
+      "matchedSourcePostId": 3978,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 262,
+      "slug": "trade-with-the-ivory-tower",
+      "nameEn": "Trade with the Ivory Tower",
+      "matchedSourcePostId": 5593,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 263,
+      "slug": "orc-subjugation",
+      "nameEn": "Orc Subjugation",
+      "matchedSourcePostId": 5599,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 264,
+      "slug": "keen-claws",
+      "nameEn": "Keen Claws",
+      "matchedSourcePostId": 5541,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 265,
+      "slug": "chains-of-slavery",
+      "nameEn": "Chains of Slavery",
+      "matchedSourcePostId": 5586,
+      "stepsCount": 1,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 266,
+      "slug": "pleas-of-pixies",
+      "nameEn": "Pleas of Pixies",
+      "matchedSourcePostId": 3896,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 267,
+      "slug": "wrath-of-verdure",
+      "nameEn": "Wrath of Verdure",
+      "matchedSourcePostId": 3942,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 271,
+      "slug": "proof-of-valor",
+      "nameEn": "Proof of Valor",
+      "matchedSourcePostId": 38796,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 272,
+      "slug": "wrath-of-ancestors",
+      "nameEn": "Wrath of Ancestors",
+      "matchedSourcePostId": 38797,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 273,
+      "slug": "invaders-of-the-holy-land",
+      "nameEn": "Invaders of the Holy Land",
+      "matchedSourcePostId": 38798,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 274,
+      "slug": "skirmish-with-the-werewolves",
+      "nameEn": "Skirmish with the Werewolves",
+      "matchedSourcePostId": 38799,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 275,
+      "slug": "dark-winged-spies",
+      "nameEn": "Dark Winged Spies",
+      "matchedSourcePostId": 38800,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 276,
+      "slug": "totem-of-the-hestui",
+      "nameEn": "Totem of the Hestui",
+      "matchedSourcePostId": 38801,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 277,
+      "slug": "gatekeeper-s-offering",
+      "nameEn": "Gatekeeper's Offering",
+      "matchedSourcePostId": 38125,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 291,
+      "slug": "revenge-of-the-redbonnet",
+      "nameEn": "Revenge of the Redbonnet",
+      "matchedSourcePostId": 38117,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 292,
+      "slug": "brigands-sweep",
+      "nameEn": "Brigands Sweep",
+      "matchedSourcePostId": 38119,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 293,
+      "slug": "the-hidden-veins",
+      "nameEn": "The Hidden Veins",
+      "matchedSourcePostId": 38120,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 294,
+      "slug": "covert-business",
+      "nameEn": "Covert Business",
+      "matchedSourcePostId": 38122,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 295,
+      "slug": "dreaming-of-the-skies",
+      "nameEn": "Dreaming of the Skies",
+      "matchedSourcePostId": 38108,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 296,
+      "slug": "tarantula-s-spider-silk",
+      "nameEn": "Tarantula's Spider Silk",
+      "matchedSourcePostId": 38126,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 297,
+      "slug": "gatekeeper-s-favor",
+      "nameEn": "Gatekeeper's Favor",
+      "matchedSourcePostId": 38127,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 298,
+      "slug": "lizardmen-s-conspiracy",
+      "nameEn": "Lizardmen's Conspiracy",
+      "matchedSourcePostId": 49563,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 299,
+      "slug": "gather-ingredients-for-pie",
+      "nameEn": "Gather Ingredients for Pie",
+      "matchedSourcePostId": 49462,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 300,
+      "slug": "hunting-leto-lizardman",
+      "nameEn": "Hunting Leto Lizardman",
+      "matchedSourcePostId": 49577,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 303,
+      "slug": "collect-arrowheads",
+      "nameEn": "Collect Arrowheads",
+      "matchedSourcePostId": 4166,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 306,
+      "slug": "crystals-of-fire-and-ice",
+      "nameEn": "Crystals of Fire and Ice",
+      "matchedSourcePostId": 4231,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 313,
+      "slug": "collect-spores",
+      "nameEn": "Collect Spores",
+      "matchedSourcePostId": 3950,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 316,
+      "slug": "destroy-plague-carriers",
+      "nameEn": "Destroy Plague Carriers",
+      "matchedSourcePostId": 3991,
+      "stepsCount": 1,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 317,
+      "slug": "catch-the-wind",
+      "nameEn": "Catch the Wind",
+      "matchedSourcePostId": 3986,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 319,
+      "slug": "scent-of-death",
+      "nameEn": "Scent of Death",
+      "matchedSourcePostId": 5633,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 320,
+      "slug": "bones-tell-the-future",
+      "nameEn": "Bones Tell the Future",
+      "matchedSourcePostId": 5606,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 324,
+      "slug": "sweetest-venom",
+      "nameEn": "Sweetest Venom",
+      "matchedSourcePostId": 5666,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 325,
+      "slug": "grim-collector",
+      "nameEn": "Grim Collector",
+      "matchedSourcePostId": 38128,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 326,
+      "slug": "vanquish-remnants",
+      "nameEn": "Vanquish Remnants",
+      "matchedSourcePostId": 49461,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 327,
+      "slug": "recover-the-farmland",
+      "nameEn": "Recover the Farmland",
+      "matchedSourcePostId": 49576,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 328,
+      "slug": "sense-for-business",
+      "nameEn": "Sense for Business",
+      "matchedSourcePostId": 49447,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 329,
+      "slug": "curiosity-of-a-dwarf",
+      "nameEn": "Curiosity of a Dwarf",
+      "matchedSourcePostId": 49469,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 330,
+      "slug": "adept-of-taste",
+      "nameEn": "Adept of Taste",
+      "matchedSourcePostId": 50988,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 6,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 331,
+      "slug": "arrow-of-vengeance",
+      "nameEn": "Arrow of Vengeance",
+      "matchedSourcePostId": 49470,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 333,
+      "slug": "hunt-of-the-black-lion",
+      "nameEn": "Hunt Of The Black Lion",
+      "matchedSourcePostId": 50375,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 334,
+      "slug": "the-wishing-potion",
+      "nameEn": "The Wishing Potion",
+      "matchedSourcePostId": 51431,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 335,
+      "slug": "song-of-the-hunter",
+      "nameEn": "Song of the Hunter",
+      "matchedSourcePostId": 51237,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 336,
+      "slug": "coins-of-magic",
+      "nameEn": "Coins of Magic",
+      "matchedSourcePostId": 7252,
+      "stepsCount": 11,
+      "stepImagesMigrated": 15,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 337,
+      "slug": "audience-with-the-land-dragon",
+      "nameEn": "Audience with the Land Dragon",
+      "matchedSourcePostId": 3292,
+      "stepsCount": 4,
+      "stepImagesMigrated": 29,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 338,
+      "slug": "alligator-hunter",
+      "nameEn": "Alligator Hunter",
+      "matchedSourcePostId": 49526,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 340,
+      "slug": "subjugation-of-lizardmen",
+      "nameEn": "Subjugation of Lizardmen",
+      "matchedSourcePostId": 38132,
+      "stepsCount": 7,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 341,
+      "slug": "hunting-for-wild-beasts",
+      "nameEn": "Hunting for Wild Beasts",
+      "matchedSourcePostId": 38141,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 343,
+      "slug": "under-the-shadow-of-the-ivory-tower",
+      "nameEn": "Under the Shadow of the Ivory Tower",
+      "matchedSourcePostId": 49546,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 3,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 344,
+      "slug": "1000-years-the-end-of-lamentation",
+      "nameEn": "1000 Years, the End of Lamentation",
+      "matchedSourcePostId": 51464,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 345,
+      "slug": "method-to-raise-the-dead",
+      "nameEn": "Method to Raise the Dead",
+      "matchedSourcePostId": 49471,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 347,
+      "slug": "go-get-the-calculator",
+      "nameEn": "Go Get the Calculator",
+      "matchedSourcePostId": 38123,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 348,
+      "slug": "an-arrogant-search",
+      "nameEn": "An Arrogant Search",
+      "matchedSourcePostId": 3247,
+      "stepsCount": 29,
+      "stepImagesMigrated": 21,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 13
+    },
+    {
+      "questId": 350,
+      "slug": "enhance-your-weapon",
+      "nameEn": "Enhance Your Weapon",
+      "matchedSourcePostId": null,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 351,
+      "slug": "black-swan",
+      "nameEn": "Black Swan",
+      "matchedSourcePostId": 49463,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 352,
+      "slug": "help-rood-raise-a-new-pet",
+      "nameEn": "Help Rood Raise A New Pet!",
+      "matchedSourcePostId": 49565,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 353,
+      "slug": "power-of-darkness",
+      "nameEn": "Power of Darkness",
+      "matchedSourcePostId": 51591,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 354,
+      "slug": "conquest-of-alligator-island",
+      "nameEn": "Conquest of Alligator Island",
+      "matchedSourcePostId": 49543,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 355,
+      "slug": "family-honor",
+      "nameEn": "Family Honor",
+      "matchedSourcePostId": 49544,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 356,
+      "slug": "dig-up-the-sea-of-spores",
+      "nameEn": "Dig Up the Sea of Spores!",
+      "matchedSourcePostId": 51625,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 357,
+      "slug": "warehouse-keeper-s-ambition",
+      "nameEn": "Warehouse Keeper's Ambition",
+      "matchedSourcePostId": 51630,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 358,
+      "slug": "illegitimate-child-of-a-goddess",
+      "nameEn": "Illegitimate Child of a Goddess",
+      "matchedSourcePostId": 51631,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 4,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 359,
+      "slug": "for-sleepless-deadmen",
+      "nameEn": "For Sleepless Deadmen",
+      "matchedSourcePostId": 51632,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 360,
+      "slug": "plunder-their-supplies",
+      "nameEn": "Plunder Their Supplies",
+      "matchedSourcePostId": 51335,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 362,
+      "slug": "bard-s-mandolin",
+      "nameEn": "Bard's Mandolin",
+      "matchedSourcePostId": 38129,
+      "stepsCount": 5,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 363,
+      "slug": "sorrowful-sound-of-flute",
+      "nameEn": "Sorrowful Sound of Flute",
+      "matchedSourcePostId": 38130,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 364,
+      "slug": "jovial-accordion",
+      "nameEn": "Jovial Accordion",
+      "matchedSourcePostId": 38131,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 365,
+      "slug": "devil-s-legacy",
+      "nameEn": "Devil's Legacy",
+      "matchedSourcePostId": 51634,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 7,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 366,
+      "slug": "silver-haired-shaman",
+      "nameEn": "Silver Haired Shaman",
+      "matchedSourcePostId": 51636,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 367,
+      "slug": "electrifying-recharge",
+      "nameEn": "Electrifying Recharge!",
+      "matchedSourcePostId": 51638,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 368,
+      "slug": "trespassing-into-the-sacred-area",
+      "nameEn": "Trespassing into the Sacred Area",
+      "matchedSourcePostId": 49545,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 369,
+      "slug": "collector-of-jewels",
+      "nameEn": "Collector of Jewels",
+      "matchedSourcePostId": 49460,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 370,
+      "slug": "an-elder-sows-seeds",
+      "nameEn": "An Elder Sows Seeds",
+      "matchedSourcePostId": 49524,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 371,
+      "slug": "shriek-of-ghosts",
+      "nameEn": "Shriek of Ghosts",
+      "matchedSourcePostId": 51649,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 372,
+      "slug": "legacy-of-insolence",
+      "nameEn": "Legacy of Insolence",
+      "matchedSourcePostId": 6201,
+      "stepsCount": 2,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 373,
+      "slug": "supplier-of-reagents",
+      "nameEn": "Supplier of Reagents",
+      "matchedSourcePostId": 6897,
+      "stepsCount": 1,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 374,
+      "slug": "whisper-of-dreams-part-1",
+      "nameEn": "Whisper of Dreams, Part 1",
+      "matchedSourcePostId": 51657,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 375,
+      "slug": "whisper-of-dreams-part-2",
+      "nameEn": "Whisper of Dreams, Part 2",
+      "matchedSourcePostId": 51658,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 376,
+      "slug": "exploration-of-the-giants-cave-part-1",
+      "nameEn": "Exploration of the Giants' Cave, Part 1",
+      "matchedSourcePostId": 5969,
+      "stepsCount": 3,
+      "stepImagesMigrated": 13,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 377,
+      "slug": "exploration-of-the-giants-cave-part-2",
+      "nameEn": "Exploration of the Giants' Cave, Part 2",
+      "matchedSourcePostId": 5969,
+      "stepsCount": 1,
+      "stepImagesMigrated": 12,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 378,
+      "slug": "magnificent-feast",
+      "nameEn": "Magnificent Feast",
+      "matchedSourcePostId": 38142,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 9,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 379,
+      "slug": "fantasy-wine",
+      "nameEn": "Fantasy Wine",
+      "matchedSourcePostId": 38143,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 380,
+      "slug": "bring-out-the-flavor-of-ingredients",
+      "nameEn": "Bring Out the Flavor of Ingredients!",
+      "matchedSourcePostId": 49573,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 381,
+      "slug": "lets-become-a-royal-member",
+      "nameEn": "Lets Become a Royal Member!",
+      "matchedSourcePostId": 7323,
+      "stepsCount": 1,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 382,
+      "slug": "kail-s-magic-coin",
+      "nameEn": "Kail's Magic Coin",
+      "matchedSourcePostId": 7336,
+      "stepsCount": 1,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 383,
+      "slug": "searching-for-treasure",
+      "nameEn": "Searching for Treasure",
+      "matchedSourcePostId": 50313,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 384,
+      "slug": "warehouse-keeper-s-pastime",
+      "nameEn": "Warehouse Keeper's Pastime",
+      "matchedSourcePostId": 49572,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 385,
+      "slug": "yoke-of-the-past",
+      "nameEn": "Yoke of the Past",
+      "matchedSourcePostId": 51764,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 386,
+      "slug": "stolen-dignity",
+      "nameEn": "Stolen Dignity",
+      "matchedSourcePostId": 51858,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 401,
+      "slug": "path-to-a-warrior",
+      "nameEn": "Path to a Warrior",
+      "matchedSourcePostId": 1959,
+      "stepsCount": 6,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 402,
+      "slug": "path-to-a-human-knight",
+      "nameEn": "Path to a Human Knight",
+      "matchedSourcePostId": 2039,
+      "stepsCount": 1,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 403,
+      "slug": "path-to-a-rogue",
+      "nameEn": "Path to a Rogue",
+      "matchedSourcePostId": 1926,
+      "stepsCount": 6,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 404,
+      "slug": "path-to-a-human-wizard",
+      "nameEn": "Path to a Human Wizard",
+      "matchedSourcePostId": 1756,
+      "stepsCount": 13,
+      "stepImagesMigrated": 13,
+      "stepImagesMissing": 1,
+      "illustratedSteps": 12
+    },
+    {
+      "questId": 405,
+      "slug": "path-to-a-cleric",
+      "nameEn": "Path to a Cleric",
+      "matchedSourcePostId": 1726,
+      "stepsCount": 6,
+      "stepImagesMigrated": 10,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 406,
+      "slug": "path-to-an-elven-knight",
+      "nameEn": "Path to an Elven Knight",
+      "matchedSourcePostId": 2064,
+      "stepsCount": 6,
+      "stepImagesMigrated": 6,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 407,
+      "slug": "path-to-an-elven-scout",
+      "nameEn": "Path to an Elven Scout",
+      "matchedSourcePostId": 2157,
+      "stepsCount": 8,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 7
+    },
+    {
+      "questId": 408,
+      "slug": "path-to-an-elven-wizard",
+      "nameEn": "Path to an Elven Wizard",
+      "matchedSourcePostId": 1826,
+      "stepsCount": 1,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 409,
+      "slug": "path-to-an-elven-oracle",
+      "nameEn": "Path to an Elven Oracle",
+      "matchedSourcePostId": 1701,
+      "stepsCount": 9,
+      "stepImagesMigrated": 6,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 4
+    },
+    {
+      "questId": 410,
+      "slug": "path-to-a-palus-knight",
+      "nameEn": "Path to a Palus Knight",
+      "matchedSourcePostId": 2080,
+      "stepsCount": 6,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 411,
+      "slug": "path-to-an-assassin",
+      "nameEn": "Path to an Assassin",
+      "matchedSourcePostId": 2177,
+      "stepsCount": 7,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 7
+    },
+    {
+      "questId": 412,
+      "slug": "path-to-a-dark-wizard",
+      "nameEn": "Path to a Dark Wizard",
+      "matchedSourcePostId": 1864,
+      "stepsCount": 1,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 413,
+      "slug": "path-to-a-shillien-oracle",
+      "nameEn": "Path to a Shillien Oracle",
+      "matchedSourcePostId": 1674,
+      "stepsCount": 7,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 414,
+      "slug": "path-to-an-orc-raider",
+      "nameEn": "Path To An Orc Raider",
+      "matchedSourcePostId": 2019,
+      "stepsCount": 7,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 415,
+      "slug": "path-to-a-monk",
+      "nameEn": "Path to a Monk",
+      "matchedSourcePostId": 1977,
+      "stepsCount": 20,
+      "stepImagesMigrated": 17,
+      "stepImagesMissing": 1,
+      "illustratedSteps": 14
+    },
+    {
+      "questId": 416,
+      "slug": "path-to-an-orc-shaman",
+      "nameEn": "Path To An Orc Shaman",
+      "matchedSourcePostId": 1787,
+      "stepsCount": 21,
+      "stepImagesMigrated": 14,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 10
+    },
+    {
+      "questId": 417,
+      "slug": "path-to-become-a-scavenger",
+      "nameEn": "Path To Become A Scavenger",
+      "matchedSourcePostId": 2126,
+      "stepsCount": 12,
+      "stepImagesMigrated": 11,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 7
+    },
+    {
+      "questId": 418,
+      "slug": "path-to-an-artisan",
+      "nameEn": "Path to an Artisan",
+      "matchedSourcePostId": 2100,
+      "stepsCount": 12,
+      "stepImagesMigrated": 10,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 8
+    },
+    {
+      "questId": 419,
+      "slug": "get-a-pet",
+      "nameEn": "Get a Pet",
+      "matchedSourcePostId": 754,
+      "stepsCount": 1,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 420,
+      "slug": "little-wing",
+      "nameEn": "Little Wing",
+      "matchedSourcePostId": 624,
+      "stepsCount": 7,
+      "stepImagesMigrated": 9,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 7
+    },
+    {
+      "questId": 421,
+      "slug": "little-wing-s-big-adventure",
+      "nameEn": "Little Wing's Big Adventure",
+      "matchedSourcePostId": 51862,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 422,
+      "slug": "repent-your-sins",
+      "nameEn": "Repent Your Sins",
+      "matchedSourcePostId": 703,
+      "stepsCount": 16,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 7
+    },
+    {
+      "questId": 426,
+      "slug": "quest-for-fishing-shot",
+      "nameEn": "Quest for Fishing Shot",
+      "matchedSourcePostId": 50654,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 431,
+      "slug": "wedding-march",
+      "nameEn": "Wedding March",
+      "matchedSourcePostId": 49578,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 432,
+      "slug": "birthday-party-song",
+      "nameEn": "Birthday Party Song",
+      "matchedSourcePostId": 49566,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 501,
+      "slug": "proof-of-clan-alliance",
+      "nameEn": "Proof of Clan Alliance",
+      "matchedSourcePostId": 544,
+      "stepsCount": 4,
+      "stepImagesMigrated": 6,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 503,
+      "slug": "pursuit-of-clan-ambition",
+      "nameEn": "Pursuit of Clan Ambition!",
+      "matchedSourcePostId": 569,
+      "stepsCount": 12,
+      "stepImagesMigrated": 16,
+      "stepImagesMissing": 1,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 504,
+      "slug": "competition-for-the-bandit-stronghold",
+      "nameEn": "Competition for the Bandit Stronghold",
+      "matchedSourcePostId": 51793,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 505,
+      "slug": "blood-offering",
+      "nameEn": "Blood Offering",
+      "matchedSourcePostId": 52377,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 508,
+      "slug": "a-clan-s-reputation",
+      "nameEn": "A Clan's Reputation",
+      "matchedSourcePostId": 51775,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 509,
+      "slug": "the-clan-s-prestige",
+      "nameEn": "The Clan's Prestige",
+      "matchedSourcePostId": 51783,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 510,
+      "slug": "a-clan-s-reputation-510",
+      "nameEn": "A Clan's Reputation",
+      "matchedSourcePostId": 51790,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 601,
+      "slug": "watching-eyes",
+      "nameEn": "Watching Eyes",
+      "matchedSourcePostId": 51699,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 602,
+      "slug": "shadow-of-light",
+      "nameEn": "Shadow of Light",
+      "matchedSourcePostId": 51704,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 603,
+      "slug": "daimon-the-white-eyed-part-1",
+      "nameEn": "Daimon the White-Eyed - Part 1",
+      "matchedSourcePostId": 51710,
+      "stepsCount": 8,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 604,
+      "slug": "daimon-the-white-eyed-part-2",
+      "nameEn": "Daimon The White-Eyed - Part 2",
+      "matchedSourcePostId": 51711,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 605,
+      "slug": "alliance-with-ketra-orcs",
+      "nameEn": "Alliance with Ketra Orcs",
+      "matchedSourcePostId": 6501,
+      "stepsCount": 6,
+      "stepImagesMigrated": 15,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 5
+    },
+    {
+      "questId": 606,
+      "slug": "war-with-varka-silenos",
+      "nameEn": "War with Varka Silenos",
+      "matchedSourcePostId": 6549,
+      "stepsCount": 1,
+      "stepImagesMigrated": 2,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 607,
+      "slug": "prove-your-courage",
+      "nameEn": "Prove your courage!",
+      "matchedSourcePostId": 6554,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 608,
+      "slug": "slay-the-enemy-commander",
+      "nameEn": "Slay the enemy commander!",
+      "matchedSourcePostId": 6561,
+      "stepsCount": 2,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 609,
+      "slug": "magical-power-of-water-part-1",
+      "nameEn": "Magical Power of Water - Part 1",
+      "matchedSourcePostId": 4732,
+      "stepsCount": 3,
+      "stepImagesMigrated": 4,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 610,
+      "slug": "magical-power-of-water-part-2",
+      "nameEn": "Magical Power of Water - Part 2",
+      "matchedSourcePostId": 51724,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 611,
+      "slug": "alliance-with-varka-silenos",
+      "nameEn": "Alliance with Varka Silenos",
+      "matchedSourcePostId": 51802,
+      "stepsCount": 6,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 612,
+      "slug": "war-with-ketra-orcs",
+      "nameEn": "War with Ketra Orcs",
+      "matchedSourcePostId": 51803,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 613,
+      "slug": "prove-your-courage-613",
+      "nameEn": "Prove your courage!",
+      "matchedSourcePostId": 51804,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 614,
+      "slug": "slay-the-enemy-commander-614",
+      "nameEn": "Slay the enemy commander!",
+      "matchedSourcePostId": 51805,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 615,
+      "slug": "magical-power-of-fire-part-1",
+      "nameEn": "Magical Power of Fire - Part 1",
+      "matchedSourcePostId": 51733,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 616,
+      "slug": "magical-power-of-fire-part-2",
+      "nameEn": "Magical Power of Fire - Part 2",
+      "matchedSourcePostId": 51734,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 617,
+      "slug": "gather-the-flames",
+      "nameEn": "Gather the Flames",
+      "matchedSourcePostId": 646,
+      "stepsCount": 1,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 618,
+      "slug": "into-the-flame",
+      "nameEn": "Into The Flame",
+      "matchedSourcePostId": 51846,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 619,
+      "slug": "relics-of-the-old-empire",
+      "nameEn": "Relics of the Old Empire",
+      "matchedSourcePostId": 646,
+      "stepsCount": 1,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 620,
+      "slug": "four-goblets",
+      "nameEn": "Four Goblets",
+      "matchedSourcePostId": 7171,
+      "stepsCount": 2,
+      "stepImagesMigrated": 21,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 621,
+      "slug": "egg-delivery",
+      "nameEn": "Egg Delivery",
+      "matchedSourcePostId": 1244,
+      "stepsCount": 7,
+      "stepImagesMigrated": 13,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 622,
+      "slug": "specialty-liquor-delivery",
+      "nameEn": "Specialty Liquor Delivery",
+      "matchedSourcePostId": 1244,
+      "stepsCount": 7,
+      "stepImagesMigrated": 13,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 6
+    },
+    {
+      "questId": 623,
+      "slug": "the-finest-food",
+      "nameEn": "The Finest Food",
+      "matchedSourcePostId": 51694,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 624,
+      "slug": "the-finest-ingredients-part-1",
+      "nameEn": "The Finest Ingredients - Part 1",
+      "matchedSourcePostId": 4702,
+      "stepsCount": 3,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 625,
+      "slug": "the-finest-ingredients-part-2",
+      "nameEn": "The Finest Ingredients - Part 2",
+      "matchedSourcePostId": 51695,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 626,
+      "slug": "a-dark-twilight",
+      "nameEn": "A Dark Twilight",
+      "matchedSourcePostId": 51742,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 627,
+      "slug": "heart-in-search-of-power",
+      "nameEn": "Heart in Search of Power",
+      "matchedSourcePostId": 51744,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 628,
+      "slug": "hunt-of-the-golden-ram-mercenary-force",
+      "nameEn": "Hunt of the Golden Ram Mercenary Force",
+      "matchedSourcePostId": 6433,
+      "stepsCount": 3,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 3
+    },
+    {
+      "questId": 629,
+      "slug": "clean-up-the-swamp-of-screams",
+      "nameEn": "Clean up the Swamp of Screams",
+      "matchedSourcePostId": 51853,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 631,
+      "slug": "delicious-top-choice-meat",
+      "nameEn": "Delicious Top Choice Meat",
+      "matchedSourcePostId": 5023,
+      "stepsCount": 2,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 632,
+      "slug": "necromancer-s-request",
+      "nameEn": "Necromancer's Request",
+      "matchedSourcePostId": 51753,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 633,
+      "slug": "in-the-forgotten-village",
+      "nameEn": "In the Forgotten Village",
+      "matchedSourcePostId": 51757,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 634,
+      "slug": "in-search-of-fragments-of-dimension",
+      "nameEn": "In Search of Fragments of Dimension",
+      "matchedSourcePostId": 51761,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 635,
+      "slug": "in-the-dimensional-rift",
+      "nameEn": "In the Dimensional Rift",
+      "matchedSourcePostId": 51762,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 636,
+      "slug": "the-truth-beyond-the-gate",
+      "nameEn": "The Truth Beyond the Gate",
+      "matchedSourcePostId": 6691,
+      "stepsCount": 1,
+      "stepImagesMigrated": 7,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 637,
+      "slug": "through-the-gate-once-more",
+      "nameEn": "Through the Gate Once More",
+      "matchedSourcePostId": 6691,
+      "stepsCount": 2,
+      "stepImagesMigrated": 8,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 638,
+      "slug": "seekers-of-the-holy-grail",
+      "nameEn": "Seekers of the Holy Grail",
+      "matchedSourcePostId": 6711,
+      "stepsCount": 1,
+      "stepImagesMigrated": 1,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 639,
+      "slug": "guardians-of-the-holy-grail",
+      "nameEn": "Guardians of the Holy Grail",
+      "matchedSourcePostId": 51868,
+      "stepsCount": 4,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 640,
+      "slug": "the-zero-hour",
+      "nameEn": "The Zero Hour",
+      "matchedSourcePostId": 6457,
+      "stepsCount": 1,
+      "stepImagesMigrated": 1,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 641,
+      "slug": "attack-sailren",
+      "nameEn": "Attack Sailren!",
+      "matchedSourcePostId": 51415,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 642,
+      "slug": "a-powerful-primeval-creature",
+      "nameEn": "A Powerful Primeval Creature",
+      "matchedSourcePostId": 5497,
+      "stepsCount": 1,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 1,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 643,
+      "slug": "rise-and-fall-of-the-elroki-tribe",
+      "nameEn": "Rise and Fall of the Elroki Tribe",
+      "matchedSourcePostId": 5513,
+      "stepsCount": 1,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 1
+    },
+    {
+      "questId": 644,
+      "slug": "grave-robber-annihilation",
+      "nameEn": "Grave Robber Annihilation",
+      "matchedSourcePostId": 6746,
+      "stepsCount": 2,
+      "stepImagesMigrated": 5,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 645,
+      "slug": "ghosts-of-batur",
+      "nameEn": "Ghosts Of Batur",
+      "matchedSourcePostId": 49564,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 646,
+      "slug": "signs-of-revolt",
+      "nameEn": "Signs Of Revolt",
+      "matchedSourcePostId": 49579,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 647,
+      "slug": "influx-of-machines",
+      "nameEn": "Influx of Machines",
+      "matchedSourcePostId": 51873,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 648,
+      "slug": "an-ice-merchant-s-dream",
+      "nameEn": "An Ice Merchant's Dream",
+      "matchedSourcePostId": 6137,
+      "stepsCount": 2,
+      "stepImagesMigrated": 3,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 2
+    },
+    {
+      "questId": 649,
+      "slug": "a-looter-and-a-railroad-man",
+      "nameEn": "A Looter and a Railroad Man",
+      "matchedSourcePostId": 49571,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 650,
+      "slug": "a-broken-dream",
+      "nameEn": "A Broken Dream",
+      "matchedSourcePostId": 49547,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 651,
+      "slug": "runaway-youth",
+      "nameEn": "Runaway Youth",
+      "matchedSourcePostId": 49464,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 652,
+      "slug": "an-aged-ex-adventurer",
+      "nameEn": "An Aged Ex-Adventurer",
+      "matchedSourcePostId": 51875,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 653,
+      "slug": "wild-maiden",
+      "nameEn": "Wild Maiden",
+      "matchedSourcePostId": 49528,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 654,
+      "slug": "journey-to-a-settlement",
+      "nameEn": "Journey to a Settlement",
+      "matchedSourcePostId": 51366,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 655,
+      "slug": "a-grand-plan-for-taming-wild-beasts",
+      "nameEn": "A Grand Plan for Taming Wild Beasts",
+      "matchedSourcePostId": 52223,
+      "stepsCount": 3,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 659,
+      "slug": "i-d-rather-be-collecting-fairy-breath",
+      "nameEn": "I'd Rather Be Collecting Fairy Breath",
+      "matchedSourcePostId": 49574,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 660,
+      "slug": "aiding-the-floran-village",
+      "nameEn": "Aiding the Floran Village",
+      "matchedSourcePostId": 49525,
+      "stepsCount": 2,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 661,
+      "slug": "making-the-harvest-grounds-safe",
+      "nameEn": "Making the Harvest Grounds Safe",
+      "matchedSourcePostId": 49459,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 662,
+      "slug": "a-game-of-cards",
+      "nameEn": "A Game Of Cards",
+      "matchedSourcePostId": 52226,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 5,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 663,
+      "slug": "seductive-whispers",
+      "nameEn": "Seductive Whispers",
+      "matchedSourcePostId": 10159,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 1,
+      "illustratedSteps": 0
+    },
+    {
+      "questId": 688,
+      "slug": "defeat-the-elrokian-raiders",
+      "nameEn": "Defeat the Elrokian Raiders!",
+      "matchedSourcePostId": 52228,
+      "stepsCount": 1,
+      "stepImagesMigrated": 0,
+      "stepImagesMissing": 0,
+      "illustratedSteps": 0
+    }
+  ]
+}

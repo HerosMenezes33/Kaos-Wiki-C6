@@ -1,0 +1,4425 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.12",
+  "chronicle": "Interlude",
+  "locale": "pt-BR",
+  "updatedAt": "2026-12-12",
+  "sources": [
+    {
+      "name": "PMfun",
+      "role": "Referência de conferência e importação manual",
+      "runtimeDependency": false
+    }
+  ],
+  "recipes": [
+    {
+      "key": "cokes",
+      "name": "Cokes",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20312,
+      "monster": "Rakeclaw Imp Hunter",
+      "slug": "rakeclaw-imp-hunter",
+      "icon": "etc_oil_pot_black_i00"
+    },
+    {
+      "key": "coarse-bone-powder",
+      "name": "Coarse Bone Powder",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "recipeChance": 100,
+      "monsterId": 20447,
+      "monster": "Utuku Orc Archer",
+      "slug": "utuku-orc-archer",
+      "icon": "etc_powder_white_i00"
+    },
+    {
+      "key": "braided-hemp",
+      "name": "Braided Hemp",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20326,
+      "monster": "Goblin Scout",
+      "slug": "goblin-scout",
+      "icon": "etc_braided_hemp_i00"
+    },
+    {
+      "key": "steel",
+      "name": "Steel",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20307,
+      "monster": "Garum Werewolf",
+      "slug": "garum-werewolf",
+      "icon": "etc_lump_black_i00"
+    },
+    {
+      "key": "leather",
+      "name": "Leather",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20313,
+      "monster": "Rakeclaw Imp Chieftain",
+      "slug": "rakeclaw-imp-chieftain",
+      "icon": "etc_leather_i00"
+    },
+    {
+      "key": "synthetic-cokes",
+      "name": "Synthetic Cokes",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20521,
+      "monster": "Whinstone Golem",
+      "slug": "whinstone-golem",
+      "icon": "etc_synthetic_cokes_i00"
+    },
+    {
+      "key": "high-grade-suede",
+      "name": "High Grade Suede",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20035,
+      "monster": "Tracker Skeleton",
+      "slug": "tracker-skeleton",
+      "icon": "etc_pouch_yellow_i00"
+    },
+    {
+      "key": "compound-braid",
+      "name": "Compound Braid",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20048,
+      "monster": "Lesser Succubus",
+      "slug": "lesser-succubus",
+      "icon": "etc_compound_braid_i00"
+    },
+    {
+      "key": "cord",
+      "name": "Cord",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20043,
+      "monster": "Arachnid Tracker",
+      "slug": "arachnid-tracker",
+      "icon": "etc_skein_gray_i00"
+    },
+    {
+      "key": "varnish-of-purity",
+      "name": "Varnish of Purity",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20044,
+      "monster": "Lirein Elder",
+      "slug": "lirein-elder",
+      "icon": "etc_potion_clear_i00"
+    },
+    {
+      "key": "steel-mold",
+      "name": "Steel Mold",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20292,
+      "monster": "Enku Orc Shaman",
+      "slug": "enku-orc-shaman",
+      "icon": "etc_mold_i00"
+    },
+    {
+      "key": "silver-mold",
+      "name": "Silver Mold",
+      "grade": "D",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20411,
+      "monster": "Scavenger Bat",
+      "slug": "scavenger-bat",
+      "icon": "etc_silver_mold_i00"
+    },
+    {
+      "key": "blacksmiths-frame",
+      "name": "Blacksmith's Frame",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20232,
+      "monster": "Marsh Stakato Soldier",
+      "slug": "marsh-stakato-soldier",
+      "icon": "etc_blacksmiths_frame_i00"
+    },
+    {
+      "key": "crafted-leather",
+      "name": "Crafted Leather",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Drop",
+      "monsterId": 20550,
+      "monster": "Guardian Basilisk",
+      "slug": "guardian-basilisk",
+      "icon": "etc_crafted_leather_i00"
+    },
+    {
+      "key": "metallic-fiber",
+      "name": "Metallic Fiber",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20088,
+      "monster": "Ant Warrior Captain",
+      "slug": "ant-warrior-captain",
+      "icon": "etc_metallic_fiber_i00"
+    },
+    {
+      "key": "oriharukon",
+      "name": "Oriharukon",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20791,
+      "monster": "Crokian Warrior",
+      "slug": "crokian-warrior",
+      "icon": "etc_oriharukon_i00"
+    },
+    {
+      "key": "durable-metal-plate",
+      "name": "Durable Metal Plate",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Drop",
+      "recipeChance": 100,
+      "monsterId": 20989,
+      "monster": "Lageos",
+      "slug": "lageos",
+      "icon": "etc_squares_wood_i00"
+    },
+    {
+      "key": "mithril-alloy",
+      "name": "Mithril Alloy",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20553,
+      "monster": "Windsus",
+      "slug": "windsus",
+      "icon": "etc_lump_white_i00"
+    },
+    {
+      "key": "metal-hardener",
+      "name": "Metal Hardener",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Spoil",
+      "recipeChance": 100,
+      "monsterId": 20135,
+      "monster": "Alligator",
+      "slug": "alligator",
+      "icon": "etc_plate_blue_i00"
+    },
+    {
+      "key": "artisans-frame",
+      "name": "Artisan's Frame",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Spoil",
+      "monsterId": 20554,
+      "monster": "Grandis",
+      "slug": "grandis",
+      "icon": "etc_artisans_frame_i00"
+    },
+    {
+      "key": "metallic-thread",
+      "name": "Metallic Thread",
+      "grade": "C",
+      "category": "Materiais",
+      "method": "Drop",
+      "recipeChance": 100,
+      "monsterId": 20630,
+      "monster": "Taik Orc",
+      "slug": "taik-orc",
+      "icon": "etc_skein_gray_i00"
+    },
+    {
+      "key": "maestro-anvil-lock",
+      "name": "Maestro Anvil Lock",
+      "grade": "B",
+      "category": "Materiais",
+      "method": "Spoil",
+      "recipeChance": 100,
+      "monsterId": 20663,
+      "monster": "Hatar Hanishee",
+      "slug": "hatar-hanishee",
+      "icon": "etc_lump_dark_gray_i00"
+    },
+    {
+      "key": "maestro-mold",
+      "name": "Maestro Mold",
+      "grade": "B",
+      "category": "Materiais",
+      "method": "Spoil",
+      "recipeChance": 100,
+      "monsterId": 20572,
+      "monster": "Tarlk Bugbear High Warrior",
+      "slug": "tarlk-bugbear-high-warrior",
+      "icon": "etc_silver_mold_i00"
+    },
+    {
+      "key": "maestro-holder",
+      "name": "Maestro Holder",
+      "grade": "B",
+      "category": "Materiais",
+      "method": "Spoil",
+      "recipeChance": 100,
+      "monsterId": 20573,
+      "monster": "Tarlk Basilisk",
+      "slug": "tarlk-basilisk",
+      "icon": "etc_lump_yellow_i00"
+    },
+    {
+      "key": "craftsman-mold",
+      "name": "Craftsman Mold",
+      "grade": "B",
+      "category": "Materiais",
+      "method": "Spoil",
+      "recipeChance": 100,
+      "monsterId": 20674,
+      "monster": "Doom Knight",
+      "slug": "doom-knight",
+      "icon": "etc_mold_i00"
+    },
+    {
+      "key": "blessed-spiritshot-d",
+      "name": "Blessed Spiritshot D-Grade",
+      "grade": "D",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20498,
+      "monster": "Turek Orc Supplier",
+      "slug": "turek-orc-supplier",
+      "icon": "etc_spell_shot_blue_i01"
+    },
+    {
+      "key": "spiritshot-d",
+      "name": "Spiritshot D-Grade",
+      "grade": "D",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20054,
+      "monster": "Ruin Spartoi",
+      "slug": "ruin-spartoi",
+      "icon": "etc_spell_shot_blue_i00"
+    },
+    {
+      "key": "soulshot-d",
+      "name": "Soulshot D-Grade",
+      "grade": "D",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20054,
+      "monster": "Ruin Spartoi",
+      "slug": "ruin-spartoi",
+      "icon": "etc_spirit_bullet_blue_i00"
+    },
+    {
+      "key": "blessed-spiritshot-c",
+      "name": "Blessed Spiritshot C-Grade",
+      "grade": "C",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20586,
+      "monster": "Timak Orc Warrior",
+      "slug": "timak-orc-warrior",
+      "icon": "etc_spell_shot_green_i01"
+    },
+    {
+      "key": "spiritshot-c",
+      "name": "Spiritshot C-Grade",
+      "grade": "C",
+      "category": "Shots",
+      "method": "Drop",
+      "monsterId": 20796,
+      "monster": "Blade Stakato Warrior",
+      "slug": "blade-stakato-warrior",
+      "icon": "etc_spell_shot_green_i00"
+    },
+    {
+      "key": "soulshot-c",
+      "name": "Soulshot C-Grade",
+      "grade": "C",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20584,
+      "monster": "Timak Orc Archer",
+      "slug": "timak-orc-archer",
+      "icon": "etc_spirit_bullet_green_i00"
+    },
+    {
+      "key": "blessed-spiritshot-b",
+      "name": "Blessed Spiritshot B-Grade",
+      "grade": "B",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20643,
+      "monster": "Harit Lizardman Warrior",
+      "slug": "harit-lizardman-warrior",
+      "icon": "etc_spell_shot_red_i01"
+    },
+    {
+      "key": "spiritshot-b",
+      "name": "Spiritshot B-Grade",
+      "grade": "B",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20597,
+      "monster": "Valley Treant Elder",
+      "slug": "valley-treant-elder",
+      "icon": "etc_spell_shot_red_i00"
+    },
+    {
+      "key": "soulshot-b",
+      "name": "Soulshot B-Grade",
+      "grade": "B",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 20668,
+      "monster": "Grave Guard",
+      "slug": "grave-guard",
+      "icon": "etc_spirit_bullet_red_i00"
+    },
+    {
+      "key": "blessed-spiritshot-a",
+      "name": "Blessed Spiritshot A-Grade",
+      "grade": "A",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 21443,
+      "monster": "Raider of Pastureland",
+      "slug": "raider-of-pastureland",
+      "icon": "etc_spell_shot_silver_i01"
+    },
+    {
+      "key": "spiritshot-a",
+      "name": "Spiritshot A-Grade",
+      "grade": "A",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 22098,
+      "monster": "Frost Yeti",
+      "slug": "frost-yeti",
+      "icon": "etc_spell_shot_silver_i00"
+    },
+    {
+      "key": "soulshot-a",
+      "name": "Soulshot A-Grade",
+      "grade": "A",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 22097,
+      "monster": "Lost Yeti",
+      "slug": "lost-yeti",
+      "icon": "etc_spirit_bullet_silver_i00"
+    },
+    {
+      "key": "blessed-spiritshot-s",
+      "name": "Blessed Spiritshot S-Grade",
+      "grade": "S",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 22113,
+      "monster": "Cannibalistic Stakato Leader",
+      "slug": "cannibalistic-stakato-leader",
+      "icon": "etc_spell_shot_gold_i01"
+    },
+    {
+      "key": "spiritshot-s",
+      "name": "Spiritshot S-Grade",
+      "grade": "S",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 22111,
+      "monster": "Spiked Stakato Sorcerer",
+      "slug": "spiked-stakato-sorcerer",
+      "icon": "etc_spell_shot_gold_i00"
+    },
+    {
+      "key": "soulshot-s",
+      "name": "Soulshot S-Grade",
+      "grade": "S",
+      "category": "Shots",
+      "method": "Spoil",
+      "monsterId": 22111,
+      "monster": "Spiked Stakato Sorcerer",
+      "slug": "spiked-stakato-sorcerer",
+      "icon": "etc_spirit_bullet_gold_i00"
+    },
+    {
+      "key": "arcsmiths-anvil",
+      "name": "Arcsmith's Anvil",
+      "grade": "B",
+      "category": "Blacksmith",
+      "method": "Blacksmith",
+      "recipeChance": 100,
+      "monster": "Blacksmith",
+      "slug": "blacksmith",
+      "icon": "etc_blacksmiths_frame_i00"
+    },
+    {
+      "key": "warsmiths-holder",
+      "name": "Warsmith's Holder",
+      "grade": "B",
+      "category": "Blacksmith",
+      "method": "Blacksmith",
+      "recipeChance": 100,
+      "monster": "Blacksmith",
+      "slug": "blacksmith",
+      "icon": "etc_blacksmiths_frame_i00"
+    },
+    {
+      "key": "warsmiths-mold",
+      "name": "Warsmith's Mold",
+      "grade": "B",
+      "category": "Blacksmith",
+      "method": "Blacksmith",
+      "recipeChance": 100,
+      "monster": "Blacksmith",
+      "slug": "blacksmith",
+      "icon": "etc_blacksmiths_frame_i00"
+    }
+  ],
+  "monsters": {
+    "20035": {
+      "id": 20035,
+      "name": "Tracker Skeleton",
+      "level": 17,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 606,
+      "sp": 25,
+      "hp": 282,
+      "pAtk": 37,
+      "mAtk": 27,
+      "runSpeed": 127,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (120-193)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Leather Gloves Lining",
+          "chance": "3.18%",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Recipe: Cord",
+          "chance": "1/138",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Recipe: Greater Soulshot (D) Compressed Package (100%)",
+          "chance": "1/688",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1.45%",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "7.27%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Leather Gloves",
+          "chance": "1/538",
+          "icon": "armor_t32_g_i00"
+        },
+        {
+          "item": "Low Boots",
+          "chance": "1/538",
+          "icon": "armor_t32_b_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Leather Gloves Lining",
+          "chance": "1/6",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Recipe: High Grade Suede",
+          "chance": "1/20",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "1/2",
+          "icon": "etc_skein_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20043": {
+      "id": 20043,
+      "name": "Arachnid Tracker",
+      "level": 19,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 761,
+      "sp": 34,
+      "hp": 322,
+      "pAtk": 44,
+      "mAtk": 32,
+      "runSpeed": 127,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (137-234)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Antidote",
+          "chance": "5.77%",
+          "icon": "etc_herb_green_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot (D) Compressed Package (100%)",
+          "chance": "1/1155",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Synthetic Cokes",
+          "chance": "1/231",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1/116",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "4.33%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "1.44%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Sword Of Reflection Blade",
+          "chance": "1/1109",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "4.33%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "2.16%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Long Sword",
+          "chance": "1/12195",
+          "icon": "weapon_long_sword_i00"
+        },
+        {
+          "item": "Sword Of Reflection",
+          "chance": "1/12195",
+          "icon": "weapon_sword_of_watershadow_i00"
+        },
+        {
+          "item": "Sword Of Watershadow",
+          "chance": "1/12195",
+          "icon": "weapon_sword_of_watershadow_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Leather Helmet Design",
+          "chance": "1/11",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Recipe: Cord",
+          "chance": "1/17",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "1/2",
+          "icon": "etc_branch_gold_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20044": {
+      "id": 20044,
+      "name": "Lirein Elder",
+      "level": 19,
+      "behavior": "Aggressive",
+      "gender": "female",
+      "exp": 692,
+      "sp": 31,
+      "hp": 322,
+      "pAtk": 44,
+      "mAtk": 32,
+      "runSpeed": 60,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (125-213)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "5.25%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "5.25%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "1/191",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Recipe: Compound Braid",
+          "chance": "1/127",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Relic Of The Saints",
+          "chance": "1/6667",
+          "icon": "weapon_apprentices_spellbook_i00"
+        },
+        {
+          "item": "Tears Of Eva",
+          "chance": "1/6667",
+          "icon": "weapon_tears_of_eva_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Animal Bone",
+          "chance": "1/3",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Recipe: Varnish Of Purity",
+          "chance": "1/19",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "1/4",
+          "icon": "etc_pouch_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20048": {
+      "id": 20048,
+      "name": "Lesser Succubus",
+      "level": 20,
+      "behavior": "Aggressive",
+      "gender": "female",
+      "exp": 606,
+      "sp": 27,
+      "hp": 342,
+      "pAtk": 48,
+      "mAtk": 30,
+      "runSpeed": 91,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (106-184)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Recipe: Varnish Of Purity",
+          "chance": "1/111",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1.81%",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "9.05%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Cestus",
+          "chance": "1/3876",
+          "icon": "weapon_vipers_canine_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Leather Helmet Design",
+          "chance": "1/13",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Recipe: Compound Braid",
+          "chance": "1/22",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Leather Gloves",
+          "chance": "1/147",
+          "icon": "armor_t32_g_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20054": {
+      "id": 20054,
+      "name": "Ruin Spartoi",
+      "level": 21,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 917,
+      "sp": 42,
+      "hp": 365,
+      "pAtk": 53,
+      "mAtk": 38,
+      "runSpeed": 127,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (156-278)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "5.38%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "5.38%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Boot Lining",
+          "chance": "1.73%",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Leather",
+          "chance": "1/111",
+          "icon": "etc_leather_i00"
+        },
+        {
+          "item": "Recipe: Greater Soulshot (D) Compressed Package (100%)",
+          "chance": "1/619",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Leather Boots",
+          "chance": "1.93%",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Boots",
+          "chance": "1/706",
+          "icon": "armor_t30_b_i00"
+        },
+        {
+          "item": "Bracer",
+          "chance": "1/706",
+          "icon": "armor_t30_g_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Soulshot: D-Grade",
+          "chance": "1/73",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot D",
+          "chance": "1/73",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Steel",
+          "chance": "1/29",
+          "icon": "etc_lump_black_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20088": {
+      "id": 20088,
+      "name": "Ant Warrior Captain",
+      "level": 36,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 4763,
+      "sp": 288,
+      "hp": 809,
+      "pAtk": 171,
+      "mAtk": 115,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (662-1326)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "18.54%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "18.54%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "1.85%",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Recipe: Ghost Staff",
+          "chance": "1/1295",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Goat Head Staff",
+          "chance": "1/1006",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/108",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Dwarven Pike",
+          "chance": "1/8929",
+          "icon": "weapon_dwarven_pike_i00"
+        },
+        {
+          "item": "War Hammer",
+          "chance": "1/8929",
+          "icon": "weapon_war_hammer_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Metallic Fiber",
+          "chance": "1/2",
+          "icon": "etc_metallic_fiber_i00"
+        },
+        {
+          "item": "Recipe: Metallic Fiber",
+          "chance": "1/9",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/10",
+          "icon": "etc_crystal_ball_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20135": {
+      "id": 20135,
+      "name": "Alligator",
+      "level": 40,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 2848,
+      "sp": 184,
+      "hp": 966,
+      "pAtk": 226,
+      "mAtk": 157,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (390-779)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "9.20%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "9.20%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Bich'Hwa Edge",
+          "chance": "1/409",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Crafted Leather",
+          "chance": "1/413",
+          "icon": "etc_crafted_leather_i00"
+        },
+        {
+          "item": "Leather",
+          "chance": "1.53%",
+          "icon": "etc_leather_i00"
+        },
+        {
+          "item": "Recipe: Atuba Mace",
+          "chance": "1/2611",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Bonebreaker",
+          "chance": "1/2611",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Plate Boots",
+          "chance": "1/142",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Bich'Hwa",
+          "chance": "1/22222",
+          "icon": "weapon_bichhwa_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Leather",
+          "chance": "1/5",
+          "icon": "etc_leather_i00"
+        },
+        {
+          "item": "Maingauche Edge",
+          "chance": "1/101",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Recipe: Metal Hardener (100%)",
+          "chance": "1/15",
+          "icon": "etc_recipe_blue_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20232": {
+      "id": 20232,
+      "name": "Marsh Stakato Soldier",
+      "level": 33,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 1901,
+      "sp": 109,
+      "hp": 702,
+      "pAtk": 138,
+      "mAtk": 96,
+      "runSpeed": 141,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (268-535)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "7.48%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "7.48%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "1/134",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Recipe: Elven Necklace",
+          "chance": "1/223",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: RIP Gauntlets",
+          "chance": "1/133",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/267",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Hoplon",
+          "chance": "1/1218",
+          "icon": "shield_hoplon_i00"
+        },
+        {
+          "item": "Helmet",
+          "chance": "1/1739",
+          "icon": "armor_helmet_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Blacksmith's Frame",
+          "chance": "1/22",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Spiked Club Head",
+          "chance": "1/121",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Tiger's Eye Earring Stone",
+          "chance": "1/11",
+          "icon": "etc_jewel_gold_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20292": {
+      "id": 20292,
+      "name": "Enku Orc Shaman",
+      "level": 20,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 813,
+      "sp": 36,
+      "hp": 342,
+      "pAtk": 48,
+      "mAtk": 30,
+      "runSpeed": 109,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (142-248)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "4.55%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "Necklace Of Wisdom Chain",
+          "chance": "1.08%",
+          "icon": "etc_jewel_box_i00"
+        },
+        {
+          "item": "Recipe: Iron Hammer",
+          "chance": "1/536",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot (D) Compressed Package (100%)",
+          "chance": "1/549",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "3.04%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Cat's Eye Earring",
+          "chance": "1/751",
+          "icon": "accessary_catseye_earing_i00"
+        },
+        {
+          "item": "Necklace Of Wisdom",
+          "chance": "1/1001",
+          "icon": "accessary_necklace_of_wisdom_i00"
+        },
+        {
+          "item": "Ring Of Wisdom",
+          "chance": "1/501",
+          "icon": "accessary_ring_of_wisdom_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Metal Hardener",
+          "chance": "1/81",
+          "icon": "etc_plate_blue_i00"
+        },
+        {
+          "item": "Recipe: Blue Diamond Necklace",
+          "chance": "1/7",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Recipe: Steel Mold",
+          "chance": "1/16",
+          "icon": "etc_recipe_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20307": {
+      "id": 20307,
+      "name": "Garum Werewolf",
+      "level": 9,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 321,
+      "sp": 11,
+      "hp": 143,
+      "pAtk": 18,
+      "mAtk": 14,
+      "runSpeed": 120,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (80-108)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Recipe: Necklace Of Anguish",
+          "chance": "3.15%",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1/171",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "2.93%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "1/102",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "2.93%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "1.47%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Willow Staff Head",
+          "chance": "1/637",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Heavy Chisel",
+          "chance": "1/1410",
+          "icon": "weapon_heavy_chisel_i00"
+        },
+        {
+          "item": "Mace",
+          "chance": "1/2183",
+          "icon": "weapon_mace_i00"
+        },
+        {
+          "item": "Willow Staff",
+          "chance": "1/2183",
+          "icon": "weapon_willow_staff_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Animal Skin",
+          "chance": "1/5",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Lesser Healing Potion",
+          "chance": "1/3",
+          "icon": "etc_lesser_potion_red_i00"
+        },
+        {
+          "item": "Recipe: Steel",
+          "chance": "1/23",
+          "icon": "etc_recipe_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20312": {
+      "id": 20312,
+      "name": "Rakeclaw Imp Hunter",
+      "level": 7,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 249,
+      "sp": 8,
+      "hp": 108,
+      "pAtk": 14,
+      "mAtk": 6,
+      "runSpeed": 73,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (51-72)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Haste Potion",
+          "chance": "1/417",
+          "icon": "etc_potion_green_i00"
+        },
+        {
+          "item": "Iron Ore",
+          "chance": "1.44%",
+          "icon": "etc_lump_gray_i00"
+        },
+        {
+          "item": "Recipe: Necklace Of Anguish",
+          "chance": "3.09%",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "2.87%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Small Shield",
+          "chance": "1.17%",
+          "icon": "shield_small_shield_i00"
+        },
+        {
+          "item": "Leather Cap",
+          "chance": "1/122",
+          "icon": "armor_leather_helmet_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Cokes",
+          "chance": "1/35",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Recipe: Wooden Arrow",
+          "chance": "1/31",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "1/15",
+          "icon": "etc_suede_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20313": {
+      "id": 20313,
+      "name": "Rakeclaw Imp Chieftain",
+      "level": 10,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 363,
+      "sp": 12,
+      "hp": 163,
+      "pAtk": 19,
+      "mAtk": 10,
+      "runSpeed": 80,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (98-132)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Iron Ore",
+          "chance": "2.69%",
+          "icon": "etc_lump_gray_i00"
+        },
+        {
+          "item": "Recipe: Dirk",
+          "chance": "1/201",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "5.37%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Waking Scroll",
+          "chance": "5.37%",
+          "icon": "etc_piece_of_paper_white_i00"
+        },
+        {
+          "item": "Cotton Stockings",
+          "chance": "1/218",
+          "icon": "armor_t50_l_i00"
+        },
+        {
+          "item": "Cotton Tunic",
+          "chance": "1/348",
+          "icon": "armor_t50_u_i00"
+        },
+        {
+          "item": "Feriotic Stockings",
+          "chance": "1/218",
+          "icon": "armor_t52_l_i00"
+        },
+        {
+          "item": "Feriotic Tunic",
+          "chance": "1/348",
+          "icon": "armor_t52_u_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Leather",
+          "chance": "1/10",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Willow Staff Head",
+          "chance": "1/77",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Leather Shirt",
+          "chance": "1/51",
+          "icon": "armor_t04_u_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20326": {
+      "id": 20326,
+      "name": "Goblin Scout",
+      "level": 8,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 285,
+      "sp": 10,
+      "hp": 125,
+      "pAtk": 16,
+      "mAtk": 12,
+      "runSpeed": 100,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (67-91)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Recipe: Coarse Bone Powder (100%)",
+          "chance": "1/277",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1/204",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "2.45%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "1/122",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "2.45%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "1.23%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Leather Pants",
+          "chance": "1/159",
+          "icon": "armor_t04_l_i00"
+        },
+        {
+          "item": "Leather Shirt",
+          "chance": "1/254",
+          "icon": "armor_t04_u_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Bow Shaft",
+          "chance": "1/112",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Recipe: Braided Hemp",
+          "chance": "1/27",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Willow Staff Head",
+          "chance": "1/112",
+          "icon": "etc_squares_gray_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20411": {
+      "id": 20411,
+      "name": "Scavenger Bat",
+      "level": 18,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 640,
+      "sp": 28,
+      "hp": 302,
+      "pAtk": 40,
+      "mAtk": 25,
+      "runSpeed": 80,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (121-200)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Braided Hemp",
+          "chance": "1.20%",
+          "icon": "etc_braided_hemp_i00"
+        },
+        {
+          "item": "Iron Ore",
+          "chance": "2.99%",
+          "icon": "etc_lump_gray_i00"
+        },
+        {
+          "item": "Recipe: Cord",
+          "chance": "1/167",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "5.98%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Waking Scroll",
+          "chance": "5.98%",
+          "icon": "etc_piece_of_paper_white_i00"
+        },
+        {
+          "item": "Shining Knife",
+          "chance": "1/6993",
+          "icon": "weapon_shining_knife_i00"
+        },
+        {
+          "item": "Throwing Knife",
+          "chance": "1/6993",
+          "icon": "weapon_throw_knife_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Necklace Of Wisdom Chain",
+          "chance": "1/17",
+          "icon": "etc_jewel_box_i00"
+        },
+        {
+          "item": "Potion Of Alacrity",
+          "chance": "1/47",
+          "icon": "etc_reagent_green_i00"
+        },
+        {
+          "item": "Recipe: Silver Mold",
+          "chance": "1/20",
+          "icon": "etc_recipe_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20447": {
+      "id": 20447,
+      "name": "Utuku Orc Archer",
+      "level": 8,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 293,
+      "sp": 10,
+      "hp": 125,
+      "pAtk": 16,
+      "mAtk": 12,
+      "runSpeed": 110,
+      "attackRange": 1100,
+      "drop": [
+        {
+          "item": "Adena (69-94)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Bow Shaft",
+          "chance": "1/369",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Recipe: Brandish",
+          "chance": "1/214",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1.01%",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "5.06%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Bow",
+          "chance": "1/1266",
+          "icon": "weapon_bow_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Lesser Healing Potion",
+          "chance": "1/4",
+          "icon": "etc_lesser_potion_red_i00"
+        },
+        {
+          "item": "Recipe: Coarse Bone Powder (100%)",
+          "chance": "1/26",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Recipe: Leather Stockings",
+          "chance": "1/4",
+          "icon": "etc_recipe_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20498": {
+      "id": 20498,
+      "name": "Turek Orc Supplier",
+      "level": 27,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 2485,
+      "sp": 127,
+      "hp": 515,
+      "pAtk": 87,
+      "mAtk": 62,
+      "runSpeed": 110,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (371-714)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Bone Helmet Design",
+          "chance": "2.55%",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Cokes",
+          "chance": "1.34%",
+          "icon": "etc_oil_pot_black_i00"
+        },
+        {
+          "item": "Durable Metal Plate",
+          "chance": "1/934",
+          "icon": "etc_squares_wood_i00"
+        },
+        {
+          "item": "High Grade Suede",
+          "chance": "1/149",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Metallic Thread",
+          "chance": "1/125",
+          "icon": "etc_skein_gray_i00"
+        },
+        {
+          "item": "Recipe: Conjuror's Staff",
+          "chance": "1/802",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/187",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Bronze Shield",
+          "chance": "1/526",
+          "icon": "shield_bronze_shield_i00"
+        },
+        {
+          "item": "Bone Helmet",
+          "chance": "1/750",
+          "icon": "armor_leather_helmet_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "High Grade Suede",
+          "chance": "1/14",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Recipe: Blessed Spiritshot D",
+          "chance": "1/29",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Elven Bow",
+          "chance": "1/75",
+          "icon": "etc_recipe_blue_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20521": {
+      "id": 20521,
+      "name": "Whinstone Golem",
+      "level": 14,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 705,
+      "sp": 27,
+      "hp": 230,
+      "pAtk": 28,
+      "mAtk": 16,
+      "runSpeed": 23,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (128-189)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Cedar Staff Head",
+          "chance": "1/521",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "3.70%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "Haste Potion",
+          "chance": "1/162",
+          "icon": "etc_potion_green_i00"
+        },
+        {
+          "item": "Recipe: Sword Of Reflection",
+          "chance": "1/367",
+          "icon": "etc_recipe_white_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "2.47%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Cedar Staff",
+          "chance": "1/4219",
+          "icon": "weapon_cedar_staff_i00"
+        },
+        {
+          "item": "Dwarven Mace",
+          "chance": "1/4219",
+          "icon": "weapon_dwarven_mace_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Necklace Of Anguish Chain",
+          "chance": "1/9",
+          "icon": "etc_jewel_box_i00"
+        },
+        {
+          "item": "Necklace Of Wisdom Chain",
+          "chance": "1/17",
+          "icon": "etc_jewel_box_i00"
+        },
+        {
+          "item": "Recipe: Synthetic Cokes",
+          "chance": "1/20",
+          "icon": "etc_recipe_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20550": {
+      "id": 20550,
+      "name": "Guardian Basilisk",
+      "level": 36,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 2352,
+      "sp": 142,
+      "hp": 809,
+      "pAtk": 171,
+      "mAtk": 115,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (327-655)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Compound Braid",
+          "chance": "1/255",
+          "icon": "etc_compound_braid_i00"
+        },
+        {
+          "item": "Metallic Thread",
+          "chance": "1/170",
+          "icon": "etc_skein_gray_i00"
+        },
+        {
+          "item": "Mithril Banded Gaiters Material",
+          "chance": "1/166",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Mithril Banded Mail Material",
+          "chance": "1/217",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Recipe: Crafted Leather",
+          "chance": "1/238",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Skull Breaker",
+          "chance": "1/2375",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Sword Of Revolution",
+          "chance": "1/2375",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "2.35%",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "11.77%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Mithril Banded Gaiters",
+          "chance": "1/5319",
+          "icon": "armor_t10_l_i00"
+        },
+        {
+          "item": "Mithril Banded Mail",
+          "chance": "1/8547",
+          "icon": "armor_t10_u_i00"
+        },
+        {
+          "item": "Reinforced Leather Gaiters",
+          "chance": "1/5319",
+          "icon": "armor_t13_l_i00"
+        },
+        {
+          "item": "Reinforced Leather Shirt",
+          "chance": "1/8547",
+          "icon": "armor_t13_u_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Elven Earring",
+          "chance": "1/12",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Maingauche",
+          "chance": "1/181",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Reinforced Leather Shirt",
+          "chance": "1/755",
+          "icon": "armor_t13_u_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20553": {
+      "id": 20553,
+      "name": "Windsus",
+      "level": 39,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 2655,
+      "sp": 169,
+      "hp": 926,
+      "pAtk": 211,
+      "mAtk": 147,
+      "runSpeed": 174,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (368-733)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Coal",
+          "chance": "7.49%",
+          "icon": "etc_coal_i00"
+        },
+        {
+          "item": "Cokes",
+          "chance": "1.25%",
+          "icon": "etc_oil_pot_black_i00"
+        },
+        {
+          "item": "Crucifix Of Blood Piece",
+          "chance": "1/481",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Recipe: Claymore",
+          "chance": "1/2404",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Ogre Power Gauntlets",
+          "chance": "1/131",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/200",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "7.49%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Crucifix Of Blood",
+          "chance": "1/23810",
+          "icon": "weapon_crucifix_of_blood_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Elven Necklace Beads",
+          "chance": "1/12",
+          "icon": "etc_crystal_ball_green_i00"
+        },
+        {
+          "item": "Recipe: Mithril Alloy",
+          "chance": "1/16",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "1/1",
+          "icon": "etc_pouch_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20554": {
+      "id": 20554,
+      "name": "Grandis",
+      "level": 40,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 3102,
+      "sp": 200,
+      "hp": 966,
+      "pAtk": 226,
+      "mAtk": 157,
+      "runSpeed": 174,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (425-848)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Cursed Maingauche Edge",
+          "chance": "1/719",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Durable Metal Plate",
+          "chance": "1/998",
+          "icon": "etc_squares_wood_i00"
+        },
+        {
+          "item": "Greater Magic Haste Potion",
+          "chance": "1/399",
+          "icon": "etc_potion_of_acumen3_i00"
+        },
+        {
+          "item": "Iron Ore",
+          "chance": "7.52%",
+          "icon": "etc_lump_gray_i00"
+        },
+        {
+          "item": "Maingauche Edge",
+          "chance": "1/719",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Recipe: Durable Metal Plate(100%)",
+          "chance": "1/186",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Ogre Power Gauntlets",
+          "chance": "1/130",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Steel",
+          "chance": "1/133",
+          "icon": "etc_lump_black_i00"
+        },
+        {
+          "item": "Stem",
+          "chance": "15.04%",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Cursed Maingauche",
+          "chance": "1/41667",
+          "icon": "weapon_maingauche_i01"
+        },
+        {
+          "item": "Maingauche",
+          "chance": "1/41667",
+          "icon": "weapon_maingauche_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Brigandine Temper",
+          "chance": "1/25",
+          "icon": "etc_plate_glay_i00"
+        },
+        {
+          "item": "Elven Earring Beads",
+          "chance": "1/10",
+          "icon": "etc_crystal_ball_green_i00"
+        },
+        {
+          "item": "Recipe: Artisan's Frame",
+          "chance": "1/14",
+          "icon": "etc_recipe_blue_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20572": {
+      "id": 20572,
+      "name": "Tarlk Bugbear High Warrior",
+      "level": 49,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 4987,
+      "sp": 368,
+      "hp": 1372,
+      "pAtk": 398,
+      "mAtk": 275,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (656-1338)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "7.55%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "7.55%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Bec De Corbin Blade",
+          "chance": "1/395",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Crafted Leather",
+          "chance": "1/503",
+          "icon": "etc_crafted_leather_i00"
+        },
+        {
+          "item": "Cursed Bone",
+          "chance": "4.72%",
+          "icon": "etc_piece_bone_red_i00"
+        },
+        {
+          "item": "Enria",
+          "chance": "1/1059",
+          "icon": "etc_gem_red_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 49",
+          "chance": "1/21277",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Iron Arrow (10-30)",
+          "chance": "11.33%",
+          "icon": "etc_fine_steel_quiver_i00"
+        },
+        {
+          "item": "Leather",
+          "chance": "1.26%",
+          "icon": "etc_leather_i00"
+        },
+        {
+          "item": "Life Stone: Level 49",
+          "chance": "1/530",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 49",
+          "chance": "1/2119",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Recipe: Composite Boots",
+          "chance": "1/433",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Demon's Tunic",
+          "chance": "1/1299",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 49",
+          "chance": "1/111111",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Bec De Corbin",
+          "chance": "1/30303",
+          "icon": "weapon_bech_de_corbin_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Crafted Leather",
+          "chance": "1/17",
+          "icon": "etc_crafted_leather_i00"
+        },
+        {
+          "item": "Gloves Of Seal Pattern",
+          "chance": "1/7",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Recipe: Maestro Mold (100%)",
+          "chance": "1/14",
+          "icon": "etc_recipe_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20573": {
+      "id": 20573,
+      "name": "Tarlk Basilisk",
+      "level": 50,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 4288,
+      "sp": 323,
+      "hp": 1421,
+      "pAtk": 421,
+      "mAtk": 286,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (472-959)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Composite Boots Part",
+          "chance": "1/138",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Compound Braid",
+          "chance": "1/395",
+          "icon": "etc_compound_braid_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 52",
+          "chance": "1/38462",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Iron Arrow (10-30)",
+          "chance": "7.59%",
+          "icon": "etc_fine_steel_quiver_i00"
+        },
+        {
+          "item": "Life Stone: Level 52",
+          "chance": "1/949",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Metallic Thread",
+          "chance": "1/264",
+          "icon": "etc_skein_gray_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 52",
+          "chance": "1/3802",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Mithril Gauntlets Design",
+          "chance": "1/138",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Recipe: Full Plate Armor",
+          "chance": "1/6135",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Full Plate Boots",
+          "chance": "1/944",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Full Plate Shield",
+          "chance": "1/989",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "1.52%",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Thons",
+          "chance": "1/791",
+          "icon": "etc_gem_clear_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "7.59%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 52",
+          "chance": "1/200000",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Composite Boots",
+          "chance": "1/7634"
+        },
+        {
+          "item": "Mithril Gauntlets",
+          "chance": "1/7634",
+          "icon": "armor_t61_g_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Crystal Dagger Blade",
+          "chance": "1/184",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Metallic Thread",
+          "chance": "1/8",
+          "icon": "etc_skein_gray_i00"
+        },
+        {
+          "item": "Recipe: Maestro Holder (100%)",
+          "chance": "1/19",
+          "icon": "etc_recipe_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20584": {
+      "id": 20584,
+      "name": "Timak Orc Archer",
+      "level": 41,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 3783,
+      "sp": 247,
+      "hp": 1008,
+      "pAtk": 241,
+      "mAtk": 163,
+      "runSpeed": 174,
+      "attackRange": 1100,
+      "drop": [
+        {
+          "item": "Adamantite Nugget",
+          "chance": "1/278",
+          "icon": "etc_adamantite_i00"
+        },
+        {
+          "item": "Adena (508-1017)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Amulet: Pa'agrio's Protection",
+          "chance": "1.08%",
+          "icon": "etc_orcish_talisman_i00"
+        },
+        {
+          "item": "Amulet: Seal Of Scourge",
+          "chance": "1.08%",
+          "icon": "etc_orcish_talisman_i00"
+        },
+        {
+          "item": "Amulet: Steal Essence",
+          "chance": "1.08%",
+          "icon": "etc_orcish_talisman_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "8.99%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "Deluxe Chest Key - Grade 4",
+          "chance": "3.21%",
+          "icon": "etc_old_key_i00"
+        },
+        {
+          "item": "Light Crossbow Shaft",
+          "chance": "1/373",
+          "icon": "etc_branch_gold_i00"
+        },
+        {
+          "item": "Recipe: Boots Of Seal",
+          "chance": "1/140",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Flamberge",
+          "chance": "1/2545",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Soulshot (C) Compressed Package (100%)",
+          "chance": "1/3333",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "6.00%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Light Crossbow",
+          "chance": "1/22222",
+          "icon": "weapon_cyclone_bow_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Plated Leather Armor",
+          "chance": "1/36",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Soulshot: C-Grade",
+          "chance": "1/239",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Tempered Mithril Gaiters",
+          "chance": "1/19",
+          "icon": "etc_recipe_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20586": {
+      "id": 20586,
+      "name": "Timak Orc Warrior",
+      "level": 43,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 3582,
+      "sp": 242,
+      "hp": 1094,
+      "pAtk": 275,
+      "mAtk": 191,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (471-957)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Amulet: Chant Of Rage",
+          "chance": "1/157",
+          "icon": "etc_orcish_talisman_i00"
+        },
+        {
+          "item": "Amulet: Pa'agrio's Vision",
+          "chance": "1/157",
+          "icon": "etc_orcish_talisman_i00"
+        },
+        {
+          "item": "Amulet: Seal Of Mirage",
+          "chance": "1/157",
+          "icon": "etc_orcish_talisman_i00"
+        },
+        {
+          "item": "Claymore Blade",
+          "chance": "1/760",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Deluxe Chest Key - Grade 4",
+          "chance": "4.37%",
+          "icon": "etc_old_key_i00"
+        },
+        {
+          "item": "Elven Long Sword Blade",
+          "chance": "1/770",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 46",
+          "chance": "1/13333",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Life Stone: Level 46",
+          "chance": "1/334",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Metallic Fiber",
+          "chance": "2.14%",
+          "icon": "etc_metallic_fiber_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 46",
+          "chance": "1/1337",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Recipe: Crimson Boots",
+          "chance": "1/215",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Ring Of Protection",
+          "chance": "1/174",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Soulshot (C) Compressed Package (100%)",
+          "chance": "1/4016",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 46",
+          "chance": "1/66667",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Claymore",
+          "chance": "1/45455",
+          "icon": "weapon_claymore_i00"
+        },
+        {
+          "item": "Elven Long Sword",
+          "chance": "1/45455",
+          "icon": "weapon_elven_long_sword_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Cord",
+          "chance": "1/1",
+          "icon": "etc_skein_gray_i00"
+        },
+        {
+          "item": "Recipe: Blessed Spiritshot C",
+          "chance": "1/252",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Body Slasher",
+          "chance": "1/192",
+          "icon": "etc_recipe_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20597": {
+      "id": 20597,
+      "name": "Valley Treant Elder",
+      "level": 53,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 18717,
+      "sp": 1471,
+      "hp": 1571,
+      "pAtk": 498,
+      "mAtk": 344,
+      "runSpeed": 11,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (1973-4008)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Asofe",
+          "chance": "1/196",
+          "icon": "etc_gem_blue_i00"
+        },
+        {
+          "item": "Coal",
+          "chance": "15.34%",
+          "icon": "etc_coal_i00"
+        },
+        {
+          "item": "Deluxe Chest Key - Grade 5",
+          "chance": "5.83%",
+          "icon": "etc_old_key_i00"
+        },
+        {
+          "item": "Divine Stocking Pattern",
+          "chance": "1.39%",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Divine Tunic Fabric",
+          "chance": "1/113",
+          "icon": "etc_piece_of_cloth_white_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 55",
+          "chance": "1/11236",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Life Stone: Level 55",
+          "chance": "1/282",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 55",
+          "chance": "1/1126",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Mold Glue",
+          "chance": "1/196",
+          "icon": "etc_reagent_red_i00"
+        },
+        {
+          "item": "Oriharukon Ore",
+          "chance": "1.02%",
+          "icon": "etc_oriharukon_ore_i00"
+        },
+        {
+          "item": "Recipe: Avadon Boots (60%)",
+          "chance": "1/338",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Sprite's Staff (100%)",
+          "chance": "1/3460",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Zubei's Breastplate (100%)",
+          "chance": "1/1355",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Zubei's Gaiters (60%)",
+          "chance": "1/847",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Spellbook: Corpse Burst",
+          "chance": "1.09%",
+          "icon": "etc_spell_books_black_i00"
+        },
+        {
+          "item": "Spellbook: Corpse Plague",
+          "chance": "1.18%",
+          "icon": "etc_spell_books_hfighter_i00"
+        },
+        {
+          "item": "Spellbook: Hold Undead",
+          "chance": "1.09%",
+          "icon": "etc_spell_books_white_i00"
+        },
+        {
+          "item": "Spellbook: Vitalize",
+          "chance": "1.09%",
+          "icon": "etc_spell_books_white_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 55",
+          "chance": "1/58824",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "15.34%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Divine Stockings",
+          "chance": "1/5618",
+          "icon": "armor_t57_l_i00"
+        },
+        {
+          "item": "Divine Tunic",
+          "chance": "1/8929",
+          "icon": "armor_t57_u_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Nassen's Earring Gemstone",
+          "chance": "1/5",
+          "icon": "etc_gem_red_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot B",
+          "chance": "1/100",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Scorpion Blade",
+          "chance": "1/41",
+          "icon": "etc_sword_body_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20630": {
+      "id": 20630,
+      "name": "Taik Orc",
+      "level": 40,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 2792,
+      "sp": 180,
+      "hp": 966,
+      "pAtk": 226,
+      "mAtk": 157,
+      "runSpeed": 174,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (383-764)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Brigandine Helmet Design",
+          "chance": "1/329",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Brigandine Shield Fragment",
+          "chance": "1.14%",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "6.77%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "High Grade Suede",
+          "chance": "1/177",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Kite Shield Fragment",
+          "chance": "1.14%",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Metal Hardener",
+          "chance": "1/369",
+          "icon": "etc_plate_blue_i00"
+        },
+        {
+          "item": "Recipe: Bonebreaker",
+          "chance": "1/2660",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Metallic Thread(100%)",
+          "chance": "1/207",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Plate Shield",
+          "chance": "1/152",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "4.51%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Brigandine Shield",
+          "chance": "1/3817",
+          "icon": "shield_brigandine_shield_i00"
+        },
+        {
+          "item": "Kite Shield",
+          "chance": "1/3817",
+          "icon": "shield_kite_shield_i00"
+        },
+        {
+          "item": "Brigandine Helmet",
+          "chance": "1/5464",
+          "icon": "armor_leather_helmet_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Elven Earring Beads",
+          "chance": "1/11",
+          "icon": "etc_crystal_ball_green_i00"
+        },
+        {
+          "item": "Manticore Skin Gaiters Pattern",
+          "chance": "1/14",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Recipe: Scallop Jamadhr",
+          "chance": "1/196",
+          "icon": "etc_recipe_blue_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20643": {
+      "id": 20643,
+      "name": "Harit Lizardman Warrior",
+      "level": 53,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 5199,
+      "sp": 409,
+      "hp": 1571,
+      "pAtk": 498,
+      "mAtk": 344,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (689-1400)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Crafted Leather",
+          "chance": "1/532",
+          "icon": "etc_crafted_leather_i00"
+        },
+        {
+          "item": "Deluxe Chest Key - Grade 5",
+          "chance": "1.25%",
+          "icon": "etc_old_key_i00"
+        },
+        {
+          "item": "Full Plate Helmet Design",
+          "chance": "1/180",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Full Plate Shield Fragment",
+          "chance": "1/114",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 55",
+          "chance": "1/32258",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Life Stone: Level 55",
+          "chance": "1/806",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 55",
+          "chance": "1/3226",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Mold Glue",
+          "chance": "1/560",
+          "icon": "etc_reagent_red_i00"
+        },
+        {
+          "item": "Mold Hardener",
+          "chance": "1/2146",
+          "icon": "etc_reagent_blue_i00"
+        },
+        {
+          "item": "Recipe: Adamantite Earrings (100%)",
+          "chance": "1/1131",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Greater Soulshot (B) Compressed Package(100%)",
+          "chance": "1/9346",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Greater Spiritshot (B) Compressed Package(100%)",
+          "chance": "1/9346",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Thons",
+          "chance": "1/560",
+          "icon": "etc_gem_clear_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 55",
+          "chance": "1/166667",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Full Plate Shield",
+          "chance": "1/9009",
+          "icon": "shield_full_plate_shield_i00"
+        },
+        {
+          "item": "Full Plate Helmet",
+          "chance": "1/12821",
+          "icon": "armor_leather_helmet_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Nassen's Earring Gemstone",
+          "chance": "1/13",
+          "icon": "etc_gem_red_i00"
+        },
+        {
+          "item": "Recipe: Blessed Spiritshot B",
+          "chance": "1/287",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Widowmaker Head",
+          "chance": "1/119",
+          "icon": "etc_squares_gray_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20663": {
+      "id": 20663,
+      "name": "Hatar Hanishee",
+      "level": 49,
+      "behavior": "Passive",
+      "gender": "female",
+      "exp": 4190,
+      "sp": 310,
+      "hp": 1372,
+      "pAtk": 398,
+      "mAtk": 275,
+      "runSpeed": 174,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adamantite Nugget",
+          "chance": "1/444",
+          "icon": "etc_adamantite_i00"
+        },
+        {
+          "item": "Adena (551-1124)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Blueprint: Summon Siege Golem",
+          "chance": "1/142",
+          "icon": "etc_plan_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "5.63%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "Earring Of Protection Gemstone",
+          "chance": "1/130",
+          "icon": "etc_gem_yellow_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 49",
+          "chance": "1/21277",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Life Stone: Level 49",
+          "chance": "1/533",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 49",
+          "chance": "1/2132",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Mold Hardener",
+          "chance": "1/2045",
+          "icon": "etc_reagent_blue_i00"
+        },
+        {
+          "item": "Mold Lubricant",
+          "chance": "1/889",
+          "icon": "etc_reagent_gold_i00"
+        },
+        {
+          "item": "Necklace Of Protection Gemstone",
+          "chance": "1/159",
+          "icon": "etc_gem_yellow_i00"
+        },
+        {
+          "item": "Recipe: Demon's Gloves",
+          "chance": "1/436",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Pa'agrian Hammer",
+          "chance": "1/7634",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Ring Of Protection Gemstone",
+          "chance": "1.11%",
+          "icon": "etc_gem_yellow_i00"
+        },
+        {
+          "item": "Spellbook: Mass Resurrection",
+          "chance": "1/136",
+          "icon": "etc_spell_books_white_i00"
+        },
+        {
+          "item": "Spellbook: Party Return",
+          "chance": "1/136",
+          "icon": "etc_spell_books_assistance_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "3.75%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 49",
+          "chance": "1/111111",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Earring Of Protection",
+          "chance": "1/7299",
+          "icon": "accessary_earing_of_protection_i00"
+        },
+        {
+          "item": "Necklace Of Protection",
+          "chance": "1/9709",
+          "icon": "accessary_necklace_of_protection_i00"
+        },
+        {
+          "item": "Ring Of Protection",
+          "chance": "1/4854",
+          "icon": "accessary_ring_of_protection_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Mithril Gauntlets Design",
+          "chance": "1/12",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Recipe: Maestro Anvil Lock (100%)",
+          "chance": "1/16",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Scroll: Enchant Weapon (C)",
+          "chance": "1/394",
+          "icon": "etc_scroll_of_enchant_weapon_i02"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20668": {
+      "id": 20668,
+      "name": "Grave Guard",
+      "level": 54,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 5140,
+      "sp": 409,
+      "hp": 1622,
+      "pAtk": 526,
+      "mAtk": 364,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (682-1388)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "5.31%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "Deadman's Staff Head",
+          "chance": "1/3333",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Demon's Staff Head",
+          "chance": "1/3333",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Ghoul's Staff Head",
+          "chance": "1/3333",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "High Grade Suede",
+          "chance": "1/226",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 55",
+          "chance": "1/32258",
+          "icon": "etc_mineral_rare_i00"
+        },
+        {
+          "item": "Life Stone: Level 55",
+          "chance": "1/814",
+          "icon": "etc_mineral_general_i00"
+        },
+        {
+          "item": "Metal Hardener",
+          "chance": "1/471",
+          "icon": "etc_plate_blue_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 55",
+          "chance": "1/3257",
+          "icon": "etc_mineral_special_i00"
+        },
+        {
+          "item": "Mold Hardener",
+          "chance": "1/2165",
+          "icon": "etc_reagent_blue_i00"
+        },
+        {
+          "item": "Pa'agrian Axe Blade",
+          "chance": "1/3236",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Recipe: Avadon Robe (100%)",
+          "chance": "1/4292",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Avadon Shield (60%)",
+          "chance": "1/1027",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Spell Breaker (100%)",
+          "chance": "1/16393",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "3.54%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 55",
+          "chance": "1/166667",
+          "icon": "etc_mineral_unique_i00"
+        },
+        {
+          "item": "Yaksa Mace Head",
+          "chance": "1/3268",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Deadman's Staff",
+          "chance": "1/333333",
+          "icon": "weapon_deadmans_staff_i00"
+        },
+        {
+          "item": "Demon's Staff",
+          "chance": "1/333333",
+          "icon": "weapon_demons_staff_i00"
+        },
+        {
+          "item": "Ghoul's Staff",
+          "chance": "1/333333",
+          "icon": "weapon_ghouls_staff_i00"
+        },
+        {
+          "item": "Pa'agrian Axe",
+          "chance": "1/333333",
+          "icon": "weapon_paagrio_axe_i00"
+        },
+        {
+          "item": "Yaksa Mace",
+          "chance": "1/333333",
+          "icon": "weapon_yaksa_mace_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Soulshot: B-Grade",
+          "chance": "1/290",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Stockings Of Zubei (100%)",
+          "chance": "1/56",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Ring Of Binding Gemstone",
+          "chance": "1/10",
+          "icon": "etc_bead_silver_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20674": {
+      "id": 20674,
+      "name": "Doom Knight",
+      "level": 65,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 10379,
+      "sp": 965,
+      "hp": 2194,
+      "pAtk": 890,
+      "mAtk": 615,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (1415-2868)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "11.72%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "11.72%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Blue Wolf Boots Design",
+          "chance": "1/169",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Blue Wolf Gloves Fabric",
+          "chance": "1/169",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "1.17%",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Doom Boots Part",
+          "chance": "1/169",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Doom Gloves Part",
+          "chance": "1/169",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 64",
+          "chance": "1/34483",
+          "icon": "etc_mineral_rare_i02"
+        },
+        {
+          "item": "Life Stone: Level 64",
+          "chance": "1/853",
+          "icon": "etc_mineral_general_i02"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 64",
+          "chance": "1/3413",
+          "icon": "etc_mineral_special_i02"
+        },
+        {
+          "item": "Mold Hardener",
+          "chance": "1/1309",
+          "icon": "etc_reagent_blue_i00"
+        },
+        {
+          "item": "Recipe: Blue Wolf Gaiters (100%)",
+          "chance": "1/2288",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Recipe: Flaming Dragon Skull (60%)",
+          "chance": "1/30303",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Recipe: Greater Spiritshot (A) Compressed Package(100%)",
+          "chance": "1/8547",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/171",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 64",
+          "chance": "1/166667",
+          "icon": "etc_mineral_unique_i02"
+        },
+        {
+          "item": "Blue Wolf Boots",
+          "chance": "1/23256",
+          "icon": "armor_t68_b_i02"
+        },
+        {
+          "item": "Blue Wolf Gloves",
+          "chance": "1/23256",
+          "icon": "armor_t68_g_i02"
+        },
+        {
+          "item": "Boots Of Doom",
+          "chance": "1/23256",
+          "icon": "armor_t71_b_i02"
+        },
+        {
+          "item": "Doom Gloves",
+          "chance": "1/23256",
+          "icon": "armor_t71_g_i02"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Caliburs Edge",
+          "chance": "1/51",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Recipe: Craftsman Mold (100%)",
+          "chance": "1/6",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Ring Of Black Ore Gemstone",
+          "chance": "1/7",
+          "icon": "etc_gem_black_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20791": {
+      "id": 20791,
+      "name": "Crokian Warrior",
+      "level": 38,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 5307,
+      "sp": 331,
+      "hp": 886,
+      "pAtk": 197,
+      "mAtk": 137,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adamantite Nugget",
+          "chance": "1/195",
+          "icon": "etc_adamantite_i00"
+        },
+        {
+          "item": "Adena (735-1467)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Brigandine Gaiters Material",
+          "chance": "1/113",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Brigandine Temper",
+          "chance": "1/168",
+          "icon": "etc_plate_glay_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "1.71%",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Leather",
+          "chance": "2.85%",
+          "icon": "etc_leather_i00"
+        },
+        {
+          "item": "Mithril Ore",
+          "chance": "2.57%",
+          "icon": "etc_mithril_ore_i00"
+        },
+        {
+          "item": "Mithril Scale Gaiters Material",
+          "chance": "1/113",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Recipe: Elven Long Sword",
+          "chance": "1/1403",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Sage's Rag",
+          "chance": "1/371",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Steel",
+          "chance": "1.28%",
+          "icon": "etc_lump_black_i00"
+        },
+        {
+          "item": "Brigandine Gaiters",
+          "chance": "1/4785",
+          "icon": "armor_t43_l_i00"
+        },
+        {
+          "item": "Brigandine Tunic",
+          "chance": "1/7692",
+          "icon": "armor_t43_u_i00"
+        },
+        {
+          "item": "Mithril Scale Gaiters",
+          "chance": "1/4785",
+          "icon": "armor_t40_l_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Oriharukon",
+          "chance": "1/8",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Plate Gaiters",
+          "chance": "1/14",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "War Pick Head",
+          "chance": "1/52",
+          "icon": "etc_squares_gray_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20796": {
+      "id": 20796,
+      "name": "Blade Stakato Warrior",
+      "level": 43,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 5102,
+      "sp": 344,
+      "hp": 1094,
+      "pAtk": 275,
+      "mAtk": 191,
+      "runSpeed": 174,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (671-1364)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Compound Braid",
+          "chance": "1/176",
+          "icon": "etc_compound_braid_i00"
+        },
+        {
+          "item": "Deluxe Chest Key - Grade 4",
+          "chance": "3.04%",
+          "icon": "etc_old_key_i00"
+        },
+        {
+          "item": "Greater Dye Of DEX <Dex+1 Str-1>",
+          "chance": "1/2933",
+          "icon": "etc_dex_hena_i02"
+        },
+        {
+          "item": "Metallic Thread",
+          "chance": "1/117",
+          "icon": "etc_skein_gray_i00"
+        },
+        {
+          "item": "Recipe: Blessed Spiritshot C",
+          "chance": "1/3521",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Chain Shield",
+          "chance": "1/156",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot C",
+          "chance": "1/3521",
+          "icon": "etc_recipe_yellow_i00"
+        },
+        {
+          "item": "Salamander Skin Mail Texture",
+          "chance": "1.37%",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Scroll Of Resurrection",
+          "chance": "1/117",
+          "icon": "etc_scroll_of_resurrection_i00"
+        },
+        {
+          "item": "Silver Nugget",
+          "chance": "3.41%",
+          "icon": "etc_silver_i00"
+        },
+        {
+          "item": "Thread",
+          "chance": "17.05%",
+          "icon": "etc_skein_white_i00"
+        },
+        {
+          "item": "Salamander Skin Mail",
+          "chance": "1/4292",
+          "icon": "armor_t45_ul_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Omen Beast's Eye Earring Gemstone",
+          "chance": "1/6",
+          "icon": "etc_bead_silver_i00"
+        },
+        {
+          "item": "Plate Helmet Design",
+          "chance": "1/7",
+          "icon": "etc_pouch_brown_i00"
+        },
+        {
+          "item": "Recipe: Karmian Stockings",
+          "chance": "1/14",
+          "icon": "etc_recipe_yellow_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "20989": {
+      "id": 20989,
+      "name": "Lageos",
+      "level": 38,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 3299,
+      "sp": 205,
+      "hp": 886,
+      "pAtk": 197,
+      "mAtk": 137,
+      "runSpeed": 158,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (457-912)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Brigandine Gaiters Material",
+          "chance": "1/181",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Brigandine Temper",
+          "chance": "1/270",
+          "icon": "etc_plate_glay_i00"
+        },
+        {
+          "item": "Charcoal",
+          "chance": "9.31%",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "High Grade Suede",
+          "chance": "1/129",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Metal Hardener",
+          "chance": "1/269",
+          "icon": "etc_plate_blue_i00"
+        },
+        {
+          "item": "Mithril Scale Gaiters Material",
+          "chance": "1/181",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Recipe: Artisan's Frame",
+          "chance": "1/150",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Recipe: Durable Metal Plate(100%)",
+          "chance": "1/150",
+          "icon": "etc_recipe_blue_i00"
+        },
+        {
+          "item": "Suede",
+          "chance": "6.21%",
+          "icon": "etc_suede_i00"
+        },
+        {
+          "item": "Brigandine Gaiters",
+          "chance": "1/7692",
+          "icon": "armor_t43_l_i00"
+        },
+        {
+          "item": "Brigandine Tunic",
+          "chance": "1/12346",
+          "icon": "armor_t43_u_i00"
+        },
+        {
+          "item": "Mithril Scale Gaiters",
+          "chance": "1/7692",
+          "icon": "armor_t40_l_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Charcoal (1-3)",
+          "chance": "1/2",
+          "icon": "etc_charcoal_i00"
+        },
+        {
+          "item": "Elven Earring Beads",
+          "chance": "1/9",
+          "icon": "etc_crystal_ball_green_i00"
+        },
+        {
+          "item": "Recipe: Oriharukon",
+          "chance": "1/13",
+          "icon": "etc_recipe_blue_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "21443": {
+      "id": 21443,
+      "name": "Raider of Pastureland",
+      "level": 63,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 8408,
+      "sp": 760,
+      "hp": 2090,
+      "pAtk": 816,
+      "mAtk": 559,
+      "runSpeed": 165,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (1140-2309)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone",
+          "chance": "10.30%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin",
+          "chance": "10.30%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Blue Wolf Breastplate Part",
+          "chance": "1/484",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Blue Wolf Gaiters Material",
+          "chance": "1/343",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "1.03%",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Doom Plate Armor Temper",
+          "chance": "1/717",
+          "icon": "etc_lump_white_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 64",
+          "chance": "1/38462",
+          "icon": "etc_mineral_rare_i02"
+        },
+        {
+          "item": "Life Stone: Level 64",
+          "chance": "1/971",
+          "icon": "etc_mineral_general_i02"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 64",
+          "chance": "1/3891",
+          "icon": "etc_mineral_special_i02"
+        },
+        {
+          "item": "Mold Hardener",
+          "chance": "1/1490",
+          "icon": "etc_reagent_blue_i00"
+        },
+        {
+          "item": "Recipe: Soulshot (A) Compressed Package (100%)",
+          "chance": "1/9709",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Silver Arrow (10-30)",
+          "chance": "11.03%",
+          "icon": "etc_silver_quiver_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/194",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 64",
+          "chance": "1/200000",
+          "icon": "etc_mineral_unique_i02"
+        },
+        {
+          "item": "Blue Wolf Breastplate",
+          "chance": "1/125000",
+          "icon": "armor_t68_u_i00"
+        },
+        {
+          "item": "Blue Wolf Gaiters",
+          "chance": "1/83333",
+          "icon": "armor_t68_l_i00"
+        },
+        {
+          "item": "Common Item - Blue Wolf Breastplate",
+          "chance": "1/5291",
+          "icon": "armor_t68_u_i00"
+        },
+        {
+          "item": "Common Item - Blue Wolf Gaiters",
+          "chance": "1/3311",
+          "icon": "armor_t68_l_i00"
+        },
+        {
+          "item": "Common Item - Doom Plate Armor",
+          "chance": "1/8621",
+          "icon": "armor_t71_ul_i00"
+        },
+        {
+          "item": "Doom Plate Armor",
+          "chance": "1/200000",
+          "icon": "armor_t71_ul_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Blue Wolf Breastplate Part",
+          "chance": "1/24",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Doom Shield Fragment",
+          "chance": "1/8",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Recipe: Blessed Spiritshot A",
+          "chance": "1/261",
+          "icon": "etc_recipe_violet_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "22097": {
+      "id": 22097,
+      "name": "Lost Yeti",
+      "level": 62,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 6728,
+      "sp": 599,
+      "hp": 2038,
+      "pAtk": 780,
+      "mAtk": 535,
+      "runSpeed": 155,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (910-1844)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Blue Wolf Stockings Pattern",
+          "chance": "1/503",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Blue Wolf Tunic Fabric",
+          "chance": "1/679",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Coal",
+          "chance": "5.21%",
+          "icon": "etc_coal_i00"
+        },
+        {
+          "item": "Cokes",
+          "chance": "1/115",
+          "icon": "etc_oil_pot_black_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 61",
+          "chance": "1/58824",
+          "icon": "etc_mineral_rare_i01"
+        },
+        {
+          "item": "Life Stone: Level 64",
+          "chance": "1/1439",
+          "icon": "etc_mineral_general_i02"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 64",
+          "chance": "1/5747",
+          "icon": "etc_mineral_special_i02"
+        },
+        {
+          "item": "Mold Lubricant",
+          "chance": "1/959",
+          "icon": "etc_reagent_gold_i00"
+        },
+        {
+          "item": "Recipe: Doom Crusher (60%)",
+          "chance": "1/52632",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot A",
+          "chance": "1/14493",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Recipe: Wizard's Tear (100%)",
+          "chance": "1/25000",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Silver Arrow (10-30)",
+          "chance": "7.45%",
+          "icon": "etc_silver_quiver_i00"
+        },
+        {
+          "item": "Stockings Of Doom Pattern",
+          "chance": "1/503",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/288",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 61",
+          "chance": "1/333333",
+          "icon": "etc_mineral_unique_i01"
+        },
+        {
+          "item": "Tunic Of Doom Pattern",
+          "chance": "1/679",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "5.21%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Blue Wolf Stockings",
+          "chance": "1/83333",
+          "icon": "armor_t70_l_i00"
+        },
+        {
+          "item": "Blue Wolf Tunic",
+          "chance": "1/83333",
+          "icon": "armor_t70_u_i00"
+        },
+        {
+          "item": "Common Item - Blue Wolf Stockings",
+          "chance": "1/4149",
+          "icon": "armor_t70_l_i00"
+        },
+        {
+          "item": "Common Item - Blue Wolf Tunic",
+          "chance": "1/6667",
+          "icon": "armor_t70_u_i00"
+        },
+        {
+          "item": "Common Item - Stockings Of Doom",
+          "chance": "1/4149",
+          "icon": "armor_t73_l_i00"
+        },
+        {
+          "item": "Common Item - Tunic Of Doom",
+          "chance": "1/6667",
+          "icon": "armor_t73_u_i00"
+        },
+        {
+          "item": "Stockings Of Doom",
+          "chance": "1/83333",
+          "icon": "armor_t73_l_i00"
+        },
+        {
+          "item": "Tunic Of Doom",
+          "chance": "1/83333",
+          "icon": "armor_t73_u_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Necklace Of Black Ore Beads",
+          "chance": "1/22",
+          "icon": "etc_bead_silver_i00"
+        },
+        {
+          "item": "Recipe: Soulshot: A-Grade",
+          "chance": "1/327",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Ring Of Black Ore Gemstone",
+          "chance": "1/10",
+          "icon": "etc_gem_black_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "22098": {
+      "id": 22098,
+      "name": "Frost Yeti",
+      "level": 63,
+      "behavior": "Passive",
+      "gender": "male",
+      "exp": 6947,
+      "sp": 626,
+      "hp": 2090,
+      "pAtk": 816,
+      "mAtk": 559,
+      "runSpeed": 155,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (942-1908)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Blade Of The Wizard's Tear",
+          "chance": "1/1953",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Blue Wolf Stockings Pattern",
+          "chance": "1/467",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Blue Wolf Tunic Fabric",
+          "chance": "1/630",
+          "icon": "etc_leather_gray_i00"
+        },
+        {
+          "item": "Coal",
+          "chance": "5.85%",
+          "icon": "etc_coal_i00"
+        },
+        {
+          "item": "Cokes",
+          "chance": "1/103",
+          "icon": "etc_oil_pot_black_i00"
+        },
+        {
+          "item": "Guardian Sword Blade",
+          "chance": "1/1957",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 61",
+          "chance": "1/50000",
+          "icon": "etc_mineral_rare_i01"
+        },
+        {
+          "item": "Life Stone: Level 64",
+          "chance": "1/1282",
+          "icon": "etc_mineral_general_i02"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 64",
+          "chance": "1/5128",
+          "icon": "etc_mineral_special_i02"
+        },
+        {
+          "item": "Mold Lubricant",
+          "chance": "1/855",
+          "icon": "etc_reagent_gold_i00"
+        },
+        {
+          "item": "Recipe: Doom Crusher (60%)",
+          "chance": "1/45455",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot A",
+          "chance": "1/12821",
+          "icon": "etc_recipe_violet_i00"
+        },
+        {
+          "item": "Recipe: Wizard's Tear (100%)",
+          "chance": "1/22222",
+          "icon": "etc_recipe_red_i00"
+        },
+        {
+          "item": "Spellbook - Summon Cursed Bones",
+          "chance": "1/261",
+          "icon": "etc_spell_books_black_i00"
+        },
+        {
+          "item": "Spellbook: Clarity",
+          "chance": "1/245",
+          "icon": "etc_spell_books_assistance_i00"
+        },
+        {
+          "item": "Spellbook: Major Group Heal",
+          "chance": "1/224",
+          "icon": "etc_spell_books_assistance_i00"
+        },
+        {
+          "item": "Spellbook: Mana Storm",
+          "chance": "1/232",
+          "icon": "etc_spell_books_assistance_i00"
+        },
+        {
+          "item": "Stockings Of Doom Pattern",
+          "chance": "1/467",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "1/256",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Sword Of Damascus Blade",
+          "chance": "1/1953",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 61",
+          "chance": "1/250000",
+          "icon": "etc_mineral_unique_i01"
+        },
+        {
+          "item": "Tunic Of Doom Pattern",
+          "chance": "1/630",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Varnish",
+          "chance": "5.85%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Common Item - Guardian Sword",
+          "chance": "1/26316",
+          "icon": "weapon_guardians_sword_i00"
+        },
+        {
+          "item": "Common Item - Sword Of Damascus",
+          "chance": "1/26316",
+          "icon": "weapon_sword_of_damascus_i00"
+        },
+        {
+          "item": "Common Item - Wizard's Tear",
+          "chance": "1/26316",
+          "icon": "weapon_tears_of_wizard_i00"
+        },
+        {
+          "item": "Sword Of Damascus",
+          "chance": "1/142857",
+          "icon": "weapon_sword_of_damascus_i00"
+        },
+        {
+          "item": "Blue Wolf Stockings",
+          "chance": "1/76923",
+          "icon": "armor_t70_l_i00"
+        },
+        {
+          "item": "Blue Wolf Tunic",
+          "chance": "1/125000",
+          "icon": "armor_t70_u_i00"
+        },
+        {
+          "item": "Stockings Of Doom",
+          "chance": "1/76923",
+          "icon": "armor_t73_l_i00"
+        },
+        {
+          "item": "Tunic Of Doom",
+          "chance": "1/125000",
+          "icon": "armor_t73_u_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Doom Shield Fragment",
+          "chance": "1/9",
+          "icon": "etc_plate_silver_i00"
+        },
+        {
+          "item": "Mold Glue",
+          "chance": "1/13",
+          "icon": "etc_reagent_red_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot A",
+          "chance": "1/316",
+          "icon": "etc_recipe_violet_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "22111": {
+      "id": 22111,
+      "name": "Spiked Stakato Sorcerer",
+      "level": 75,
+      "behavior": "Aggressive",
+      "gender": "female",
+      "exp": 32663,
+      "sp": 3281,
+      "hp": 2677,
+      "pAtk": 1293,
+      "mAtk": 891,
+      "runSpeed": 120,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (4417-9013)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Asofe",
+          "chance": "1.10%",
+          "icon": "etc_gem_blue_i00"
+        },
+        {
+          "item": "Coal (1-3)",
+          "chance": "16.53%",
+          "icon": "etc_coal_i00"
+        },
+        {
+          "item": "Dasparion's Staff Edge",
+          "chance": "1/711",
+          "icon": "etc_squares_silver_i00"
+        },
+        {
+          "item": "Elemental Sword Edge",
+          "chance": "1/827",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Hammer Piece Of Destroyer",
+          "chance": "1/717",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 70",
+          "chance": "1/13158",
+          "icon": "etc_mineral_rare_i02"
+        },
+        {
+          "item": "Infernal Master Blade",
+          "chance": "1/827",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Life Stone: Level 70",
+          "chance": "1/327",
+          "icon": "etc_mineral_general_i02"
+        },
+        {
+          "item": "Meteor Shower Head",
+          "chance": "1/717",
+          "icon": "etc_squares_silver_i00"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 70",
+          "chance": "1/1305",
+          "icon": "etc_mineral_special_i02"
+        },
+        {
+          "item": "Mold Glue",
+          "chance": "1.10%",
+          "icon": "etc_reagent_red_i00"
+        },
+        {
+          "item": "Oriharukon Ore",
+          "chance": "2.20%",
+          "icon": "etc_oriharukon_ore_i00"
+        },
+        {
+          "item": "Recipe: Greater Soulshot (S) Compressed Package(100%)",
+          "chance": "1/6803",
+          "icon": "etc_recipe_black_i00"
+        },
+        {
+          "item": "Spiritual Eye Piece",
+          "chance": "1/718",
+          "icon": "etc_squares_gray_i00"
+        },
+        {
+          "item": "Tallum Blade Edge",
+          "chance": "1/827",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 70",
+          "chance": "1/66667",
+          "icon": "etc_mineral_unique_i02"
+        },
+        {
+          "item": "Varnish (1-3)",
+          "chance": "11.02%",
+          "icon": "etc_pouch_yellow_i00"
+        },
+        {
+          "item": "Dasparion's Staff",
+          "chance": "1/166667",
+          "icon": "weapon_dasparions_staff_i00"
+        },
+        {
+          "item": "Destroyer Hammer",
+          "chance": "1/166667",
+          "icon": "weapon_hammer_of_destroyer_i00"
+        },
+        {
+          "item": "Elemental Sword",
+          "chance": "1/125000",
+          "icon": "weapon_elemental_sword_i00"
+        },
+        {
+          "item": "Infernal Master",
+          "chance": "1/125000",
+          "icon": "weapon_inferno_master_i00"
+        },
+        {
+          "item": "Meteor Shower",
+          "chance": "1/166667",
+          "icon": "weapon_meteor_shower_i00"
+        },
+        {
+          "item": "Spiritual Eye",
+          "chance": "1/166667",
+          "icon": "weapon_eye_of_soul_i00"
+        },
+        {
+          "item": "Tallum Blade",
+          "chance": "1/125000",
+          "icon": "weapon_tallum_blade_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Soulshot: S Grade",
+          "chance": "1/251",
+          "icon": "etc_recipe_black_i00"
+        },
+        {
+          "item": "Recipe: Spiritshot S",
+          "chance": "1/251",
+          "icon": "etc_recipe_black_i00"
+        },
+        {
+          "item": "Sealed Leather Armor Of Nightmare Fabric",
+          "chance": "1/25",
+          "icon": "etc_leather_gray_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    },
+    "22113": {
+      "id": 22113,
+      "name": "Cannibalistic Stakato Leader",
+      "level": 75,
+      "behavior": "Aggressive",
+      "gender": "male",
+      "exp": 51731,
+      "sp": 5243,
+      "hp": 2677,
+      "pAtk": 1293,
+      "mAtk": 891,
+      "runSpeed": 120,
+      "attackRange": 40,
+      "drop": [
+        {
+          "item": "Adena (7035-14354)",
+          "chance": "70.00%",
+          "icon": "etc_adena_i00"
+        },
+        {
+          "item": "Animal Bone (5-15)",
+          "chance": "6.38%",
+          "icon": "etc_piece_bone_white_i00"
+        },
+        {
+          "item": "Animal Skin (9-27)",
+          "chance": "3.55%",
+          "icon": "etc_leather_brown_i00"
+        },
+        {
+          "item": "Coarse Bone Powder",
+          "chance": "6.38%",
+          "icon": "etc_powder_white_i00"
+        },
+        {
+          "item": "Elemental Sword Edge",
+          "chance": "1/335",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "High-Grade Life Stone: Level 70",
+          "chance": "1/9009",
+          "icon": "etc_mineral_rare_i02"
+        },
+        {
+          "item": "Infernal Master Blade",
+          "chance": "1/334",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Life Stone: Level 70",
+          "chance": "1/226",
+          "icon": "etc_mineral_general_i02"
+        },
+        {
+          "item": "Mid-Grade Life Stone: Level 70",
+          "chance": "1/903",
+          "icon": "etc_mineral_special_i02"
+        },
+        {
+          "item": "Mithril Arrow (40-120)",
+          "chance": "14.96%",
+          "icon": "etc_mithril_quiver_i00"
+        },
+        {
+          "item": "Mold Hardener",
+          "chance": "1/240",
+          "icon": "etc_reagent_blue_i00"
+        },
+        {
+          "item": "Recipe: Greater Spiritshot (S) Compressed Package(100%)",
+          "chance": "1/4695",
+          "icon": "etc_recipe_black_i00"
+        },
+        {
+          "item": "Stone Of Purity",
+          "chance": "3.19%",
+          "icon": "etc_crystal_ball_white_i00"
+        },
+        {
+          "item": "Tallum Blade Edge",
+          "chance": "1/335",
+          "icon": "etc_sword_body_i00"
+        },
+        {
+          "item": "Top-Grade Life Stone: Level 70",
+          "chance": "1/45455",
+          "icon": "etc_mineral_unique_i02"
+        },
+        {
+          "item": "Elemental Sword",
+          "chance": "1/83333",
+          "icon": "weapon_elemental_sword_i00"
+        },
+        {
+          "item": "Infernal Master",
+          "chance": "1/83333",
+          "icon": "weapon_inferno_master_i00"
+        },
+        {
+          "item": "Tallum Blade",
+          "chance": "1/83333",
+          "icon": "weapon_tallum_blade_i00"
+        }
+      ],
+      "spoil": [
+        {
+          "item": "Recipe: Blessed Spiritshot S",
+          "chance": "1/158",
+          "icon": "etc_recipe_black_i00"
+        },
+        {
+          "item": "Sealed Armor Of Nightmare Pattern",
+          "chance": "1/16",
+          "icon": "etc_letter_red_i00"
+        },
+        {
+          "item": "Stone Of Purity (1-3)",
+          "chance": "1/2",
+          "icon": "etc_crystal_ball_white_i00"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-12"
+    }
+  }
+}

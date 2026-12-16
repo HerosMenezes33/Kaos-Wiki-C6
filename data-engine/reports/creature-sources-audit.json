@@ -1,0 +1,166 @@
+{
+  "generatedAt": "2026-12-16T03:02:29.810Z",
+  "chronicleScope": "Lineage II Interlude C6",
+  "investigationSummary": {
+    "totalSourcesAudited": 14,
+    "localClientInstalled": false,
+    "commerciallyLicensedCreaturePortraitApisFound": 0,
+    "blockingRootCause": "Nenhum cliente Lineage II Interlude C6 instalado localmente (npcgrp.dat / LineageMonsters*.ukx / LineageMonstersTex*.utx ausentes em C:, D:, E:, F:) e nenhuma fonte pública possui licença aberta/comercial comprovável para redistribuir renders 3D das criaturas (propriedade intelectual da NCSoft e direitos autorais de terceiros)."
+  },
+  "sources": [
+    {
+      "id": "local-machine-client",
+      "name": "Cliente Lineage II Interlude C6 Local (C:, D:, E:, F:)",
+      "url": "local://filesystem",
+      "robotsTxt": "N/A (local)",
+      "licenseOrTos": "Requer cópia legítima do proprietário + revisão de direitos antes de publicação comercial",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Varredura read-only em C:, D:, E:, F: e chaves de Uninstall confirmou ausência de system/npcgrp.dat, animations/LineageMonsters*.ukx e systextures/LineageMonstersTex*.utx.",
+      "legalDecision": "not-installed-locally"
+    },
+    {
+      "id": "kaos-local-legacy-webps",
+      "name": "Biblioteca Local Legada do Projeto (public/assets/monsters/*.webp)",
+      "url": "local://public/assets/monsters/",
+      "robotsTxt": "N/A (local)",
+      "licenseOrTos": "Legado v3 (sincronizado originalmente de l2interlude.com via scripts/sync-monster-images.mjs) — PENDENTE de revisão/autorização comercial antes de publicação comercial; preservado localmente apenas para integridade funcional do Recipes Crafter /side.",
+      "hasCreaturePortraits": true,
+      "hasModelMetadata": false,
+      "evidence": "38 arquivos WebP íntegros (600×450 e 600×750), 35 hashes SHA-256 únicos (3 pares binariamente idênticos: 20312==20313, 20550==20573, 22097==22098). 0 arquivos corrompidos.",
+      "legalDecision": "legacy-local-needs-commercial-review"
+    },
+    {
+      "id": "l2api-dev",
+      "name": "L2API / cuteshaun/lineage2-api (aCis Interlude)",
+      "url": "https://l2api.dev/api/interlude/npcs",
+      "robotsTxt": "API pública documentada (MIT License para código/endpoints JSON)",
+      "licenseOrTos": "MIT License (github.com/cuteshaun/lineage2-api) para API e metadados estruturados; NÃO distribui retratos 3D de monstros/NPCs na API pública.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Testado GET /api/interlude/npcs/20530 e /raw/npcs/20530 (HTTP 200): fornece stats, radius, height, rHand, lHand, race, raceIconFile (skill4293.png), drops, spawns e quests. Sem mesh, sem texturas na API pública e sem retratos 3D (apenas ícones em /icons/). Nota: o repositório Git contém data/datapack/interlude/npcgrp.dat binário derivado de cliente NCSoft — não redistribuído pelo KAOS Atlas sem autorização.",
+      "legalDecision": "authorized-metadata-only"
+    },
+    {
+      "id": "l2interlude-com",
+      "name": "L2Interlude Database",
+      "url": "https://l2interlude.com/en/npc/",
+      "robotsTxt": "Allow: /",
+      "licenseOrTos": "Fan site sem licença aberta/comercial; rodapé declara direitos da NCSOFT (\"NCSOFT. This fan site is not affiliated with NCSOFT\").",
+      "hasCreaturePortraits": true,
+      "hasModelMetadata": false,
+      "evidence": "Testado /en/npc/young-red-keltir/ (HTTP 200): exibe /i/npc/20530-33144695-600.webp. Bloqueado para extração em massa/redistribuição por ausência de licença comercial.",
+      "legalDecision": "blocked-copyright"
+    },
+    {
+      "id": "l2elo-com",
+      "name": "L2ELO Database",
+      "url": "https://l2elo.com/images/npc-photos/",
+      "robotsTxt": "Allow: /",
+      "licenseOrTos": "Copyright explícito \"©2023-2026 | L2ELO\" + IP NCSoft, sem licença aberta ou permissão de redistribuição.",
+      "hasCreaturePortraits": true,
+      "hasModelMetadata": false,
+      "evidence": "Testado /images/npc-photos/20035.webp, 20481.webp, 18001.webp, 29022.webp (HTTP 200 image/webp). Bloqueado estritamente por direitos autorais.",
+      "legalDecision": "blocked-copyright"
+    },
+    {
+      "id": "l2-servera-com",
+      "name": "L2-Servera Wiki",
+      "url": "https://l2-servera.com/en/",
+      "robotsTxt": "Verificado anteriormente",
+      "licenseOrTos": "Sem autorização comercial para redistribuição de imagens (mantido em quarentena no inventário).",
+      "hasCreaturePortraits": true,
+      "hasModelMetadata": false,
+      "evidence": "Auditoria anterior identificou 14 imagens de monstros e 405 de NPCs — todas mantidas em quarentena sem cópia ativa.",
+      "legalDecision": "blocked-copyright"
+    },
+    {
+      "id": "db-vindication-gr",
+      "name": "Vindication Database",
+      "url": "https://db.vindication.gr/pt/vindicationx4/",
+      "robotsTxt": "Content-Signal detectado",
+      "licenseOrTos": "Bloqueado por Content-Signal e ausência de licença de redistribuição.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "0 assets extraídos em respeito ao Content-Signal e termos do provedor.",
+      "legalDecision": "blocked-content-signal"
+    },
+    {
+      "id": "lineage-pmfun-com",
+      "name": "PMfun Interlude Database",
+      "url": "https://lineage.pmfun.com/",
+      "robotsTxt": "Allow: /",
+      "licenseOrTos": "Referência técnica de mapas e sets; sem licença comercial para assets gráficos.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Verificadas páginas /npc/20035, 20481, 18001, 29022, 20001: contém apenas ícones 16×16 de raça/skills/itens e bandeiras de mapa; 0 retratos 3D.",
+      "legalDecision": "no-portraits-available"
+    },
+    {
+      "id": "l2-dropspoil-com",
+      "name": "L2 DropSpoil",
+      "url": "https://l2.dropspoil.com/",
+      "robotsTxt": "Allow: /",
+      "licenseOrTos": "Template derivado de PMfun sem licença aberta.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Inspeção HTTP confirmou ausência de retratos 3D de criaturas.",
+      "legalDecision": "no-portraits-available"
+    },
+    {
+      "id": "l2-hub-com",
+      "name": "L2-Hub",
+      "url": "https://www.l2-hub.com/",
+      "robotsTxt": "Allow: / (Disallow: /api/)",
+      "licenseOrTos": "Sem licença comercial explícita.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "data/mobs.json contém apenas metadados numéricos (6.482 entradas); 0 retratos de criaturas.",
+      "legalDecision": "no-portraits-available"
+    },
+    {
+      "id": "l2db-pro",
+      "name": "L2DB.pro",
+      "url": "https://l2db.pro/interlude/npcs/",
+      "robotsTxt": "Allow: /",
+      "licenseOrTos": "Sem licença comercial explícita.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Inspeção real via Playwright em /interlude/npcs/20481 confirmou 0 retratos de criaturas no DOM/rede.",
+      "legalDecision": "no-portraits-available"
+    },
+    {
+      "id": "l2db-ru",
+      "name": "L2DB.ru",
+      "url": "https://l2db.ru/",
+      "robotsTxt": "Allow: / (Crawl-delay: 10)",
+      "licenseOrTos": "Sem licença comercial explícita.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "GET /npc/view/20035/ retornou HTTP 200 com 0 imagens de criaturas.",
+      "legalDecision": "no-portraits-available"
+    },
+    {
+      "id": "l2central-l2wiki",
+      "name": "L2Central / L2Wiki",
+      "url": "https://l2central.info/",
+      "robotsTxt": "HTTP 403 / restrição de acesso",
+      "licenseOrTos": "Proprietário / sem licença aberta.",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Retornou HTTP 403 ou DOM sem retratos Interlude C6; acesso respeitado sem contorno.",
+      "legalDecision": "blocked-copyright"
+    },
+    {
+      "id": "l2kc-linedia-legacy",
+      "name": "L2KC / Linedia / L2Informer / L2DC",
+      "url": "https://l2kc.ru/",
+      "robotsTxt": "Indisponível / timeout",
+      "licenseOrTos": "Desconhecido (serviços fora do ar ou timeout).",
+      "hasCreaturePortraits": false,
+      "hasModelMetadata": false,
+      "evidence": "Requisições expiraram por timeout de rede durante auditoria.",
+      "legalDecision": "unreachable"
+    }
+  ]
+}

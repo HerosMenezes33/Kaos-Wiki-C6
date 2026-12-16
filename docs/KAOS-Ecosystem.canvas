@@ -1,0 +1,434 @@
+{
+  "nodes": [
+    {
+      "id": "grp-bib",
+      "type": "group",
+      "x": -1200,
+      "y": -420,
+      "width": 1120,
+      "height": 1020,
+      "label": "1. BIBLIOTECA KAOS — GOVERNANÇA, REGRAS & METODOLOGIA",
+      "color": "5"
+    },
+    {
+      "id": "eco-index",
+      "type": "file",
+      "file": "Biblioteca KAOS/Índice de conhecimento.md",
+      "x": -1160,
+      "y": -350,
+      "width": 340,
+      "height": 220,
+      "color": "5"
+    },
+    {
+      "id": "eco-rules",
+      "type": "file",
+      "file": "Biblioteca KAOS/04 - Aplicação Prática/Regras para Agentes KAOS.md",
+      "x": -780,
+      "y": -350,
+      "width": 360,
+      "height": 280,
+      "color": "3"
+    },
+    {
+      "id": "eco-canvas-bib",
+      "type": "file",
+      "file": "Biblioteca KAOS/Biblioteca KAOS.canvas",
+      "x": -380,
+      "y": -350,
+      "width": 260,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "eco-method",
+      "type": "file",
+      "file": "Biblioteca KAOS/03 - Metodologias/Destilação de Conhecimento.md",
+      "x": -1160,
+      "y": -90,
+      "width": 340,
+      "height": 200
+    },
+    {
+      "id": "eco-sources-audit",
+      "type": "file",
+      "file": "Biblioteca KAOS/05 - Pesquisas Futuras/Auditoria das fontes.md",
+      "x": -780,
+      "y": -30,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "eco-org-rule",
+      "type": "file",
+      "file": "Remote Desktop Commander/Regra de organização.md",
+      "x": -380,
+      "y": -150,
+      "width": 260,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "eco-c-arch",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Arquitetura.md",
+      "x": -1160,
+      "y": 160,
+      "width": 310,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "eco-c-dev",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Desenvolvimento com IA.md",
+      "x": -820,
+      "y": 160,
+      "width": 310,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "eco-c-ctx",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Engenharia de Contexto.md",
+      "x": -480,
+      "y": 160,
+      "width": 310,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "eco-c-ai",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Engenharia de IA.md",
+      "x": -1160,
+      "y": 370,
+      "width": 250,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "eco-c-agents",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Agentes de IA.md",
+      "x": -890,
+      "y": 370,
+      "width": 250,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "eco-c-qa",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Qualidade e testes.md",
+      "x": -620,
+      "y": 370,
+      "width": 250,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "eco-c-sec",
+      "type": "file",
+      "file": "Biblioteca KAOS/02 - Conceitos/Segurança.md",
+      "x": -350,
+      "y": 370,
+      "width": 230,
+      "height": 180,
+      "color": "1"
+    },
+    {
+      "id": "grp-projects",
+      "type": "group",
+      "x": 20,
+      "y": -420,
+      "width": 1180,
+      "height": 1020,
+      "label": "2. PROJETOS DO ECOSSISTEMA KAOS — ARQUITETURA, DECISÕES & CONTINUIDADE",
+      "color": "4"
+    },
+    {
+      "id": "eco-atlas-mp",
+      "type": "file",
+      "file": "KAOS-Atlas/MASTER-PLAN.md",
+      "x": 60,
+      "y": -350,
+      "width": 360,
+      "height": 240,
+      "color": "4"
+    },
+    {
+      "id": "eco-atlas-rules",
+      "type": "file",
+      "file": "KAOS-Atlas/PROJECT-RULES.md",
+      "x": 450,
+      "y": -350,
+      "width": 350,
+      "height": 240,
+      "color": "3"
+    },
+    {
+      "id": "eco-atlas-canvas",
+      "type": "file",
+      "file": "KAOS-Atlas/KAOS-Atlas-Architecture.canvas",
+      "x": 830,
+      "y": -350,
+      "width": 330,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "eco-atlas-arch",
+      "type": "file",
+      "file": "KAOS-Atlas/ARCHITECTURE.md",
+      "x": 60,
+      "y": -70,
+      "width": 360,
+      "height": 220
+    },
+    {
+      "id": "eco-atlas-dec",
+      "type": "file",
+      "file": "KAOS-Atlas/DECISIONS.md",
+      "x": 450,
+      "y": -70,
+      "width": 350,
+      "height": 260,
+      "color": "2"
+    },
+    {
+      "id": "eco-atlas-handoff",
+      "type": "file",
+      "file": "KAOS-Atlas/HANDOFF.md",
+      "x": 830,
+      "y": -120,
+      "width": 330,
+      "height": 270,
+      "color": "6"
+    },
+    {
+      "id": "eco-cmd-canvas",
+      "type": "file",
+      "file": "Remote Desktop Commander/Manual Commander.canvas",
+      "x": 60,
+      "y": 210,
+      "width": 360,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "eco-obs-audit",
+      "type": "file",
+      "file": "KAOS-Atlas/OBS-GLOBAL-AUDIT.md",
+      "x": 450,
+      "y": 230,
+      "width": 350,
+      "height": 240,
+      "color": "3"
+    },
+    {
+      "id": "eco-atlas-changelog",
+      "type": "file",
+      "file": "KAOS-Atlas/CHANGELOG.md",
+      "x": 830,
+      "y": 200,
+      "width": 330,
+      "height": 240
+    },
+    {
+      "id": "grp-evidence",
+      "type": "group",
+      "x": 1280,
+      "y": -420,
+      "width": 880,
+      "height": 1020,
+      "label": "3. INTEGRAÇÕES (API FIRST), TESTES & EVIDÊNCIAS REAIS",
+      "color": "6"
+    },
+    {
+      "id": "eco-sdb",
+      "type": "file",
+      "file": "KAOS-Atlas/STRUCTURED-DATABASE-INTEGRATION.md",
+      "x": 1320,
+      "y": -350,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "eco-api",
+      "type": "file",
+      "file": "KAOS-Atlas/KAOS-API-V1.md",
+      "x": 1740,
+      "y": -350,
+      "width": 380,
+      "height": 220
+    },
+    {
+      "id": "eco-tests",
+      "type": "file",
+      "file": "KAOS-Atlas/INTERACTION-TEST-REPORT.md",
+      "x": 1320,
+      "y": -90,
+      "width": 390,
+      "height": 210,
+      "color": "4"
+    },
+    {
+      "id": "eco-backups",
+      "type": "file",
+      "file": "KAOS-Atlas/BACKUP-INDEX.md",
+      "x": 1740,
+      "y": -90,
+      "width": 380,
+      "height": 210
+    },
+    {
+      "id": "eco-img-admin",
+      "type": "file",
+      "file": "KAOS-Atlas/Referencias/Structured-DB/admin-sources-l2api.png",
+      "x": 1320,
+      "y": 160,
+      "width": 390,
+      "height": 200
+    },
+    {
+      "id": "eco-img-hub",
+      "type": "file",
+      "file": "KAOS-Atlas/Referencias/Master-6.2/mp62-player-hub.png",
+      "x": 1740,
+      "y": 160,
+      "width": 380,
+      "height": 200
+    },
+    {
+      "id": "eco-img-side",
+      "type": "file",
+      "file": "KAOS-Atlas/Referencias/Master-6.2/mp62-side-preserved.png",
+      "x": 1320,
+      "y": 380,
+      "width": 390,
+      "height": 190
+    },
+    {
+      "id": "eco-img-farm",
+      "type": "file",
+      "file": "KAOS-Atlas/Referencias/Master-6.2/mp62-smart-farm-visual.png",
+      "x": 1740,
+      "y": 380,
+      "width": 380,
+      "height": 190
+    },
+    {
+      "id": "eco-apifirst",
+      "type": "file",
+      "file": "KAOS-Atlas/API-FIRST-ARCHITECTURE.md",
+      "x": 1320,
+      "y": 600,
+      "width": 410,
+      "height": 210,
+      "color": "5"
+    },
+    {
+      "id": "eco-img-apictrl",
+      "type": "file",
+      "file": "KAOS-Atlas/Referencias/Structured-DB/admin-api-control-center.png",
+      "x": 1760,
+      "y": 600,
+      "width": 380,
+      "height": 210
+    }
+  ],
+  "edges": [
+    {
+      "id": "ee-1",
+      "fromNode": "eco-index",
+      "toNode": "eco-rules",
+      "label": "Síntese operacional"
+    },
+    {
+      "id": "ee-2",
+      "fromNode": "eco-rules",
+      "toNode": "eco-atlas-rules",
+      "label": "API First + Regras globais"
+    },
+    {
+      "id": "ee-3",
+      "fromNode": "eco-rules",
+      "toNode": "eco-atlas-dec",
+      "label": "Fundamenta ADRs"
+    },
+    {
+      "id": "ee-4",
+      "fromNode": "eco-c-arch",
+      "toNode": "eco-atlas-arch",
+      "label": "Arquitetura"
+    },
+    {
+      "id": "ee-5",
+      "fromNode": "eco-c-sec",
+      "toNode": "eco-atlas-dec",
+      "label": "Segurança"
+    },
+    {
+      "id": "ee-6",
+      "fromNode": "eco-c-qa",
+      "toNode": "eco-tests",
+      "label": "Quality Gate"
+    },
+    {
+      "id": "ee-7",
+      "fromNode": "eco-c-ctx",
+      "toNode": "eco-atlas-handoff",
+      "label": "Continuidade multiagente"
+    },
+    {
+      "id": "ee-8",
+      "fromNode": "eco-org-rule",
+      "toNode": "eco-atlas-canvas",
+      "label": "Canvas First"
+    },
+    {
+      "id": "ee-9",
+      "fromNode": "eco-org-rule",
+      "toNode": "eco-cmd-canvas",
+      "label": "Canvas First"
+    },
+    {
+      "id": "ee-10",
+      "fromNode": "eco-atlas-mp",
+      "toNode": "eco-sdb",
+      "label": "Dados Estruturados"
+    },
+    {
+      "id": "ee-11",
+      "fromNode": "eco-sdb",
+      "toNode": "eco-api",
+      "label": "SQLite 45 tabelas"
+    },
+    {
+      "id": "ee-12",
+      "fromNode": "eco-atlas-dec",
+      "toNode": "eco-obs-audit",
+      "label": "Governança Obsidian"
+    },
+    {
+      "id": "ee-13",
+      "fromNode": "eco-tests",
+      "toNode": "eco-backups",
+      "label": "Backup validado"
+    },
+    {
+      "id": "ee-14",
+      "fromNode": "eco-rules",
+      "toNode": "eco-apifirst",
+      "label": "Regra #11 API First"
+    },
+    {
+      "id": "ee-15",
+      "fromNode": "eco-apifirst",
+      "toNode": "eco-api",
+      "label": "Gateway + Fallback SQLite"
+    }
+  ]
+}

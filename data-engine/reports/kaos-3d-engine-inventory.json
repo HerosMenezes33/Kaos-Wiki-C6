@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-16T19:14:27.270198+00:00",
+  "engine": "KAOS 3D Engine (Three.js + WebGL + Local Offline GLB/WebP Manifest)",
+  "sourceRoot": "D:\\KAOS-Research\\L2Tools-Local\\recovered-assets\\models\\builder\\v1",
+  "provenance": "L2Tools-Local recovered C6 builder/v1 assets (offline local mirror, zero hotlinks)",
+  "totals": {
+    "glbMeshesTotal": 1670,
+    "glbMagicHeaderValid": 1670,
+    "glbCorrupt": 0,
+    "webpTexturesTotal": 4347,
+    "totalDiskMB": 239.69
+  },
+  "denominators": {
+    "canonicalWeaponsC6": 1217,
+    "canonicalArmorsC6": 1125,
+    "canonicalItemsTotal": 9206,
+    "canonicalNpcsAndMonsters": 6472
+  },
+  "manifestSummary": {
+    "topLevelKeys": [],
+    "weaponsManifestEntries": 0,
+    "racesRigCount": 0,
+    "armorsManifestEntries": 0
+  },
+  "classificationHonesty": {
+    "interactive_3d_verified": "1670 valid GLB meshes + 4347 WebP textures (1,229 weapons + 14 race/gender armor rigs)",
+    "static_render_available": "2D portraits for creatures/bosses via /api/assets/creature/:id.webp + batch 3D PNG renders in public/assets/renders-3d/",
+    "unavailable_without_3d": "Consumables, materials, recipes, jewels and monsters without local GLB use honest 2D fallback (never mislabeled as interactive 3D)",
+    "corrupt_files": []
+  }
+}

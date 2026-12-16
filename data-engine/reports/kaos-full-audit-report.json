@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "protocol": "KAOS Full Audit Protocol",
+  "generatedAt": "2026-12-15T08:00:39.464Z",
+  "chronicle": "Interlude C6",
+  "sqliteIntegrity": {
+    "integrityCheck": "ok",
+    "fkErrors": 0
+  },
+  "researchReferenceCorpus": {
+    "localSuccessResources": 41033
+  },
+  "auditedModules18": [
+    {
+      "module": "Portal",
+      "status": "verified",
+      "records": 12,
+      "notes": "12 C6 covers, 4-language cards & Hero"
+    },
+    {
+      "module": "Enciclopédia C6",
+      "status": "verified",
+      "records": 15678,
+      "notes": "Unified SQLite API, search cleared on tab change, empty vs error states"
+    },
+    {
+      "module": "Armas",
+      "status": "verified",
+      "records": 1217,
+      "notes": "1 base row + SA pills + Shot icons + Recipes exclusively in Recipes & Obtenção + Hero native skills"
+    },
+    {
+      "module": "Armaduras",
+      "status": "verified",
+      "records": 1004,
+      "notes": "Sealed B/A/S priority + Ancient Adena unseal cost + Crystallization + Recipes column"
+    },
+    {
+      "module": "Armor Sets",
+      "status": "verified",
+      "records": 51,
+      "notes": "/sets single implementation; bonuses below pieces; embedded recipe % PNGs"
+    },
+    {
+      "module": "Joias",
+      "status": "verified",
+      "records": 121,
+      "notes": "Sealed priority + unseal AA + Crystallization + Recipes column"
+    },
+    {
+      "module": "Itens e Materiais",
+      "status": "verified",
+      "records": 722,
+      "notes": "Materials, Recipes, Others unified with usage & acquisition"
+    },
+    {
+      "module": "Recipes",
+      "status": "verified",
+      "records": 870,
+      "notes": "691 (100%) + 160 (60%) + 12 embedded % PNGs"
+    },
+    {
+      "module": "Monstros",
+      "status": "verified",
+      "records": 2927,
+      "notes": "24918 Drops + 4613 Spoils + spawns"
+    },
+    {
+      "module": "Raid Bosses",
+      "status": "verified",
+      "records": 208,
+      "notes": "Whole equipment drops by grade + Soul Crystal stages + popup map"
+    },
+    {
+      "module": "Grand Bosses",
+      "status": "verified",
+      "records": 15,
+      "notes": "C6 retail access quests, respawn notes & Soul Crystal upgrades"
+    },
+    {
+      "module": "NPCs",
+      "status": "verified",
+      "records": 3322,
+      "notes": "All, Trade, Services + buylists + quests"
+    },
+    {
+      "module": "Classes e Skills",
+      "status": "verified",
+      "records": 2707,
+      "notes": "89 classes (Human Fighter id=0 preserved) + 2618 unique skills"
+    },
+    {
+      "module": "Special Abilities",
+      "status": "verified",
+      "records": 460,
+      "notes": "161 base weapons, 0 invalid Soul Crystal IDs, 4-language UI"
+    },
+    {
+      "module": "Quests",
+      "status": "verified",
+      "records": 341,
+      "notes": "341 L2-Servera reconciled C6 quests, 147 illustrated with inline local screenshots"
+    },
+    {
+      "module": "Mecânicas & Guias",
+      "status": "verified",
+      "records": 129,
+      "notes": "129/129 articles localized (pt/en/ru/es, 0 Cyrillic bleed in pt/en/es) + 129/129 distinct contextual icon sets"
+    },
+    {
+      "module": "Luxury Shop",
+      "status": "verified",
+      "records": 47,
+      "notes": "Galladucci & Alexandria C/D Crystals + category switch clears search"
+    },
+    {
+      "module": "Navegação Global",
+      "status": "verified",
+      "records": 4,
+      "notes": "4-language header switcher, Dark/Light/Auto theme, Discord+Google Leader auth modal, GlobalFooter"
+    }
+  ],
+  "referenceFidelity12": {
+    "recipes100And60": {
+      "total": 870,
+      "rate100": 691,
+      "rate60": 160,
+      "duplicateRecipeIds": 0
+    },
+    "dropAndSpoil": {
+      "drops": 24918,
+      "spoils": 4613
+    },
+    "questsAndProgression": {
+      "questsReconciled": 341,
+      "subclassAndNoblesseVerified": true
+    },
+    "crystallization": {
+      "crystallizableItems": 1561,
+      "ngWithInvalidCrystals": 0
+    },
+    "shotsConsumption": {
+      "weaponsWithExactL2ApiShots": 1191
+    },
+    "specialAbilitiesAndSoulCrystals": {
+      "baseWeapons": 161,
+      "variants": 460,
+      "invalidCrystalIds": 0
+    },
+    "heroWeaponNativeSkills": {
+      "totalHeroWeapons": 11,
+      "withNativeSkill": 11
+    },
+    "sealedAndUnsealed": {
+      "sealedArmorsBAS": 86
+    },
+    "ancientAdenaUnsealCosts": {
+      "multisellUnsealEntries": 102
+    },
+    "armorSetBonuses": {
+      "totalSets": 51,
+      "withBonuses": 51,
+      "withSealed": 27
+    },
+    "enchantPlus6Bonuses": {
+      "setsWithEnchant6": 44
+    },
+    "tradeAndMultisell": {
+      "multisellGroups": 11
+    }
+  },
+  "weaponSubtypeFilters": {
+    "SWORD": 196,
+    "BIGSWORD": 64,
+    "DAGGER": 125,
+    "BOW": 94,
+    "BLUNT": 171,
+    "BIGBLUNT": 157,
+    "POLE": 103,
+    "DUAL": 134,
+    "FIST": 86
+  },
+  "section09VisualStandards": {
+    "expertiseGradeIcons6Ok": true,
+    "embeddedRecipePercentPngs": 12,
+    "contextualArticleIconSets": 129,
+    "duplicateItemIds": 0,
+    "duplicateNpcIds": 0
+  },
+  "localizationSummary": {
+    "pt": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 0,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    },
+    "en": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 0,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    },
+    "ru": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 128,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    },
+    "es": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 0,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    }
+  }
+}

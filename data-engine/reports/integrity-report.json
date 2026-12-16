@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "checkedAt": "2026-12-15T10:27:00.310Z",
+  "counts": {
+    "quests": 265,
+    "monsters": 38,
+    "npcs": 476,
+    "items": 1257,
+    "recipes": 43,
+    "locations": 219,
+    "classes": 89,
+    "skills": 621,
+    "spawnCentroidsCalibrated": 38,
+    "maps": 1,
+    "assets": 1283,
+    "recipeIngredients": 60,
+    "monsterDrops": 527,
+    "monsterSpoils": 114,
+    "questSteps": 699,
+    "questObjectives": 1297,
+    "questRewards": 1284,
+    "relationships": 4324,
+    "duplicatesResolved": 6
+  },
+  "pending": {
+    "questsWithoutExplicitLevel": 13,
+    "questsWithoutExplicitNpc": 4,
+    "recipesWithoutVerifiedCraftFormula": 18,
+    "locationsWithoutExactMapCoords": 219
+  },
+  "errors": [],
+  "warnings": [
+    "13 quests sem nível mínimo explícito na fonte (mantidas como pendentes sem inventar).",
+    "4 quests sem NPC inicial explícito na fonte (mantidas como pendentes sem inventar)."
+  ]
+}

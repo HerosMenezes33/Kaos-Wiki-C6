@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-13T06:17:56.183Z",
+  "domain": "https://lineage.pmfun.com/",
+  "sourceUrl": "https://lineage.pmfun.com/list/set",
+  "fromCache": true,
+  "robotsAllowed": true,
+  "setsFound": 46,
+  "setsImported": 46,
+  "totalPiecesExtracted": 183,
+  "byGrade": {
+    "S": 3,
+    "NG": 2,
+    "A": 12,
+    "B": 12,
+    "C": 9,
+    "D": 8
+  },
+  "byType": {
+    "Heavy": 14,
+    "Light": 14,
+    "Robe": 16,
+    "Outro": 2
+  },
+  "externalIconsDetectedQuarantined": 175,
+  "sourceAuthorizedIconsStoredLocally": 0,
+  "ok": true
+}

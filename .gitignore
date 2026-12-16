@@ -1,0 +1,52 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-admin/
+.vercel/
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
+*.log
+
+# Environment & secrets (NEVER commit real credentials, tokens, webhooks or private keys)
+.env
+.env.*
+!.env.example
+!deploy/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Data-engine caches, archives, visual backups & local audit screenshots
+data-engine/.cache/
+data-engine/cache/
+data-engine/archive/
+data-engine/visual-engine/
+data-engine/*.sqlite
+data-engine/*.sqlite-*
+data-engine/reports/global-uiux-16-verification/
+data-engine/reports/master-visual-verification/
+data-engine/reports/priority-zero-6/
+data-engine/reports/**/*.png
+
+# Database private local SQLite, backups & transient WAL/SHM files (publishes ONLY sanitized database/kaos-public-c6.sqlite)
+database/kaos-atlas.sqlite
+database/backups/
+database/*.sqlite-wal
+database/*.sqlite-shm
+database/*.sqlite-journal
+
+# Runtime user/admin uploads
+uploads/
+
+# Python caches & test artifacts
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local scratch & backup files
+*.bak
+/Kaos-Atlas.md

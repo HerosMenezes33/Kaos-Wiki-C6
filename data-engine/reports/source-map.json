@@ -1,0 +1,501 @@
+{
+  "mappedAt": "2026-12-13T03:09:09.643Z",
+  "sourceDomain": "https://l2-servera.com/",
+  "robotsChecked": true,
+  "wpRestApiBase": "https://l2-servera.com/en/wp-json/wp/v2/",
+  "wpTypes": [
+    "post",
+    "page",
+    "attachment",
+    "nav_menu_item",
+    "wp_block",
+    "wp_template",
+    "wp_template_part",
+    "wp_global_styles",
+    "wp_navigation",
+    "wp_font_family",
+    "wp_font_face",
+    "rm_content_editor",
+    "rank_math_schema"
+  ],
+  "wpTaxonomies": [
+    "category",
+    "post_tag",
+    "nav_menu",
+    "wp_pattern_category",
+    "chronicle",
+    "rates",
+    "rank_math_redirection_category"
+  ],
+  "categoriesCount": 40,
+  "categories": [
+    {
+      "id": 108,
+      "slug": "wiki",
+      "name": "База знаний Interlude",
+      "count": 0,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/wiki/"
+    },
+    {
+      "id": 74,
+      "slug": "kategorii",
+      "name": "Блог Lineage 2",
+      "count": 14606,
+      "parent": 0,
+      "link": "https://l2-servera.com/kategorii/"
+    },
+    {
+      "id": 136,
+      "slug": "castles",
+      "name": "Замки",
+      "count": 9,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/castles/"
+    },
+    {
+      "id": 1,
+      "slug": "quests",
+      "name": "Квесты",
+      "count": 270,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/quests/"
+    },
+    {
+      "id": 88,
+      "slug": "start-village",
+      "name": "Квесты в начальных деревнях",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/start-village/"
+    },
+    {
+      "id": 92,
+      "slug": "dwarf",
+      "name": "Квесты для гномов",
+      "count": 0,
+      "parent": 88,
+      "link": "https://l2-servera.com/kategorii/quests/start-village/dwarf/"
+    },
+    {
+      "id": 97,
+      "slug": "clans-quests",
+      "name": "Квесты для клана",
+      "count": 2,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/clans-quests/"
+    },
+    {
+      "id": 98,
+      "slug": "humans",
+      "name": "Квесты для людей",
+      "count": 18,
+      "parent": 88,
+      "link": "https://l2-servera.com/kategorii/quests/start-village/humans/"
+    },
+    {
+      "id": 91,
+      "slug": "orc",
+      "name": "Квесты для орков",
+      "count": 0,
+      "parent": 88,
+      "link": "https://l2-servera.com/kategorii/quests/start-village/orc/"
+    },
+    {
+      "id": 89,
+      "slug": "elf",
+      "name": "Квесты для светлых эльфов",
+      "count": 1,
+      "parent": 88,
+      "link": "https://l2-servera.com/kategorii/quests/start-village/elf/"
+    },
+    {
+      "id": 90,
+      "slug": "dark-elf",
+      "name": "Квесты для тёмных эльфов",
+      "count": 18,
+      "parent": 88,
+      "link": "https://l2-servera.com/kategorii/quests/start-village/dark-elf/"
+    },
+    {
+      "id": 79,
+      "slug": "1-professions",
+      "name": "Квесты на 1 профессию",
+      "count": 18,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/1-professions/"
+    },
+    {
+      "id": 81,
+      "slug": "2-professions",
+      "name": "Квесты на 2 профессию",
+      "count": 31,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/2-professions/"
+    },
+    {
+      "id": 85,
+      "slug": "3-professions",
+      "name": "Квесты на 3 профессию",
+      "count": 31,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/3-professions/"
+    },
+    {
+      "id": 123,
+      "slug": "adena",
+      "name": "Квесты на адену",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/adena/"
+    },
+    {
+      "id": 94,
+      "slug": "enchants",
+      "name": "Квесты на заточки",
+      "count": 1,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/enchants/"
+    },
+    {
+      "id": 127,
+      "slug": "exp",
+      "name": "Квесты на опыт и SP",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/exp/"
+    },
+    {
+      "id": 126,
+      "slug": "pets",
+      "name": "Квесты на питомцев",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/pets/"
+    },
+    {
+      "id": 125,
+      "slug": "consumables",
+      "name": "Квесты на расходники",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/consumables/"
+    },
+    {
+      "id": 93,
+      "slug": "resources",
+      "name": "Квесты на ресурсы",
+      "count": 6,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/resources/"
+    },
+    {
+      "id": 95,
+      "slug": "recipes",
+      "name": "Квесты на рецепты",
+      "count": 10,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/recipes/"
+    },
+    {
+      "id": 122,
+      "slug": "gear",
+      "name": "Квесты на экипировку",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/gear/"
+    },
+    {
+      "id": 135,
+      "slug": "clan-halls",
+      "name": "Клан-холлы",
+      "count": 44,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/clan-halls/"
+    },
+    {
+      "id": 59,
+      "slug": "clans",
+      "name": "Кланы",
+      "count": 10,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/clans/"
+    },
+    {
+      "id": 143,
+      "slug": "skill-books",
+      "name": "Книги умений",
+      "count": 15,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/skill-books/"
+    },
+    {
+      "id": 131,
+      "slug": "locations",
+      "name": "Локации",
+      "count": 140,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/locations/"
+    },
+    {
+      "id": 130,
+      "slug": "marks",
+      "name": "Марки на 2 профессию",
+      "count": 23,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/marks/"
+    },
+    {
+      "id": 119,
+      "slug": "npc",
+      "name": "Монстры и NPC (Interlude)",
+      "count": 0,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/npc/"
+    },
+    {
+      "id": 64,
+      "slug": "ob-igre",
+      "name": "Об игре",
+      "count": 130,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/ob-igre/"
+    },
+    {
+      "id": 112,
+      "slug": "skill-desc",
+      "name": "Описание всех умений (Interlude)",
+      "count": 634,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/skill-desc/"
+    },
+    {
+      "id": 128,
+      "slug": "other",
+      "name": "Остальные квесты",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/other/"
+    },
+    {
+      "id": 96,
+      "slug": "helpful",
+      "name": "Полезные квесты",
+      "count": 4,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/helpful/"
+    },
+    {
+      "id": 129,
+      "slug": "popular",
+      "name": "Популярные квесты",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/popular/"
+    },
+    {
+      "id": 110,
+      "slug": "items",
+      "name": "Предметы (Interlude)",
+      "count": 6793,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/items/"
+    },
+    {
+      "id": 62,
+      "slug": "servera",
+      "name": "Сервера",
+      "count": 4,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/servera/"
+    },
+    {
+      "id": 124,
+      "slug": "story",
+      "name": "Сюжетные квесты и доступ в зоны",
+      "count": 0,
+      "parent": 1,
+      "link": "https://l2-servera.com/kategorii/quests/story/"
+    },
+    {
+      "id": 109,
+      "slug": "skills",
+      "name": "Умения (Interlude)",
+      "count": 89,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/skills/"
+    },
+    {
+      "id": 134,
+      "slug": "augments",
+      "name": "Умения от аугментации",
+      "count": 62,
+      "parent": 108,
+      "link": "https://l2-servera.com/kategorii/wiki/augments/"
+    },
+    {
+      "id": 63,
+      "slug": "hroniki",
+      "name": "Хроники",
+      "count": 3,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/hroniki/"
+    },
+    {
+      "id": 132,
+      "slug": "lore",
+      "name": "Хроники Аден",
+      "count": 72,
+      "parent": 74,
+      "link": "https://l2-servera.com/kategorii/lore/"
+    }
+  ],
+  "sitemapsCount": 69,
+  "sitemaps": [
+    "https://l2-servera.com/en/post-sitemap1.xml",
+    "https://l2-servera.com/en/post-sitemap2.xml",
+    "https://l2-servera.com/en/post-sitemap3.xml",
+    "https://l2-servera.com/en/post-sitemap4.xml",
+    "https://l2-servera.com/en/post-sitemap5.xml",
+    "https://l2-servera.com/en/post-sitemap6.xml",
+    "https://l2-servera.com/en/post-sitemap7.xml",
+    "https://l2-servera.com/en/post-sitemap8.xml",
+    "https://l2-servera.com/en/post-sitemap9.xml",
+    "https://l2-servera.com/en/post-sitemap10.xml",
+    "https://l2-servera.com/en/post-sitemap11.xml",
+    "https://l2-servera.com/en/post-sitemap12.xml",
+    "https://l2-servera.com/en/post-sitemap13.xml",
+    "https://l2-servera.com/en/post-sitemap14.xml",
+    "https://l2-servera.com/en/post-sitemap15.xml",
+    "https://l2-servera.com/en/post-sitemap16.xml",
+    "https://l2-servera.com/en/post-sitemap17.xml",
+    "https://l2-servera.com/en/post-sitemap18.xml",
+    "https://l2-servera.com/en/post-sitemap19.xml",
+    "https://l2-servera.com/en/post-sitemap20.xml",
+    "https://l2-servera.com/en/post-sitemap21.xml",
+    "https://l2-servera.com/en/post-sitemap22.xml",
+    "https://l2-servera.com/en/post-sitemap23.xml",
+    "https://l2-servera.com/en/post-sitemap24.xml",
+    "https://l2-servera.com/en/post-sitemap25.xml",
+    "https://l2-servera.com/en/post-sitemap26.xml",
+    "https://l2-servera.com/en/post-sitemap27.xml",
+    "https://l2-servera.com/en/post-sitemap28.xml",
+    "https://l2-servera.com/en/post-sitemap29.xml",
+    "https://l2-servera.com/en/post-sitemap30.xml",
+    "https://l2-servera.com/en/post-sitemap31.xml",
+    "https://l2-servera.com/en/post-sitemap32.xml",
+    "https://l2-servera.com/en/post-sitemap33.xml",
+    "https://l2-servera.com/en/post-sitemap34.xml",
+    "https://l2-servera.com/en/post-sitemap35.xml",
+    "https://l2-servera.com/en/post-sitemap36.xml",
+    "https://l2-servera.com/en/post-sitemap37.xml",
+    "https://l2-servera.com/en/post-sitemap38.xml",
+    "https://l2-servera.com/en/post-sitemap39.xml",
+    "https://l2-servera.com/en/post-sitemap40.xml",
+    "https://l2-servera.com/en/post-sitemap41.xml",
+    "https://l2-servera.com/en/post-sitemap42.xml",
+    "https://l2-servera.com/en/post-sitemap43.xml",
+    "https://l2-servera.com/en/post-sitemap44.xml",
+    "https://l2-servera.com/en/post-sitemap45.xml",
+    "https://l2-servera.com/en/post-sitemap46.xml",
+    "https://l2-servera.com/en/post-sitemap47.xml",
+    "https://l2-servera.com/en/post-sitemap48.xml",
+    "https://l2-servera.com/en/post-sitemap49.xml",
+    "https://l2-servera.com/en/post-sitemap50.xml",
+    "https://l2-servera.com/en/post-sitemap51.xml",
+    "https://l2-servera.com/en/post-sitemap52.xml",
+    "https://l2-servera.com/en/post-sitemap53.xml",
+    "https://l2-servera.com/en/post-sitemap54.xml",
+    "https://l2-servera.com/en/post-sitemap55.xml",
+    "https://l2-servera.com/en/post-sitemap56.xml",
+    "https://l2-servera.com/en/post-sitemap57.xml",
+    "https://l2-servera.com/en/post-sitemap58.xml",
+    "https://l2-servera.com/en/post-sitemap59.xml",
+    "https://l2-servera.com/en/post-sitemap60.xml",
+    "https://l2-servera.com/en/post-sitemap61.xml",
+    "https://l2-servera.com/en/post-sitemap62.xml",
+    "https://l2-servera.com/en/post-sitemap63.xml",
+    "https://l2-servera.com/en/post-sitemap64.xml",
+    "https://l2-servera.com/en/post-sitemap65.xml",
+    "https://l2-servera.com/en/page-sitemap.xml",
+    "https://l2-servera.com/en/category-sitemap.xml",
+    "https://l2-servera.com/en/chronicle-sitemap.xml",
+    "https://l2-servera.com/en/rates-sitemap.xml"
+  ],
+  "publicJsFiles": [
+    "https://www.googletagmanager.com/gtag/js?id=G-52GC65RSQ9",
+    "https://l2-servera.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "https://l2-servera.com/wp-content/plugins/easy-table-of-contents/assets/js/smooth_scroll.min.js?ver=2.0.88",
+    "https://l2-servera.com/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.min.js?ver=2.2.1",
+    "https://l2-servera.com/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.min.js?ver=1.9.2",
+    "https://l2-servera.com/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.88-1791986630",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/banner-lang.js?ver=1757003171",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/mob-card.js?ver=1786539484",
+    "https://l2-servera.com/wp-content/themes/servers/assets/leaflet/leaflet.js?ver=1.9.4",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/mob-map.js?ver=1787039387",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/town-map.js?ver=1794120962",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/newyear.js?ver=1795947803",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/bootstrap.bundle.js?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/slick/slick.min.js?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/main.js?ver=1794326491",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/blog-live-search.js?ver=1795815858",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/skills-tabs.js?ver=1.0.0",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/out-clicks.js?ver=1795546590",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/sv-cards.js?ver=1791133781",
+    "https://l2-servera.com/wp-content/themes/servers/assets/js/sv-header.js?ver=1791126993",
+    "https://l2-servera.com/wp-content/plugins/wp-yandex-metrika/assets/YmEc.min.js?ver=1.2.4",
+    "https://l2-servera.com/wp-content/plugins/wp-yandex-metrika/assets/frontend.min.js?ver=1.2.4",
+    "https://l2-servera.com/wp-content/plugins/gtranslate/js/fc.js?ver=5.0.1"
+  ],
+  "publicCssFiles": [
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/font.css?ver=1793892364",
+    "https://l2-servera.com/wp-content/plugins/easy-table-of-contents/assets/css/screen.min.css?ver=2.0.88",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/mob-card.css?ver=1796124361",
+    "https://l2-servera.com/wp-content/themes/servers/assets/leaflet/leaflet.css?ver=1.9.4",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/newyear.css?ver=1795947802",
+    "https://l2-servera.com/wp-content/themes/servers/assets/fonts/stylesheet.css?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/bootstrap.css?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/style.css?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/animation.css?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/slick/slick.css?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/slick/slick-theme.css?ver=1.5.5",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/custom-fix.css?ver=1796140770",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/toc.css?ver=1793613348",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/sv-cards.css?ver=1792337372",
+    "https://l2-servera.com/wp-content/themes/servers/assets/css/sv-header.css?ver=1791135211",
+    "https://l2-servera.com/wp-content/uploads/so-css/so-css-servers.css?ver=1741344019"
+  ],
+  "mapMechanismsDetected": [
+    "leaflet",
+    "svg",
+    "canvas"
+  ],
+  "sampleLocation": {
+    "id": 77442,
+    "slug": "dimension-rift",
+    "title": "Dimension Rift",
+    "link": "https://l2-servera.com/kategorii/wiki/locations/dimension-rift/",
+    "contentPreview": "Content Toggle Spatial Rift How to get What you need: Dimension Shards Rules and restrictions Rift Shooting Ranges Timings and jumps Rooms and monsters by tier Raid Boss Anakazel Anakazel drop across tiers Recruit - Anakazel Lv. 28 Soldier - Anakazel Lv. 38 Officer - Anakazel lvl 48 Captain - Anakazel lvl 58 Commander — Anakazel lvl 68 Hero - Anakazel lvl 78 Soul Crystal Upgrade Spatial Rift Instance Type 28–78 Levels 138 Monsters 6 Raid bosses Spatial Rift Dimension Rift is a party-only dimension instance, accessible from level 20+. The group falls into the rift, clears random rooms with invaders from other worlds, and may encounter a raid boss. Anakazel It's divided into six tiers by level",
+    "htmlImages": [
+      "https://l2-servera.com/wp-content/uploads/2025/06/etc_broken_crystal_blue_i00.png",
+      "https://l2-servera.com/wp-content/uploads/2025/06/etc_broken_crystal_blue_i00.png",
+      "https://l2-servera.com/wp-content/uploads/2025/06/etc_broken_crystal_blue_i00.png",
+      "https://l2-servera.com/wp-content/uploads/2025/06/etc_broken_crystal_blue_i00.png",
+      "https://l2-servera.com/wp-content/uploads/2025/06/etc_broken_crystal_blue_i00.png",
+      "https://l2-servera.com/wp-content/uploads/2025/06/etc_broken_crystal_blue_i00.png"
+    ]
+  },
+  "sampleSkill": {
+    "id": 19004,
+    "slug": "fortune-seeker-76-80",
+    "title": "Fortune Seeker Profession Skills",
+    "link": "https://l2-servera.com/kategorii/wiki/skills/fortune-seeker-76-80/",
+    "contentPreview": "Content Toggle Fortune Seeker Skills Level 76-80 Character level: 76 Character level: 77 Character level: 78 Character level: 80 Fortune Seeker Skills Level 76-80 Character level: 76 Skill Active MP Need SP Wisdom lvl 1 ID 328 Increases resistance to Hold, Sleep and Mental attacks. no 0 8 340 000 Health lvl 1 ID 329 Temporarily increases resistance to poison and bleeding. no 0 8 340 000 Spoil Crush lvl 1 ID 348 Causes internal changes in the mob's body, allowing the Sweeper to drop an additional item. Available when wielding clubs, axes, wands, and staves. A super attack is available. Yes 70 8 340 000 Divine Inspiration lvl 3 ID 1405 Increases the number of buffs you can receive. no 0 0 Divi"
+  },
+  "httpStats": {
+    "cacheHits": 0,
+    "networkRequests": 5,
+    "retries": 0,
+    "errors": 0
+  }
+}

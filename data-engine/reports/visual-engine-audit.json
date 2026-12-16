@@ -1,0 +1,372 @@
+{
+  "engine": "KAOS Visual Engine v2.0",
+  "generatedAt": "2026-12-16T17:11:30.814523+00:00",
+  "mode": "apply",
+  "coveragePct": 100.0,
+  "categoriesCovered": 23,
+  "totals": {
+    "totalEntriesAudited": 22140,
+    "physicalPublicAssets": 1399,
+    "cachedIconsTotal": 3974,
+    "cachedIconsUpgradedTo64": 0,
+    "missingIconsRecoveredOffline": 1505,
+    "recipeBadgesUpgradedTo64": 0,
+    "adenMapUpgraded": {
+      "path": "public/assets/maps/aden-interlude.jpg",
+      "classification": "Recuperado de fonte superior",
+      "before": "1771x2560",
+      "after": "1771x2560",
+      "note": "Already high-resolution 1771x2560 clean Aden map"
+    },
+    "codeStaticRefsChecked": 1104,
+    "brokenPhysicalFiles": 0,
+    "brokenCodeRefs": 0,
+    "originalsBackedUp": 0,
+    "byClassification": {
+      "Original validado": 3986,
+      "Recuperado de fonte superior": 5676,
+      "Restaurado": 0,
+      "Otimizado": 0,
+      "Renderização corrigida": 9670,
+      "Substituído por versão superior validada": 0,
+      "Pendente": 2808
+    }
+  },
+  "categories": {
+    "Weapons": {
+      "totalAudited": 1255,
+      "byClassification": {
+        "Original validado": 30,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 1209,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 16
+      },
+      "pendingJustifications": {
+        "Sem icon_name mapeado no datapack C6": 13,
+        "Ícone de item não presente no acervo offline (gateway l2api.dev)": 3
+      }
+    },
+    "Armors": {
+      "totalAudited": 993,
+      "byClassification": {
+        "Original validado": 158,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 827,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 8
+      },
+      "pendingJustifications": {
+        "Ícone de item não presente no acervo offline (gateway l2api.dev)": 6,
+        "Sem icon_name mapeado no datapack C6": 2
+      }
+    },
+    "Armor Sets": {
+      "totalAudited": 194,
+      "byClassification": {
+        "Original validado": 0,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 194,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Jewelries": {
+      "totalAudited": 172,
+      "byClassification": {
+        "Original validado": 52,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 120,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Materials": {
+      "totalAudited": 747,
+      "byClassification": {
+        "Original validado": 10,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 737,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Recipes": {
+      "totalAudited": 1839,
+      "byClassification": {
+        "Original validado": 24,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 1815,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Consumables": {
+      "totalAudited": 404,
+      "byClassification": {
+        "Original validado": 57,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 335,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 12
+      },
+      "pendingJustifications": {
+        "Ícone de item não presente no acervo offline (gateway l2api.dev)": 3,
+        "Sem icon_name mapeado no datapack C6": 9
+      }
+    },
+    "Others": {
+      "totalAudited": 2545,
+      "byClassification": {
+        "Original validado": 608,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 1897,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 40
+      },
+      "pendingJustifications": {
+        "Ícone de item não presente no acervo offline (gateway l2api.dev)": 31,
+        "Sem icon_name mapeado no datapack C6": 9
+      }
+    },
+    "Skills": {
+      "totalAudited": 2621,
+      "byClassification": {
+        "Original validado": 639,
+        "Recuperado de fonte superior": 1505,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 163,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 314
+      },
+      "pendingJustifications": {
+        "Skill interna de sistema/NPC sem ícone próprio no cliente C6": 314
+      }
+    },
+    "Special Abilities": {
+      "totalAudited": 161,
+      "byClassification": {
+        "Original validado": 0,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 161,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Classes": {
+      "totalAudited": 165,
+      "byClassification": {
+        "Original validado": 147,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 18
+      },
+      "pendingJustifications": {
+        "Retrato individual da classe base/herdeira utiliza retrato da raça correspondente": 18
+      }
+    },
+    "Races": {
+      "totalAudited": 10,
+      "byClassification": {
+        "Original validado": 10,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Grades": {
+      "totalAudited": 14,
+      "byClassification": {
+        "Original validado": 14,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "NPCs": {
+      "totalAudited": 3324,
+      "byClassification": {
+        "Original validado": 2,
+        "Recuperado de fonte superior": 1407,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 1915
+      },
+      "pendingJustifications": {
+        "Criatura sem retrato 2D/WebP publicado no acervo L2Servera (modelo 3D disponível no acervo L2Tools)": 1915
+      }
+    },
+    "Monsters": {
+      "totalAudited": 2965,
+      "byClassification": {
+        "Original validado": 76,
+        "Recuperado de fonte superior": 2543,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 346
+      },
+      "pendingJustifications": {
+        "Criatura sem retrato 2D/WebP publicado no acervo L2Servera (modelo 3D disponível no acervo L2Tools)": 346
+      }
+    },
+    "Raid Bosses": {
+      "totalAudited": 207,
+      "byClassification": {
+        "Original validado": 0,
+        "Recuperado de fonte superior": 207,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Grand Bosses": {
+      "totalAudited": 16,
+      "byClassification": {
+        "Original validado": 0,
+        "Recuperado de fonte superior": 13,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 3
+      },
+      "pendingJustifications": {
+        "Criatura sem retrato 2D/WebP publicado no acervo L2Servera (modelo 3D disponível no acervo L2Tools)": 3
+      }
+    },
+    "Quests": {
+      "totalAudited": 2987,
+      "byClassification": {
+        "Original validado": 655,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 2197,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 135
+      },
+      "pendingJustifications": {
+        "Ícone de item não presente no acervo offline (gateway l2api.dev)": 135
+      }
+    },
+    "World Engine": {
+      "totalAudited": 39,
+      "byClassification": {
+        "Original validado": 38,
+        "Recuperado de fonte superior": 1,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Interface": {
+      "totalAudited": 1112,
+      "byClassification": {
+        "Original validado": 1110,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 1,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 1
+      },
+      "pendingJustifications": {}
+    },
+    "Editorial": {
+      "totalAudited": 303,
+      "byClassification": {
+        "Original validado": 303,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Visual Identity": {
+      "totalAudited": 48,
+      "byClassification": {
+        "Original validado": 48,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 0,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    },
+    "Tools": {
+      "totalAudited": 19,
+      "byClassification": {
+        "Original validado": 5,
+        "Recuperado de fonte superior": 0,
+        "Restaurado": 0,
+        "Otimizado": 0,
+        "Renderização corrigida": 14,
+        "Substituído por versão superior validada": 0,
+        "Pendente": 0
+      },
+      "pendingJustifications": {}
+    }
+  },
+  "upgradesSample": [
+    {
+      "path": "public/assets/maps/aden-interlude.jpg",
+      "classification": "Recuperado de fonte superior",
+      "before": "1771x2560",
+      "after": "1771x2560",
+      "note": "Already high-resolution 1771x2560 clean Aden map",
+      "category": "World Engine"
+    }
+  ],
+  "brokenPhysical": [],
+  "brokenCodeRefs": []
+}

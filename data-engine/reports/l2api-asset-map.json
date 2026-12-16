@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-13T06:18:03.549Z",
+  "priorityResearchSource": "https://db.vindication.gr/pt/vindicationx4/",
+  "iconMappingReferenceSource": "cuteshaun/lineage2-api (iconName / iconFile metadata only — zero NCSoft PNGs republished)",
+  "commercialRightsPolicy": "Ícones originais do cliente Lineage II requerem revisão de direitos comerciais antes de publicação externa; nunca substituídos por ícones genéricos inventados por IA.",
+  "stats": {
+    "totalItems": 9206,
+    "itemsWithIconRef": 9173,
+    "itemsMissingIconRef": 33,
+    "itemsMatchedLocalAsset": 0,
+    "itemsPendingCommercialIcon": 9173,
+    "totalUniqueSkills": 2651,
+    "skillsWithIconRef": 816,
+    "totalHennas": 180,
+    "hennasWithIconRef": 171,
+    "totalMonsters": 3150,
+    "monstersMatchedLocalPortrait": 38,
+    "monstersPendingPortrait": 3112
+  }
+}

@@ -1,0 +1,395 @@
+/* ============================================================================
+ * KAOS WIKI — QUEST ENGINE (Unified Catalog Table + Dedicated Individual Page)
+ * Matches Encyclopedia & Luxury Shop standard with translucent location art
+ * ============================================================================ */
+
+.kaos-qe-shell {
+  width: 100%;
+  max-width: var(--kaos-content-max, 1340px);
+  margin: 0 auto 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.kaos-qe-shell > .kaos-hero-outer {
+  max-width: 100%;
+  padding-inline: 0;
+  margin-top: 12px;
+}
+.kaos-qe-shell > .kaos-hero-outer > .portal-hero {
+  width: 100%;
+}
+
+/* ---------- Single Full-Width Quest Catalog Table (Encyclopedia/Luxury Standard) ---------- */
+.kaos-qe-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.kaos-qe-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.kaos-qe-table thead th {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9bb4d4;
+  border-bottom: 1px solid rgba(114, 168, 228, 0.24);
+  background: rgba(9, 15, 26, 0.72);
+  white-space: nowrap;
+}
+
+.kaos-qe-table tbody tr {
+  border-bottom: 1px solid rgba(114, 168, 228, 0.14);
+  cursor: pointer;
+  transition: background-color 140ms ease;
+}
+
+.kaos-qe-table tbody tr:hover {
+  background: rgba(56, 130, 224, 0.11);
+}
+
+.kaos-qe-table tbody tr.is-done {
+  background: rgba(34, 197, 94, 0.06);
+}
+
+.kaos-qe-table td {
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+
+.kaos-qe-quest-cell {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 240px;
+}
+
+.kaos-qe-quest-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 7px;
+  border: 1px solid rgba(200, 155, 90, 0.35);
+  background: rgba(8, 13, 22, 0.86);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.kaos-qe-quest-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.kaos-qe-quest-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.kaos-qe-quest-link {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: #f3f7ff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+.kaos-qe-quest-link:hover {
+  color: #e4be74;
+  text-decoration: underline;
+}
+
+.kaos-qe-quest-sub {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  color: #8ea7c7;
+}
+
+.kaos-qe-lvl-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  background: rgba(200, 155, 90, 0.14);
+  border: 1px solid rgba(200, 155, 90, 0.38);
+  color: #e8c47a;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Translucent Location Artwork Pill in Table ---------- */
+.kaos-qe-loc-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 184, 228, 0.28);
+  overflow: hidden;
+  background: #0d1524;
+  color: #f0f6ff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  max-width: 215px;
+  text-align: left;
+  transition: border-color 140ms ease, transform 140ms ease;
+}
+
+.kaos-qe-loc-pill:hover {
+  border-color: rgba(212, 168, 90, 0.7);
+  transform: translateY(-1px);
+}
+
+.kaos-qe-loc-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.32;
+  filter: saturate(1.1);
+  pointer-events: none;
+}
+
+.kaos-qe-loc-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 16, 28, 0.86) 0%, rgba(10, 16, 28, 0.56) 100%);
+  pointer-events: none;
+}
+
+.kaos-qe-loc-label {
+  position: relative;
+  z-index: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kaos-qe-rewards-col {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 310px;
+}
+
+.kaos-qe-prog-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* ---------- Dedicated Full Individual Quest Page (/quests/:slug) ---------- */
+.kaos-qe-detail-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.kaos-qe-detail-hero {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(200, 155, 90, 0.42);
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #0e1524;
+}
+
+.kaos-qe-detail-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.34;
+  pointer-events: none;
+}
+
+.kaos-qe-detail-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(9, 14, 25, 0.94) 0%,
+    rgba(11, 18, 32, 0.78) 55%,
+    rgba(11, 18, 32, 0.62) 100%
+  );
+  pointer-events: none;
+}
+
+.kaos-qe-detail-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.kaos-qe-detail-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+  flex: 1 1 460px;
+}
+
+.kaos-qe-detail-icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 11px;
+  border: 1px solid rgba(200, 155, 90, 0.55);
+  background: rgba(10, 15, 26, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kaos-qe-detail-title-group h1 {
+  margin: 4px 0 6px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #f8f3e7;
+  line-height: 1.2;
+}
+
+.kaos-qe-detail-hero-actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.kaos-qe-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(300px, 0.95fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.kaos-qe-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.kaos-qe-fact-card {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(8, 13, 24, 0.72);
+  border: 1px solid rgba(148, 184, 228, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.kaos-qe-fact-card dt {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #d4a85a;
+  margin-bottom: 3px;
+}
+
+.kaos-qe-fact-card dd {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.kaos-qe-progress-bar-track {
+  position: relative;
+  z-index: 1;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.kaos-qe-progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #c89b5a 0%, #4ade80 100%);
+  transition: width 220ms ease;
+}
+
+/* ---------- Light Mode Support ---------- */
+html[data-theme='light'] .kaos-qe-table thead th {
+  background: #edf2f9;
+  color: #334155;
+  border-bottom-color: #cbd5e1;
+}
+html[data-theme='light'] .kaos-qe-table tbody tr {
+  border-bottom-color: #e2e8f0;
+}
+html[data-theme='light'] .kaos-qe-table tbody tr:hover {
+  background: #f1f5fb;
+}
+html[data-theme='light'] .kaos-qe-quest-link {
+  color: #0f172a;
+}
+html[data-theme='light'] .kaos-qe-quest-link:hover {
+  color: #8c5e14;
+}
+html[data-theme='light'] .kaos-qe-lvl-pill {
+  background: rgba(200, 155, 90, 0.18);
+  color: #7c5210;
+}
+html[data-theme='light'] .kaos-qe-loc-pill {
+  background: #1e293b;
+  color: #ffffff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1080px) {
+  .kaos-qe-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .kaos-qe-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .kaos-qe-detail-hero {
+    padding: 16px;
+  }
+  .kaos-qe-facts-grid {
+    grid-template-columns: 1fr;
+  }
+}

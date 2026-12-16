@@ -1,0 +1,3195 @@
+{
+  "schemaVersion": 1,
+  "standard": "KAOS Contextual Article Icons Standard",
+  "chronicle": "Interlude C6",
+  "generatedAt": "2026-12-15T08:04:56.161Z",
+  "stats": {
+    "totalArticles": 129,
+    "articlesWithContextualIcons": 129,
+    "missingArticles": 0,
+    "distinctIconSets": 129,
+    "richEntitiesSupplemented": 72
+  },
+  "bySlug": {
+    "debaffy": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6659,
+        "iconKey": "accessory_earring_of_zaken_i00",
+        "label": "Zaken's Earring"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6656,
+        "iconKey": "accessory_earring_of_antaras_i00",
+        "label": "Earring of Antharas"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1035,
+        "iconKey": "skill1035",
+        "label": "Mental Shield"
+      }
+    ],
+    "adventurer-guid": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6590,
+        "iconKey": "weapon_angel_slayer_i01",
+        "label": "Angel Slayer - Critical Damage"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6379,
+        "iconKey": "armor_t89_ul_i00",
+        "label": "Draconic Leather Armor"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 30,
+        "iconKey": "skill0030",
+        "label": "Backstab"
+      }
+    ],
+    "sa-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4639,
+        "iconKey": "etc_crystal_red_i00",
+        "label": "Red Soul Crystal - Stage 10"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4650,
+        "iconKey": "etc_crystal_green_i00",
+        "label": "Green Soul Crystal - Stage 10"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4661,
+        "iconKey": "etc_crystal_blue_i00",
+        "label": "Blue Soul Crystal - Stage 10"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2134,
+        "iconKey": "etc_bead_silver_i00",
+        "label": "Gemstone S"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      }
+    ],
+    "olymp-sa-buff": [
+      {
+        "entityKind": "item",
+        "canonicalId": 212,
+        "iconKey": "weapon_dasparions_staff_i00",
+        "label": "Staff of Evil Spirits"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 243,
+        "iconKey": "weapon_hell_knife_i00",
+        "label": "Hell Knife"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6580,
+        "iconKey": "weapon_dual_sword_i00",
+        "label": "Tallum Blade*Dark Legion's Edge"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4639,
+        "iconKey": "etc_crystal_red_i00",
+        "label": "Red Soul Crystal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1466,
+        "iconKey": "etc_spirit_bullet_silver_i00",
+        "label": "Soulshot: A-grade"
+      }
+    ],
+    "enchant": [
+      {
+        "entityKind": "item",
+        "canonicalId": 959,
+        "iconKey": "etc_scroll_of_enchant_weapon_i05",
+        "label": "Scroll: Enchant Weapon (S)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 960,
+        "iconKey": "etc_scroll_of_enchant_armor_i05",
+        "label": "Scroll: Enchant Armor (S)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6578,
+        "iconKey": "etc_blessed_scrl_of_ench_am_s_i05",
+        "label": "Blessed Scroll: Enchant Armor (S)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 955,
+        "iconKey": "etc_scroll_of_enchant_weapon_i01",
+        "label": "Scroll: Enchant Weapon (D)"
+      }
+    ],
+    "epic-jewerly": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6660,
+        "iconKey": "accessory_ring_of_queen_ant_i00",
+        "label": "Ring of Queen Ant"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6659,
+        "iconKey": "accessory_earring_of_zaken_i00",
+        "label": "Zaken's Earring"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6658,
+        "iconKey": "accessory_ring_of_baium_i00",
+        "label": "Ring of Baium"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6656,
+        "iconKey": "accessory_earring_of_antaras_i00",
+        "label": "Earring of Antharas"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6657,
+        "iconKey": "accessory_necklace_of_valakas_i00",
+        "label": "Necklace of Valakas"
+      }
+    ],
+    "recipe-soski": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1467,
+        "iconKey": "etc_spirit_bullet_gold_i00",
+        "label": "Soulshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1466,
+        "iconKey": "etc_spirit_bullet_silver_i00",
+        "label": "Soulshot: A-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1808,
+        "iconKey": "etc_recipe_black_i00",
+        "label": "Recipe: Soulshot (S)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3957,
+        "iconKey": "etc_recipe_black_i00",
+        "label": "Recipe: Blessed Spiritshot (S)"
+      }
+    ],
+    "resurse-v-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1890,
+        "iconKey": "etc_lump_white_i00",
+        "label": "Mithril Alloy"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1889,
+        "iconKey": "etc_compound_braid_i00",
+        "label": "Synthetic Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1885,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "High Grade Suede"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      }
+    ],
+    "enchant-skill-interlude": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6622,
+        "iconKey": "etc_codex_of_giant_i00",
+        "label": "Giant's Codex"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1323,
+        "iconKey": "skill1323",
+        "label": "Noblesse Blessing"
+      }
+    ],
+    "soul-crystal-mechanics": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5577,
+        "iconKey": "etc_crystal_red_i00",
+        "label": "Red Soul Crystal - Stage 11"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5578,
+        "iconKey": "etc_crystal_green_i00",
+        "label": "Green Soul Crystal - Stage 11"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5579,
+        "iconKey": "etc_crystal_blue_i00",
+        "label": "Blue Soul Crystal - Stage 11"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5908,
+        "iconKey": "etc_crystal_red_i00",
+        "label": "Red Soul Crystal - Stage 13"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5914,
+        "iconKey": "etc_crystal_blue_i00",
+        "label": "Blue Soul Crystal - Stage 13"
+      }
+    ],
+    "dual-weapon-craft": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6580,
+        "iconKey": "weapon_dual_sword_i00",
+        "label": "Tallum Blade*Dark Legion's Edge"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5706,
+        "iconKey": "weapon_dual_sword_i00",
+        "label": "Damascus*Damascus"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2626,
+        "iconKey": "weapon_dual_sword_i00",
+        "label": "Samurai Longsword*Samurai Longsword"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5126,
+        "iconKey": "etc_letter_blue_i00",
+        "label": "Dualsword Craft Stamp"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      }
+    ],
+    "mammon-weapon-exchange": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2500,
+        "iconKey": "weapon_dark_legions_edge_i00",
+        "label": "Dark Legion's Edge"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 212,
+        "iconKey": "weapon_dasparions_staff_i00",
+        "label": "Dasparion's Staff"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 164,
+        "iconKey": "weapon_elysian_i00",
+        "label": "Elysian"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 288,
+        "iconKey": "weapon_carnium_bow_i00",
+        "label": "Carnage Bow"
+      }
+    ],
+    "buff-in-lineage": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 1204,
+        "iconKey": "skill1204",
+        "label": "Wind Walk"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1086,
+        "iconKey": "skill1086",
+        "label": "Haste"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1085,
+        "iconKey": "skill1085",
+        "label": "Acumen"
+      }
+    ],
+    "heal-mechanics": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1539,
+        "iconKey": "etc_reagent_white_i00",
+        "label": "Greater Healing Potion"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1061,
+        "iconKey": "etc_potion_scarlet_i00",
+        "label": "Healing Potion"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      }
+    ],
+    "ancient-adena-gajd": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2133,
+        "iconKey": "etc_bead_red_i00",
+        "label": "Gemstone A"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2134,
+        "iconKey": "etc_bead_silver_i00",
+        "label": "Gemstone S"
+      }
+    ],
+    "all-sets-intelude": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6373,
+        "iconKey": "armor_t88_u_i00",
+        "label": "Imperial Crusader Breastplate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6379,
+        "iconKey": "armor_t89_ul_i00",
+        "label": "Draconic Leather Armor"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6383,
+        "iconKey": "armor_t90_ul_i00",
+        "label": "Major Arcana Robe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 365,
+        "iconKey": "armor_t74_u_i00",
+        "label": "Dark Crystal Breastplate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2382,
+        "iconKey": "armor_t77_ul_i00",
+        "label": "Tallum Plate Armor"
+      }
+    ],
+    "attack-speed-lineage-2": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 1086,
+        "iconKey": "skill1086",
+        "label": "Haste"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 271,
+        "iconKey": "skill0271",
+        "label": "Dance of the Warrior"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1467,
+        "iconKey": "etc_spirit_bullet_gold_i00",
+        "label": "Soulshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6580,
+        "iconKey": "weapon_dual_sword_i00",
+        "label": "Tallum Blade*Dark Legion's Edge"
+      }
+    ],
+    "clan-skills": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 373,
+        "iconKey": "skill0373",
+        "label": "Clan Lifeblood"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 379,
+        "iconKey": "skill0379",
+        "label": "Clan Guidance"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 391,
+        "iconKey": "skill0391",
+        "label": "Clan Imperium"
+      }
+    ],
+    "lineage2-rangs": [
+      {
+        "entityKind": "item",
+        "canonicalId": 7694,
+        "iconKey": "accessory_noblesse_tiara_i00",
+        "label": "Noblesse Tiara"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6611,
+        "iconKey": "weapon_the_sword_of_hero_i00",
+        "label": "Infinity Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      }
+    ],
+    "start-choice-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 2369,
+        "iconKey": "weapon_squires_sword_i00",
+        "label": "Squire's Sword"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1835,
+        "iconKey": "etc_spirit_bullet_white_i00",
+        "label": "Soulshot: No Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2509,
+        "iconKey": "etc_spell_shot_white_i00",
+        "label": "Spiritshot: No Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 736,
+        "iconKey": "etc_scroll_of_return_i00",
+        "label": "Scroll of Escape"
+      }
+    ],
+    "lineage-2-dark-attack": [
+      {
+        "entityKind": "item",
+        "canonicalId": 2508,
+        "iconKey": "etc_piece_bone_red_i00",
+        "label": "Cursed Bone"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      }
+    ],
+    "luchshie-klassy": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 7575,
+        "iconKey": "weapon_draconic_bow_i00",
+        "label": "Draconic Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6370,
+        "iconKey": "weapon_saint_spear_i00",
+        "label": "Saint Spear"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6367,
+        "iconKey": "weapon_angel_slayer_i00",
+        "label": "Angel Slayer"
+      }
+    ],
+    "gajd-zaken": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6659,
+        "iconKey": "accessory_earring_of_zaken_i00",
+        "label": "Zaken's Earring"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5577,
+        "iconKey": "etc_crystal_red_i00",
+        "label": "Red Soul Crystal - Stage 11"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 736,
+        "iconKey": "etc_scroll_of_return_i00",
+        "label": "Scroll of Escape"
+      }
+    ],
+    "kak-zarabotat-na-soskah": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1467,
+        "iconKey": "etc_spirit_bullet_gold_i00",
+        "label": "Soulshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1462,
+        "iconKey": "etc_crystal_gold_i00",
+        "label": "Crystal: S-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1461,
+        "iconKey": "etc_crystal_silver_i00",
+        "label": "Crystal: A-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      }
+    ],
+    "lineage-2-lags": [
+      {
+        "entityKind": "item",
+        "canonicalId": 736,
+        "iconKey": "etc_scroll_of_return_i00",
+        "label": "Scroll of Escape"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1538,
+        "iconKey": "etc_scroll_of_return_i01",
+        "label": "Blessed Scroll of Escape"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1539,
+        "iconKey": "etc_reagent_white_i00",
+        "label": "Greater Healing Potion"
+      }
+    ],
+    "command-channel": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 391,
+        "iconKey": "skill0391",
+        "label": "Clan Imperium"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 8871,
+        "iconKey": "etc_paper_black_i00",
+        "label": "Strategy Guide"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6656,
+        "iconKey": "accessory_earring_of_antaras_i00",
+        "label": "Earring of Antharas"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6657,
+        "iconKey": "accessory_necklace_of_valakas_i00",
+        "label": "Necklace of Valakas"
+      }
+    ],
+    "accuracy-evasion-lineage-2": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 1087,
+        "iconKey": "skill1087",
+        "label": "Agility"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 313,
+        "iconKey": "skill0313",
+        "label": "Snipe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4485,
+        "iconKey": "etc_dex_hena_i01",
+        "label": "Greater Dye of DEX"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 70,
+        "iconKey": "weapon_claymore_i00",
+        "label": "Claymore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 14,
+        "iconKey": "weapon_bow_i00",
+        "label": "Bow"
+      }
+    ],
+    "self-buffs-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6372,
+        "iconKey": "weapon_heavens_divider_i00",
+        "label": "Heaven's Divider"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6377,
+        "iconKey": "shield_imperial_crusader_shield_i00",
+        "label": "Imperial Crusader Shield"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 7575,
+        "iconKey": "weapon_draconic_bow_i00",
+        "label": "Draconic Bow"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 110,
+        "iconKey": "skill0110",
+        "label": "Ultimate Defense"
+      }
+    ],
+    "pole-area-attack-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6370,
+        "iconKey": "weapon_saint_spear_i00",
+        "label": "Saint Spear"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 98,
+        "iconKey": "weapon_halbard_i00",
+        "label": "Halberd"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 216,
+        "iconKey": "skill0216",
+        "label": "Polearm Mastery"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 14,
+        "iconKey": "weapon_bow_i00",
+        "label": "Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 70,
+        "iconKey": "weapon_claymore_i00",
+        "label": "Claymore"
+      }
+    ],
+    "basics-class": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4481,
+        "iconKey": "etc_str_hena_i01",
+        "label": "Greater Dye of STR"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4485,
+        "iconKey": "etc_dex_hena_i01",
+        "label": "Greater Dye of DEX"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4483,
+        "iconKey": "etc_con_hena_i01",
+        "label": "Greater Dye of CON"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4487,
+        "iconKey": "etc_int_hena_i01",
+        "label": "Greater Dye of INT"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4491,
+        "iconKey": "etc_wit_hena_i01",
+        "label": "Greater Dye of WIT"
+      }
+    ],
+    "chance-enchant-skills": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6622,
+        "iconKey": "etc_codex_of_giant_i00",
+        "label": "Giant's Codex"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1062,
+        "iconKey": "skill1062",
+        "label": "Berserker Spirit"
+      }
+    ],
+    "skill-cleanse": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6383,
+        "iconKey": "armor_t90_ul_i00",
+        "label": "Major Arcana Robe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      }
+    ],
+    "curse-death-link-formulas": [
+      {
+        "entityKind": "item",
+        "canonicalId": 2508,
+        "iconKey": "etc_piece_bone_red_i00",
+        "label": "Cursed Bone"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 14,
+        "iconKey": "weapon_bow_i00",
+        "label": "Bow"
+      }
+    ],
+    "field-of-massacre": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4044,
+        "iconKey": "etc_gem_clear_i00",
+        "label": "Thons"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 951,
+        "iconKey": "etc_scroll_of_enchant_weapon_i02",
+        "label": "Scroll: Enchant Weapon (C)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      }
+    ],
+    "stigma-of-shilen": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 212,
+        "iconKey": "weapon_dasparions_staff_i00",
+        "label": "Dasparion's Staff"
+      }
+    ],
+    "the-cemetery": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5011,
+        "iconKey": "etc_badge_gold_i00",
+        "label": "Star of Destiny"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4043,
+        "iconKey": "etc_gem_blue_i00",
+        "label": "Asofe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 952,
+        "iconKey": "etc_scroll_of_enchant_armor_i02",
+        "label": "Scroll: Enchant Armor (C)"
+      }
+    ],
+    "critical-damage-lineage-2": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 275,
+        "iconKey": "skill0275",
+        "label": "Dance of Fury"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 274,
+        "iconKey": "skill0274",
+        "label": "Dance of Fire"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 7575,
+        "iconKey": "weapon_draconic_bow_i00",
+        "label": "Draconic Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 14,
+        "iconKey": "weapon_bow_i00",
+        "label": "Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 70,
+        "iconKey": "weapon_claymore_i00",
+        "label": "Claymore"
+      }
+    ],
+    "cursed-weapon": [
+      {
+        "entityKind": "item",
+        "canonicalId": 8190,
+        "iconKey": "weapon_unique_zariche_i00",
+        "label": "Demonic Sword Zariche"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 8689,
+        "iconKey": "weapon_dual_sword_i00",
+        "label": "Blood Sword Akamanah"
+      }
+    ],
+    "debaff-hot-springs": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 1085,
+        "iconKey": "skill1085",
+        "label": "Acumen"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1086,
+        "iconKey": "skill1086",
+        "label": "Haste"
+      }
+    ],
+    "drop-penalty": [
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 959,
+        "iconKey": "etc_scroll_of_enchant_weapon_i05",
+        "label": "Scroll: Enchant Weapon (S)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      }
+    ],
+    "fishing-skills": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6535,
+        "iconKey": "etc_spirit_bullet_fish_i00",
+        "label": "Apprentice's Rod"
+      }
+    ],
+    "mage-damage": [
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2514,
+        "iconKey": "etc_spell_shot_gold_i00",
+        "label": "Spiritshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      }
+    ],
+    "drop-system": [
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6373,
+        "iconKey": "armor_t88_u_i00",
+        "label": "Imperial Crusader Breastplate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 959,
+        "iconKey": "etc_scroll_of_enchant_weapon_i05",
+        "label": "Scroll: Enchant Weapon (S)"
+      }
+    ],
+    "stana-lineage-2-guide": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 92,
+        "iconKey": "skill0092",
+        "label": "Shield Stun"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 100,
+        "iconKey": "skill0100",
+        "label": "Stun Attack"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1035,
+        "iconKey": "skill1035",
+        "label": "Mental Shield"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6383,
+        "iconKey": "armor_t90_ul_i00",
+        "label": "Major Arcana Robe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6659,
+        "iconKey": "accessory_earring_of_zaken_i00",
+        "label": "Zaken's Earring"
+      }
+    ],
+    "base-stats": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4481,
+        "iconKey": "etc_str_hena_i01",
+        "label": "Greater Dye of STR"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4485,
+        "iconKey": "etc_dex_hena_i01",
+        "label": "Greater Dye of DEX"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4487,
+        "iconKey": "etc_int_hena_i01",
+        "label": "Greater Dye of INT"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4491,
+        "iconKey": "etc_wit_hena_i01",
+        "label": "Greater Dye of WIT"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4489,
+        "iconKey": "etc_men_hena_i01",
+        "label": "Greater Dye of MEN"
+      }
+    ],
+    "makrosy": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1467,
+        "iconKey": "etc_spirit_bullet_gold_i00",
+        "label": "Soulshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 736,
+        "iconKey": "etc_scroll_of_return_i00",
+        "label": "Scroll of Escape"
+      }
+    ],
+    "skill-mirage": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 30,
+        "iconKey": "skill0030",
+        "label": "Backstab"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6367,
+        "iconKey": "weapon_angel_slayer_i00",
+        "label": "Angel Slayer"
+      }
+    ],
+    "skill-salvation": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 1016,
+        "iconKey": "skill1016",
+        "label": "Resurrection"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3936,
+        "iconKey": "etc_scroll_of_resurrection_i01",
+        "label": "Blessed Scroll of Resurrection"
+      }
+    ],
+    "shield-defence-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6377,
+        "iconKey": "shield_imperial_crusader_shield_i00",
+        "label": "Imperial Crusader Shield"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 641,
+        "iconKey": "shield_dark_crystal_shield_i00",
+        "label": "Dark Crystal Shield"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1040,
+        "iconKey": "skill1040",
+        "label": "Shield"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1243,
+        "iconKey": "skill1243",
+        "label": "Bless Shield"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 110,
+        "iconKey": "skill0110",
+        "label": "Ultimate Defense"
+      }
+    ],
+    "soulshots-spiritshots": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1467,
+        "iconKey": "etc_spirit_bullet_gold_i00",
+        "label": "Soulshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3952,
+        "iconKey": "etc_spell_shot_gold_i01",
+        "label": "Blessed Spiritshot: S-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1466,
+        "iconKey": "etc_spirit_bullet_silver_i00",
+        "label": "Soulshot: A-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3951,
+        "iconKey": "etc_spell_shot_silver_i01",
+        "label": "Blessed Spiritshot: A-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1465,
+        "iconKey": "etc_spirit_bullet_red_i00",
+        "label": "Soulshot: B-grade"
+      }
+    ],
+    "wit-in-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4491,
+        "iconKey": "etc_wit_hena_i01",
+        "label": "Greater Dye of WIT"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1085,
+        "iconKey": "skill1085",
+        "label": "Acumen"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6383,
+        "iconKey": "armor_t90_ul_i00",
+        "label": "Major Arcana Robe"
+      }
+    ],
+    "skill-zealot": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 420,
+        "iconKey": "skill0420",
+        "label": "Zealot"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6372,
+        "iconKey": "weapon_heavens_divider_i00",
+        "label": "Heaven's Divider"
+      }
+    ],
+    "gajd-spoil-40-50": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1889,
+        "iconKey": "etc_compound_braid_i00",
+        "label": "Synthetic Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      }
+    ],
+    "gear-exchange-merchants": [
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1458,
+        "iconKey": "etc_crystal_blue_i00",
+        "label": "Crystal: D-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1459,
+        "iconKey": "etc_crystal_green_i00",
+        "label": "Crystal: C-Grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2500,
+        "iconKey": "weapon_dark_legions_edge_i00",
+        "label": "Dark Legion's Edge"
+      }
+    ],
+    "gde-spoilit-kozhu-leather": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1882,
+        "iconKey": "etc_leather_i00",
+        "label": "Leather"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1867,
+        "iconKey": "etc_leather_brown_i00",
+        "label": "Animal Skin"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      }
+    ],
+    "rasy": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6373,
+        "iconKey": "armor_t88_u_i00",
+        "label": "Imperial Crusader Breastplate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6379,
+        "iconKey": "armor_t89_ul_i00",
+        "label": "Draconic Leather Armor"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6383,
+        "iconKey": "armor_t90_ul_i00",
+        "label": "Major Arcana Robe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6579,
+        "iconKey": "weapon_arcana_mace_i00",
+        "label": "Arcana Mace"
+      }
+    ],
+    "gajd-bounty-hunter": [
+      {
+        "entityKind": "item",
+        "canonicalId": 164,
+        "iconKey": "weapon_elysian_i00",
+        "label": "Elysian"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      }
+    ],
+    "chto-spoilit-50-60": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4043,
+        "iconKey": "etc_gem_blue_i00",
+        "label": "Asofe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4044,
+        "iconKey": "etc_gem_clear_i00",
+        "label": "Thons"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1871,
+        "iconKey": "etc_charcoal_i00",
+        "label": "Charcoal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1895,
+        "iconKey": "etc_metallic_fiber_i00",
+        "label": "Metallic Fiber"
+      }
+    ],
+    "chto-spoilit-60-70": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4041,
+        "iconKey": "etc_reagent_blue_i00",
+        "label": "Mold Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4039,
+        "iconKey": "etc_reagent_red_i00",
+        "label": "Mold Glue"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4040,
+        "iconKey": "etc_reagent_gold_i00",
+        "label": "Mold Lubricant"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4050,
+        "iconKey": "etc_jewel_box_i00",
+        "label": "Adamantite Ring Wire"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4049,
+        "iconKey": "etc_crystal_ball_gold_i00",
+        "label": "Adamantite Earring Gemstone"
+      }
+    ],
+    "spoil-alpen-buffalo": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6643,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Golden Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6644,
+        "iconKey": "etc_pouch_brown_i00",
+        "label": "Crystal Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      }
+    ],
+    "spoil-alpen-cougar": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6643,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Golden Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6644,
+        "iconKey": "etc_pouch_brown_i00",
+        "label": "Crystal Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4041,
+        "iconKey": "etc_reagent_blue_i00",
+        "label": "Mold Hardener"
+      }
+    ],
+    "gajd-spoil-1-20": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1867,
+        "iconKey": "etc_leather_brown_i00",
+        "label": "Animal Skin"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1872,
+        "iconKey": "etc_piece_bone_white_i00",
+        "label": "Animal Bone"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1865,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Varnish"
+      }
+    ],
+    "gajd-spoil-30-40": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1879,
+        "iconKey": "etc_oil_pot_black_i00",
+        "label": "Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1884,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Cord"
+      }
+    ],
+    "spoil-20-30lvl": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1869,
+        "iconKey": "etc_lump_gray_i00",
+        "label": "Iron Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1870,
+        "iconKey": "etc_coal_i00",
+        "label": "Coal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1864,
+        "iconKey": "etc_branch_gold_i00",
+        "label": "Stem"
+      }
+    ],
+    "klany": [
+      {
+        "entityKind": "item",
+        "canonicalId": 3874,
+        "iconKey": "etc_paper_white_i00",
+        "label": "Alliance Manifesto"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3870,
+        "iconKey": "etc_paper_blue_i00",
+        "label": "Seal of Aspiration"
+      }
+    ],
+    "destroyer-olympiad-gajd": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 420,
+        "iconKey": "skill0420",
+        "label": "Zealot"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6372,
+        "iconKey": "weapon_heavens_divider_i00",
+        "label": "Heaven's Divider"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 7575,
+        "iconKey": "weapon_draconic_bow_i00",
+        "label": "Draconic Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6373,
+        "iconKey": "armor_t88_u_i00",
+        "label": "Imperial Crusader Breastplate"
+      }
+    ],
+    "alpen-cougar-o-21503": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6643,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Golden Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6644,
+        "iconKey": "etc_pouch_brown_i00",
+        "label": "Crystal Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4041,
+        "iconKey": "etc_reagent_blue_i00",
+        "label": "Mold Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1867,
+        "iconKey": "etc_leather_brown_i00",
+        "label": "Animal Skin"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1872,
+        "iconKey": "etc_piece_bone_white_i00",
+        "label": "Animal Bone"
+      }
+    ],
+    "clan-halls": [
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 736,
+        "iconKey": "etc_scroll_of_return_i00",
+        "label": "Scroll of Escape"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1204,
+        "iconKey": "skill1204",
+        "label": "Wind Walk"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1086,
+        "iconKey": "skill1086",
+        "label": "Haste"
+      }
+    ],
+    "queen-ant": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6660,
+        "iconKey": "accessory_ring_of_queen_ant_i00",
+        "label": "Ring of Queen Ant"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 955,
+        "iconKey": "etc_scroll_of_enchant_weapon_i01",
+        "label": "Scroll: Enchant Weapon (D)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 951,
+        "iconKey": "etc_scroll_of_enchant_weapon_i02",
+        "label": "Scroll: Enchant Weapon (C)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4639,
+        "iconKey": "etc_crystal_red_i00",
+        "label": "Red Soul Crystal"
+      }
+    ],
+    "reczepty-na-resursy": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1808,
+        "iconKey": "etc_recipe_black_i00",
+        "label": "Recipe: Soulshot"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1889,
+        "iconKey": "etc_compound_braid_i00",
+        "label": "Synthetic Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      }
+    ],
+    "mammon-merchant-shop": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2133,
+        "iconKey": "etc_bead_red_i00",
+        "label": "Gemstone A"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2134,
+        "iconKey": "etc_bead_silver_i00",
+        "label": "Gemstone S"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4481,
+        "iconKey": "etc_str_hena_i01",
+        "label": "Greater Dye of STR"
+      }
+    ],
+    "pet-gear-upgrade": [
+      {
+        "entityKind": "item",
+        "canonicalId": 2375,
+        "iconKey": "etc_prefect_belt_i00",
+        "label": "Wolf Collar"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 3439,
+        "iconKey": "etc_pet_arms_i00",
+        "label": "Shining Canine"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2505,
+        "iconKey": "etc_pet_arms_i00",
+        "label": "Iron Canine"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2130,
+        "iconKey": "etc_crystal_ball_silver_i00",
+        "label": "Gemstone D"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      }
+    ],
+    "sealed-armor-a-s": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6674,
+        "iconKey": "armor_t88_u_i02",
+        "label": "Sealed Imperial Crusader Breastplate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6680,
+        "iconKey": "armor_t89_ul_i02",
+        "label": "Sealed Draconic Leather Armor"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6684,
+        "iconKey": "armor_t90_ul_i02",
+        "label": "Sealed Major Arcana Robe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      }
+    ],
+    "gde-spoilit-drevesnyj-ugol-charcoal": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1871,
+        "iconKey": "etc_charcoal_i00",
+        "label": "Charcoal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1879,
+        "iconKey": "etc_oil_pot_black_i00",
+        "label": "Cokes"
+      }
+    ],
+    "fishing": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6535,
+        "iconKey": "etc_spirit_bullet_fish_i00",
+        "label": "Apprentice's Rod"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6536,
+        "iconKey": "etc_spirit_bullet_fish_i01",
+        "label": "Wood Rod"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      }
+    ],
+    "mir-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 736,
+        "iconKey": "etc_scroll_of_return_i00",
+        "label": "Scroll of Escape"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      }
+    ],
+    "beast-farm-buff": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6643,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Golden Spice"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6644,
+        "iconKey": "etc_pouch_brown_i00",
+        "label": "Crystal Spice"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1204,
+        "iconKey": "skill1204",
+        "label": "Wind Walk"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1086,
+        "iconKey": "skill1086",
+        "label": "Haste"
+      }
+    ],
+    "pvp-lineage-2": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6660,
+        "iconKey": "accessory_ring_of_queen_ant_i00",
+        "label": "Ring of Queen Ant"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1323,
+        "iconKey": "skill1323",
+        "label": "Noblesse Blessing"
+      }
+    ],
+    "manor": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      }
+    ],
+    "gde-spoilit-kl-crafted-leather": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1882,
+        "iconKey": "etc_leather_i00",
+        "label": "Leather"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1884,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Cord"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5320,
+        "iconKey": "armor_t81_ul_i02",
+        "label": "Sealed Leather Armor of Nightmare"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5323,
+        "iconKey": "armor_t84_ul_i02",
+        "label": "Sealed Majestic Leather Armor"
+      }
+    ],
+    "gde-spoilit-stal-steel": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1869,
+        "iconKey": "etc_lump_gray_i00",
+        "label": "Iron Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1865,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Varnish"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1884,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Cord"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1890,
+        "iconKey": "etc_lump_white_i00",
+        "label": "Mithril Alloy"
+      }
+    ],
+    "gde-spoilit-shkuru-animal-skin": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1867,
+        "iconKey": "etc_leather_brown_i00",
+        "label": "Animal Skin"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1882,
+        "iconKey": "etc_leather_i00",
+        "label": "Leather"
+      }
+    ],
+    "gde-spoilit-stebel-stem": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1864,
+        "iconKey": "etc_branch_gold_i00",
+        "label": "Stem"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1878,
+        "iconKey": "etc_braided_hemp_i00",
+        "label": "Braided Hemp"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5220,
+        "iconKey": "etc_plate_blue_i00",
+        "label": "Metal Hardener"
+      }
+    ],
+    "gde-spoilit-lak-varnish": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1865,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Varnish"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1887,
+        "iconKey": "etc_potion_clear_i00",
+        "label": "Varnish of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5220,
+        "iconKey": "etc_plate_blue_i00",
+        "label": "Metal Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      }
+    ],
+    "dyes-and-symbols": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4481,
+        "iconKey": "etc_str_hena_i01",
+        "label": "Greater Dye of STR"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4485,
+        "iconKey": "etc_dex_hena_i01",
+        "label": "Greater Dye of DEX"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4487,
+        "iconKey": "etc_int_hena_i01",
+        "label": "Greater Dye of INT"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4491,
+        "iconKey": "etc_wit_hena_i01",
+        "label": "Greater Dye of WIT"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4483,
+        "iconKey": "etc_con_hena_i01",
+        "label": "Greater Dye of CON"
+      }
+    ],
+    "raid-boss": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6578,
+        "iconKey": "etc_blessed_scrl_of_ench_am_s_i05",
+        "label": "Blessed Scroll: Enchant Armor (S)"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6658,
+        "iconKey": "accessory_ring_of_baium_i00",
+        "label": "Ring of Baium"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6656,
+        "iconKey": "accessory_earring_of_antaras_i00",
+        "label": "Earring of Antharas"
+      }
+    ],
+    "enchanting-skills": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6622,
+        "iconKey": "etc_codex_of_giant_i00",
+        "label": "Giant's Codex"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1062,
+        "iconKey": "skill1062",
+        "label": "Berserker Spirit"
+      }
+    ],
+    "tatoo-limit": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4481,
+        "iconKey": "etc_str_hena_i01",
+        "label": "Greater Dye of STR"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4485,
+        "iconKey": "etc_dex_hena_i01",
+        "label": "Greater Dye of DEX"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4487,
+        "iconKey": "etc_int_hena_i01",
+        "label": "Greater Dye of INT"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4491,
+        "iconKey": "etc_wit_hena_i01",
+        "label": "Greater Dye of WIT"
+      }
+    ],
+    "augmentation": [
+      {
+        "entityKind": "item",
+        "canonicalId": 8762,
+        "iconKey": "etc_mineral_unique_i03",
+        "label": "Top-Grade Life Stone: level 76"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 8752,
+        "iconKey": "etc_mineral_rare_i03",
+        "label": "High-Grade Life Stone: level 76"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2132,
+        "iconKey": "etc_bead_green_i00",
+        "label": "Gemstone B"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      }
+    ],
+    "hero-skills": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 395,
+        "iconKey": "skill0395",
+        "label": "Heroic Miracle"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 396,
+        "iconKey": "skill0396",
+        "label": "Heroic Berserker"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1374,
+        "iconKey": "skill1374",
+        "label": "Heroic Valor"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1375,
+        "iconKey": "skill1375",
+        "label": "Heroic Grandeur"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1376,
+        "iconKey": "skill1376",
+        "label": "Heroic Dread"
+      }
+    ],
+    "hero-weapons": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6611,
+        "iconKey": "weapon_the_sword_of_hero_i00",
+        "label": "Infinity Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6619,
+        "iconKey": "weapon_the_bow_of_hero_i00",
+        "label": "Infinity Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6616,
+        "iconKey": "weapon_the_staff_of_hero_i00",
+        "label": "Infinity Scepter"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6615,
+        "iconKey": "weapon_the_hammer_of_hero_i00",
+        "label": "Infinity Stinger"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6620,
+        "iconKey": "weapon_the_dualsword_of_hero_i00",
+        "label": "Infinity Wing"
+      }
+    ],
+    "gde-spoilit-serebryanyj-slitok-silver-nugget": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1873,
+        "iconKey": "etc_silver_i00",
+        "label": "Silver Nugget"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1886,
+        "iconKey": "etc_silver_mold_i00",
+        "label": "Silver Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1895,
+        "iconKey": "etc_metallic_fiber_i00",
+        "label": "Metallic Fiber"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1893,
+        "iconKey": "etc_oriharukon_i00",
+        "label": "Oriharukon"
+      }
+    ],
+    "pvp-i-pve": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1467,
+        "iconKey": "etc_spirit_bullet_gold_i00",
+        "label": "Soulshot: S-grade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1323,
+        "iconKey": "skill1323",
+        "label": "Noblesse Blessing"
+      }
+    ],
+    "sealed-gloves-boots-b": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5290,
+        "iconKey": "armor_t74_g_i02",
+        "label": "Sealed Blue Wolf Gloves"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5291,
+        "iconKey": "armor_t74_b_i02",
+        "label": "Sealed Blue Wolf Boots"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5295,
+        "iconKey": "armor_t77_g_i02",
+        "label": "Sealed Doom Gloves"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      }
+    ],
+    "castle-siege": [
+      {
+        "entityKind": "item",
+        "canonicalId": 6373,
+        "iconKey": "armor_t88_u_i00",
+        "label": "Imperial Crusader Breastplate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      }
+    ],
+    "destroyer-guide": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 420,
+        "iconKey": "skill0420",
+        "label": "Zealot"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6372,
+        "iconKey": "weapon_heavens_divider_i00",
+        "label": "Heaven's Divider"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6370,
+        "iconKey": "weapon_saint_spear_i00",
+        "label": "Saint Spear"
+      }
+    ],
+    "kak-nastroit-manor-vladelcu-zamka": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      }
+    ],
+    "gde-spoilit-pletenyj-len-braided-hemp": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1878,
+        "iconKey": "etc_braided_hemp_i00",
+        "label": "Braided Hemp"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1864,
+        "iconKey": "etc_branch_gold_i00",
+        "label": "Stem"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1883,
+        "iconKey": "etc_mold_i00",
+        "label": "Steel Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1886,
+        "iconKey": "etc_silver_mold_i00",
+        "label": "Silver Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1889,
+        "iconKey": "etc_compound_braid_i00",
+        "label": "Compound Braid"
+      }
+    ],
+    "gde-spoilit-dmp-durable-metal-plate": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5550,
+        "iconKey": "etc_squares_wood_i00",
+        "label": "Durable Metal Plate"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1876,
+        "iconKey": "etc_mithril_ore_i00",
+        "label": "Mithril Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5549,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Metallic Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5551,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Leolin's Mold"
+      }
+    ],
+    "gde-spoilit-hgs-high-grade-suede": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1885,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "High Grade Suede"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1866,
+        "iconKey": "etc_suede_i00",
+        "label": "Suede"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1881,
+        "iconKey": "etc_powder_white_i00",
+        "label": "Coarse Bone Powder"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 8684,
+        "iconKey": "weapon_shyid_bow_i00",
+        "label": "Shyeed's Bow"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 8680,
+        "iconKey": "weapon_barakiel_axe_i00",
+        "label": "Barakiel's Axe"
+      }
+    ],
+    "gde-spoilit-metallicheskuyu-nit-metallic-thread": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5549,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Metallic Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1868,
+        "iconKey": "etc_skein_white_i00",
+        "label": "Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1869,
+        "iconKey": "etc_lump_gray_i00",
+        "label": "Iron Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5550,
+        "iconKey": "etc_squares_wood_i00",
+        "label": "Durable Metal Plate"
+      }
+    ],
+    "gde-spoilit-mifrilovuyu-rudu-mithril-ore": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1876,
+        "iconKey": "etc_mithril_ore_i00",
+        "label": "Mithril Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1890,
+        "iconKey": "etc_lump_white_i00",
+        "label": "Mithril Alloy"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1892,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Blacksmith's Frame"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5550,
+        "iconKey": "etc_squares_wood_i00",
+        "label": "Durable Metal Plate"
+      }
+    ],
+    "gde-spoilit-tons-thons": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4044,
+        "iconKey": "etc_gem_clear_i00",
+        "label": "Thons"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5553,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Arcsmith's Anvil"
+      }
+    ],
+    "gde-spoilit-prochnyj-shnurok-compound-braid": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1889,
+        "iconKey": "etc_compound_braid_i00",
+        "label": "Compound Braid"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1878,
+        "iconKey": "etc_braided_hemp_i00",
+        "label": "Braided Hemp"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1868,
+        "iconKey": "etc_skein_white_i00",
+        "label": "Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6366,
+        "iconKey": "weapon_imperial_staff_i00",
+        "label": "Imperial Staff"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 8687,
+        "iconKey": "weapon_hand_of_cabrio_i00",
+        "label": "Cabrio's Hand"
+      }
+    ],
+    "gde-spoilit-adamantitovyj-slitok-adamantite-nugget": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1877,
+        "iconKey": "etc_adamantite_i00",
+        "label": "Adamantite Nugget"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1888,
+        "iconKey": "etc_synthetic_cokes_i00",
+        "label": "Synthetic Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5551,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Leolin's Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1891,
+        "iconKey": "etc_artisans_frame_i00",
+        "label": "Artisan's Frame"
+      }
+    ],
+    "gde-spoilit-sinij-mold-mold-hardener": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4041,
+        "iconKey": "etc_reagent_blue_i00",
+        "label": "Mold Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4040,
+        "iconKey": "etc_reagent_gold_i00",
+        "label": "Mold Lubricant"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4047,
+        "iconKey": "etc_mold_i00",
+        "label": "Craftsman Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4045,
+        "iconKey": "etc_lump_yellow_i00",
+        "label": "Maestro Holder"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5552,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Warsmith's Mold"
+      }
+    ],
+    "gde-spoilit-kosti-animal-bone": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1872,
+        "iconKey": "etc_piece_bone_white_i00",
+        "label": "Animal Bone"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1881,
+        "iconKey": "etc_powder_white_i00",
+        "label": "Coarse Bone Powder"
+      }
+    ],
+    "gde-spoilit-kamennyj-ugol-coal": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1870,
+        "iconKey": "etc_coal_i00",
+        "label": "Coal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1879,
+        "iconKey": "etc_oil_pot_black_i00",
+        "label": "Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1883,
+        "iconKey": "etc_mold_i00",
+        "label": "Steel Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1894,
+        "iconKey": "etc_crafted_leather_i00",
+        "label": "Crafted Leather"
+      }
+    ],
+    "gde-spoilit-zheleznuyu-rudu-iron-ore": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1869,
+        "iconKey": "etc_lump_gray_i00",
+        "label": "Iron Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5220,
+        "iconKey": "etc_plate_blue_i00",
+        "label": "Metal Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1883,
+        "iconKey": "etc_mold_i00",
+        "label": "Steel Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5549,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Metallic Thread"
+      }
+    ],
+    "gde-spoilit-kukes-cokes": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1879,
+        "iconKey": "etc_oil_pot_black_i00",
+        "label": "Cokes"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1870,
+        "iconKey": "etc_coal_i00",
+        "label": "Coal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1871,
+        "iconKey": "etc_charcoal_i00",
+        "label": "Charcoal"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1886,
+        "iconKey": "etc_silver_mold_i00",
+        "label": "Silver Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1888,
+        "iconKey": "etc_synthetic_cokes_i00",
+        "label": "Synthetic Cokes"
+      }
+    ],
+    "gde-spoilit-orehi-oriharukon-ore": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1874,
+        "iconKey": "etc_oriharukon_ore_i00",
+        "label": "Oriharukon Ore"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1893,
+        "iconKey": "etc_oriharukon_i00",
+        "label": "Oriharukon"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1888,
+        "iconKey": "etc_synthetic_cokes_i00",
+        "label": "Synthetic Cokes"
+      }
+    ],
+    "gde-spoilit-zamshu-suede": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1866,
+        "iconKey": "etc_suede_i00",
+        "label": "Suede"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1885,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "High Grade Suede"
+      }
+    ],
+    "gde-spoilit-krasnyj-mold-mold-glue": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4039,
+        "iconKey": "etc_reagent_red_i00",
+        "label": "Mold Glue"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4040,
+        "iconKey": "etc_reagent_gold_i00",
+        "label": "Mold Lubricant"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4048,
+        "iconKey": "etc_silver_mold_i00",
+        "label": "Maestro Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5554,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Warsmith's Holder"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4046,
+        "iconKey": "etc_lump_dark_gray_i00",
+        "label": "Maestro Anvil Lock"
+      }
+    ],
+    "gde-spoilit-verevku-cord": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1884,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Cord"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1868,
+        "iconKey": "etc_skein_white_i00",
+        "label": "Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5551,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Leolin's Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1895,
+        "iconKey": "etc_metallic_fiber_i00",
+        "label": "Metallic Fiber"
+      }
+    ],
+    "gde-spoilit-nitki-thread": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1868,
+        "iconKey": "etc_skein_white_i00",
+        "label": "Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1884,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Cord"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5554,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Warsmith's Holder"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5549,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Metallic Thread"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1889,
+        "iconKey": "etc_compound_braid_i00",
+        "label": "Compound Braid"
+      }
+    ],
+    "gde-spoilit-zheltyj-mold-mold-lubricant": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4040,
+        "iconKey": "etc_reagent_gold_i00",
+        "label": "Mold Lubricant"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4041,
+        "iconKey": "etc_reagent_blue_i00",
+        "label": "Mold Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5553,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Arcsmith's Anvil"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4045,
+        "iconKey": "etc_lump_yellow_i00",
+        "label": "Maestro Holder"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4046,
+        "iconKey": "etc_lump_dark_gray_i00",
+        "label": "Maestro Anvil Lock"
+      }
+    ],
+    "castles": [
+      {
+        "entityKind": "item",
+        "canonicalId": 57,
+        "iconKey": "etc_adena_i00",
+        "label": "Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      }
+    ],
+    "buff-mental-shield-full-review": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 1035,
+        "iconKey": "skill1035",
+        "label": "Mental Shield"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 1304,
+        "iconKey": "skill1304",
+        "label": "Advanced Block"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6659,
+        "iconKey": "accessory_earring_of_zaken_i00",
+        "label": "Zaken's Earring"
+      }
+    ],
+    "mammon-weapon-upgrade": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2500,
+        "iconKey": "weapon_dark_legions_edge_i00",
+        "label": "Dark Legion's Edge"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6364,
+        "iconKey": "weapon_forgotten_blade_i00",
+        "label": "Forgotten Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2133,
+        "iconKey": "etc_bead_red_i00",
+        "label": "Gemstone A"
+      }
+    ],
+    "gde-spoilit-metallicheskoe-volokno-metallic-fiber": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1895,
+        "iconKey": "etc_metallic_fiber_i00",
+        "label": "Metallic Fiber"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1873,
+        "iconKey": "etc_silver_i00",
+        "label": "Silver Nugget"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1884,
+        "iconKey": "etc_skein_gray_i00",
+        "label": "Cord"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6680,
+        "iconKey": "armor_t89_ul_i02",
+        "label": "Sealed Draconic Leather Armor"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6684,
+        "iconKey": "armor_t90_ul_i02",
+        "label": "Sealed Major Arcana Robe"
+      }
+    ],
+    "gde-spoilit-otverditel-metalla-metal-hardener": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5220,
+        "iconKey": "etc_plate_blue_i00",
+        "label": "Metal Hardener"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1880,
+        "iconKey": "etc_lump_black_i00",
+        "label": "Steel"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1865,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "Varnish"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5286,
+        "iconKey": "weapon_berserker_blade_i00",
+        "label": "Berserker Blade"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 135,
+        "iconKey": "weapon_samurai_longsword_i00",
+        "label": "Samurai Longsword"
+      }
+    ],
+    "gde-spoilit-azof-asofe": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4043,
+        "iconKey": "etc_gem_blue_i00",
+        "label": "Asofe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4048,
+        "iconKey": "etc_silver_mold_i00",
+        "label": "Maestro Mold"
+      }
+    ],
+    "gde-spoilit-coarse-bone-powder": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1881,
+        "iconKey": "etc_powder_white_i00",
+        "label": "Coarse Bone Powder"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1872,
+        "iconKey": "etc_piece_bone_white_i00",
+        "label": "Animal Bone"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1887,
+        "iconKey": "etc_potion_clear_i00",
+        "label": "Varnish of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1885,
+        "iconKey": "etc_pouch_yellow_i00",
+        "label": "High Grade Suede"
+      }
+    ],
+    "gde-spoilit-enriyu-enria": [
+      {
+        "entityKind": "item",
+        "canonicalId": 4042,
+        "iconKey": "etc_gem_red_i00",
+        "label": "Enria"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4043,
+        "iconKey": "etc_gem_blue_i00",
+        "label": "Asofe"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 4047,
+        "iconKey": "etc_mold_i00",
+        "label": "Craftsman Mold"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5552,
+        "iconKey": "etc_blacksmiths_frame_i00",
+        "label": "Warsmith's Mold"
+      }
+    ],
+    "gde-spoilit-sop-stone-of-purity": [
+      {
+        "entityKind": "item",
+        "canonicalId": 1875,
+        "iconKey": "etc_crystal_ball_white_i00",
+        "label": "Stone of Purity"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 1887,
+        "iconKey": "etc_potion_clear_i00",
+        "label": "Varnish of Purity"
+      }
+    ],
+    "seven-sings": [
+      {
+        "entityKind": "item",
+        "canonicalId": 5575,
+        "iconKey": "etc_ancient_adena_i00",
+        "label": "Ancient Adena"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2133,
+        "iconKey": "etc_bead_red_i00",
+        "label": "Gemstone A"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 2134,
+        "iconKey": "etc_bead_silver_i00",
+        "label": "Gemstone S"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 5126,
+        "iconKey": "etc_letter_blue_i00",
+        "label": "Dualsword Craft Stamp"
+      }
+    ],
+    "aggro-lineage-2": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 28,
+        "iconKey": "skill0028",
+        "label": "Aggression"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 18,
+        "iconKey": "skill0018",
+        "label": "Aura of Hate"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 110,
+        "iconKey": "skill0110",
+        "label": "Ultimate Defense"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6377,
+        "iconKey": "shield_imperial_crusader_shield_i00",
+        "label": "Imperial Crusader Shield"
+      }
+    ],
+    "monster-position": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 30,
+        "iconKey": "skill0030",
+        "label": "Backstab"
+      },
+      {
+        "entityKind": "skill",
+        "canonicalId": 216,
+        "iconKey": "skill0216",
+        "label": "Polearm Mastery"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6370,
+        "iconKey": "weapon_saint_spear_i00",
+        "label": "Saint Spear"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 6367,
+        "iconKey": "weapon_angel_slayer_i00",
+        "label": "Angel Slayer"
+      }
+    ],
+    "vicious-stance": [
+      {
+        "entityKind": "skill",
+        "canonicalId": 312,
+        "iconKey": "skill0312",
+        "label": "Vicious Stance"
+      },
+      {
+        "entityKind": "item",
+        "canonicalId": 7575,
+        "iconKey": "weapon_draconic_bow_i00",
+        "label": "Draconic Bow"
+      }
+    ]
+  }
+}

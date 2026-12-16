@@ -1,0 +1,367 @@
+{
+  "chronicle": "Interlude C6",
+  "source": "database/kaos-atlas.sqlite (l2_items + l2_drops + l2_npcs) & verified Lineage II Interlude C6 passive skill data",
+  "note": "Boss Jewelry are individual epic accessories in Interlude C6 and do NOT possess artificial set bonuses.",
+  "jewels": [
+    {
+      "itemId": 6657,
+      "slug": "necklace-of-valakas",
+      "name": "Necklace of Valakas",
+      "slot": "NECK",
+      "grade": "S",
+      "mDef": 95,
+      "mpBonus": 42,
+      "weight": 150,
+      "iconFile": "accessory_necklace_of_valakas_i00.png",
+      "effects": {
+        "pt": [
+          "HP Máximo +445",
+          "P.Atk +4% · M.Atk +8% · Chance de Crítico Mágico +100% (×2)",
+          "Redução de Reuse Delay de habilidades -10%",
+          "Resistência a Sleep +40% · Ataque de Sleep +40%",
+          "Resistência a Fogo +15 · Reflete 5% do dano físico corpo a corpo"
+        ],
+        "en": [
+          "Max HP +445",
+          "P.Atk +4% · M.Atk +8% · Magic Critical Rate +100% (×2)",
+          "Skill Reuse Delay -10%",
+          "Sleep Resistance +40% · Sleep Attack +40%",
+          "Fire Resistance +15 · Reflects 5% melee physical damage"
+        ],
+        "ru": [
+          "Макс. HP +445",
+          "Физ. Атк. +4% · Маг. Атк. +8% · Шанс маг. крита ×2",
+          "Время перезарядки умений -10%",
+          "Сопротивление усыплению +40% · Шанс усыпления +40%",
+          "Защита от огня +15 · Отражает 5% урона в ближнем бою"
+        ],
+        "es": [
+          "HP Máximo +445",
+          "P.Atk +4% · M.Atk +8% · Prob. Crítico Mágico ×2",
+          "Reducción de reutilización de skills -10%",
+          "Resistencia a Sleep +40% · Ataque de Sleep +40%",
+          "Resistencia a Fuego +15 · Refleja 5% del daño físico cuerpo a cuerpo"
+        ]
+      },
+      "boss": {
+        "npcId": 29028,
+        "name": "Valakas",
+        "level": 85,
+        "location": "Forge of the Gods (Hall of Flames)",
+        "dropChancePct": 100,
+        "respawnRetail": "11 dias (retail C6)",
+        "questId": 618
+      }
+    },
+    {
+      "itemId": 6656,
+      "slug": "earring-of-antharas",
+      "name": "Earring of Antharas",
+      "slot": "EARRING",
+      "grade": "S",
+      "mDef": 71,
+      "mpBonus": 31,
+      "weight": 150,
+      "iconFile": "accessory_earring_of_antaras_i00.png",
+      "effects": {
+        "pt": [
+          "Cura recebida +10% · Vampiric Rage +4% (dreno de HP)",
+          "Consumo de MP de habilidades -5%",
+          "Resistência a Bleed +40% · Ataque de Bleed +40%",
+          "Resistência a Stun +30% · Ataque de Stun +30%",
+          "Resistência a Mental +30% · Ataque Mental +30% · Resistência a Terra +15"
+        ],
+        "en": [
+          "Heal Power received +10% · Vampiric Rage +4%",
+          "Skill MP Consumption -5%",
+          "Bleed Resistance +40% · Bleed Attack +40%",
+          "Stun Resistance +30% · Stun Attack +30%",
+          "Mental Resistance +30% · Mental Attack +30% · Earth Resistance +15"
+        ],
+        "ru": [
+          "Эффективность лечения +10% · Вампиризм +4%",
+          "Расход MP умений -5%",
+          "Защита/шанс кровотечения +40%",
+          "Защита/шанс оглушения +30%",
+          "Ментальная защита/атака +30% · Защита от земли +15"
+        ],
+        "es": [
+          "Curación recibida +10% · Vampiric Rage +4%",
+          "Consumo de MP en skills -5%",
+          "Resistencia/Ataque de Bleed +40%",
+          "Resistencia/Ataque de Stun +30%",
+          "Resistencia/Ataque Mental +30% · Resistencia a Tierra +15"
+        ]
+      },
+      "boss": {
+        "npcId": 29019,
+        "name": "Antharas",
+        "level": 79,
+        "location": "Antharas' Lair (Heart of Warding)",
+        "dropChancePct": 100,
+        "respawnRetail": "8 dias + 8h (retail C6)",
+        "questId": 337
+      }
+    },
+    {
+      "itemId": 6658,
+      "slug": "ring-of-baium",
+      "name": "Ring of Baium",
+      "slot": "RING",
+      "grade": "S",
+      "mDef": 48,
+      "mpBonus": 21,
+      "weight": 150,
+      "iconFile": "accessory_ring_of_baium_i00.png",
+      "effects": {
+        "pt": [
+          "Dano Crítico Físico +15% · Accuracy +2",
+          "Atk. Spd. +4% · Casting Spd. +4%",
+          "Resistência a Poison +40% · Ataque de Poison +40%",
+          "Resistência a Hold (Root) +30% · Ataque de Hold +30%"
+        ],
+        "en": [
+          "Critical Damage +15% · Accuracy +2",
+          "Atk. Spd. +4% · Casting Spd. +4%",
+          "Poison Resistance +40% · Poison Attack +40%",
+          "Hold (Root) Resistance +30% · Hold Attack +30%"
+        ],
+        "ru": [
+          "Сила крит. удара +15% · Точность +2",
+          "Скор. атаки +4% · Скор. магии +4%",
+          "Защита/шанс отравления +40%",
+          "Защита/шанс удержания (Root) +30%"
+        ],
+        "es": [
+          "Daño Crítico Físico +15% · Precisión +2",
+          "Atk. Spd. +4% · Casting Spd. +4%",
+          "Resistencia/Ataque de Veneno +40%",
+          "Resistencia/Ataque de Hold (Root) +30%"
+        ]
+      },
+      "boss": {
+        "npcId": 29020,
+        "name": "Baium",
+        "level": 75,
+        "location": "Tower of Insolence (14F)",
+        "dropChancePct": 100,
+        "respawnRetail": "5 dias + 8h (retail C6)",
+        "questId": 348
+      }
+    },
+    {
+      "itemId": 6659,
+      "slug": "zakens-earring",
+      "name": "Zaken's Earring",
+      "slot": "EARRING",
+      "grade": "S",
+      "mDef": 71,
+      "mpBonus": 31,
+      "weight": 150,
+      "iconFile": "accessory_earring_of_zaken_i00.png",
+      "effects": {
+        "pt": [
+          "Cura recebida +10% · Vampiric Rage +4% (dreno de HP)",
+          "Resistência a Bleed +30% · Ataque de Bleed +30%",
+          "Resistência a Stun +20% · Ataque de Stun +20%",
+          "Resistência a Mental +20% · Ataque Mental +20%"
+        ],
+        "en": [
+          "Heal Power received +10% · Vampiric Rage +4%",
+          "Bleed Resistance +30% · Bleed Attack +30%",
+          "Stun Resistance +20% · Stun Attack +20%",
+          "Mental Resistance +20% · Mental Attack +20%"
+        ],
+        "ru": [
+          "Эффективность лечения +10% · Вампиризм +4%",
+          "Защита/шанс кровотечения +30%",
+          "Защита/шанс оглушения +20%",
+          "Ментальная защита/атака +20%"
+        ],
+        "es": [
+          "Curación recibida +10% · Vampiric Rage +4%",
+          "Resistencia/Ataque de Bleed +30%",
+          "Resistencia/Ataque de Stun +20%",
+          "Resistencia/Ataque Mental +20%"
+        ]
+      },
+      "boss": {
+        "npcId": 29022,
+        "name": "Zaken",
+        "level": 60,
+        "location": "Devil's Isle (Pirate Ship)",
+        "dropChancePct": 100,
+        "respawnRetail": "48h ± 4h (retail C6)",
+        "questId": null
+      }
+    },
+    {
+      "itemId": 8191,
+      "slug": "frintezzas-necklace",
+      "name": "Frintezza's Necklace",
+      "slot": "NECK",
+      "grade": "A",
+      "mDef": 95,
+      "mpBonus": 42,
+      "weight": 150,
+      "iconFile": "accessory_necklace_of_frintessa_i00.png",
+      "effects": {
+        "pt": [
+          "Redução de Reuse Delay de habilidades -5%",
+          "Resistência a Sleep +15% · Poison +25% · Bleed +25%",
+          "Resistência a Paralysis +15% · Stun +15%",
+          "Ataque de Sleep/Paralysis/Stun +15% · Poison/Bleed +25%",
+          "Resistência a Trevas (Dark) +15 · Reflete 4% do dano físico"
+        ],
+        "en": [
+          "Skill Reuse Delay -5%",
+          "Sleep Resistance +15% · Poison +25% · Bleed +25%",
+          "Paralysis Resistance +15% · Stun +15%",
+          "Sleep/Paralysis/Stun Attack +15% · Poison/Bleed +25%",
+          "Dark Resistance +15 · Reflects 4% melee physical damage"
+        ],
+        "ru": [
+          "Время перезарядки умений -5%",
+          "Защита от сна +15% · Яд +25% · Кровотечение +25%",
+          "Защита от паралича +15% · Оглушение +15%",
+          "Атака сном/параличом/станом +15% · Яд/кровотечение +25%",
+          "Защита от тьмы +15 · Отражает 4% физ. урона"
+        ],
+        "es": [
+          "Reducción de reutilización de skills -5%",
+          "Resistencia a Sleep +15% · Veneno +25% · Bleed +25%",
+          "Resistencia a Parálisis +15% · Stun +15%",
+          "Ataque Sleep/Parálisis/Stun +15% · Veneno/Bleed +25%",
+          "Resistencia a Oscuridad +15 · Refleja 4% daño físico"
+        ]
+      },
+      "boss": {
+        "npcId": 29047,
+        "name": "Scarlet van Halisha (Frintezza)",
+        "level": 80,
+        "location": "Imperial Tomb (Last Imperial Prince's Tomb)",
+        "dropChancePct": 100,
+        "respawnRetail": "48h + janela (retail C6)",
+        "questId": 654
+      }
+    },
+    {
+      "itemId": 6661,
+      "slug": "earring-of-orfen",
+      "name": "Earring of Orfen",
+      "slot": "EARRING",
+      "grade": "A",
+      "mDef": 71,
+      "mpBonus": 31,
+      "weight": 150,
+      "iconFile": "accessory_earring_of_orfen_i00.png",
+      "effects": {
+        "pt": [
+          "Cura recebida +6%",
+          "Resistência a Bleed +20% · Ataque de Bleed +20%"
+        ],
+        "en": [
+          "Heal Power received +6%",
+          "Bleed Resistance +20% · Bleed Attack +20%"
+        ],
+        "ru": [
+          "Эффективность лечения +6%",
+          "Защита/шанс кровотечения +20%"
+        ],
+        "es": [
+          "Curación recibida +6%",
+          "Resistencia/Ataque de Bleed +20%"
+        ]
+      },
+      "boss": {
+        "npcId": 29014,
+        "name": "Orfen",
+        "level": 50,
+        "location": "Sea of Spores",
+        "dropChancePct": 30,
+        "respawnRetail": "33h ± 4h (retail C6)",
+        "questId": null
+      }
+    },
+    {
+      "itemId": 6662,
+      "slug": "ring-of-core",
+      "name": "Ring of Core",
+      "slot": "RING",
+      "grade": "A",
+      "mDef": 48,
+      "mpBonus": 21,
+      "weight": 150,
+      "iconFile": "accessory_ring_of_core_i00.png",
+      "effects": {
+        "pt": [
+          "Accuracy +1",
+          "Resistência a Poison +20% · Ataque de Poison +20%"
+        ],
+        "en": [
+          "Accuracy +1",
+          "Poison Resistance +20% · Poison Attack +20%"
+        ],
+        "ru": [
+          "Точность +1",
+          "Защита/шанс отравления +20%"
+        ],
+        "es": [
+          "Precisión +1",
+          "Resistencia/Ataque de Veneno +20%"
+        ]
+      },
+      "boss": {
+        "npcId": 29006,
+        "name": "Core",
+        "level": 50,
+        "location": "Cruma Tower (3F)",
+        "dropChancePct": 30,
+        "respawnRetail": "36h ± 4h (retail C6)",
+        "questId": null
+      }
+    },
+    {
+      "itemId": 6660,
+      "slug": "ring-of-queen-ant",
+      "name": "Ring of Queen Ant",
+      "slot": "RING",
+      "grade": "B",
+      "mDef": 48,
+      "mpBonus": 21,
+      "weight": 150,
+      "iconFile": "accessory_ring_of_queen_ant_i00.png",
+      "effects": {
+        "pt": [
+          "Dano Crítico Físico +15% · Accuracy +2",
+          "Resistência a Poison +30% · Ataque de Poison +30%",
+          "Resistência a Hold (Root) +20% · Ataque de Hold +20%"
+        ],
+        "en": [
+          "Critical Damage +15% · Accuracy +2",
+          "Poison Resistance +30% · Poison Attack +30%",
+          "Hold (Root) Resistance +20% · Hold Attack +20%"
+        ],
+        "ru": [
+          "Сила крит. удара +15% · Точность +2",
+          "Защита/шанс отравления +30%",
+          "Защита/шанс удержания (Root) +20%"
+        ],
+        "es": [
+          "Daño Crítico Físico +15% · Precisión +2",
+          "Resistencia/Ataque de Veneno +30%",
+          "Resistencia/Ataque de Hold (Root) +20%"
+        ]
+      },
+      "boss": {
+        "npcId": 29001,
+        "name": "Queen Ant",
+        "level": 40,
+        "location": "Ant Nest (Queen's Chamber)",
+        "dropChancePct": 30,
+        "respawnRetail": "24h ± 4h (retail C6)",
+        "questId": null
+      }
+    }
+  ]
+}

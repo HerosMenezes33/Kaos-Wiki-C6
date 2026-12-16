@@ -1,0 +1,39 @@
+{
+  "assetInv": {
+    "items": 194,
+    "monsters": 38,
+    "maps": 1,
+    "ui": 3,
+    "uiFiles": [
+      "placeholder-item.svg",
+      "placeholder-npc.svg",
+      "placeholder-quest.svg"
+    ],
+    "mapsFiles": [
+      "aden-interlude.jpg"
+    ]
+  },
+  "metrics": {
+    "/sets": {
+      "loadMs": 720,
+      "imgCount": 0,
+      "brokenImgsCount": 0,
+      "hasTechJargon": true,
+      "bodyHeight": 1080
+    },
+    "/items": {
+      "loadMs": 598,
+      "imgCount": 16,
+      "brokenImgsCount": 0,
+      "hasTechJargon": false,
+      "bodyHeight": 1080
+    },
+    "/skills": {
+      "loadMs": 549,
+      "imgCount": 16,
+      "brokenImgsCount": 0,
+      "hasTechJargon": false,
+      "bodyHeight": 1080
+    }
+  }
+}

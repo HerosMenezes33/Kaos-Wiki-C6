@@ -1,0 +1,141 @@
+{
+  "generatedAt": "2026-12-13T06:18:03.552Z",
+  "chronicle": "Interlude C6",
+  "source": "cuteshaun/lineage2-api (aCis + .dat Interlude)",
+  "note": "Os números divulgados pela L2API não representam limite máximo nem prova automática de equivalência 100% PTS.",
+  "advertisedVsVerified": {
+    "items": {
+      "advertised": 9206,
+      "verifiedImported": 9206,
+      "delta": 0
+    },
+    "npcs": {
+      "advertised": 6472,
+      "verifiedImported": 6472,
+      "delta": 0
+    },
+    "monsters": {
+      "advertised": 3150,
+      "verifiedImported": 3150,
+      "delta": 0
+    },
+    "dropsAndSpoils": {
+      "advertised": 40878,
+      "verifiedImported": 29531,
+      "dropsOnly": 24918,
+      "spoilsOnly": 4613,
+      "spawnsVerifiedImported": 40878,
+      "auditFinding": "Divergência documental detectada: 40.878 corresponde exatamente aos registros de spawns (spawns.json); os registros reais de Drop+Spoil somam 29.531 (24.918 drops + 4.613 spoils em 2.376 tabelas)."
+    },
+    "quests": {
+      "advertised": 329,
+      "verifiedImported": 329,
+      "delta": 0
+    },
+    "classes": {
+      "advertised": 89,
+      "verifiedImported": 89,
+      "delta": 0
+    },
+    "armorSets": {
+      "advertised": 51,
+      "verifiedImported": 51,
+      "withNumericPDef": 51,
+      "delta": 0
+    },
+    "hennas": {
+      "advertised": 180,
+      "verifiedImported": 180,
+      "delta": 0
+    },
+    "locations": {
+      "advertised": 209,
+      "verifiedImported": 209,
+      "delta": 0
+    },
+    "regions": {
+      "advertised": 19,
+      "verifiedImported": 19,
+      "delta": 0
+    }
+  },
+  "extraDatasetsImported": {
+    "skillsLevelRows": 15308,
+    "uniqueSkills": 2651,
+    "recipes": 871,
+    "raidBosses": 223,
+    "buylists": 463,
+    "multisells": 11,
+    "spellbooks": 334
+  },
+  "beforeVsAfter": {
+    "items": {
+      "before": 1259,
+      "after": 9206
+    },
+    "npcs": {
+      "before": 476,
+      "after": 6472
+    },
+    "monsters": {
+      "before": 38,
+      "after": 3150
+    },
+    "dropSpoilEntries": {
+      "before": 643,
+      "after": 29531
+    },
+    "spawnPoints": {
+      "before": 38,
+      "after": 40878
+    },
+    "quests": {
+      "before": 265,
+      "after": 329
+    },
+    "skillsUnique": {
+      "before": 621,
+      "after": 2651
+    },
+    "recipes": {
+      "before": 43,
+      "after": 871
+    },
+    "armorSets": {
+      "before": 46,
+      "after": 51
+    },
+    "armorSetsNumericPDef": {
+      "before": 4,
+      "after": 51
+    },
+    "hennas": {
+      "before": 0,
+      "after": 180
+    },
+    "locationsWithXYZ": {
+      "before": 0,
+      "after": 209
+    },
+    "regions": {
+      "before": 0,
+      "after": 19
+    }
+  },
+  "validationOk": true,
+  "conflictsLogged": 11,
+  "assetStats": {
+    "totalItems": 9206,
+    "itemsWithIconRef": 9173,
+    "itemsMissingIconRef": 33,
+    "itemsMatchedLocalAsset": 0,
+    "itemsPendingCommercialIcon": 9173,
+    "totalUniqueSkills": 2651,
+    "skillsWithIconRef": 816,
+    "totalHennas": 180,
+    "hennasWithIconRef": 171,
+    "totalMonsters": 3150,
+    "monstersMatchedLocalPortrait": 38,
+    "monstersPendingPortrait": 3112
+  }
+}

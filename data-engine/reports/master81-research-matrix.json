@@ -1,0 +1,604 @@
+{
+  "generatedAt": "2026-12-13T07:32:22.505Z",
+  "newlyAuditedSources": [
+    {
+      "id": "l2-hub",
+      "name": "L2 Hub",
+      "url": "https://www.l2-hub.com/",
+      "finalUrl": "https://www.l2-hub.com/",
+      "httpStatus": 200,
+      "accessBlocked": false,
+      "error": null,
+      "robots": {
+        "status": 200,
+        "ok": true,
+        "preview": "User-agent: *\r\nAllow: /\r\nAllow: /api/servers\r\nDisallow: /api/\r\n\r\nSitemap: https://www.l2-hub.com/sitemap.xml\r\n"
+      },
+      "title": "L2 Hub | Lineage 2 Interlude database, craft planner and guides",
+      "headings": [
+        "Lineage 2 Interlude database and craft planner",
+        "Tools",
+        "High grade weapon crafts",
+        "Look up"
+      ],
+      "linksSample": [
+        {
+          "text": "L2 Hub",
+          "href": "/"
+        },
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Start here",
+          "href": "/start"
+        },
+        {
+          "text": "Craft planner",
+          "href": "/craft"
+        },
+        {
+          "text": "Where to hunt",
+          "href": "/hunt"
+        },
+        {
+          "text": "What to spoil",
+          "href": "/spoil"
+        },
+        {
+          "text": "AOE hunting",
+          "href": "/aoe"
+        },
+        {
+          "text": "Leveling by class",
+          "href": "/leveling"
+        },
+        {
+          "text": "Seller toolkit",
+          "href": "/seller"
+        },
+        {
+          "text": "Compare gear",
+          "href": "/compare"
+        },
+        {
+          "text": "Servers",
+          "href": "/servers"
+        },
+        {
+          "text": "✉Forum",
+          "href": "/forum"
+        },
+        {
+          "text": "Items",
+          "href": "/items"
+        },
+        {
+          "text": "Monsters",
+          "href": "/mobs"
+        },
+        {
+          "text": "Raid bosses",
+          "href": "/raids"
+        },
+        {
+          "text": "Quests",
+          "href": "/quests"
+        },
+        {
+          "text": "Zones",
+          "href": "/zones"
+        },
+        {
+          "text": "Classes and skills",
+          "href": "/classes"
+        },
+        {
+          "text": "Beast Farm",
+          "href": "/guide/beast"
+        },
+        {
+          "text": "Seven Signs",
+          "href": "/guide/signs"
+        },
+        {
+          "text": "Fishing",
+          "href": "/guide/fishing"
+        },
+        {
+          "text": "Dyes",
+          "href": "/guide/dyes"
+        },
+        {
+          "text": "Soul crystals",
+          "href": "/guide/soul"
+        },
+        {
+          "text": "☘Manor",
+          "href": "/guide/manor"
+        },
+        {
+          "text": "⚑Clan skills",
+          "href": "/guide/clan"
+        }
+      ],
+      "apiHitsCount": 14,
+      "apiHitsSample": [
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/shops.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/items.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/itemquests.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/gearmeta.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/infolite.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/boxes.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/mobs.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/recipes.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/spawnidx.json?v=fb54d7a241"
+        },
+        {
+          "status": 200,
+          "url": "https://www.l2-hub.com/data/drops.json?v=fb54d7a241"
+        }
+      ],
+      "textPreview": "Skip to content\nL2 Hub\n/\nInterlude (C6)\nC1\nC2 (soon)\nC3 (soon)\nC4 (soon)\nC5 (soon)\nKamael (C7) (soon)\nGracia (soon)\nHigh Five (soon)\nMy character\nSet your server rates\nEN\nRU\nLT\nES\nPT\nPL\nEL\nPLAN\nHome\nStart here\nCraft planner\nWhere to hunt\nWhat to spoil\nAOE hunting\nLeveling by class\nSeller toolkit\nCompare gear\nServers\n✉\nForum\nDATABASE\nItems\nMonsters\nRaid bosses\nQuests\nZones\nGUIDES\nClasses and skills\nBeast Farm\nSeven Signs\nFishing\nDyes\nSoul crystals\n☘\nManor\n⚑\nClan skills\n↗\nExp calculator\n∑\nStats calculator\n➤\nTravel planner\n✦\nAugmentation\n⚙\nShots calculator\nEnchanting\nSpecial abilities\nArmor sets\nDimensional Rift\nCommands and stats\nSETTINGS\nMy character\nServer rates\nMy account\nDrop, spoil and ad"
+    },
+    {
+      "id": "l2db-pro",
+      "name": "L2DB.PRO",
+      "url": "https://l2db.pro/",
+      "finalUrl": "https://l2db.pro/",
+      "httpStatus": 200,
+      "accessBlocked": false,
+      "error": null,
+      "robots": {
+        "status": 200,
+        "ok": true,
+        "preview": "User-agent: *\nAllow: /\n\nSitemap: https://l2db.pro/sitemap.xml\n"
+      },
+      "title": "Lineage 2 Database and Tools: C1, C2, C4, Interlude, High Five | L2DB",
+      "headings": [
+        "Choose your chronicle",
+        "Items",
+        "Monsters",
+        "Quests",
+        "Tools",
+        "Analytics cookies",
+        "What is the issue?"
+      ],
+      "linksSample": [
+        {
+          "text": "Interlude",
+          "href": "/interlude/"
+        },
+        {
+          "text": "Harbingers of War",
+          "href": "/c1/"
+        },
+        {
+          "text": "Age of Splendor",
+          "href": "/c2/"
+        },
+        {
+          "text": "Scions of Destiny",
+          "href": "/c4/"
+        },
+        {
+          "text": "Interlude",
+          "href": "/interlude/"
+        },
+        {
+          "text": "High Five",
+          "href": "/h5/"
+        },
+        {
+          "text": "Classes",
+          "href": "/interlude/classes"
+        },
+        {
+          "text": "Map",
+          "href": "/imap/imap.html"
+        },
+        {
+          "text": "Swords",
+          "href": "/interlude/items/weapons/swords"
+        },
+        {
+          "text": "Two-handed swords",
+          "href": "/interlude/items/weapons/two-handed-swords"
+        },
+        {
+          "text": "Blunt",
+          "href": "/interlude/items/weapons/blunt"
+        },
+        {
+          "text": "Two-handed blunt",
+          "href": "/interlude/items/weapons/two-handed-blunt"
+        },
+        {
+          "text": "Daggers",
+          "href": "/interlude/items/weapons/daggers"
+        },
+        {
+          "text": "Dual swords",
+          "href": "/interlude/items/weapons/dual-swords"
+        },
+        {
+          "text": "Fist weapons",
+          "href": "/interlude/items/weapons/fist-weapons"
+        },
+        {
+          "text": "Bows",
+          "href": "/interlude/items/weapons/bows"
+        },
+        {
+          "text": "Polearms",
+          "href": "/interlude/items/weapons/polearms"
+        },
+        {
+          "text": "Special",
+          "href": "/interlude/items/weapons/special"
+        },
+        {
+          "text": "Sets",
+          "href": "/interlude/items/armor/sets"
+        },
+        {
+          "text": "Helmets",
+          "href": "/interlude/items/armor/helmets"
+        },
+        {
+          "text": "Chest",
+          "href": "/interlude/items/armor/chest"
+        },
+        {
+          "text": "Legs",
+          "href": "/interlude/items/armor/legs"
+        },
+        {
+          "text": "Full body",
+          "href": "/interlude/items/armor/full-body"
+        },
+        {
+          "text": "Gloves",
+          "href": "/interlude/items/armor/gloves"
+        },
+        {
+          "text": "Boots",
+          "href": "/interlude/items/armor/boots"
+        }
+      ],
+      "apiHitsCount": 2,
+      "apiHitsSample": [
+        {
+          "status": 200,
+          "url": "https://iezgwohrpuawwgwbzngy.supabase.co/rest/v1/rpc/top_popular"
+        },
+        {
+          "status": 200,
+          "url": "https://iezgwohrpuawwgwbzngy.supabase.co/rest/v1/rpc/top_popular"
+        }
+      ],
+      "textPreview": "Interlude\n▾\nItems\nNPCs and monsters\nMore\nClasses\nQuests\nTools\nInfo\n⚙\nLog in\nChoose your chronicle\nHarbingers of War\nAge of Splendor\nScions of Destiny\nInterlude\nHigh Five\nItems\nWeapons\nArmor\nJewels\n\nPopular: Draconic BowS\n\nMonsters\nMonsters\nRaid bosses\n\nPopular: Baium\n\nQuests\nAll quests\nStarting village quests\nClass quests\nSubclass and Noblesse quests\nTools\nMy character\nStats calculator\nDamage calculator\nEXP calculator\nRaid board\nSkill enchant\nCraft calculator\nTrade planner\nShots calculator\nMonster map\nAnalytics cookies\n\nSettings are saved in this browser. Optional Google Analytics measures visits and interactions. Analytics stay off until you accept.\n\nCookies · Privacy Policy\n\nAnalytics: off"
+    },
+    {
+      "id": "l2interlude",
+      "name": "L2Interlude Tools",
+      "url": "https://l2interlude.com/en/tools/",
+      "finalUrl": "https://l2interlude.com/en/tools/",
+      "httpStatus": 200,
+      "accessBlocked": false,
+      "error": null,
+      "robots": {
+        "status": 200,
+        "ok": true,
+        "preview": "User-agent: *\nAllow: /\nSitemap: https://l2interlude.com/sitemap.xml\n"
+      },
+      "title": "Tools – Lineage 2 Interlude",
+      "headings": [
+        "Tools"
+      ],
+      "linksSample": [
+        {
+          "text": "L2Interlude",
+          "href": "/en/"
+        },
+        {
+          "text": "EN",
+          "href": "/en/tools/"
+        },
+        {
+          "text": "⚔ Play on L2Hero",
+          "href": "https://l2hero.com/?utm_source=l2interlude&utm_medium=header&utm_campaign=tools"
+        },
+        {
+          "text": "Tools",
+          "href": "/en/tools/"
+        },
+        {
+          "text": "Weapons",
+          "href": "/en/weapons/"
+        },
+        {
+          "text": "Armor",
+          "href": "/en/armor/"
+        },
+        {
+          "text": "Monsters",
+          "href": "/en/monsters/"
+        },
+        {
+          "text": "Hunting zones",
+          "href": "/en/zones/"
+        },
+        {
+          "text": "Raid Bosses",
+          "href": "/en/raids/"
+        },
+        {
+          "text": "Epic Bosses",
+          "href": "/en/epics/"
+        },
+        {
+          "text": "Classes",
+          "href": "/en/classes/"
+        },
+        {
+          "text": "Quests",
+          "href": "/en/quests/"
+        },
+        {
+          "text": "Recipes",
+          "href": "/en/recipes/"
+        },
+        {
+          "text": "Armor sets",
+          "href": "/en/sets/"
+        },
+        {
+          "text": "Guides",
+          "href": "/en/guides/"
+        },
+        {
+          "text": "Home",
+          "href": "/en/"
+        },
+        {
+          "text": "Drop & Spoil Calculator",
+          "href": "/en/tools/drop-calculator/"
+        },
+        {
+          "text": "EXP Calculator",
+          "href": "/en/tools/exp-calculator/"
+        },
+        {
+          "text": "Enchant Simulator",
+          "href": "/en/tools/enchant-simulator/"
+        },
+        {
+          "text": "Interactive Map",
+          "href": "/en/tools/map/"
+        },
+        {
+          "text": "Skill Planner",
+          "href": "/en/tools/skill-planner/"
+        },
+        {
+          "text": "Weapons",
+          "href": "/en/weapons/"
+        },
+        {
+          "text": "Armor",
+          "href": "/en/armor/"
+        },
+        {
+          "text": "Jewelry",
+          "href": "/en/jewelry/"
+        },
+        {
+          "text": "Other items",
+          "href": "/en/etc/"
+        }
+      ],
+      "apiHitsCount": 0,
+      "apiHitsSample": [],
+      "textPreview": "L2Interlude\nEN\n⚔ Play on L2Hero\nTools\nWeapons\nArmor\nMonsters\nHunting zones\nRaid Bosses\nEpic Bosses\nClasses\nQuests\nRecipes\nArmor sets\nGuides\nHome › Tools\nTools\n\nFree Interlude tools that work on your phone.\n\nDrop & Spoil Calculator\n\nWhat you farm per hour, and how much – by item or by monster, at x1, x5 (L2Hero), x10 or any rate.\n\nEXP Calculator\n\nHow many kills and hours to your next level or to 76 – pick a monster and a server rate.\n\nEnchant Simulator\n\nSafe +3 (+4 full armor), then 66% per scroll, no max enchant – simulate your +N and see how many scrolls it takes on average.\n\nInteractive Map\n\nEvery monster spawn of Interlude on one map – colored by level. Search a monster or an item to see "
+    },
+    {
+      "id": "lineage2wiki",
+      "name": "Lineage2Wiki Interlude",
+      "url": "https://lineage2wiki.org/interlude/",
+      "finalUrl": "https://lineage2wiki.org/interlude/",
+      "httpStatus": 200,
+      "accessBlocked": false,
+      "error": null,
+      "robots": {
+        "status": 200,
+        "ok": true,
+        "preview": "# Allow all crawlers access to the entire site\nUser-agent: *\nDisallow: /wp-admin/\nDisallow: /wp-login.php\nDisallow: /wp-includes/\n"
+      },
+      "title": "L2Wiki Interlude - Lineage 2 Interlude • lineage2wiki.org • L2 IL",
+      "headings": [],
+      "linksSample": [
+        {
+          "text": "C1: Harbingers of War",
+          "href": "/c1/"
+        },
+        {
+          "text": "C2: Age of Splendor",
+          "href": "/c2/"
+        },
+        {
+          "text": "C3: Rise of Darkness",
+          "href": "/c3/"
+        },
+        {
+          "text": "C4: Scions of Destiny",
+          "href": "/c4/"
+        },
+        {
+          "text": "C5: Oath Of Blood",
+          "href": "/c5/"
+        },
+        {
+          "text": "IL: Interlude",
+          "href": "/interlude/"
+        },
+        {
+          "text": "K: Kamael",
+          "href": "/kamael/"
+        },
+        {
+          "text": "HB: Hellbound",
+          "href": "/hellbound/"
+        },
+        {
+          "text": "G1: Gracia: Part 1",
+          "href": "/gracia1/"
+        },
+        {
+          "text": "G2: Gracia: Part 2",
+          "href": "/gracia2/"
+        },
+        {
+          "text": "GF: Gracia: Final",
+          "href": "/gracia-final/"
+        },
+        {
+          "text": "GE: Gracia: Epilogue",
+          "href": "/gracia-epilogue/"
+        },
+        {
+          "text": "F: Freya",
+          "href": "/freya/"
+        },
+        {
+          "text": "H5: High Five",
+          "href": "/hi-five/"
+        },
+        {
+          "text": "Monsters & NPC",
+          "href": "/interlude/monster/"
+        },
+        {
+          "text": "Items",
+          "href": "/interlude/item/"
+        },
+        {
+          "text": "Class Skills",
+          "href": "/interlude/class/"
+        },
+        {
+          "text": "Clan Skills",
+          "href": "/interlude/skill/clan/"
+        },
+        {
+          "text": "Augmentation",
+          "href": "/interlude/skill/augmentation/"
+        },
+        {
+          "text": "Locations",
+          "href": "/interlude/location/"
+        },
+        {
+          "text": "Quests",
+          "href": "/interlude/quest/"
+        },
+        {
+          "text": "Recipes",
+          "href": "/interlude/recipe/"
+        },
+        {
+          "text": "Manor",
+          "href": "/interlude/manor/"
+        },
+        {
+          "text": "Soul Crystal",
+          "href": "/interlude/soul-crystal/"
+        },
+        {
+          "text": "World Map",
+          "href": "/interlude/world-map/"
+        }
+      ],
+      "apiHitsCount": 0,
+      "apiHitsSample": [],
+      "textPreview": "Current chronicle\nInterlude\nMonsters & NPC\nItems\nSkills\nLocations\nQuests\nRecipes\nOther\nTools\nGuides\nPatch Notes\nForum\nIL\n: Interlude\nLineage II Interlude\nlineage2wiki.org - The home of Knowledge about Lineage 2"
+    }
+  ],
+  "previouslyAuditedSources": [
+    {
+      "id": "lu4",
+      "url": "https://access.112312312.xyz/craft",
+      "status": "auditado-e-documentado",
+      "note": "9 documentos LU4 criados; Content-Signal respeitado; Craft Canvas & Simulator reimplementados com código próprio C6."
+    },
+    {
+      "id": "l2tools",
+      "url": "https://l2tools.org/interlude",
+      "status": "auditado-e-integrado-api-first",
+      "note": "OpenAPI 3.1 integrada em server/api-gateway/ (l2tools-public-api); experimentos de variável única validados."
+    },
+    {
+      "id": "l2api",
+      "url": "https://l2api.dev/",
+      "status": "auditado-e-integrado-api-first",
+      "note": "16 datasets MIT/aCis consolidados no SQLite (45 tabelas) + adaptador l2api-remote no gateway."
+    },
+    {
+      "id": "linengine",
+      "url": "https://info.linengine.com/",
+      "status": "indisponivel-dns",
+      "note": "DNS ENOTFOUND verificado; provedor mantido desativado no API Control Center."
+    },
+    {
+      "id": "vindication",
+      "url": "https://db.vindication.gr/pt/vindicationx4/",
+      "status": "bloqueado-comercial",
+      "note": "SPA + Content-Signal; prioridade #1 para pesquisa de ícones; 0 assets extraídos sem autorização."
+    },
+    {
+      "id": "pmfun",
+      "url": "https://lineage.pmfun.com/list/map",
+      "status": "auditado-sets-e-mapas",
+      "note": "46 sets + 117 mapas auditados (93 C6, 18 pós-C6 excluídos); proveniência sem hotlinks."
+    },
+    {
+      "id": "l2-servera",
+      "url": "https://l2-servera.com/en/",
+      "status": "auditado-editorial-e-mecanicas",
+      "note": "40 categorias, 129 artigos ob-igre, 265 quests; 1.525 imagens externas em quarentena."
+    },
+    {
+      "id": "l2j-acis-l2off",
+      "url": "github.com/cuteshaun/lineage2-api",
+      "status": "referencia-tecnica-c6",
+      "note": "Fórmulas retail C6 validadas no KAOS Formula Engine (c6-retail-2026.1)."
+    }
+  ]
+}

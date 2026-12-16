@@ -1,0 +1,49 @@
+{
+  "auditedAt": "2026-12-13T03:47:04.718Z",
+  "sources": {
+    "vindication": {
+      "baseUrl": "https://db.vindication.gr/pt/vindicationx4/",
+      "robotsStatus": 200,
+      "robotsPreview": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website oper",
+      "homeStatus": 200,
+      "homeLength": 6377,
+      "hasCloudflareChallenge": false,
+      "sampleNavLinks": [
+        "https://db.vindication.gr/pt/vindicationx4/",
+        "https://db.vindication.gr/vindicationx4/",
+        "https://db.vindication.gr/ru/vindicationx4/",
+        "https://db.vindication.gr/es/vindicationx4/",
+        "https://vindication.gr/",
+        "https://www.vindication.gr"
+      ],
+      "sampleImages": [
+        "/logo.png"
+      ]
+    },
+    "pmfun": {
+      "baseUrl": "https://lineage.pmfun.com/list/set",
+      "robotsStatus": 200,
+      "robotsPreview": "User-agent: *\nAllow: /\n#Crawl-delay: 10\nSitemap: https://lineage.pmfun.com/sitemap.xml\n",
+      "setsStatus": 200,
+      "setsLength": 148676,
+      "setsTableRowsDetected": 238,
+      "sampleSetIcons": [
+        "i/blank.gif",
+        "i/header_left.jpg",
+        "i/logo.jpg",
+        "i/header_right.jpg",
+        "i/content_back_left.jpg",
+        "i/s.gif",
+        "i/btn_search.jpg",
+        "i/tab_1.gif",
+        "i/tab_ornament_top.gif",
+        "i/tab_2.gif"
+      ]
+    },
+    "l2ServeraSkillDesc": {
+      "endpoint": "https://l2-servera.com/en/wp-json/wp/v2/posts?categories=112",
+      "status": 200,
+      "sampleLength": 440
+    }
+  }
+}

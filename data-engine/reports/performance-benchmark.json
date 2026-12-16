@@ -1,0 +1,31 @@
+{
+  "measuredAt": "2026-12-13T05:14:47.415Z",
+  "hostInfo": {
+    "nodeVersion": "v24.19.0",
+    "platform": "win32",
+    "cpus": 6,
+    "totalSystemMemMB": 32681
+  },
+  "storage": {
+    "sqliteMB": 2.46,
+    "distMB": 3.86,
+    "distFiles": 290,
+    "localAssetsMB": 1.79,
+    "localAssetsFiles": 278
+  },
+  "memory": {
+    "benchmarkProcessRssMB": 50.04,
+    "benchmarkProcessHeapUsedMB": 5.65
+  },
+  "queryLatency": {
+    "sqlite300QueriesTotalMs": 17.59,
+    "sqliteAvgPerQueryMs": 0.059
+  },
+  "infrastructureEstimates": {
+    "minimumVpsWithoutAi": "1 vCPU, 512 MB RAM, 10 GB SSD (monólito Node + SQLite + Caddy usa ~70–120 MB RAM)",
+    "recommendedVpsWithoutAi": "1–2 vCPU, 1–2 GB RAM, 20 GB SSD (suporta Postgres opcional + Caddy + backups)",
+    "estimatedMonthlyCostRangeBRL": "R$ 0 (Produção Local) a R$ 25–45/mês (VPS econômica 1–2 GB RAM, sem GPU)",
+    "estimatedConcurrentUsers": "50–150 usuários simultâneos em modo estático/monólito SQLite (sem IA); 1–2 requisições simultâneas se Ollama local estiver habilitado.",
+    "caveat": "Estimativas baseadas nas medições locais de RAM, disco e latência SQLite acima; tráfego real depende da largura de banda contratada."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-13T06:18:02.586883+00:00",
+  "categorySlug": "ob-igre",
+  "categoryId": 64,
+  "sourceUrl": "https://l2-servera.com/en/kategorii/ob-igre/",
+  "pagesDiscovered": 11,
+  "pagesInvestigated": 11,
+  "lastValidHtmlPage": 11,
+  "htmlArticleLinksFound": 129,
+  "articlesFound": 129,
+  "articlesProcessed": 129,
+  "compatibilityBreakdown": {
+    "interlude-c6": 17,
+    "partial-interlude": 6,
+    "other-chronicle": 3,
+    "custom-server": 0,
+    "needs-validation": 103
+  },
+  "interludeCompatible": 17,
+  "formulasIdentified": 67,
+  "formulasValidated": 2,
+  "tablesExtracted": 457,
+  "sourceAuthorizedImagesStoredLocally": 0,
+  "projectOwnedUiPlaceholders": 3,
+  "externalImagesQuarantined": 1305,
+  "internalLinks": 171,
+  "duplicatesDetected": 0,
+  "pendingRecords": 109,
+  "processingCoveragePct": 100.0,
+  "interludeConfirmedPct": 13.18,
+  "formulaValidationPct": 2.99,
+  "httpStats": {
+    "cacheHits": 14,
+    "networkRequests": 0,
+    "http404": 0,
+    "errors": 0
+  },
+  "ok": true
+}

@@ -1,0 +1,188 @@
+{
+  "generatedAt": "2026-12-16T03:02:30.757Z",
+  "chronicle": "Lineage II Interlude C6 Only",
+  "status": "blocked_missing_client_skillgrp_and_commercial_license",
+  "honestyPolicy": "Cobertura separada por universo e por 7 estados distintos: skill_id_identified != icon_ref_identified != physical_file_present != valid_magic_and_dimensions != browser_loaded != canonical_verified != commercially_approved. ZERO ícones atribuídos por semelhança de nome/categoria e ZERO descrições inventadas.",
+  "universes": {
+    "catalog_all": {
+      "skillIdIdentified": 2618,
+      "iconRefIdentified": 811,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 292,
+      "physicalFileValidMagicAndDimensions": 292,
+      "canonicalCorrespondenceVerified": 292,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 1807,
+      "descriptions": {
+        "officialVerified": 1848,
+        "structuredDerived": 759,
+        "missing": 11
+      }
+    },
+    "player": {
+      "skillIdIdentified": 677,
+      "iconRefIdentified": 670,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 279,
+      "physicalFileValidMagicAndDimensions": 279,
+      "canonicalCorrespondenceVerified": 279,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 7,
+      "descriptions": {
+        "officialVerified": 677,
+        "structuredDerived": 0,
+        "missing": 0
+      }
+    },
+    "raid_boss": {
+      "skillIdIdentified": 248,
+      "iconRefIdentified": 1,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 1,
+      "physicalFileValidMagicAndDimensions": 1,
+      "canonicalCorrespondenceVerified": 1,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 247,
+      "descriptions": {
+        "officialVerified": 224,
+        "structuredDerived": 24,
+        "missing": 0
+      }
+    },
+    "monster": {
+      "skillIdIdentified": 346,
+      "iconRefIdentified": 52,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 6,
+      "physicalFileValidMagicAndDimensions": 6,
+      "canonicalCorrespondenceVerified": 6,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 294,
+      "descriptions": {
+        "officialVerified": 151,
+        "structuredDerived": 195,
+        "missing": 0
+      }
+    },
+    "npc": {
+      "skillIdIdentified": 437,
+      "iconRefIdentified": 76,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 4,
+      "physicalFileValidMagicAndDimensions": 4,
+      "canonicalCorrespondenceVerified": 4,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 361,
+      "descriptions": {
+        "officialVerified": 250,
+        "structuredDerived": 187,
+        "missing": 0
+      }
+    },
+    "item": {
+      "skillIdIdentified": 328,
+      "iconRefIdentified": 0,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 0,
+      "physicalFileValidMagicAndDimensions": 0,
+      "canonicalCorrespondenceVerified": 0,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 328,
+      "descriptions": {
+        "officialVerified": 55,
+        "structuredDerived": 262,
+        "missing": 11
+      }
+    },
+    "equipment": {
+      "skillIdIdentified": 396,
+      "iconRefIdentified": 6,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 1,
+      "physicalFileValidMagicAndDimensions": 1,
+      "canonicalCorrespondenceVerified": 1,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 390,
+      "descriptions": {
+        "officialVerified": 382,
+        "structuredDerived": 14,
+        "missing": 0
+      }
+    },
+    "event": {
+      "skillIdIdentified": 186,
+      "iconRefIdentified": 6,
+      "iconSharedFromSkillgrp": 0,
+      "physicalFilePresent": 1,
+      "physicalFileValidMagicAndDimensions": 1,
+      "canonicalCorrespondenceVerified": 1,
+      "commerciallyApprovedLicensed": 0,
+      "missingIconRef": 180,
+      "descriptions": {
+        "officialVerified": 109,
+        "structuredDerived": 77,
+        "missing": 0
+      }
+    }
+  },
+  "classificationAudit": {
+    "operateTypeCounts": {
+      "OP_ACTIVE": 1796,
+      "OP_TOGGLE": 31,
+      "OP_PASSIVE": 791
+    },
+    "subCategoryCounts": {
+      "player:active": 209,
+      "player:buff": 185,
+      "player:debuff": 94,
+      "player:toggle": 24,
+      "player:passive": 95,
+      "player:clan": 25,
+      "player:song": 15,
+      "player:dance": 14,
+      "player:utility": 6,
+      "player:hero": 5,
+      "player:noblesse": 5,
+      "item:consumable-item": 328,
+      "equipment:equipment-special": 40,
+      "equipment:armor-set": 77,
+      "equipment:weapon-sa": 101,
+      "equipment:augment": 178,
+      "monster:monster-active": 271,
+      "npc:npc-skill": 398,
+      "monster:monster-passive": 58,
+      "raid_boss:raid-passive": 201,
+      "raid_boss:raid-active": 30,
+      "npc:npc-buff": 39,
+      "event:system-or-event": 185,
+      "monster:monster-special": 17,
+      "raid_boss:raid-special": 17,
+      "event:event": 1
+    },
+    "raidBossExclusiveSkills": 248,
+    "encodingAnomalies": {
+      "cyrillicAnomalies": 0,
+      "mojibakeAnomalies": 0
+    },
+    "literalNoneDescriptionRowsCleaned": 0,
+    "unprovenSharedIconsReverted": 0
+  },
+  "physicalIntegrity": {
+    "corruptedSkillIconFilesCount": 0,
+    "corruptedSkillIconFiles": [],
+    "rejectedIngestIcons": []
+  },
+  "blockersAndOwnerChecklist": {
+    "isBlockedFor100Pct": true,
+    "exactBlockers": [
+      "Sem cliente Lineage II Interlude C6 instalado localmente (system/skillgrp.dat ausente): 1807/2618 skills ainda não possuem icon_name canônico comprovado na API pública (incluindo 7 de jogador, 247 de Raid Bosses, 294 de monstros, 361 de NPCs, 328 de itens, 390 de equipamento/augments e 180 de eventos).",
+      "Licenciamento comercial: 0/2618 ícones aprovados comercialmente (ícones PNG originais do jogo pertencem à IP da NCSoft e requerem revisão/autorização comercial antes de publicação comercial).",
+      "Descrições oficiais ausentes em 770/2618 skills não-jogáveis (756 strings literais \"none\" removidas; 759 exibem resumo estritamente derivado de atributos C6 e 11 exibem estado ausente)."
+    ],
+    "whatOwnerMustSupplyToUnlock100Pct": [
+      "1. Exportar `skillgrp.txt` (TSV) do `system/skillgrp.dat` do cliente Interlude C6 legítimo via L2FileEdit/L2ClientDat e rodar: `node scripts/skill-asset-pipeline.mjs --ingest-skillgrp <caminho/skillgrp.txt>` (resolve automaticamente referências diretas e compartilhamentos legítimos de ícones sem nenhum chute).",
+      "2. Fornecer pasta com os PNGs canônicos correspondentes (extraídos legitimamente do cliente C6 `systextures/icon.utx`) e rodar: `node scripts/skill-asset-pipeline.mjs --ingest-icons <pasta> --license commercially_approved`.",
+      "3. Opcionalmente exportar `skillname-e.txt` para enriquecer descrições oficiais de skills não-jogáveis que possuam texto no cliente Interlude C6."
+    ]
+  }
+}

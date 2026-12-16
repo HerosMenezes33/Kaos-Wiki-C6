@@ -1,0 +1,1968 @@
+{
+  "nodes": [
+    {
+      "id": "g01",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "01 · Arquitetura Econômica (Operacional)"
+    },
+    {
+      "id": "g01-note",
+      "type": "text",
+      "x": 16,
+      "y": 44,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Monólito modular Node.js (51 MB RSS) + React/Vite\nR$ 0 em licenças e APIs obrigatórias."
+    },
+    {
+      "id": "g01-file",
+      "type": "file",
+      "file": "ARCHITECTURE.md",
+      "x": 16,
+      "y": 176,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g02",
+      "type": "group",
+      "x": 460,
+      "y": 0,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "02 · Database SQLite C6 (Operacional)"
+    },
+    {
+      "id": "g02-note",
+      "type": "text",
+      "x": 476,
+      "y": 44,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "29 tabelas, 0 FK errors, 0,06 ms/query.\n265 quests, 46 sets, 621 skills, 1259 itens."
+    },
+    {
+      "id": "g02-file",
+      "type": "file",
+      "file": "DATABASE.md",
+      "x": 476,
+      "y": 176,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g03",
+      "type": "group",
+      "x": 920,
+      "y": 0,
+      "width": 420,
+      "height": 310,
+      "color": "2",
+      "label": "03 · Fontes Oficiais (Parcial/Auditado)"
+    },
+    {
+      "id": "g03-note",
+      "type": "text",
+      "x": 936,
+      "y": 44,
+      "width": 388,
+      "height": 118,
+      "color": "2",
+      "text": "L2-Servera (129 ob-igre), PMfun (46 sets).\nVindication auditada (SPA + Content-Signal)."
+    },
+    {
+      "id": "g03-file",
+      "type": "file",
+      "file": "DATA-SOURCES.md",
+      "x": 936,
+      "y": 176,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g04",
+      "type": "group",
+      "x": 1380,
+      "y": 0,
+      "width": 420,
+      "height": 310,
+      "color": "1",
+      "label": "04 · Recursos Gráficos (Bloqueado p/ ícones)"
+    },
+    {
+      "id": "g04-note",
+      "type": "text",
+      "x": 1396,
+      "y": 44,
+      "width": 388,
+      "height": 118,
+      "color": "1",
+      "text": "278 assets locais íntegros + 4 Pixel Art.\n0 hotlinks; ícones sets/skills aguardam licença."
+    },
+    {
+      "id": "g04-file",
+      "type": "file",
+      "file": "ASSETS-LIBRARY.md",
+      "x": 1396,
+      "y": 176,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g05",
+      "type": "group",
+      "x": 1840,
+      "y": 0,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "05 · Portal Público /portal (Operacional)"
+    },
+    {
+      "id": "g05-note",
+      "type": "text",
+      "x": 1856,
+      "y": 44,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "KAOS UI v2, 12 pilares individuais + busca global.\nAcesso 100% aberto sem login ou paywall."
+    },
+    {
+      "id": "g05-file",
+      "type": "file",
+      "file": "DESIGN-SYSTEM.md",
+      "x": 1856,
+      "y": 176,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g06",
+      "type": "group",
+      "x": 0,
+      "y": 360,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "06 · Recipes Crafter /side (Preservado)"
+    },
+    {
+      "id": "g06-note",
+      "type": "text",
+      "x": 16,
+      "y": 404,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "43 recipes (25 Mat, 15 Shots, 3 Blacksmith sob B).\nZero scroll 1920x1080 + aliases / e /recipes."
+    },
+    {
+      "id": "g06-file",
+      "type": "file",
+      "file": "PROJECT-RULES.md",
+      "x": 16,
+      "y": 536,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g07",
+      "type": "group",
+      "x": 460,
+      "y": 360,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "07 · Meu Personagem (Operacional Local)"
+    },
+    {
+      "id": "g07-note",
+      "type": "text",
+      "x": 476,
+      "y": 404,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Multi-char, Server Profile isolado, Equipamentos\nAtual vs Desejado, Objetivos e Session Planner."
+    },
+    {
+      "id": "g07-file",
+      "type": "file",
+      "file": "PLAYER-SYSTEM.md",
+      "x": 476,
+      "y": 536,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g08",
+      "type": "group",
+      "x": 920,
+      "y": 360,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "08 · Minha CP (Operacional Local)"
+    },
+    {
+      "id": "g08-note",
+      "type": "text",
+      "x": 936,
+      "y": 404,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Colaboração voluntária, composição, excedentes,\nMotor Determinístico e Raid Boss Tracker manual."
+    },
+    {
+      "id": "g08-file",
+      "type": "file",
+      "file": "CP-SYSTEM.md",
+      "x": 936,
+      "y": 536,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g09",
+      "type": "group",
+      "x": 1380,
+      "y": 360,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "09 · Smart Craft Individual (Operacional)"
+    },
+    {
+      "id": "g09-note",
+      "type": "text",
+      "x": 1396,
+      "y": 404,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Árvore recursiva, reservas anti-dupla contagem,\ncusto/tentativa vs probabilidade, logs."
+    },
+    {
+      "id": "g09-file",
+      "type": "file",
+      "file": "SMART-CRAFT.md",
+      "x": 1396,
+      "y": 536,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "x": 1840,
+      "y": 360,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "10 · Smart Craft CP (Operacional)"
+    },
+    {
+      "id": "g10-note",
+      "type": "text",
+      "x": 1856,
+      "y": 404,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Consolida apenas projetos cp-shared.\nEstoque flexível: individual | híbrido | coletivo."
+    },
+    {
+      "id": "g10-file",
+      "type": "file",
+      "file": "SMART-CRAFT.md",
+      "x": 1856,
+      "y": 536,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g11",
+      "type": "group",
+      "x": 0,
+      "y": 720,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "11 · Smart Farm Individual (Operacional)"
+    },
+    {
+      "id": "g11-note",
+      "type": "text",
+      "x": 16,
+      "y": 764,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Cruza materiais faltantes + nível + Drop/Spoil.\nSem taxas/hora inventadas; +5 coletados 1-clique."
+    },
+    {
+      "id": "g11-file",
+      "type": "file",
+      "file": "SMART-FARM.md",
+      "x": 16,
+      "y": 896,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "x": 460,
+      "y": 720,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "12 · Smart Farm CP (Operacional)"
+    },
+    {
+      "id": "g12-note",
+      "type": "text",
+      "x": 476,
+      "y": 764,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Spots multi-objetivo beneficiando toda a CP\ncom links diretos para Ficha e Mapa de Aden."
+    },
+    {
+      "id": "g12-file",
+      "type": "file",
+      "file": "SMART-FARM.md",
+      "x": 476,
+      "y": 896,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "x": 920,
+      "y": 720,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "13 · KAOS Smart Search /search (Operacional)"
+    },
+    {
+      "id": "g13-note",
+      "type": "text",
+      "x": 936,
+      "y": 764,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "2.899 registros, 38 sinônimos L2, fuzzy (Cokess),\nIDs exatos (6373), estruturada (Grade A)."
+    },
+    {
+      "id": "g13-file",
+      "type": "file",
+      "file": "SMART-SEARCH.md",
+      "x": 936,
+      "y": 896,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "x": 1380,
+      "y": 720,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "14 · Knowledge Engine (Operacional)"
+    },
+    {
+      "id": "g14-note",
+      "type": "text",
+      "x": 1396,
+      "y": 764,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Roteamento inteligente: Textual, Fuzzy, Sinônimo,\nEstruturada, Smart Farm/Craft e Motor CP."
+    },
+    {
+      "id": "g14-file",
+      "type": "file",
+      "file": "KNOWLEDGE-ENGINE.md",
+      "x": 1396,
+      "y": 896,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g15",
+      "type": "group",
+      "x": 1840,
+      "y": 720,
+      "width": 420,
+      "height": 310,
+      "color": "3",
+      "label": "15 · IA Opcional com RAG (Desativada/Pronta)"
+    },
+    {
+      "id": "g15-note",
+      "type": "text",
+      "x": 1856,
+      "y": 764,
+      "width": 388,
+      "height": 118,
+      "color": "3",
+      "text": "Desligada por padrão (R$ 0). Adaptador Ollama/Qwen\n+ <RETRIEVED_DATA> anti-prompt-injection."
+    },
+    {
+      "id": "g15-file",
+      "type": "file",
+      "file": "AI-ARCHITECTURE.md",
+      "x": 1856,
+      "y": 896,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g16",
+      "type": "group",
+      "x": 0,
+      "y": 1080,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "16 · KAOS Event Engine (Operacional)"
+    },
+    {
+      "id": "g16-note",
+      "type": "text",
+      "x": 16,
+      "y": 1124,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Eventos confirmados + trilha de auditoria.\nZero disparo em navegação ou filtros."
+    },
+    {
+      "id": "g16-file",
+      "type": "file",
+      "file": "EVENT-ENGINE.md",
+      "x": 16,
+      "y": 1256,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g17",
+      "type": "group",
+      "x": 460,
+      "y": 1080,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "17 · Notificações Multicanal (Operacional)"
+    },
+    {
+      "id": "g17-note",
+      "type": "text",
+      "x": 476,
+      "y": 1124,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Inbox privada + fila persistente, idempotência,\nbackoff, quiet hours e firewall de privacidade."
+    },
+    {
+      "id": "g17-file",
+      "type": "file",
+      "file": "NOTIFICATIONS.md",
+      "x": 476,
+      "y": 1256,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g18",
+      "type": "group",
+      "x": 920,
+      "y": 1080,
+      "width": 420,
+      "height": 310,
+      "color": "5",
+      "label": "18 · Integrações & Painel /admin (Configurável)"
+    },
+    {
+      "id": "g18-note",
+      "type": "text",
+      "x": 936,
+      "y": 1124,
+      "width": 388,
+      "height": 118,
+      "color": "5",
+      "text": "Discord/Custom/Telegram/Slack/Teams/Email/WA.\nConfiguração sem código + relay anti-SSRF."
+    },
+    {
+      "id": "g18-file",
+      "type": "file",
+      "file": "INTEGRATIONS.md",
+      "x": 936,
+      "y": 1256,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g19",
+      "type": "group",
+      "x": 1380,
+      "y": 1080,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "19 · Segurança & Privacidade (Operacional)"
+    },
+    {
+      "id": "g19-note",
+      "type": "text",
+      "x": 1396,
+      "y": 1124,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "CSP strict self, anti-SSRF validado (3/3),\nprivacidade antes da busca/IA/notificações."
+    },
+    {
+      "id": "g19-file",
+      "type": "file",
+      "file": "SECURITY.md",
+      "x": 1396,
+      "y": 1256,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g20",
+      "type": "group",
+      "x": 1840,
+      "y": 1080,
+      "width": 420,
+      "height": 310,
+      "color": "5",
+      "label": "20 · Infraestrutura & Hospedagem (Pronto)"
+    },
+    {
+      "id": "g20-note",
+      "type": "text",
+      "x": 1856,
+      "y": 1124,
+      "width": 388,
+      "height": 118,
+      "color": "5",
+      "text": "4 perfis: Dev, Local LAN (ativo), VPS Docker/Caddy\n(<= R$ 50/mês) e Híbrido c/ IA autorizada."
+    },
+    {
+      "id": "g20-file",
+      "type": "file",
+      "file": "DEPLOYMENT.md",
+      "x": 1856,
+      "y": 1256,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g21",
+      "type": "group",
+      "x": 0,
+      "y": 1440,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "21 · Backups & Restauração (Validado 100%)"
+    },
+    {
+      "id": "g21-note",
+      "type": "text",
+      "x": 16,
+      "y": 1484,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Master 6.1 em D:\\KAOS-Atlas-Backups\\2026-12-13_02-26_Master-6.1\nZIP 32.53MB + SHA-256 + restore PASS 100%."
+    },
+    {
+      "id": "g21-file",
+      "type": "file",
+      "file": "BACKUP-INDEX.md",
+      "x": 16,
+      "y": 1616,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g22",
+      "type": "group",
+      "x": 460,
+      "y": 1440,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "22 · Testes & Roadmap (51 Unit + 33 E2E PASS)"
+    },
+    {
+      "id": "g22-note",
+      "type": "text",
+      "x": 476,
+      "y": 1484,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "51/51 Vitest, 3/3 Server, 33/33 E2E (18 rotas offline).\nPróximo: OAuth2 real, curadoria C6, ícones."
+    },
+    {
+      "id": "g22-file",
+      "type": "file",
+      "file": "NEXT-ITERATION.md",
+      "x": 476,
+      "y": 1616,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "shot-portal",
+      "type": "file",
+      "file": "Referencias/mp3-portal-1920.png",
+      "x": 0,
+      "y": 1800,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-side",
+      "type": "file",
+      "file": "Referencias/mp3-recipes-side-1920.png",
+      "x": 460,
+      "y": 1800,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-search",
+      "type": "file",
+      "file": "Referencias/mp4-search-1920.png",
+      "x": 920,
+      "y": 1800,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-craft",
+      "type": "file",
+      "file": "Referencias/mp4-companion-craft-1920.png",
+      "x": 1380,
+      "y": 1800,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-admin",
+      "type": "file",
+      "file": "Referencias/mp4-admin-1920.png",
+      "x": 1840,
+      "y": 1800,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "g23",
+      "type": "group",
+      "x": 0,
+      "y": 2180,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "23 · LU4 Reverse Engineering (9 Docs)"
+    },
+    {
+      "id": "g23-note",
+      "type": "text",
+      "x": 16,
+      "y": 2224,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Inspeção não destrutiva /craft e /combat.\nRespeito a Content-Signal; Alchemy descartado."
+    },
+    {
+      "id": "g23-file",
+      "type": "file",
+      "file": "LU4-REVERSE-ENGINEERING.md",
+      "x": 16,
+      "y": 2356,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g24",
+      "type": "group",
+      "x": 460,
+      "y": 2180,
+      "width": 420,
+      "height": 310,
+      "color": "5",
+      "label": "24 · i18n 4 Idiomas (UI 100% / DB Parcial)"
+    },
+    {
+      "id": "g24-note",
+      "type": "text",
+      "x": 476,
+      "y": 2224,
+      "width": 388,
+      "height": 118,
+      "color": "5",
+      "text": "pt-BR, en-US, ru-RU (cirílico), es-ES.\nSeletor bandeira+nome testado em 4 browsers."
+    },
+    {
+      "id": "g24-file",
+      "type": "file",
+      "file": "TRANSLATION-COVERAGE.md",
+      "x": 476,
+      "y": 2356,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g25",
+      "type": "group",
+      "x": 920,
+      "y": 2180,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "25 · Craft Workshop Grafo /workshop (Operacional)"
+    },
+    {
+      "id": "g25-note",
+      "type": "text",
+      "x": 936,
+      "y": 2224,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Grafo SVG 3 camadas, lista acessível, cenários,\npreço desconhecido != 0, lucro fin. vs econ."
+    },
+    {
+      "id": "g25-file",
+      "type": "file",
+      "file": "CRAFT-WORKSHOP.md",
+      "x": 936,
+      "y": 2356,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g26",
+      "type": "group",
+      "x": 1380,
+      "y": 2180,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "26 · Character Simulator /simulator (Operacional)"
+    },
+    {
+      "id": "g26-note",
+      "type": "text",
+      "x": 1396,
+      "y": 2224,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "Build A vs B em fórmulas retail C6.\nProgresso < 100% se enchant pendente."
+    },
+    {
+      "id": "g26-file",
+      "type": "file",
+      "file": "CHARACTER-SIMULATOR.md",
+      "x": 1396,
+      "y": 2356,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g27",
+      "type": "group",
+      "x": 1840,
+      "y": 2180,
+      "width": 420,
+      "height": 310,
+      "color": "4",
+      "label": "27 · Clan Manager & Comms Líder /clan (RBAC)"
+    },
+    {
+      "id": "g27-note",
+      "type": "text",
+      "x": 1856,
+      "y": 2224,
+      "width": 388,
+      "height": 118,
+      "color": "4",
+      "text": "HMAC backend + isolamento cross-clan 403.\nEditor Embeds exclusivo do Líder de Clan."
+    },
+    {
+      "id": "g27-file",
+      "type": "file",
+      "file": "CLAN-MANAGER.md",
+      "x": 1856,
+      "y": 2356,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g28",
+      "type": "group",
+      "x": 0,
+      "y": 2540,
+      "width": 420,
+      "height": 310,
+      "color": "5",
+      "label": "28 · Portal Editorial & Patrocinados /servers"
+    },
+    {
+      "id": "g28-note",
+      "type": "text",
+      "x": 16,
+      "y": 2584,
+      "width": 388,
+      "height": 118,
+      "color": "5",
+      "text": "Patch Notes verificados; campanhas pausadas\npor padrão sem cobrança; selo 4 idiomas."
+    },
+    {
+      "id": "g28-file",
+      "type": "file",
+      "file": "SPONSORED-SERVERS.md",
+      "x": 16,
+      "y": 2716,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "g29",
+      "type": "group",
+      "x": 460,
+      "y": 2540,
+      "width": 420,
+      "height": 310,
+      "color": "2",
+      "label": "29 · Auditoria DB/Assets/Licenças (Sincronizado)"
+    },
+    {
+      "id": "g29-note",
+      "type": "text",
+      "x": 476,
+      "y": 2584,
+      "width": 388,
+      "height": 118,
+      "color": "2",
+      "text": "28 tabelas SQLite = JSONs (0 divergências).\n278/278 arquivos validados; licenças pendentes."
+    },
+    {
+      "id": "g29-file",
+      "type": "file",
+      "file": "DATABASE-AUDIT.md",
+      "x": 476,
+      "y": 2716,
+      "width": 388,
+      "height": 114
+    },
+    {
+      "id": "shot-mp61-portal",
+      "type": "file",
+      "file": "Referencias/mp61-portal-1920.png",
+      "x": 0,
+      "y": 2900,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-mp61-workshop",
+      "type": "file",
+      "file": "Referencias/mp61-workshop-graph-1920.png",
+      "x": 460,
+      "y": 2900,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-mp61-sim",
+      "type": "file",
+      "file": "Referencias/mp61-simulator-1920.png",
+      "x": 920,
+      "y": 2900,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "shot-lu4-ref",
+      "type": "file",
+      "file": "Referencias/LU4-Reference/lu4-craft-observed.png",
+      "x": 1380,
+      "y": 2900,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "grp-master-62",
+      "type": "group",
+      "x": 1800,
+      "y": -200,
+      "width": 1420,
+      "height": 1120,
+      "label": "MASTER IMPLEMENTATION 6.2 — INTERACTIVE EXPERIENCE, NATIVE UI & NOTIFICATIONS",
+      "color": "5"
+    },
+    {
+      "id": "n62-hub",
+      "type": "file",
+      "file": "PLAYER-HUB.md",
+      "x": 1840,
+      "y": -130,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-ws",
+      "type": "file",
+      "file": "INTERACTIVE-WORKSPACE.md",
+      "x": 2200,
+      "y": -130,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-ie",
+      "type": "file",
+      "file": "GLOBAL-INTERACTION-ENGINE.md",
+      "x": 2560,
+      "y": -130,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-notif",
+      "type": "file",
+      "file": "NOTIFICATION-CENTER.md",
+      "x": 1840,
+      "y": 70,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-wf",
+      "type": "file",
+      "file": "VISUAL-WORKFLOW-BUILDER.md",
+      "x": 2200,
+      "y": 70,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-farm",
+      "type": "file",
+      "file": "SMART-FARM-UX.md",
+      "x": 2560,
+      "y": 70,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-craft",
+      "type": "file",
+      "file": "CRAFT-CANVAS.md",
+      "x": 1840,
+      "y": 270,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-map",
+      "type": "file",
+      "file": "INTERACTIVE-WORLD-MAP.md",
+      "x": 2200,
+      "y": 270,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-ux",
+      "type": "file",
+      "file": "UX-AUDIT.md",
+      "x": 2560,
+      "y": 270,
+      "width": 320,
+      "height": 160
+    },
+    {
+      "id": "n62-test",
+      "type": "file",
+      "file": "INTERACTION-TEST-REPORT.md",
+      "x": 2920,
+      "y": -130,
+      "width": 260,
+      "height": 240
+    },
+    {
+      "id": "n62-img-hub",
+      "type": "file",
+      "file": "Referencias/Master-6.2/mp62-player-hub.png",
+      "x": 1840,
+      "y": 470,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "n62-img-farm",
+      "type": "file",
+      "file": "Referencias/Master-6.2/mp62-smart-farm-visual.png",
+      "x": 2300,
+      "y": 470,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "n62-img-ws",
+      "type": "file",
+      "file": "Referencias/Master-6.2/mp62-interactive-workspace.png",
+      "x": 2760,
+      "y": 470,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "n62-img-wf",
+      "type": "file",
+      "file": "Referencias/Master-6.2/mp62-clan-workflow-builder.png",
+      "x": 1840,
+      "y": 730,
+      "width": 420,
+      "height": 170
+    },
+    {
+      "id": "n62-img-craft",
+      "type": "file",
+      "file": "Referencias/Master-6.2/mp62-craft-canvas.png",
+      "x": 2300,
+      "y": 730,
+      "width": 420,
+      "height": 170
+    },
+    {
+      "id": "n62-img-side",
+      "type": "file",
+      "file": "Referencias/Master-6.2/mp62-side-preserved.png",
+      "x": 2760,
+      "y": 730,
+      "width": 420,
+      "height": 170
+    },
+    {
+      "id": "grp-structured-db",
+      "type": "group",
+      "x": 1800,
+      "y": 980,
+      "width": 1420,
+      "height": 560,
+      "label": "STRUCTURED DATABASE INTEGRATION — L2API (aCis / MIT) & KAOS API v1",
+      "color": "4"
+    },
+    {
+      "id": "nsdb-doc",
+      "type": "file",
+      "file": "STRUCTURED-DATABASE-INTEGRATION.md",
+      "x": 1840,
+      "y": 1050,
+      "width": 380,
+      "height": 180
+    },
+    {
+      "id": "nsdb-api",
+      "type": "file",
+      "file": "KAOS-API-V1.md",
+      "x": 2260,
+      "y": 1050,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "nsdb-img1",
+      "type": "file",
+      "file": "Referencias/Structured-DB/admin-sources-l2api.png",
+      "x": 1840,
+      "y": 1260,
+      "width": 640,
+      "height": 240
+    },
+    {
+      "id": "nsdb-img2",
+      "type": "file",
+      "file": "Referencias/Structured-DB/sets-pdef-crossvalidated.png",
+      "x": 2520,
+      "y": 1260,
+      "width": 640,
+      "height": 240
+    },
+    {
+      "id": "grp-governance",
+      "type": "group",
+      "x": 1800,
+      "y": 1580,
+      "width": 1420,
+      "height": 320,
+      "label": "KAOS KNOWLEDGE GOVERNANCE — BIBLIOTECA KAOS, API FIRST & CONTINUIDADE",
+      "color": "3"
+    },
+    {
+      "id": "ngov-dec",
+      "type": "file",
+      "file": "DECISIONS.md",
+      "x": 1840,
+      "y": 1650,
+      "width": 420,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "ngov-audit",
+      "type": "file",
+      "file": "OBS-GLOBAL-AUDIT.md",
+      "x": 2300,
+      "y": 1650,
+      "width": 420,
+      "height": 210,
+      "color": "3"
+    },
+    {
+      "id": "ngov-rules",
+      "type": "file",
+      "file": "PROJECT-RULES.md",
+      "x": 2760,
+      "y": 1650,
+      "width": 420,
+      "height": 210,
+      "color": "5"
+    },
+    {
+      "id": "grp-map-engine",
+      "type": "group",
+      "x": 0,
+      "y": 4180,
+      "width": 2260,
+      "height": 360,
+      "color": "4",
+      "label": "KAOS MAP ENGINE — PMFUN 93/117 C6 · 18 CAMADAS · 6 DUNGEONS MULTI-ANDAR · MAP MANAGER"
+    },
+    {
+      "id": "nmap-doc",
+      "type": "file",
+      "file": "INTERACTIVE-WORLD-MAP.md",
+      "x": 24,
+      "y": 4230,
+      "width": 480,
+      "height": 280,
+      "color": "4"
+    },
+    {
+      "id": "nmap-img-aden",
+      "type": "file",
+      "file": "Referencias/Map-Engine/map-engine-aden.png",
+      "x": 530,
+      "y": 4230,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nmap-img-floors",
+      "type": "file",
+      "file": "Referencias/Map-Engine/map-engine-floors.png",
+      "x": 1100,
+      "y": 4230,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nmap-img-admin",
+      "type": "file",
+      "file": "Referencias/Map-Engine/admin-map-manager.png",
+      "x": 1670,
+      "y": 4230,
+      "width": 560,
+      "height": 280
+    },
+    {
+      "id": "grp-l2tools-formula",
+      "type": "group",
+      "x": 0,
+      "y": 4600,
+      "width": 2260,
+      "height": 360,
+      "color": "5",
+      "label": "L2TOOLS REVERSE ENGINEERING — KAOS FORMULA ENGINE C6 · CHARACTER BUILDER · COMBAT · TELEPORT · SOUL CRYSTAL · SHOTS"
+    },
+    {
+      "id": "nl2t-doc",
+      "type": "file",
+      "file": "CHARACTER-SIMULATOR.md",
+      "x": 24,
+      "y": 4650,
+      "width": 480,
+      "height": 280,
+      "color": "5"
+    },
+    {
+      "id": "nl2t-img-builder",
+      "type": "file",
+      "file": "Referencias/L2Tools-Integration/l2tools-char-builder.png",
+      "x": 530,
+      "y": 4650,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nl2t-img-planners",
+      "type": "file",
+      "file": "Referencias/L2Tools-Integration/l2tools-planners.png",
+      "x": 1100,
+      "y": 4650,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nl2t-img-admin",
+      "type": "file",
+      "file": "Referencias/L2Tools-Integration/admin-formulas-gatekeepers.png",
+      "x": 1670,
+      "y": 4650,
+      "width": 560,
+      "height": 280
+    },
+    {
+      "id": "grp-master81",
+      "type": "group",
+      "x": 0,
+      "y": 5020,
+      "width": 2260,
+      "height": 360,
+      "color": "4",
+      "label": "MASTER IMPLEMENTATION 8.1 — ZERO MOCK DATA · CIRCUIT BREAKER · KNOWLEDGE GRAPH · RAID BOSS CENTER · MARKET CENTER · MATRIZ 01–101"
+    },
+    {
+      "id": "nm81-doc",
+      "type": "file",
+      "file": "TEST-REPORT.md",
+      "x": 24,
+      "y": 5070,
+      "width": 480,
+      "height": 280,
+      "color": "4"
+    },
+    {
+      "id": "nm81-img-graph",
+      "type": "file",
+      "file": "Referencias/Master-8.1/knowledge-graph.png",
+      "x": 530,
+      "y": 5070,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nm81-img-raids",
+      "type": "file",
+      "file": "Referencias/Master-8.1/raid-boss-center.png",
+      "x": 1100,
+      "y": 5070,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nm81-img-zeromock",
+      "type": "file",
+      "file": "Referencias/Master-8.1/zero-mock-player-hub.png",
+      "x": 1670,
+      "y": 5070,
+      "width": 560,
+      "height": 280
+    },
+    {
+      "id": "grp-ux-gov",
+      "type": "group",
+      "x": 0,
+      "y": 5440,
+      "width": 2260,
+      "height": 360,
+      "color": "5",
+      "label": "UX & INTERACTION GOVERNANCE — NAVEGAÇÃO POR INTENÇÃO · SESSÃO /api/auth/me · WORKSHOP MODO SIMPLES · KAOS WEBHOOK STUDIO (DISCOHOOK)"
+    },
+    {
+      "id": "nux-doc",
+      "type": "file",
+      "file": "UX-AUDIT.md",
+      "x": 24,
+      "y": 5490,
+      "width": 480,
+      "height": 280,
+      "color": "5"
+    },
+    {
+      "id": "nux-img-nav",
+      "type": "file",
+      "file": "Referencias/UX-Governance/after/after-portal-intent-nav-1920.png",
+      "x": 530,
+      "y": 5490,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nux-img-webhook",
+      "type": "file",
+      "file": "Referencias/UX-Governance/after/after-clan-webhook-studio-1920.png",
+      "x": 1100,
+      "y": 5490,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nux-img-workshop",
+      "type": "file",
+      "file": "Referencias/UX-Governance/after/after-workshop-simple-zero-mock-1920.png",
+      "x": 1670,
+      "y": 5490,
+      "width": 560,
+      "height": 280
+    },
+    {
+      "id": "grp-visual-first",
+      "type": "group",
+      "x": 0,
+      "y": 5860,
+      "width": 2260,
+      "height": 360,
+      "color": "4",
+      "label": "VISUAL FIRST & GAME NATIVE UX — KAOS ASSET ENGINE · ARMOR SETS (/sets) · INVENTÁRIO VISUAL (/items) · ASSET CONTROL CENTER (/admin)"
+    },
+    {
+      "id": "nvf-img-sets",
+      "type": "file",
+      "file": "Referencias/Visual-First/after/after-sets-1920.png",
+      "x": 24,
+      "y": 5910,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nvf-img-items",
+      "type": "file",
+      "file": "Referencias/Visual-First/after/after-items-1920.png",
+      "x": 590,
+      "y": 5910,
+      "width": 540,
+      "height": 280
+    },
+    {
+      "id": "nvf-img-skills",
+      "type": "file",
+      "file": "Referencias/Visual-First/after/after-skills-1920.png",
+      "x": 1156,
+      "y": 5910,
+      "width": 520,
+      "height": 280
+    },
+    {
+      "id": "nvf-img-admin",
+      "type": "file",
+      "file": "Referencias/Visual-First/after/after-admin-asset-control-1920.png",
+      "x": 1700,
+      "y": 5910,
+      "width": 530,
+      "height": 280
+    },
+    {
+      "id": "node-kaos-90-quests",
+      "type": "text",
+      "text": "## KAOS Atlas 9.0 + 342 Quests Jogáveis C6\n- 342 quests reconciliadas (328 triplas + 13 L2-Servera + #127 local)\n- 2.052 etapas reais (0 stubs genéricos) + GET /quests/:id\n- Portal 12 cards · Skills/Classes (id=0) · Workshop 3 cols · Smart Farm público\n- 14 Pilares Permanentes (Regra #15) · 49/49 E2E · 0 axe · /side intacto",
+      "x": 980,
+      "y": 420,
+      "width": 420,
+      "height": 190,
+      "color": "5"
+    },
+    {
+      "id": "node-functional-audit-matrix",
+      "type": "file",
+      "file": "FUNCTIONAL-AUDIT-MATRIX.md",
+      "x": 2300,
+      "y": 420,
+      "width": 420,
+      "height": 220,
+      "color": "4"
+    },
+    {
+      "id": "node-uix-engine",
+      "type": "file",
+      "file": "UIX-ENGINE.md",
+      "x": 2300,
+      "y": 680,
+      "width": 420,
+      "height": 220,
+      "color": "5"
+    },
+    {
+      "id": "node-original-assets-audit",
+      "type": "file",
+      "file": "ORIGINAL-ASSETS-AUDIT.md",
+      "x": 2300,
+      "y": 940,
+      "width": 420,
+      "height": 220,
+      "color": "4"
+    },
+    {
+      "id": "node-semantic-visual-engine",
+      "type": "file",
+      "file": "SEMANTIC-VISUAL-ENGINE.md",
+      "x": 2300,
+      "y": 1200,
+      "width": 420,
+      "height": 220,
+      "color": "3"
+    },
+    {
+      "id": "wiki-c6-group",
+      "type": "group",
+      "x": -120,
+      "y": 6340,
+      "width": 1520,
+      "height": 460,
+      "label": "Wiki Completeness & Original Assets (Interlude C6 Only · ADR-017)",
+      "color": "5"
+    },
+    {
+      "id": "wiki-c6-validation",
+      "type": "text",
+      "x": -90,
+      "y": 6390,
+      "width": 340,
+      "height": 170,
+      "color": "1",
+      "text": "## Validação Interlude C6 Only\n- Quest #127 Kamael arquivada (341 ativas)\n- 33 skills Deleted/none/GM-Test arquivadas (2.618 ativas)\n- 2 drops & 2 PNGs Kamael arquivados\n- 118 rótulos cirílicos limpos\n- Arquivo: `non-interlude-removed.json`"
+    },
+    {
+      "id": "wiki-project-status",
+      "type": "file",
+      "file": "KAOS-Atlas/PROJECT-STATUS.md",
+      "x": 290,
+      "y": 6390,
+      "width": 340,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "wiki-original-assets-6",
+      "type": "file",
+      "file": "KAOS-Atlas/ORIGINAL-ASSETS-AUDIT.md",
+      "x": 670,
+      "y": 6390,
+      "width": 340,
+      "height": 170,
+      "color": "6"
+    },
+    {
+      "id": "wiki-skills-classes",
+      "type": "text",
+      "x": 1050,
+      "y": 6390,
+      "width": 320,
+      "height": 170,
+      "color": "5",
+      "text": "## Skills & Classes C6\n- `l2_skill_metadata`: 2.618 classificadas\n- 677/677 Jogador (100% ícones C6)\n- Separadas: Monstros (594), NPCs (437), Itens (328), Equip/SA (396), Eventos (186)\n- 89 classes C6 · Expertise D..S #239"
+    },
+    {
+      "id": "wiki-bestiary-npcs-raids",
+      "type": "text",
+      "x": -90,
+      "y": 6595,
+      "width": 450,
+      "height": 175,
+      "color": "2",
+      "text": "## Bestiário, NPCs & Raid Bosses\n- `l2_npc_enriched`: 6.472 NPCs/Monstros/Raids\n- 45 retratos WebP verificados (38 diretos + 7 modelos compartilhados)\n- 4.586 com resistências/vulnerabilidades C6 + STR..MEN\n- Drop/Spoil com ícones + links Recipe → + Quests relacionadas + Spawns no World Atlas"
+    },
+    {
+      "id": "wiki-quests-rewards",
+      "type": "text",
+      "x": 400,
+      "y": 6595,
+      "width": 480,
+      "height": 175,
+      "color": "3",
+      "text": "## Quest Atlas & Recompensas (341 C6)\n- 341/341 (100%) recompensas com ícones + qtd + tipo + tooltip + clique → item na listagem\n- Filtro/busca por recompensa · 2.044 etapas em cards iniciantes\n- Minimapa georreferenciado de Aden + checklist persistente c/ confirmação de reset\n- Honesto: 155 Verificados · 186 Parciais · 0/2.044 screenshots in-game pendentes"
+    },
+    {
+      "id": "wiki-world-atlas-sync",
+      "type": "file",
+      "file": "KAOS-Atlas/INTERACTIVE-WORLD-MAP.md",
+      "x": 920,
+      "y": 6595,
+      "width": 450,
+      "height": 175,
+      "color": "5"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "g03",
+      "toNode": "g02",
+      "label": "Extração/Normalização"
+    },
+    {
+      "id": "e2",
+      "fromNode": "g04",
+      "toNode": "g05",
+      "label": "Assets Locais"
+    },
+    {
+      "id": "e3",
+      "fromNode": "g02",
+      "toNode": "g05",
+      "label": "Dados Públicos"
+    },
+    {
+      "id": "e4",
+      "fromNode": "g02",
+      "toNode": "g06",
+      "label": "43 Recipes"
+    },
+    {
+      "id": "e5",
+      "fromNode": "g02",
+      "toNode": "g13",
+      "label": "2.899 Docs"
+    },
+    {
+      "id": "e6",
+      "fromNode": "g13",
+      "toNode": "g14",
+      "label": "Roteamento"
+    },
+    {
+      "id": "e7",
+      "fromNode": "g14",
+      "toNode": "g15",
+      "label": "RAG Opcional"
+    },
+    {
+      "id": "e8",
+      "fromNode": "g07",
+      "toNode": "g09",
+      "label": "Equipamento Desejado"
+    },
+    {
+      "id": "e9",
+      "fromNode": "g09",
+      "toNode": "g11",
+      "label": "Materiais Faltantes"
+    },
+    {
+      "id": "e10",
+      "fromNode": "g08",
+      "toNode": "g10",
+      "label": "Projetos CP"
+    },
+    {
+      "id": "e11",
+      "fromNode": "g10",
+      "toNode": "g12",
+      "label": "Farm Coletivo"
+    },
+    {
+      "id": "e12",
+      "fromNode": "g11",
+      "toNode": "g16",
+      "label": "Coleta Confirmada"
+    },
+    {
+      "id": "e13",
+      "fromNode": "g09",
+      "toNode": "g16",
+      "label": "Craft Confirmado"
+    },
+    {
+      "id": "e14",
+      "fromNode": "g16",
+      "toNode": "g17",
+      "label": "Fila Idempotente"
+    },
+    {
+      "id": "e15",
+      "fromNode": "g17",
+      "toNode": "g18",
+      "label": "Adaptadores"
+    },
+    {
+      "id": "e16",
+      "fromNode": "g19",
+      "toNode": "g18",
+      "label": "Anti-SSRF / Privacidade"
+    },
+    {
+      "id": "e17",
+      "fromNode": "g01",
+      "toNode": "g20",
+      "label": "4 Perfis Deploy"
+    },
+    {
+      "id": "e18",
+      "fromNode": "g20",
+      "toNode": "g21",
+      "label": "Backup Externo"
+    },
+    {
+      "id": "e19",
+      "fromNode": "g21",
+      "toNode": "g22",
+      "label": "Validação & Handoff"
+    },
+    {
+      "id": "e61-1",
+      "fromNode": "g23",
+      "toNode": "g25",
+      "label": "Referência Funcional"
+    },
+    {
+      "id": "e61-2",
+      "fromNode": "g23",
+      "toNode": "g26",
+      "label": "Referência UI"
+    },
+    {
+      "id": "e61-3",
+      "fromNode": "g24",
+      "toNode": "g05",
+      "label": "4 Idiomas"
+    },
+    {
+      "id": "e61-4",
+      "fromNode": "g28",
+      "toNode": "g05",
+      "label": "Editorial/Ads"
+    },
+    {
+      "id": "e61-5",
+      "fromNode": "g27",
+      "toNode": "g19",
+      "label": "Isolamento 403"
+    },
+    {
+      "id": "e61-6",
+      "fromNode": "g29",
+      "toNode": "g02",
+      "label": "0 Divergências"
+    },
+    {
+      "id": "e62-1",
+      "fromNode": "n62-hub",
+      "toNode": "n62-ws",
+      "label": "Workspace L2"
+    },
+    {
+      "id": "e62-2",
+      "fromNode": "n62-hub",
+      "toNode": "n62-notif",
+      "label": "Sino + Toasts"
+    },
+    {
+      "id": "e62-3",
+      "fromNode": "n62-ie",
+      "toNode": "n62-craft",
+      "label": "Drag & Drop / Ctrl+K"
+    },
+    {
+      "id": "e62-4",
+      "fromNode": "n62-farm",
+      "toNode": "n62-map",
+      "label": "Coordenadas verificadas"
+    },
+    {
+      "id": "e62-5",
+      "fromNode": "n62-notif",
+      "toNode": "n62-wf",
+      "label": "Líder do Clan"
+    },
+    {
+      "id": "e62-6",
+      "fromNode": "n62-ux",
+      "toNode": "n62-test",
+      "label": "Quality Gate 6.2"
+    },
+    {
+      "id": "esdb-1",
+      "fromNode": "nsdb-doc",
+      "toNode": "nsdb-api",
+      "label": "SQLite 45 tabelas"
+    },
+    {
+      "id": "esdb-2",
+      "fromNode": "nsdb-api",
+      "toNode": "nsdb-img1",
+      "label": "Admin Fontes & Conflitos"
+    },
+    {
+      "id": "esdb-3",
+      "fromNode": "nsdb-doc",
+      "toNode": "nsdb-img2",
+      "label": "P.Def 51/51 Cross-Validado"
+    },
+    {
+      "id": "egov-1",
+      "fromNode": "ngov-rules",
+      "toNode": "ngov-dec",
+      "label": "API First + Biblioteca KAOS"
+    },
+    {
+      "id": "egov-2",
+      "fromNode": "ngov-dec",
+      "toNode": "ngov-audit",
+      "label": "Auditoria Obsidian"
+    },
+    {
+      "id": "emap-1",
+      "fromNode": "g03",
+      "toNode": "nmap-doc",
+      "label": "PMfun 117 mapas (93 C6)"
+    },
+    {
+      "id": "emap-2",
+      "fromNode": "nmap-doc",
+      "toNode": "nmap-img-aden",
+      "label": "18 camadas + clustering"
+    },
+    {
+      "id": "emap-3",
+      "fromNode": "nmap-img-aden",
+      "toNode": "nmap-img-floors",
+      "label": "ToI 1F–14F + 4 idiomas"
+    },
+    {
+      "id": "emap-4",
+      "fromNode": "nmap-doc",
+      "toNode": "nmap-img-admin",
+      "label": "Admin Map Manager"
+    },
+    {
+      "id": "el2t-1",
+      "fromNode": "g03",
+      "toNode": "nl2t-doc",
+      "label": "L2Tools OpenAPI 3.1 + Experimentos"
+    },
+    {
+      "id": "el2t-2",
+      "fromNode": "nl2t-doc",
+      "toNode": "nl2t-img-builder",
+      "label": "Formula Engine C6 + Combat"
+    },
+    {
+      "id": "el2t-3",
+      "fromNode": "nl2t-doc",
+      "toNode": "nl2t-img-planners",
+      "label": "Teleport + Soul Crystal + Shots"
+    },
+    {
+      "id": "el2t-4",
+      "fromNode": "nl2t-doc",
+      "toNode": "nl2t-img-admin",
+      "label": "Admin Fórmulas & Gatekeepers"
+    },
+    {
+      "id": "em81-1",
+      "fromNode": "g03",
+      "toNode": "nm81-doc",
+      "label": "12 Fontes + Matriz 01–101"
+    },
+    {
+      "id": "em81-2",
+      "fromNode": "nm81-doc",
+      "toNode": "nm81-img-graph",
+      "label": "Knowledge Graph C6"
+    },
+    {
+      "id": "em81-3",
+      "fromNode": "nm81-doc",
+      "toNode": "nm81-img-raids",
+      "label": "120 Raid Bosses Reais"
+    },
+    {
+      "id": "em81-4",
+      "fromNode": "nm81-doc",
+      "toNode": "nm81-img-zeromock",
+      "label": "Seção 95: Zero Mock Data"
+    },
+    {
+      "id": "eux-1",
+      "fromNode": "ngov-rules",
+      "toNode": "nux-doc",
+      "label": "Regra #13 UX Governance"
+    },
+    {
+      "id": "eux-2",
+      "fromNode": "nux-doc",
+      "toNode": "nux-img-nav",
+      "label": "Navegação por Intenção (20→9)"
+    },
+    {
+      "id": "eux-3",
+      "fromNode": "nux-doc",
+      "toNode": "nux-img-webhook",
+      "label": "Webhook Studio (Discohook)"
+    },
+    {
+      "id": "eux-4",
+      "fromNode": "nux-doc",
+      "toNode": "nux-img-workshop",
+      "label": "Workshop Zero Mock & Simples"
+    },
+    {
+      "id": "evf-1",
+      "fromNode": "ngov-dec",
+      "toNode": "nvf-img-sets",
+      "label": "ADR-013 Armor Sets Game-Native"
+    },
+    {
+      "id": "evf-2",
+      "fromNode": "nvf-img-sets",
+      "toNode": "nvf-img-items",
+      "label": "Inventário Visual C6"
+    },
+    {
+      "id": "evf-3",
+      "fromNode": "nvf-img-items",
+      "toNode": "nvf-img-skills",
+      "label": "BuffBar & AssetUnavailable"
+    },
+    {
+      "id": "evf-4",
+      "fromNode": "nvf-img-skills",
+      "toNode": "nvf-img-admin",
+      "label": "Asset Control Center"
+    },
+    {
+      "id": "edge-kaos-90-quests",
+      "fromNode": "g01",
+      "fromSide": "right",
+      "toNode": "node-kaos-90-quests",
+      "toSide": "left",
+      "label": "ADR-014 (KAOS 9.0)"
+    },
+    {
+      "id": "edge-functional-audit-matrix",
+      "fromNode": "g01",
+      "fromSide": "right",
+      "toNode": "node-functional-audit-matrix",
+      "toSide": "left",
+      "label": "ADR-015 / Regra #16 (69/69 E2E)"
+    },
+    {
+      "id": "edge-uix-engine",
+      "fromNode": "g05",
+      "fromSide": "right",
+      "toNode": "node-uix-engine",
+      "toSide": "left",
+      "label": "Regra #17 — UIX Engine (Etapas 1–3)"
+    },
+    {
+      "id": "edge-original-assets-audit",
+      "fromNode": "node-uix-engine",
+      "fromSide": "bottom",
+      "toNode": "node-original-assets-audit",
+      "toSide": "top",
+      "label": "ADR-016 — Original Assets Engine (99,64% Itens / 100% Sets)"
+    },
+    {
+      "id": "edge-semantic-visual-engine",
+      "fromNode": "node-original-assets-audit",
+      "fromSide": "bottom",
+      "toNode": "node-semantic-visual-engine",
+      "toSide": "top",
+      "label": "Regra #18 — Semantic Visual Engine (Portal + Wiki)"
+    },
+    {
+      "id": "edge-wiki-c6-validation-wiki-project-status",
+      "fromNode": "wiki-c6-validation",
+      "toNode": "wiki-project-status",
+      "label": "Auditoria C6 Only"
+    },
+    {
+      "id": "edge-wiki-c6-validation-wiki-skills-classes",
+      "fromNode": "wiki-c6-validation",
+      "toNode": "wiki-skills-classes",
+      "label": "2.618 skills C6"
+    },
+    {
+      "id": "edge-wiki-c6-validation-wiki-bestiary-npcs-raids",
+      "fromNode": "wiki-c6-validation",
+      "toNode": "wiki-bestiary-npcs-raids",
+      "label": "6.472 NPCs/Mobs/Raids"
+    },
+    {
+      "id": "edge-wiki-c6-validation-wiki-quests-rewards",
+      "fromNode": "wiki-c6-validation",
+      "toNode": "wiki-quests-rewards",
+      "label": "341 quests C6"
+    },
+    {
+      "id": "edge-wiki-original-assets-6-wiki-skills-classes",
+      "fromNode": "wiki-original-assets-6",
+      "toNode": "wiki-skills-classes",
+      "label": "677/677 ícones C6"
+    },
+    {
+      "id": "edge-wiki-original-assets-6-wiki-bestiary-npcs-raids",
+      "fromNode": "wiki-original-assets-6",
+      "toNode": "wiki-bestiary-npcs-raids",
+      "label": "45 retratos + ícones"
+    },
+    {
+      "id": "edge-wiki-original-assets-6-wiki-quests-rewards",
+      "fromNode": "wiki-original-assets-6",
+      "toNode": "wiki-quests-rewards",
+      "label": "Recompensas & 6 estados"
+    },
+    {
+      "id": "edge-wiki-bestiary-npcs-raids-wiki-world-atlas-sync",
+      "fromNode": "wiki-bestiary-npcs-raids",
+      "toNode": "wiki-world-atlas-sync",
+      "label": "Spawns verificados"
+    },
+    {
+      "id": "edge-wiki-quests-rewards-wiki-world-atlas-sync",
+      "fromNode": "wiki-quests-rewards",
+      "toNode": "wiki-world-atlas-sync",
+      "label": "Coordenadas & Minimapa"
+    },
+    {
+      "id": "edge-g01-note-wiki-c6-validation",
+      "fromNode": "g01-note",
+      "toNode": "wiki-c6-validation",
+      "label": "Single Source of Truth"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "generatedAt": "2026-12-14T04:18:54.177Z",
+  "chronicle": "Interlude C6",
+  "totalQuestsAudited": 341,
+  "totalStepsAudited": 2044,
+  "stepsWithVerifiedCoordsAfter": 1034,
+  "fixesApplied": {
+    "stepsResolvedNpc": 90,
+    "stepsUpdatedCoords": 129,
+    "stepsClearedNonNpcCoords": 168
+  },
+  "collisionsBefore": 116,
+  "collisionsAfter": 15,
+  "remainingCollisionsNote": "Colisões restantes ocorrem apenas quando dois NPCs distintos realmente compartilham spawn idêntico ou a mesma sala/coordenada X/Y no datapack aCis (ex.: NPCs no mesmo andar de Ivory Tower com Z diferente, como Magister Ladd e Magister Joan).",
+  "remainingCollisionsSample": [
+    {
+      "id": 4,
+      "name": "Long live the Pa'agrio Lord!",
+      "collisions": [
+        {
+          "coord": "-47360,-113791",
+          "npcs": [
+            "Nakusin",
+            "Centurion Nakusin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Miner's Favor",
+      "collisions": [
+        {
+          "coord": "112656,-174864",
+          "npcs": [
+            "Bolter",
+            "Miner Bolter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Saga of the Titan",
+      "collisions": [
+        {
+          "coord": "144256,-55824",
+          "npcs": [
+            "Priest Skahi",
+            "Seer Skahi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Saga of the Grand Khavatari",
+      "collisions": [
+        {
+          "coord": "144256,-55824",
+          "npcs": [
+            "Priest Skahi",
+            "Seer Skahi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Saga of the Dominator",
+      "collisions": [
+        {
+          "coord": "144256,-55824",
+          "npcs": [
+            "Priest Skahi",
+            "Seer Skahi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Saga of the Doomcryer",
+      "collisions": [
+        {
+          "coord": "144256,-55824",
+          "npcs": [
+            "Priest Skahi",
+            "Seer Skahi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Spirit of Mirrors",
+      "collisions": [
+        {
+          "coord": "-91008,248016",
+          "npcs": [
+            "Gallint",
+            "Grand Magister Gallint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "name": "Deliver Goods",
+      "collisions": [
+        {
+          "coord": "-82319,244709",
+          "npcs": [
+            "Arnold",
+            "Guard Arnold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Mass of Darkness",
+      "collisions": [
+        {
+          "coord": "25856,10832",
+          "npcs": [
+            "Undrias",
+            "Abyssal Celebrant Undrias"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "name": "Testimony Of Glory",
+      "collisions": [
+        {
+          "coord": "80456,144376",
+          "npcs": [
+            "Vokian",
+            "Prefect Vokian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "name": "Test of the War Spirit",
+      "collisions": [
+        {
+          "coord": "19924,143196",
+          "npcs": [
+            "Somak",
+            "Seer Somak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "name": "Mimir's Elixir",
+      "collisions": [
+        {
+          "coord": "84985,15991",
+          "npcs": [
+            "Magister Joan",
+            "Magister Ladd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "name": "Wrath of Ancestors",
+      "collisions": [
+        {
+          "coord": "-45864,-112540",
+          "npcs": [
+            "Livina",
+            "Seer Livina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "name": "Go Get the Calculator",
+      "collisions": [
+        {
+          "coord": "115315,-182155",
+          "npcs": [
+            "Brunon",
+            "Blacksmith Brunon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 380,
+      "name": "Bring Out the Flavor of Ingredients!",
+      "collisions": [
+        {
+          "coord": "16236,142153",
+          "npcs": [
+            "Rollant",
+            "Magister Rollant"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialStatusCounts": {
+    "verifiedGuide": 65,
+    "partialGuide": 276,
+    "inValidation": 0
+  }
+}

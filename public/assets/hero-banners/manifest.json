@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "count": 21,
+  "banners": [
+    {
+      "file": "/assets/hero-banners/hero-encyclopedia-equip.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\6c11eaa061992b6897dffbcd.webp",
+      "description": "L2Servera Interlude weapons table display",
+      "objectPosition": "center 38%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 95926,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-encyclopedia-items.webp",
+      "source": "D:\\Projetos\\KAOS-Atlas\\public\\assets\\mechanics-covers\\enchant-9c6c3f3a.webp",
+      "description": "KAOS/L2Servera scrolls, crystals and enchanted staff",
+      "objectPosition": "center 38%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 120154,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-encyclopedia-bestiary.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\ec4779e89af4c7f5467fb7ef.jpg",
+      "description": "L2Servera Interlude Dragon vs Warrior battle",
+      "objectPosition": "center 25%",
+      "originalSize": "2048x871",
+      "optimizedSize": "1440x612",
+      "bytes": 64992,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-encyclopedia-npcs.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\c0e696c5e36b4def754169a0.webp",
+      "description": "L2Servera Interlude NPC merchant trade counter",
+      "objectPosition": "center 22%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 69834,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-luxury.webp",
+      "source": "D:\\Projetos\\KAOS-Atlas\\public\\assets\\mechanics-covers\\gear-exchange-merchants-24ef4ffe.webp",
+      "description": "KAOS/L2Servera Giran Luxury/Armor merchant shop interior",
+      "objectPosition": "center 24%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 121156,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-sets.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\18312b972e5b65e078274a44.webp",
+      "description": "L2Servera Interlude 4 heroes in full Armor Sets",
+      "objectPosition": "center 20%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 142196,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-special-abilities.webp",
+      "source": "D:\\Projetos\\KAOS-Atlas\\public\\assets\\mechanics-covers\\mammon-weapon-upgrade-4e9357c2.webp",
+      "description": "KAOS/L2Servera Blacksmith of Mammon & glowing weapon SA",
+      "objectPosition": "center 20%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 106042,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-quests.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\71806c70ea40901e0858eb6a.webp",
+      "description": "L2Servera Interlude adventurers studying quest map",
+      "objectPosition": "center 18%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 134310,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-mechanics.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\c21c72e788f454c7_skill-books.webp",
+      "description": "L2Servera Interlude illuminated tome in Aden library",
+      "objectPosition": "center 35%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 76478,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-skills.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\e6a23b908037d4ca7144a01e.jpg",
+      "description": "L2Servera Interlude Light Elf vs Dark Elf skill clash",
+      "objectPosition": "center 20%",
+      "originalSize": "1920x800",
+      "optimizedSize": "1440x600",
+      "bytes": 113026,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-workshop.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\6e165b7cb748a9165e4f5221.webp",
+      "description": "L2Servera Interlude Dwarven Warsmith forging at anvil",
+      "objectPosition": "center 26%",
+      "originalSize": "1536x878",
+      "optimizedSize": "1440x823",
+      "bytes": 216864,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-craft.webp",
+      "source": "D:\\Projetos\\KAOS-Atlas\\public\\assets\\mechanics-covers\\mammon-merchant-shop-be201d49.webp",
+      "description": "KAOS/L2Servera Merchant of Mammon craft & scrolls workshop",
+      "objectPosition": "center 28%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 126188,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-simulator.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\76d6df394fafeca27369ac0f.webp",
+      "description": "L2Servera Interlude Dark Elf in Draconic set & bow",
+      "objectPosition": "center 22%",
+      "originalSize": "1600x1000",
+      "optimizedSize": "1440x900",
+      "bytes": 234138,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-farm.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\02419c0ac7fc57529fdcf249.jpg",
+      "description": "L2Servera Interlude Aden hunting ground monolith field",
+      "objectPosition": "center 42%",
+      "originalSize": "2048x1088",
+      "optimizedSize": "1440x765",
+      "bytes": 105350,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-map.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\0b75ef3f1c0882850dfe9f2c.jpg",
+      "description": "L2Servera Interlude Aden/Schuttgart castle panoramic vista",
+      "objectPosition": "center 42%",
+      "originalSize": "2048x1029",
+      "optimizedSize": "1440x724",
+      "bytes": 85430,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-graph.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\e59b16c4386a47ef88b7db51.jpg",
+      "description": "L2Servera Interlude arcane luminous network gateway",
+      "objectPosition": "center 35%",
+      "originalSize": "1536x640",
+      "optimizedSize": "1440x600",
+      "bytes": 43648,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-servers.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\87b8dd900c748c0a3b7fc992.webp",
+      "description": "L2Servera Interlude Elf server selection scene",
+      "objectPosition": "center 18%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 67052,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-community.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\fdf8d2a6f27c296c0e260e0a.jpg",
+      "description": "L2Servera Interlude adventurers gathered in village square",
+      "objectPosition": "center 24%",
+      "originalSize": "1536x800",
+      "optimizedSize": "1440x750",
+      "bytes": 130560,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-clan.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\eec5c790f497ced286fcd8fb.webp",
+      "description": "L2Servera Interlude gilded medieval clan shields & crests",
+      "objectPosition": "center 35%",
+      "originalSize": "1280x720",
+      "optimizedSize": "1280x720",
+      "bytes": 116100,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-companion.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\5898df058709e1825d27da14.jpg",
+      "description": "L2Servera Interlude Constant Party charging together",
+      "objectPosition": "center 22%",
+      "originalSize": "1536x640",
+      "optimizedSize": "1440x600",
+      "bytes": 117314,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-profile.webp",
+      "source": "D:\\KAOS-Research\\L2Servera-Local\\original\\e8dc67e2bb7906e07566c442.webp",
+      "description": "L2Servera Interlude Knight in Aden Castle Grand Hall",
+      "objectPosition": "center 20%",
+      "originalSize": "1600x1000",
+      "optimizedSize": "1440x900",
+      "bytes": 157524,
+      "chronicle": "Interlude C6",
+      "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    }
+  ]
+}

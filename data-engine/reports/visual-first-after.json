@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-13T08:34:59.581Z",
+  "metrics": {
+    "/sets": {
+      "loadMs": 770,
+      "imgCount": 36,
+      "brokenImgsCount": 0,
+      "unavailableSlots": 16,
+      "hasTechJargonInMainView": false,
+      "overflowX": false
+    },
+    "/items": {
+      "loadMs": 603,
+      "imgCount": 25,
+      "brokenImgsCount": 0,
+      "unavailableSlots": 0,
+      "hasTechJargonInMainView": false,
+      "overflowX": false
+    },
+    "/skills": {
+      "loadMs": 551,
+      "imgCount": 0,
+      "brokenImgsCount": 0,
+      "unavailableSlots": 28,
+      "hasTechJargonInMainView": false,
+      "overflowX": false
+    },
+    "/admin#assets": {
+      "brokenImgsCount": 0,
+      "overflowX": false
+    }
+  }
+}

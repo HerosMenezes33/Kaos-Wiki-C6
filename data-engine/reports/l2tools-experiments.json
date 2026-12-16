@@ -1,0 +1,1817 @@
+{
+  "generatedAt": "2026-12-13T07:08:07.134Z",
+  "publicApiDiscovery": {
+    "openapiStatus": 200,
+    "openapiInfo": {
+      "title": "L2Tools Public API",
+      "version": "1.0.0",
+      "description": "Read-only, chronicle-scoped Lineage 2 reference data and deterministic tools. Responses include dataset and formula provenance. REST traffic is limited per client IP to 10 requests per second with a burst of 30; excess requests receive HTTP 429.",
+      "contact": {
+        "url": "https://l2tools.org/corrections"
+      }
+    },
+    "openapiPathsCount": 5,
+    "openapiPaths": [
+      "/api/v1/{chronicle}/npcs",
+      "/api/v1/{chronicle}/npcs/{npcId}",
+      "/api/v1/{chronicle}/npcs/{npcId}/drops",
+      "/api/v1/{chronicle}/tools/soul-crystal",
+      "/api/v1/{chronicle}/tools/xp"
+    ],
+    "llmsTxtStatus": 200,
+    "llmsTxtPreview": "# L2Tools\n\n> Chronicle-scoped Lineage 2 reference data and deterministic calculators, with dataset and formula provenance.\n\nL2Tools treats numeric game IDs as stable identifiers. Never mix Interlude and High Five values. Both core datasets are normalized reference snapshots; consult the dataset evidence page for category-level coverage and explicit gaps.\n\n## Core documentation\n- [Methodology](https://l2tools.org/methodology): import, transformations, validation and publication rules.\n- [Dataset evidence](https://l2tools.org/sources): technical basis and evidence status by chronicle and category.\n- [Data changelog](https://l2tools.org/data-changelog): versioned data corrections.\n- [Suggest a data correction](https://l2tools.org/corrections): evidence-based correction form.\n\n## Machine-readable access\n- [Developer guide](https://l2tools.org/developers)\n- [OpenAPI 3.1](https://l2tools.org/openapi.json)\n- [MCP server manifest](https://l2tools.org/server.json)\n- [API index](https://l2tools.org/api/v1)\n- MCP Streamable HTTP: https://l2tools.org/api/mcp\n- MCP is public, read-only and does not require an API key.\n\n## Recommended operations\n- Search NPC: https://l2tools.org/api/v1/interlude/npcs?query=zaken\n- NPC record: https://l2tools.org/api/v1/interlude/npcs/29022\n- NPC x1 loot: https://l2tools.org/api/v1/interlude/npcs/29022/drops\n- Soul Crystal transitions: https://l2tools.org/api/v1/interlude/tools/soul-crystal?npcId=29022\n- XP range: https://l2tools.org/api/v1/interlude/tools/",
+    "serverJsonStatus": 200
+  },
+  "interludeLinksCount": 66,
+  "interludeLinks": [
+    {
+      "text": "Classes",
+      "href": "/interlude/classes"
+    },
+    {
+      "text": "Class Quests",
+      "href": "/interlude/classes/transfer-quests"
+    },
+    {
+      "text": "3-in-1 Guides",
+      "href": "/interlude/classes/transfer-guides"
+    },
+    {
+      "text": "Skills",
+      "href": "/interlude/skills"
+    },
+    {
+      "text": "Items",
+      "href": "/interlude/items"
+    },
+    {
+      "text": "Recipes",
+      "href": "/interlude/recipes"
+    },
+    {
+      "text": "Drop Finder",
+      "href": "/interlude/drops"
+    },
+    {
+      "text": "Mobs",
+      "href": "/interlude/mobs"
+    },
+    {
+      "text": "Quests",
+      "href": "/interlude/quests"
+    },
+    {
+      "text": "Locations",
+      "href": "/interlude/locations"
+    },
+    {
+      "text": "Dungeons",
+      "href": "/interlude/dungeons"
+    },
+    {
+      "text": "Explore Aden Interlude",
+      "href": "/npc-media/interlude/world-explorer.html"
+    },
+    {
+      "text": "Tools",
+      "href": "/interlude/tools"
+    },
+    {
+      "text": "rb 38",
+      "href": "/interlude/search/rb%2038"
+    },
+    {
+      "text": "spoil coal",
+      "href": "/interlude/search/spoil%20coal"
+    },
+    {
+      "text": "weapon B",
+      "href": "/interlude/search/weapon%20B"
+    },
+    {
+      "text": "quest 40",
+      "href": "/interlude/search/quest%2040"
+    },
+    {
+      "text": "gatekeeper aden",
+      "href": "/interlude/search/gatekeeper%20aden"
+    },
+    {
+      "text": "Read the Interlude field guide",
+      "href": "/interlude/knowledge"
+    },
+    {
+      "text": "Getting startedLeveling from 20 to 40Choose an early hunting route that fits your class and the support you have.",
+      "href": "/interlude/knowledge/leveling-20-40"
+    },
+    {
+      "text": "EquipmentAugmenting a weaponLife Stones, gemstones, random bonuses and trading restrictions.",
+      "href": "/interlude/knowledge/weapon-augmentation"
+    },
+    {
+      "text": "HuntingGetting to Primeval IsleAccess, hunting context and the island's progression activities.",
+      "href": "/interlude/knowledge/primeval-isle"
+    },
+    {
+      "text": "EconomySeals, dungeon access and MammonCheck period, winner and seal before finding Mammon.",
+      "href": "/interlude/knowledge/seven-signs-seals-mammon"
+    },
+    {
+      "text": "Teleport CostFind your way through Aden. Compare routes, teleports and SOE costs.",
+      "href": "/interlude/tools/teleport-cost"
+    },
+    {
+      "text": "SS Craft CostMake every shot count. Calculate soulshot and spiritshot crafting costs.",
+      "href": "/interlude/tools/ss-craft-cost"
+    },
+    {
+      "text": "Char BuilderEquipment, buffs and dyes. Find your build.",
+      "href": "/interlude/tools/build-forge"
+    },
+    {
+      "text": "Class Tier ListRank your favorite classes and share your tier list.",
+      "href": "/interlude/tools/tier-list"
+    },
+    {
+      "text": "Crafting PlannerYour recipes, your stock, the materials you need.",
+      "href": "/interlude/tools/recipe-stock"
+    },
+    {
+      "text": "Soul CrystalThe right mob for your next crystal stage.",
+      "href": "/interlude/tools/soul-crystal"
+    },
+    {
+      "text": "XP CurveSee the experience between you and your next level.",
+      "href": "/interlude/tools/xp-curve"
+    },
+    {
+      "text": "Methodology",
+      "href": "/methodology"
+    },
+    {
+      "text": "Data changelog",
+      "href": "/data-changelog"
+    },
+    {
+      "text": "Human",
+      "href": "/interlude/classes#race-human"
+    },
+    {
+      "text": "Elf",
+      "href": "/interlude/classes#race-elf"
+    },
+    {
+      "text": "Dark Elf",
+      "href": "/interlude/classes#race-dark-elf"
+    },
+    {
+      "text": "Orc",
+      "href": "/interlude/classes#race-orc"
+    },
+    {
+      "text": "Dwarf",
+      "href": "/interlude/classes#race-dwarf"
+    },
+    {
+      "text": "Class",
+      "href": "/interlude/skills?source=class"
+    },
+    {
+      "text": "Clan",
+      "href": "/interlude/skills?category=clan"
+    },
+    {
+      "text": "Augmentation",
+      "href": "/interlude/skills?category=augmentation"
+    },
+    {
+      "text": "",
+      "href": "/interlude/items?grade=NONE"
+    },
+    {
+      "text": "",
+      "href": "/interlude/items?grade=D"
+    },
+    {
+      "text": "",
+      "href": "/interlude/items?grade=C"
+    },
+    {
+      "text": "",
+      "href": "/interlude/items?grade=B"
+    },
+    {
+      "text": "",
+      "href": "/interlude/items?grade=A"
+    },
+    {
+      "text": "",
+      "href": "/interlude/items?grade=S"
+    },
+    {
+      "text": "",
+      "href": "/interlude/recipes?grade=ng"
+    },
+    {
+      "text": "",
+      "href": "/interlude/recipes?grade=d"
+    },
+    {
+      "text": "",
+      "href": "/interlude/recipes?grade=c"
+    },
+    {
+      "text": "",
+      "href": "/interlude/recipes?grade=b"
+    },
+    {
+      "text": "",
+      "href": "/interlude/recipes?grade=a"
+    },
+    {
+      "text": "",
+      "href": "/interlude/recipes?grade=s"
+    },
+    {
+      "text": "Profession",
+      "href": "/interlude/quests?tab=job"
+    },
+    {
+      "text": "Clan",
+      "href": "/interlude/quests?tab=clan"
+    },
+    {
+      "text": "Quest exchanges",
+      "href": "/interlude/quests?tab=exchange"
+    },
+    {
+      "text": "Monsters",
+      "href": "/interlude/mobs?category=MONSTER"
+    },
+    {
+      "text": "Raid Bosses",
+      "href": "/interlude/mobs?category=RAID_BOSS"
+    },
+    {
+      "text": "Epic Bosses",
+      "href": "/interlude/mobs?category=EPIC_BOSS"
+    },
+    {
+      "text": "NPC",
+      "href": "/interlude/mobs?category=NPC"
+    },
+    {
+      "text": "Starting zone",
+      "href": "/interlude/locations?tab=starting"
+    },
+    {
+      "text": "Aden",
+      "href": "/interlude/locations?tab=aden"
+    },
+    {
+      "text": "Search",
+      "href": "/interlude/search/l2"
+    },
+    {
+      "text": "Farm Spot Finder",
+      "href": "/interlude/tools/farm-spots"
+    },
+    {
+      "text": "SystemMsg DAT",
+      "href": "/interlude/tools/msg-editor/library"
+    },
+    {
+      "text": "Augmentation",
+      "href": "/interlude/tools/augmentation"
+    },
+    {
+      "text": "Mob Comparator",
+      "href": "/interlude/tools/mob-comparator"
+    }
+  ],
+  "inspectedTools": [
+    {
+      "url": "https://l2tools.org/interlude/classes",
+      "label": "Classes",
+      "title": "Classes, Skills & Transfer Paths - Lineage 2 Interlude | L2Tools",
+      "h1": "Race class paths",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Your class.Every quest ahead.",
+        "Human",
+        "Human Fighter",
+        "Human Mystic",
+        "Class progression",
+        "Elf",
+        "Elf Fighter",
+        "Elf Mystic",
+        "Class progression",
+        "Dark Elf",
+        "Dark Fighter",
+        "Dark Mystic",
+        "Class progression",
+        "Orc",
+        "Orc Fighter"
+      ],
+      "selects": [
+        {
+          "id": "select-_r_0_",
+          "count": 6,
+          "firstOptions": [
+            "All races",
+            "Dark Elf",
+            "Dwarf",
+            "Elf",
+            "Human",
+            "Orc"
+          ]
+        },
+        {
+          "id": "select-_r_2_",
+          "count": 3,
+          "firstOptions": [
+            "All",
+            "Fighter path",
+            "Mage path"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Human29",
+        "Elf20",
+        "Dark Elf20",
+        "Orc13",
+        "Dwarf7",
+        "Compare stats",
+        "All roles",
+        "Warrior"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nINTERLUDE · THE CLASS COMPENDIUM\n\nRace class paths\n\nChoose your roots. Follow every profession.\nExplore the branches, compare base attributes and open any class to study its skills.\n\nExplore class paths\nFind your playstyle\n\n1ST, 2ND & 3RD PROFESSION\n\nYour class.\nEvery quest ahead.\n\nAll 72 transfer quests, from your first profession to your final class. Follow your full path or pick up at levels 20, 40 and 76.\n\nFind my class quests\nRaces\n5\nClasses & professions\n89\nFinal classes\n31\nReading the class tree\nFrom your starting class to your final profession.\nEvery branch leads to its skills and transfer quests.\nHuman\n29\nElf\n20\nDark Elf\n20\nOrc\n13\nDwarf\n7\nCompare stats\n\nHIGHLIGHT A ROLE\n\nPick an archetype to spot its classes in every tree.\n\nAll roles\nWarrior\nWizard\nRogue\nKnight\nHealer\nBuffer\n01\n\nRACE & PROFESSIONS\n\nHuman\nClasses\n29\nFinal paths\n11\n\nHumans have the widest class tree in Interlude: tanks, archers, daggers, melee specialists, mages, summoners, healers and buffers. Fighter and Mystic are separate starting paths, each leading to a different set of jobs.\n\nChoose the role you want in a group: Warlord controls polearm pulls, Bishop focuses on healing, and Necromancer combines offensive magic with summons and debuffs. Your first transfer should lead toward the profession you actually want to play.\n\nHuman Fighter\nFIGHTER\n\nStart here for Warrior, Knight or Rogue, then specialize in melee damage, tanking, bows or daggers.\n\nSTR\n40\nDEX\n30\nCON\n43\nINT\n21\nWIT\n11\nMEN\n25\nHP\n126\nMP\n38\nP. Atk\n4\nM. Atk\n3\nAtk. Speed\n330\nCast. Speed\n213\nHuman Mystic\nMYSTIC\n\nChoose Wizard for offensive magic or summoning, or Cleric for healing and buffs.\n\nSTR\n22\nDEX\n21\nCON\n27\nINT\n41\nWIT\n20\nMEN\n39\nHP\n99\nMP\n59\nP. Atk\n2\nM. Atk\n7\nAtk",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/classes/transfer-quests",
+      "label": "Class Quests",
+      "title": "Interlude Class Transfer Quests — 1st, 2nd & 3rd Class | L2Tools",
+      "h1": "Find your class.Know your path.",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Find your next step.",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API",
+        "Account"
+      ],
+      "selects": [],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "FIND YOUR PLAYSTYLEHelp me choose a classSolo farmer, frontline tank, party healer or siege support? Find out what each class asks of you.31 class profilesSide-by-side comparisonsExplore the classes",
+        "FOLLOW YOUR CLASS PATHFind my class questsYour class is chosen. Get its required quests, the combined level-40 route and the level-76 Saga.1st · 2nd · 3rd transferExact class progressionFind the required quests",
+        "Browse the full catalog of 72 transfer quests",
+        "Manage cookies",
+        "Ask Mion"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nClasses\n/\nClass transfer quests\n\nINTERLUDE · CLASSES & TRANSFER QUESTS\n\nFind your class.\nKnow your path.\n\nFind a playstyle you will enjoy for the long run, or get straight to the quests for your next profession.\n\n31\nclass paths\n72\ntransfer quests\n20 / 40 / 76\nthe three transfers\n\nWHAT BRINGS YOU TO ADEN?\n\nFind your next step.\nFIND YOUR PLAYSTYLE\nHelp me choose a class\nSolo farmer, frontline tank, party healer or siege support? Find out what each class asks of you.\n31 class profiles\nSide-by-side comparisons\nExplore the classes\nFOLLOW YOUR CLASS PATH\nFind my class quests\nYour class is chosen. Get its required quests, the combined level-40 route and the level-76 Saga.\n1st · 2nd · 3rd transfer\nExact class progression\nFind the required quests\nBrowse the full catalog of 72 transfer quests\nNew to class changes?\nHow do the 3-in-1 guides fit in?\nAbout this quest collection\nCORE DATA\nClasses\nHUMAN\nELF\nDARK ELF\nORC\nDWARF\nSkills\nCLASS\nCLAN\nAUGMENTATION\nItems\nRecipes\nQuests\nPROFESSION\nCLAN\nQUEST EXCHANGES\nMobs\nMONSTERS\nRAID BOSSES\nEPIC BOSSES\nNPC\nLocations\nSTARTING ZONE\nADEN\nKnowledge Library\nSearch\nTOOLS\nAll Tools\n\nFull toolbox hub\n\nFarm Spot Finder\n\nHunting ground & session plan\n\nClass Tier List\n\nCreate & share rankings\n\nChar Builder\n\nLive build simulator\n\nTeleport Cost\n\nRoute & map planner\n\nSS Craft Cost\n\nCrystal/ore pricing\n\nCrafting Planner\n\nEquipment goals & missing mats\n\nSystemMsg DAT\n\nPublic DAT library\n\nSoul Crystal\n\nStage path by mob\n\nAugmentation\n\nLife Stone bonuses & chances\n\nMob Comparator\n\nSide-by-side mobs\n\nXP Curve\n\nProgression graphs\n\nCOMMUNITY\nOverview\nNews\nChangelog\nMy clans\nCharacters\nWarehouse\nMarket\nDATA & API\nMethodology\nDataset Evidence\nData Changelog\nSuggest a Correction\nAPI & Agents\n",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/classes/transfer-guides",
+      "label": "3-in-1 Guides",
+      "title": "Lineage 2 Interlude 3-in-1 Class Transfer Guides | L2Tools",
+      "h1": "Three quests. One route. Your second class.",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Choose your final class",
+        "Activate all three lines",
+        "Follow one roadmap",
+        "Swordsinger & Bladedancer",
+        "Choose your class",
+        "Human",
+        "Elf",
+        "Dark Elf",
+        "Orc",
+        "Dwarf",
+        "Built for fewer return trips",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API"
+      ],
+      "selects": [],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Search",
+        "Manage cookies",
+        "Ask Mion"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nClasses\nClass transfer quests\n3-in-1 transfer guides\nINTERLUDE CLASS TRANSFER\n31 REVIEWED ROUTES\nThree quests. One route. Your second class.\n\nPick the class you want and follow a single ordered roadmap through its three profession quests, with every objective, map and teleport leg kept in one place.\n\nChoose your class\nView class trees\nCLASS ROUTES\n31\nQUEST LINES\n3 per guide\nOBJECTIVES MAPPED\n2,290\nYOUR PROFESSION JOURNEY\nFollow top to bottom\n1\nQUEST 1\nStart the quest line\n2\nQUEST 2\nStart the quest line\n3\nQUEST 3\nStart the quest line\n\nOne reviewed route\n\nNPCs, hunts and return trips combined when the quest order allows it.\n\nQuest-safe order\nJourney map\nTeleport budget\n\nSTEP 01\n\nChoose your final class\n\nFind your profession and its combined quest roadmap.\n\nSTEP 02\n\nActivate all three lines\n\nThe opening phase prepares every quest before the first hunting objective.\n\nSTEP 03\n\nFollow one roadmap\n\nMove through the stops in order with map points and teleport instructions.\n\nTWO-CHARACTER ROUTE · 4 QUEST LINES\nSwordsinger & Bladedancer\n31 objectives together\n\nALL REVIEWED ROADMAPS\n\nChoose your class\n\nEvery card opens the complete 3-in-1 route, with its quests, maps and travel instructions.\n\nHuman\n11\nElf\n7\nDark Elf\n7\nOrc\n4\nDwarf\n2\nSearch by class, race or quest\nSearch\nHuman\n11 guides\n\nKnights, warriors, rogues, mages and support paths.\n\nHUMAN · HEALER\nBishop\n67 objectives\nHUMAN · KNIGHT\nDark Avenger\n73 objectives\nHUMAN · WARRIOR\nGladiator\n59 objectives\nHUMAN · ROGUE\nHawkeye\n70 objectives\nHUMAN · WIZARD\nNecromancer\n95 objectives\nHUMAN · KNIGHT\nPaladin\n68 objectives\nHUMAN · BUFFER\nProphet\n73 objectives\nHUMAN · WIZARD\nSorcerer\n95 objectives\nHUMAN · ROGUE\nTreasure Hunter\n72 objectives\nHUMAN · WIZARD\nWarlock\n87",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools",
+      "label": "Tools",
+      "title": "Calculators & Tools - Lineage 2 Interlude | L2Tools",
+      "h1": "Your next adventure, well prepared.",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Hunt & progression",
+        "Farm Spot Finder",
+        "Mob Comparator",
+        "Interlude XP Curve",
+        "Character & craft",
+        "Char Builder",
+        "Crafting Planner",
+        "SS Craft Cost Calculator",
+        "Soul Crystal Planner",
+        "Weapon Augmentation",
+        "Travel & extras",
+        "Teleport Cost Calculator",
+        "Class Tier List",
+        "SystemMsg DAT Editor",
+        "Core Data"
+      ],
+      "selects": [],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Manage cookies",
+        "Ask Mion"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nLINEAGE II TOOLS\nINTERLUDE\n\nYour next adventure, well prepared.\n\nBuild your character, plan your crafts, compare hunting targets, and calculate what each trip or batch of shots will cost.\n\n11 tools available\n\nDrag a gear to spin · Double-click to reset\nDrag any gear to turn the mechanism. Use the left and right arrow keys to turn, or Home or Escape to reset.\n\nQUICK ACCESS\n\nFind a farm spot\nTargets and session plan\nPlan equipment\nStock and missing materials\nHunt & progression\n3\nCharacter & craft\n5\nTravel & extras\n3\nHunt & progression\n\nChoose your targets, compare rewards and plan your next session.\n\nFarm Spot Finder\n\nFind hunting grounds for your character, compare targets, then plan your session: time, XP, shots and net Adena.\n\nMob Comparator\n\nCompare mob stats and XP/SP side by side to decide farming priorities faster.\n\nInterlude XP Curve\n\nExplore Interlude XP requirements, monster rewards and hunting estimates.\n\nCharacter & craft\n\nBuild your character, prepare an upgrade and price your materials.\n\nChar Builder\n\nChoose your Interlude class, equipment and buffs, then compare your character's stats.\n\nCrafting Planner\n\nStart from an equipment set or any recipe, deduct your stock, and track missing materials across exploded craft chains.\n\nSS Craft Cost Calculator\n\nEstimate material cost, craft result value, and margin for shots production.\n\nSoul Crystal Planner\n\nBrowse Soul Crystal stage data by mob, chance, and crystal color progression.\n\nWeapon Augmentation\n\nExplore Life Stone bonuses, active and passive skills, and chronicle-specific reference chances.\n\nTravel & extras\n\nPlan your routes, explore guides and customize your game.\n\nTeleport Cost Calculator\n\nCalculate travel costs by route, number of",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools/teleport-cost?from=Abandoned+Camp&to=Abandoned+Coal+Mines&route=cheapest&city=giran-castle-town&race=human&walk=roads",
+      "label": "Teleport CostFind your way through Aden. Compare routes, teleports and SOE costs.",
+      "title": "Abandoned Camp -> Abandoned Coal Mines (Cheapest) - Lineage 2 Interlude | L2Tools",
+      "h1": "Teleport Cost Calculator",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Total travel cost",
+        "Interlude map",
+        "Your itinerary",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API",
+        "Account"
+      ],
+      "selects": [
+        {
+          "id": "teleport-walk-preference",
+          "count": 2,
+          "firstOptions": [
+            "Roads and paths",
+            "Shortest walk"
+          ]
+        },
+        {
+          "id": "teleport-soe-race",
+          "count": 5,
+          "firstOptions": [
+            "Human",
+            "Elf",
+            "Dark Elf",
+            "Orc",
+            "Dwarf"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Teleport comparison",
+        "Walking + SOE · no Gatekeepers",
+        "Copy link",
+        "Cheapest route (no SOE)32 6903 steps · walking · ≈ 6 min 45 s",
+        "Cheapest + SOE34 9705 steps · SOE · ≈ 1 min 5 s",
+        "Trick SOE2 20011 steps · walking · SOE · ≈ 52 min 52 sNo Gatekeepers",
+        "Reset estimates",
+        "SOE zones"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nTOOL · INTERLUDE\n\nTeleport Cost Calculator\n\nCompare teleport costs or plan a walking route with optimized SOE returns on the Interlude map.\n\nTeleport comparison\nWalking + SOE · no Gatekeepers\nDEPARTURE\nAbandoned Camp\nDESTINATION\nAbandoned Coal Mines\nINTERLUDE TP DISCOUNT\n-50%\nEurope/Paris · 22:00-00:59\nSTARTS IN\n13:52:47\nTOTAL TRAVEL COST\nCopy link\n\n32 690\nAdena\n\nAbandoned Camp\nAbandoned Coal Mines\n\n≈ 6 min 45 s\n\n3 steps\nCheapest\nIncludes walking\n\nCOMPARE ROUTES\n\nCheapest route (no SOE)\n32 690\n3 steps · walking · \n≈ 6 min 45 s\nCheapest + SOE\n34 970\n5 steps · SOE · \n≈ 1 min 5 s\nTrick SOE\n2 200\n11 steps · walking · SOE · \n≈ 52 min 52 s\nNo Gatekeepers\nWalking route\nRoads and paths\n\nStay on roads and paths where possible, even when the route is longer. Known SOE tricks, including swimming, are preserved.\n\nCharacter race for SOE\nHuman\n\nRegular SOE, without karma. Elf and Dark Elf returns depend on race.\n\nTravel time settings\nInterlude map\nSOE zones\nTerrain barriers\nDrag: pan · Wheel: zoom\nTerrain map\nWalk animation: Off\nFull map 3D\nExplore Aden\nAbandoned Camp\nAbandoned Coal Mines\nAlligator Island\nAncient Battleground\nAntharas' Lair\nBee Hive\nBlazing Swamp\nBreka's Stronghold\nCave of Trials\nColiseum\nCruma Marshlands\nCrypts of Disgrace\nDark Elf Village\nDen of Evil\nDevil's Isle\nDragon Valley\nDwarven Village\nEastern Mining Zone\nElven Forest\nElven Fortress\nElven Ruins\nElven Village\nFellmere Harvesting Grounds\nField of Silence\nField of Whispers\nFields of Massacre\nForest of the Dead\nForgotten Temple\nForsaken Plains\nFortress of Resistance\nFrozen Labyrinth\nFrozen Waterfalls\nGarden of Eva\nGiran Castle\nGiran Harbor\nGludin Village\nHardin's Academy\nHeine\nHot Springs\nHunters Village\nImmortal Plateau, Northern Region",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools/ss-craft-cost",
+      "label": "SS Craft CostMake every shot count. Calculate soulshot and spiritshot crafting costs.",
+      "title": "Soulshot & Spiritshot Craft Calculator - Lineage 2 Interlude | L2Tools",
+      "h1": "Soulshot & Spiritshot Calculator",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Plan your craft",
+        "Set your material prices",
+        "Your craft estimate",
+        "If you owned the crystals",
+        "Materials to buy",
+        "Profit & materials",
+        "Total output",
+        "Total cost",
+        "Revenue",
+        "Margin",
+        "ROI",
+        "Net cry cost",
+        "Core Data",
+        "Tools",
+        "Community"
+      ],
+      "selects": [
+        {
+          "id": "shot-source-sort",
+          "count": 3,
+          "firstOptions": [
+            "Lowest cost per crystal",
+            "Lowest item purchase cost",
+            "Item name"
+          ]
+        },
+        {
+          "id": "shot-source-item",
+          "count": 126,
+          "firstOptions": [
+            "Crafted Leather Gloves — 605 / crystal",
+            "Leather Boots — 605 / crystal",
+            "Brigandine Gaiters — 605 / crystal",
+            "Cursed Stockings — 606 / crystal",
+            "Puma Skin Gaiters — 606 / crystal",
+            "Mithril Banded Gaiters — 606 / crystal"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "SoulshotSS · Physical attacks",
+        "SpiritshotSPS · Magic attacks",
+        "Blessed SpiritshotBSPS · Stronger magic",
+        "Target quantityHow much will it cost?",
+        "Adena budgetHow many can I make?",
+        "My crystalsUse crystals I already own",
+        "Crystals + budgetUse mine, buy the rest",
+        "HelvetiaGiran Castle Town275 Adena"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nWORKSHOP · INTERLUDE\n\nSoulshot & Spiritshot Calculator\n\nPlan your shots, price your materials and see what each shot really costs.\n\nAll tools\n1\nPlan your craft\nSoulshot\nSS · Physical attacks\nSpiritshot\nSPS · Magic attacks\nBlessed Spiritshot\nBSPS · Stronger magic\nWeapon grade\nMatch your weapon's grade.\n1 crystal\n+\n3 Soul Ore\n156 shots\nOne craft · 40 MP\nTarget quantity\nHow much will it cost?\nAdena budget\nHow many can I make?\nMy crystals\nUse crystals I already own\nCrystals + budget\nUse mine, buy the rest\nHow many shots do you need?\nshots\n2\nSet your material prices\nSoul Ore\nOre unit price\nAdena\nSUGGESTED SOURCE\nHelvetia\nGiran Castle Town\n275\nAdena\nUse\nCrystal: D-Grade\nCrystal unit price\nAdena\nPaid for every crystal you use.\nSUGGESTED SOURCE\nAssassin Knife\n743 crystals / item · 449,900 Adena\n606\nAdena / cry\nUse\nWorkshop fee per craft\nAdena\n\nNPC references use the shop city; equipment uses Giran Castle Town and the toolbar tax (0%). Entered prices stay as you set them.\n\n3\nYour craft estimate\nSoulshot: D-grade\nTarget quantity\nCOST / SHOT\n9.17\nAdena\nShots produced\n1,092 \nTotal craft cost\n10,017 \n\n7 full crafts · 92 extra shots\n\nIf you owned the crystals\nCost per shot\n5.29 Adena\nOre and fees only\nAdena needed\n5,775 Adena\nSaves 4,242 Adena\nMaterials to buy\nSoul Ore\n275 Adena each\n21 TO BUY\n5,775 Adena\nCrystal: D-Grade\n606 Adena each\n7 TO BUY\n4,242 Adena\nWorkshop\n7 crafts × 0 Adena\n0 \nCrafting MP 280\nShot weight 3,276\nSale price per shot\nAdena\nEstimated batch profit\nProfit\nProfit & ROI\nShare this estimate\n\nSELLING YOUR SHOTS\n\nProfit & materials\nComplete your estimate\nAll crystals bought\n\nProfit and ROI count every material bought: ore, crystals and fees.\n\nAdd a valid sale price to see revenue, profit, ROI ",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools/build-forge",
+      "label": "Char BuilderEquipment, buffs and dyes. Find your build.",
+      "title": "Lineage 2 Interlude Character Builder & Stat Calculator | L2Tools",
+      "h1": "Interlude Char Builder",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Lineage 2 Interlude Character Builder & Stat Calculator",
+        "Set up your character",
+        "Compare your stats",
+        "Save or share a build",
+        "Data & limits",
+        "Plan further",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API",
+        "Account"
+      ],
+      "selects": [],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Manage cookies",
+        "Ask Mion"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nInterlude Char Builder\n\nWaiting for build data…\n\nLoading…\n\nHOW IT WORKS\n\nLineage 2 Interlude Character Builder & Stat Calculator\n\nPlan your own character before spending Adena on equipment. This Interlude character builder is a stat calculator: you choose the character and compare the results.\n\n1\nSet up your character\n\nChoose your class and level, then equip weapons, armor and jewelry. Adjust enchants, dyes, buffs and toggles to compare your own setups.\n\n2\nCompare your stats\n\nCompare HP, MP, CP, physical and magical attack, defense, attack speed and casting speed as you change your equipment and buffs.\n\n3\nSave or share a build\n\nUse the calculator to explore equipment and buffs, save builds to your account, or create a share link for another player to open your setup.\n\nData & limits\n\nThis calculator uses the Interlude calculation model. Custom server formulas, equipment changes and balance patches can produce different results in game.\n\nPlan further\nInterlude classes and skills\nWeapons, armor and jewelry\nCrafting materials calculator\nFind hunting grounds\nCORE DATA\nClasses\nHUMAN\nELF\nDARK ELF\nORC\nDWARF\nSkills\nCLASS\nCLAN\nAUGMENTATION\nItems\nRecipes\nQuests\nPROFESSION\nCLAN\nQUEST EXCHANGES\nMobs\nMONSTERS\nRAID BOSSES\nEPIC BOSSES\nNPC\nLocations\nSTARTING ZONE\nADEN\nKnowledge Library\nSearch\nTOOLS\nAll Tools\n\nFull toolbox hub\n\nFarm Spot Finder\n\nHunting ground & session plan\n\nClass Tier List\n\nCreate & share rankings\n\nChar Builder\n\nLive build simulator\n\nTeleport Cost\n\nRoute & map planner\n\nSS Craft Cost\n\nCrystal/ore pricing\n\nCrafting Planner\n\nEquipment goals & missing mats\n\nSystemMsg DAT\n\nPublic DAT library\n\nSoul Crystal\n\nStage path by mob\n\nAugmentation\n\nLife Stone bonuses & chances\n\nMob Comparator\n\nSide-by-side mob",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools/tier-list",
+      "label": "Class Tier ListRank your favorite classes and share your tier list.",
+      "title": "Class Tier List Maker - Lineage 2 Interlude | L2Tools",
+      "h1": "Your classes.Your ranking.",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Class roster 31",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API",
+        "Account"
+      ],
+      "selects": [
+        {
+          "id": "select-_r_0_",
+          "count": 3,
+          "firstOptions": [
+            "Interlude",
+            "High Five",
+            "Chronicle 1"
+          ]
+        },
+        {
+          "id": "select-_r_2_",
+          "count": 3,
+          "firstOptions": [
+            "1st profession · Lv 20",
+            "2nd profession · Lv 40",
+            "3rd profession · Lv 76"
+          ]
+        },
+        {
+          "id": "select-_r_4_",
+          "count": 7,
+          "firstOptions": [
+            "Overall",
+            "Solo PvE",
+            "Party PvE",
+            "1 vs 1 PvP",
+            "Party PvP",
+            "Sieges & mass PvP"
+          ]
+        },
+        {
+          "id": "select-_r_6_",
+          "count": 6,
+          "firstOptions": [
+            "All races",
+            "Human",
+            "Elf",
+            "Dark Elf",
+            "Orc",
+            "Dwarf"
+          ]
+        },
+        {
+          "id": "select-_r_8_",
+          "count": 9,
+          "firstOptions": [
+            "All types",
+            "Tanks",
+            "Daggers",
+            "Fighters",
+            "Archers",
+            "Nukers"
+          ]
+        },
+        {
+          "id": "select-_r_a_",
+          "count": 3,
+          "firstOptions": [
+            "A–Z",
+            "Class order",
+            "By type"
+          ]
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Export PNG",
+        "Share list",
+        "S0 classes",
+        "Drop your top picks here",
+        "A0 classes",
+        "Drop classes here",
+        "B0 classes",
+        "Drop classes here"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nTools\n/\nClass tier list\n\nLINEAGE II\n·\nINTERLUDE\n·\nTIER LIST MAKER\n\nYour classes.\nYour ranking.\n\nBuild your tier list. Settle the debate.\nMake your mark on Interlude.\n\nNo account needed\nLink & image export\nChronicle\nInterlude\nClass progression\n2nd profession · Lv 40\nRanking context\nOverall\nExport PNG\nShare list\n\nInterlude\n·\nOverall\n·\n0/31\nranked\n\nS\n0 classes\nDrop your top picks here\nA\n0 classes\nDrop classes here\nB\n0 classes\nDrop classes here\nC\n0 classes\nDrop classes here\nD\n0 classes\nDrop classes here\nAdd tier\nDraft saved on this device\nAdd your name & ranking notes\n\nDrag cards to rank them, or select a class and choose a tier. Click a tier label to customize it.\n\nCHOOSE YOUR CONTENDERS\n\nClass roster 31\nUnranked\n31\nAll races\nAll types\nSort by\nA–Z\nAbyss Walker\nBishop\nBladedancer\nBounty Hunter\nDark Avenger\nDestroyer\nElemental Summoner\nElven Elder\nGladiator\nHawkeye\nNecromancer\nOverlord\nPaladin\nPhantom Ranger\nPhantom Summoner\nPlains Walker\nProphet\nShillien Elder\nShillien Knight\nSilver Ranger\nSorcerer\nSpellhowler\nSpellsinger\nSwordsinger\nTemple Knight\nTreasure Hunter\nTyrant\nWarcryer\nWarlock\nWarlord\nWarsmith\n31 classes · Interlude\nLv 40\n\nYour perspective, your tier list.\n\nRankings are personal opinions. Choose a context and add your server rules so others can understand your choices. Each chronicle and profession keeps its own draft.\n\nCORE DATA\nClasses\nHUMAN\nELF\nDARK ELF\nORC\nDWARF\nSkills\nCLASS\nCLAN\nAUGMENTATION\nItems\nRecipes\nQuests\nPROFESSION\nCLAN\nQUEST EXCHANGES\nMobs\nMONSTERS\nRAID BOSSES\nEPIC BOSSES\nNPC\nLocations\nSTARTING ZONE\nADEN\nKnowledge Library\nSearch\nTOOLS\nAll Tools\n\nFull toolbox hub\n\nFarm Spot Finder\n\nHunting ground & session plan\n\nClass Tier List\n\nCreate & share rankings\n\nChar Builder\n\nLive build",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools/recipe-stock",
+      "label": "Crafting PlannerYour recipes, your stock, the materials you need.",
+      "title": "Crafting & Material Planner - Lineage 2 Interlude | L2Tools",
+      "h1": "Crafting Planner",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API",
+        "Account"
+      ],
+      "selects": [],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Manage cookies",
+        "Ask Mion"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nCrafting Planner\n\nSearch by item or recipe name, set the quantity you need, and see what is missing after counting your stock.\n\nAdd an item or recipe\nSearch by item or recipe name...\n\nChoose what you want to make. Each result shows the item icon, recipe output and success rate. Equipment without a recipe includes acquisition sources.\n\nCORE DATA\nClasses\nHUMAN\nELF\nDARK ELF\nORC\nDWARF\nSkills\nCLASS\nCLAN\nAUGMENTATION\nItems\nRecipes\nQuests\nPROFESSION\nCLAN\nQUEST EXCHANGES\nMobs\nMONSTERS\nRAID BOSSES\nEPIC BOSSES\nNPC\nLocations\nSTARTING ZONE\nADEN\nKnowledge Library\nSearch\nTOOLS\nAll Tools\n\nFull toolbox hub\n\nFarm Spot Finder\n\nHunting ground & session plan\n\nClass Tier List\n\nCreate & share rankings\n\nChar Builder\n\nLive build simulator\n\nTeleport Cost\n\nRoute & map planner\n\nSS Craft Cost\n\nCrystal/ore pricing\n\nCrafting Planner\n\nEquipment goals & missing mats\n\nSystemMsg DAT\n\nPublic DAT library\n\nSoul Crystal\n\nStage path by mob\n\nAugmentation\n\nLife Stone bonuses & chances\n\nMob Comparator\n\nSide-by-side mobs\n\nXP Curve\n\nProgression graphs\n\nCOMMUNITY\nOverview\nNews\nChangelog\nMy clans\nCharacters\nWarehouse\nMarket\nDATA & API\nMethodology\nDataset Evidence\nData Changelog\nSuggest a Correction\nAPI & Agents\nAbout & editorial policy\nSupport L2Tools\nACCOUNT\nMy Account\nLogin\nCreate Account\nSettings\nCosmetics\n\nL2TOOLS\n\nLineage 2 knowledge base and calculators for crafting, farming, teleports, classes, items, quests and market workflows.\n\nCHRONICLES :\nCHRONICLE 1\nINTERLUDE\nHIGH FIVE\n\n© 2026 L2Tools\n\nCookie policy\nManage cookies\n\nLineage II names, icons and assets are property of NCSOFT. L2Tools is an unofficial fan project and is not affiliated with NCSOFT. Economy values shown are indicative and can vary by server settings and taxes.\n\nAsk Mi",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    },
+    {
+      "url": "https://l2tools.org/interlude/tools/soul-crystal",
+      "label": "Soul CrystalThe right mob for your next crystal stage.",
+      "title": "Interlude Soul Crystal Progression by NPC | L2Tools",
+      "h1": "Soul Crystal Planner",
+      "headings": [
+        "Help us improve L2Tools?",
+        "Player level",
+        "Server rates",
+        "NPC shop city & tax",
+        "Chronicle, player level, rates, city & tax",
+        "Core Data",
+        "Tools",
+        "Community",
+        "Data & API",
+        "Account"
+      ],
+      "selects": [],
+      "inputs": [
+        {
+          "type": "text",
+          "name": "Search... e.g. rb 38, spoil coal, weapon B",
+          "value": ""
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Drop chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Spoil chance multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Quest Adena multiplier",
+          "value": "1"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopCity",
+          "value": "giran-castle-town"
+        },
+        {
+          "type": "hidden",
+          "name": "npcShopTax",
+          "value": "0"
+        },
+        {
+          "type": "hidden",
+          "name": "chronicle",
+          "value": "interlude"
+        },
+        {
+          "type": "number",
+          "name": "XP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "SP multiplier",
+          "value": "1"
+        },
+        {
+          "type": "number",
+          "name": "Adena multiplier",
+          "value": "1"
+        }
+      ],
+      "buttons": [
+        "Refuse analytics",
+        "Accept analytics",
+        "Any levelx1Giran Castle Town · 0%",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "-",
+        "+",
+        "x1",
+        "x2",
+        "x3",
+        "x5",
+        "x10",
+        "Reset x1",
+        "Apply rates",
+        "Mobs & Quests",
+        "Apply",
+        "Manage cookies",
+        "Ask Mion"
+      ],
+      "textSnippet": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\n\nTOOL\n\nSoul Crystal Planner\n\nExplore Soul Crystal progression data by mob, stage level, and chance rate. Use filters to quickly find farming targets.\n\nSEARCH\nCOLOR\nAll colors\nSTAGE MIN/MAX\nMOB LVL MIN/MAX\nCHANCE MIN/MAX %\nSORT\nStage: low to high\nApply\nReset\n\n502 row(s) · page 1 / 9\n\nDataset IL-REF-2026.08.1 · soul-crystal-transition-il@1.0\n\nResult stage = crystal stage after a successful upgrade. Crystal = color paths that can upgrade on this mob.\n\nMob\tMob Lv\tResult Stage ↑\tChance\tCrystal\tSource\tLocation\n\nGideon\nNPC\n\t\nLV\n70\n\t\n0\n\t\n100\n\t\n\t\nshop\n\t\n●\nTown of Oren\n\n\nJurek\nNPC\n\t\nLV\n70\n\t\n0\n\t\n100\n\t\n\t\nshop\n\t\n●\nGiran Castle Town\n\n\nWinonin\nNPC\n\t\nLV\n70\n\t\n0\n\t\n100\n\t\n\t\nshop\n\t\n●\nTown of Aden\n\n\nBlade Stakato\nMONSTER\n\t\nLV\n41\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nGarden of Eva\n\n\nBlade Stakato Drone\nMONSTER\n\t\nLV\n44\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nGarden of Eva\n\n\nBlade Stakato Warrior\nMONSTER\n\t\nLV\n43\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nGarden of Eva\n\n\nBlade Stakato Worker\nMONSTER\n\t\nLV\n42\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nGarden of Eva\n\n\n?\nBloody Bat\nUNKNOWN\n\t\nLV\n45\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t-\n\nDeath Flyer\nMONSTER\n\t\nLV\n47\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nDevil's Isle\n\n\nDoll Blader\nMONSTER\n\t\nLV\n53\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nDevil's Isle\n\n\nDoll Master\nMONSTER\n\t\nLV\n50\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nGarden of Eva\n\n\nDoom Archer\nMONSTER\n\t\nLV\n62\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nFields of Massacre\n\n\nDoom Guard\nMONSTER\n\t\nLV\n61\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nFields of Massacre\n\n\nDoom Knight\nMONSTER\n\t\nLV\n65\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nDevastated Castle\n●\nThe Forbidden Gateway\n●\nFields of Massacre\n\n\nDoom Servant\nMONSTER\n\t\nLV\n60\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nBlazing Swamp\n●\nDevastated Castle\n●\nFields of Massacre\n\n\nDoom Trooper\nMONSTER\n\t\nLV\n63\n\t\n1\n\t\n9\n\t\n\t\nlast hit\n\t\n●\nDevastated Castle\n●\nFields of Massacre\n\n\nDoo",
+      "apiHits": [
+        {
+          "status": 200,
+          "url": "https://l2tools.org/api/ai-chat"
+        }
+      ]
+    }
+  ],
+  "controlledExperiments": [
+    {
+      "step": "baseline-default",
+      "stats": {
+        "hp": null,
+        "mp": null,
+        "cp": null,
+        "pAtk": null,
+        "mAtk": null,
+        "pDef": null,
+        "mDef": null,
+        "atkSpd": null,
+        "castSpd": null,
+        "crit": null,
+        "acc": null,
+        "eva": null,
+        "speed": null,
+        "rawExcerpt": "Skip to main content\n\nOPTIONAL ANALYTICS\n\nHelp us improve L2Tools?\n\nOptional analytics helps us understand which guides, tools and searches are useful. It stays off unless you accept. Necessary preferences and account cookies continue to work either way. Read the cookie policy.\n\nRefuse analytics\nAccept analytics\nL2TOOLS\nChronicle 1\nC1\nInterlude\nIL\nHigh Five\nH5\nAny level\nx1\nGiran Castle Town · 0%\nClasses & Skills\nItems & Drops\nMobs & Quests\nTools\nCommunity\nMarket\nAccount\nInterlude Char Builder\n\nChoose your class, equip your character and watch your stats change.\n\nLoad build\nSave build\nShare build\nUse as my build\n\nBuilds are saved to your account, optionally for one of your characters. Share a link to open them on another device.\n\nClass\nDark Fighter\nDark Elf · Base class · Dark Fighter\nChange\nLevel\niLevel\n—\nActive buffs\n0\nAdd buffs\nDark Elf · LEVEL 1\nDark Fighter\nMale\nFemale\nWeapon\nHe\nHelmet\nCh\nChest\nLe\nLegs\nGl\nGloves\nBo\nBoots\nOffhand\nNe\nNecklace\nEa\nEarring #1\nEa\nEarring #2\nRi\nRing #1\nRi\nRing #2\nReset view\n\nLeft drag: rotate · Right drag: move · Scroll: zoom\nSelect a slot to equip\n\nSkill animations & effects\nClick to play\n\nNo skill preview available for this class and level yet.\n\nIdle\nAttack\nWalk\nRun\n\nSpeed follows your build · Atk. Spd. 0 · Casting Spd. 0\n\nAll skills & details\n\nCHARACTER STATS\n\nAt a glance\nLOADING\n\nCalculating your gear score…\n\nFinal values. Total gain/loss in parentheses is already included.\n\nCP\n—\nHP\n—\nMP\n—\nP. Atk.\n—\nM. Atk.\n—\nP. Def.\n—\nM. Def.\n—\nAccuracy\n—\nEvasion\n—\nCritical\n—\nCrit Dmg\n—\nAtk. Spd.\n—\nCasting Spd.\n—\nSpeed\n—\nM. Critical\n—\nATTRIBUTES\nSTR\n—\nDEX\n—\nCON\n—\nINT\n—\nWIT\n—\nMEN\n—\nExplore all bonus gains\n↓\n\n0 / 12 slots equipped\n\nYOUR EQUIPMENT\n\nFilter the complete sets below, or click a slot beside the character to choose one item.\n\nEquipment Sets\n\nC"
+      }
+    },
+    {
+      "step": "experiment-error",
+      "error": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[type=\"number\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input value=\"1\" min=\"0.01\" step=\"any\" max=\"100000\" type=\"number\" inputmode=\"decimal\" aria-label=\"XP multiplier\"/>\u001b[22m\n\u001b[2m    - fill(\"76\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying fill action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    }
+  ]
+}

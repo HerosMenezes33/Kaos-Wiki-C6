@@ -1,0 +1,169 @@
+{
+  "ok": true,
+  "checkedAt": "2026-12-16T03:02:47.532Z",
+  "summary": {
+    "missingImages": 0,
+    "corruptedFiles": 0,
+    "brokenInternalLinks": 0,
+    "runtimeExternalReferences": 0,
+    "duplicateLocalAssetGroups": 11,
+    "invalidCoordinates": 0,
+    "orphanEntities": {
+      "orphanMonsters": 0,
+      "orphanItems": 0,
+      "orphanNpcs": 0,
+      "orphanQuests": 0
+    },
+    "unauthorizedExternalResourcesQuarantined": 1525,
+    "unauthorizedExternalResourcesLoadedAtRuntime": 0
+  },
+  "localAssets": {
+    "totalLocalAssets": 1298,
+    "byCategory": {
+      "art": 4,
+      "grades": 15,
+      "items": 199,
+      "maps": 1,
+      "mechanics-covers": 83,
+      "mechanics-media": 220,
+      "monsters": 38,
+      "npcs": 2,
+      "portal-covers": 22,
+      "quest-media": 655,
+      "recipes": 12,
+      "skills": 3,
+      "spawns": 38,
+      "ui": 6
+    },
+    "corruptedFiles": [],
+    "duplicateGroups": [
+      {
+        "sha256": "b57b58ad873f2bd30d26f55adb19a35a429a2a73a4fb6b11f1fe4a0a2fbf3cfc",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/fallen-orc-b57b58ad87.jpg",
+          "/assets/quest-media/fallen-orc-b57b58ad87.jpg"
+        ]
+      },
+      {
+        "sha256": "789c38b76b1dba437e5d85c9e3baaf72da287a7c7a2be0e3d83a17726e9094dc",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/feed-seller-789c38b76b.jpg",
+          "/assets/quest-media/feed-seller-789c38b76b.jpg"
+        ]
+      },
+      {
+        "sha256": "7435d4a54036116ddd7d9998d65c998c2998cb263641a7d9d730abbe8fa8461e",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/grave-robber-fighter-7435d4a540.jpg",
+          "/assets/quest-media/grave-robber-fighter-7435d4a540.jpg"
+        ]
+      },
+      {
+        "sha256": "5dad9c9386f3a126d5e9475f132988d164b59f8a3ed24507a4724379f13fc6f4",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/grave-robber-ranger-5dad9c9386.jpg",
+          "/assets/quest-media/grave-robber-ranger-5dad9c9386.jpg"
+        ]
+      },
+      {
+        "sha256": "073fde6977dbb1db0adbfa6682be69da60f0287de781c2892ca184892efde74a",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/malruk-succubus-073fde6977.jpg",
+          "/assets/quest-media/malruk-succubus-073fde6977.jpg"
+        ]
+      },
+      {
+        "sha256": "2d5d8661279db01d037165b4db45272bb5a5d7095d78895f69ae846e1da9eecd",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/marsh-drake-2d5d866127.jpg",
+          "/assets/quest-media/marsh-drake-2d5d866127.jpg"
+        ]
+      },
+      {
+        "sha256": "9ac66f202c83f0ceb1db82c44c14f9162b66e231007761cf6fc42a1253ffd6fb",
+        "count": 2,
+        "files": [
+          "/assets/mechanics-media/varka-silenos-recruit-9ac66f202c.jpg",
+          "/assets/quest-media/varka-silenos-recruit-9ac66f202c.jpg"
+        ]
+      },
+      {
+        "sha256": "d293724e5ae43be7d93b75fcebdc36af9c10de334c9722cf0c5e2cdd653ed69d",
+        "count": 2,
+        "files": [
+          "/assets/monsters/20312.webp",
+          "/assets/monsters/20313.webp"
+        ]
+      },
+      {
+        "sha256": "1ae7eb133471c5e892cd5b3c52efed58abdc8f207fa43f1586f720b17eba501c",
+        "count": 2,
+        "files": [
+          "/assets/monsters/20550.webp",
+          "/assets/monsters/20573.webp"
+        ]
+      },
+      {
+        "sha256": "77aa02015c9096d2e1697eab8c006f54cd183d08006f46a100a4a9f760481a7a",
+        "count": 2,
+        "files": [
+          "/assets/monsters/22097.webp",
+          "/assets/monsters/22098.webp"
+        ]
+      },
+      {
+        "sha256": "29553d746c7dda1d13d53ae212479d141082bb9b081df85bc6e716ebc6a988c6",
+        "count": 2,
+        "files": [
+          "/assets/ui/skill0231.png",
+          "/assets/ui/skill0232.png"
+        ]
+      }
+    ]
+  },
+  "missingCheck": {
+    "checkedReferences": 276,
+    "missingAssets": []
+  },
+  "runtimeExternalViolations": [],
+  "database": {
+    "exists": true,
+    "brokenLinks": [],
+    "invalidCoordinates": [],
+    "orphanSummary": {
+      "orphanMonsters": 0,
+      "orphanItems": 0,
+      "orphanNpcs": 0,
+      "orphanQuests": 0
+    }
+  },
+  "externalInvestigationSummary": {
+    "pagesScanned": 538,
+    "uniqueExternalImagesFound": 1525,
+    "byCategory": {
+      "npc-image": 405,
+      "skill-icon": 66,
+      "map-image": 7,
+      "quest-explanatory-image": 537,
+      "recipe-icon": 15,
+      "equipment-image": 162,
+      "item-icon": 280,
+      "class-image": 12,
+      "monster-image": 14,
+      "thumbnail": 27
+    },
+    "lazyAttributesDetected": [
+      "srcset"
+    ],
+    "cssBackgroundUrls": 0,
+    "dynamicScriptUrls": 0,
+    "iframesFound": 0
+  },
+  "blockingErrors": []
+}

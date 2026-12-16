@@ -1,0 +1,95 @@
+{
+  "runId": "run-2c884b83",
+  "startedAt": "2026-12-15T10:26:58.946Z",
+  "finishedAt": "2026-12-15T10:27:00.585Z",
+  "mode": "offline-cache",
+  "source": {
+    "id": "l2-servera",
+    "name": "L2-Servera Interlude Public WordPress API",
+    "baseUrl": "https://l2-servera.com/en/wp-json/wp/v2/",
+    "role": "factual-quest-metadata-and-entity-index",
+    "licensePolicy": "factual-metadata-extraction-only-no-verbatim-prose-no-image-hotlink",
+    "runtimeDependency": 0,
+    "robotsCheckedAt": "2026-12-12T23:42:34-03:00",
+    "notes": "robots.txt verificado (HTTP 200). /en/kategorii/quests/ e /en/wp-json/wp/v2/ acessíveis publicamente. Extraídos apenas metadados factuais estruturados com atribuição.",
+    "rateLimitMs": 350
+  },
+  "httpStats": {
+    "cacheHits": 6,
+    "networkRequests": 0,
+    "retries": 0,
+    "errors": 0
+  },
+  "pagesFetched": 6,
+  "discoveredPosts": 494,
+  "importedQuests": 265,
+  "importedLocations": 219,
+  "importedClasses": 89,
+  "importedSkills": 621,
+  "duplicatesResolved": [
+    {
+      "type": "quest",
+      "reason": "duplicate-slug-disambiguated",
+      "slug": "a-clan-s-reputation",
+      "sourcePostId": 51775
+    },
+    {
+      "type": "quest",
+      "reason": "duplicate-slug-disambiguated",
+      "slug": "magical-power-of-fire",
+      "sourcePostId": 51733
+    },
+    {
+      "type": "quest",
+      "reason": "duplicate-slug-disambiguated",
+      "slug": "daimon-the-white-eyed",
+      "sourcePostId": 51710
+    },
+    {
+      "type": "quest",
+      "reason": "duplicate-slug-disambiguated",
+      "slug": "the-name-of-evil",
+      "sourcePostId": 51398
+    },
+    {
+      "type": "quest",
+      "reason": "duplicate-slug-disambiguated",
+      "slug": "slay-the-enemy-commander",
+      "sourcePostId": 6561
+    },
+    {
+      "type": "quest",
+      "reason": "duplicate-slug-disambiguated",
+      "slug": "magical-power-of-water",
+      "sourcePostId": 4732
+    }
+  ],
+  "counts": {
+    "quests": 265,
+    "monsters": 38,
+    "npcs": 476,
+    "items": 1257,
+    "recipes": 43,
+    "locations": 219,
+    "classes": 89,
+    "skills": 621,
+    "spawnCentroidsCalibrated": 38,
+    "maps": 1,
+    "assets": 1283,
+    "recipeIngredients": 60,
+    "monsterDrops": 527,
+    "monsterSpoils": 114,
+    "questSteps": 699,
+    "questObjectives": 1297,
+    "questRewards": 1284,
+    "relationships": 4324,
+    "duplicatesResolved": 6
+  },
+  "pending": {
+    "questsWithoutExplicitLevel": 13,
+    "questsWithoutExplicitNpc": 4,
+    "recipesWithoutVerifiedCraftFormula": 18,
+    "locationsWithoutExactMapCoords": 219
+  },
+  "ok": true
+}

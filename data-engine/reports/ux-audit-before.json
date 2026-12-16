@@ -1,0 +1,327 @@
+{
+  "auditedAt": "2026-12-13T07:55:40.631Z",
+  "routes": [
+    {
+      "route": "/portal",
+      "loadMs": 731,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 18,
+      "inputs": 1,
+      "textLen": 2311,
+      "jargon": []
+    },
+    {
+      "route": "/side",
+      "loadMs": 725,
+      "errors": [],
+      "headerControls": 16,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 69,
+      "inputs": 45,
+      "textLen": 3176,
+      "jargon": []
+    },
+    {
+      "route": "/search",
+      "loadMs": 541,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 11,
+      "inputs": 2,
+      "textLen": 947,
+      "jargon": []
+    },
+    {
+      "route": "/monsters",
+      "loadMs": 652,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 67,
+      "inputs": 1,
+      "textLen": 3467,
+      "jargon": []
+    },
+    {
+      "route": "/items",
+      "loadMs": 574,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 29,
+      "inputs": 1,
+      "textLen": 1199,
+      "jargon": []
+    },
+    {
+      "route": "/quests",
+      "loadMs": 574,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 35,
+      "inputs": 8,
+      "textLen": 3124,
+      "jargon": []
+    },
+    {
+      "route": "/sets",
+      "loadMs": 527,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 62,
+      "inputs": 1,
+      "textLen": 5484,
+      "jargon": []
+    },
+    {
+      "route": "/workshop",
+      "loadMs": 529,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 18,
+      "inputs": 27,
+      "textLen": 3213,
+      "jargon": []
+    },
+    {
+      "route": "/simulator",
+      "loadMs": 528,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 36,
+      "inputs": 14,
+      "textLen": 5155,
+      "jargon": []
+    },
+    {
+      "route": "/craft",
+      "loadMs": 578,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 34,
+      "inputs": 5,
+      "textLen": 2319,
+      "jargon": []
+    },
+    {
+      "route": "/craft/market",
+      "loadMs": 530,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 6,
+      "inputs": 4,
+      "textLen": 937,
+      "jargon": [
+        "mock"
+      ]
+    },
+    {
+      "route": "/farm",
+      "loadMs": 517,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 10,
+      "inputs": 1,
+      "textLen": 879,
+      "jargon": []
+    },
+    {
+      "route": "/map",
+      "loadMs": 559,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 183,
+      "inputs": 5,
+      "textLen": 6427,
+      "jargon": []
+    },
+    {
+      "route": "/graph",
+      "loadMs": 539,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 20,
+      "inputs": 3,
+      "textLen": 3627,
+      "jargon": []
+    },
+    {
+      "route": "/raids",
+      "loadMs": 529,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 243,
+      "inputs": 3,
+      "textLen": 17352,
+      "jargon": []
+    },
+    {
+      "route": "/companion",
+      "loadMs": 544,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 25,
+      "inputs": 1,
+      "textLen": 1551,
+      "jargon": []
+    },
+    {
+      "route": "/clan",
+      "loadMs": 532,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 2,
+      "inputs": 0,
+      "textLen": 435,
+      "jargon": []
+    },
+    {
+      "route": "/admin",
+      "loadMs": 526,
+      "errors": [],
+      "headerControls": 20,
+      "headerHeight": 62,
+      "overflowX": false,
+      "scrollY": false,
+      "buttons": 14,
+      "inputs": 0,
+      "textLen": 2603,
+      "jargon": [
+        "server/kaos-server.mjs",
+        "VITE_"
+      ]
+    }
+  ],
+  "viewports": [
+    {
+      "name": "laptop-1366",
+      "width": 1366,
+      "height": 768,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "innerWidth": 1366,
+      "headerHeight": 62,
+      "headerControls": 20
+    },
+    {
+      "name": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "overflowX": false,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "headerHeight": 88,
+      "headerControls": 20
+    },
+    {
+      "name": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "headerHeight": 144,
+      "headerControls": 20
+    }
+  ],
+  "roles": [
+    {
+      "role": "member",
+      "authenticated": true,
+      "clanState": {
+        "text": "ACESSO PRIVADO DO CLAN\nClan Manager & Communication Center\n\nÁrea privada disponível somente após autenticação autorizada.\n\nEntrar\nVoltar ao Portal",
+        "hasEmptyTabBody": false,
+        "headerControls": 20
+      }
+    },
+    {
+      "role": "cp-leader",
+      "authenticated": true,
+      "clanState": {
+        "text": "ACESSO PRIVADO DO CLAN\nClan Manager & Communication Center\n\nÁrea privada disponível somente após autenticação autorizada.\n\nEntrar\nVoltar ao Portal",
+        "hasEmptyTabBody": false,
+        "headerControls": 20
+      }
+    },
+    {
+      "role": "clan-leader",
+      "authenticated": true,
+      "clanState": {
+        "text": "ACESSO PRIVADO DO CLAN\nClan Manager & Communication Center\n\nÁrea privada disponível somente após autenticação autorizada.\n\nEntrar\nVoltar ao Portal",
+        "hasEmptyTabBody": false,
+        "headerControls": 20
+      }
+    },
+    {
+      "role": "admin",
+      "authenticated": true,
+      "clanState": {
+        "text": "ACESSO PRIVADO DO CLAN\nClan Manager & Communication Center\n\nÁrea privada disponível somente após autenticação autorizada.\n\nEntrar\nVoltar ao Portal",
+        "hasEmptyTabBody": false,
+        "headerControls": 20
+      }
+    }
+  ],
+  "journeysBefore": {
+    "searchToAction": {
+      "clicks": 2,
+      "fields": 1,
+      "ms": 848,
+      "directContextualActionsVisible": 0
+    },
+    "clanWebhookSetup": {
+      "blocked": true,
+      "reason": "Clan tab renders empty when registry.clans is [] (Zero Mock Data); no Webhook Studio or Clan creation flow"
+    }
+  },
+  "findings": []
+}

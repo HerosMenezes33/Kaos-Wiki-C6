@@ -1,0 +1,541 @@
+{
+  "totalClasses": 89,
+  "individualCount": 71,
+  "raceFallbackCount": 18,
+  "portraits": {
+    "0": {
+      "src": "/assets/classes/race-human.webp",
+      "sourceType": "race-fallback",
+      "className": "Human Fighter",
+      "originalFile": null
+    },
+    "1": {
+      "src": "/assets/classes/portraits/class-1.webp",
+      "sourceType": "individual",
+      "className": "Warrior",
+      "originalFile": "warrior1__bd4de09605.jpg"
+    },
+    "2": {
+      "src": "/assets/classes/portraits/class-2.webp",
+      "sourceType": "individual",
+      "className": "Gladiator",
+      "originalFile": "gladiator1-upskale__7fc034e73b.jpg"
+    },
+    "3": {
+      "src": "/assets/classes/portraits/class-3.webp",
+      "sourceType": "individual",
+      "className": "Warlord",
+      "originalFile": "warlord-upskale__988ca0b478.jpg"
+    },
+    "4": {
+      "src": "/assets/classes/portraits/class-4.webp",
+      "sourceType": "individual",
+      "className": "Human Knight",
+      "originalFile": "human-knight-1__775b38b6df.jpg"
+    },
+    "5": {
+      "src": "/assets/classes/portraits/class-5.webp",
+      "sourceType": "individual",
+      "className": "Paladin",
+      "originalFile": "paladin2__b601e66571.jpg"
+    },
+    "6": {
+      "src": "/assets/classes/portraits/class-6.webp",
+      "sourceType": "individual",
+      "className": "Dark Avenger",
+      "originalFile": "dark_avenger__b7ff4769cb.jpg"
+    },
+    "7": {
+      "src": "/assets/classes/portraits/class-7.webp",
+      "sourceType": "individual",
+      "className": "Rogue",
+      "originalFile": "rogue_skill__4ce547d17c.jpg"
+    },
+    "8": {
+      "src": "/assets/classes/portraits/class-8.webp",
+      "sourceType": "individual",
+      "className": "Treasure Hunter",
+      "originalFile": "treasure-hunter1-upskale__12de729cc9.jpg"
+    },
+    "9": {
+      "src": "/assets/classes/portraits/class-9.webp",
+      "sourceType": "individual",
+      "className": "Hawkeye",
+      "originalFile": "hawkeye1-upskale__30313b518b.jpg"
+    },
+    "10": {
+      "src": "/assets/classes/race-human.webp",
+      "sourceType": "race-fallback",
+      "className": "Human Mystic",
+      "originalFile": null
+    },
+    "11": {
+      "src": "/assets/classes/race-human.webp",
+      "sourceType": "race-fallback",
+      "className": "Human Wizard",
+      "originalFile": null
+    },
+    "12": {
+      "src": "/assets/classes/portraits/class-12.webp",
+      "sourceType": "individual",
+      "className": "Sorcerer",
+      "originalFile": "sorcerer1-upskale-2__1352024208.jpg"
+    },
+    "13": {
+      "src": "/assets/classes/portraits/class-13.webp",
+      "sourceType": "individual",
+      "className": "Necromancer",
+      "originalFile": "necro1-upskale__b44d8e2e3c.jpg"
+    },
+    "14": {
+      "src": "/assets/classes/portraits/class-14.webp",
+      "sourceType": "individual",
+      "className": "Warlock",
+      "originalFile": "warlock2__a40557bc83.jpg"
+    },
+    "15": {
+      "src": "/assets/classes/race-human.webp",
+      "sourceType": "race-fallback",
+      "className": "Cleric",
+      "originalFile": null
+    },
+    "16": {
+      "src": "/assets/classes/portraits/class-16.webp",
+      "sourceType": "individual",
+      "className": "Bishop",
+      "originalFile": "bishop1-upskale__a3aeadf5a0.jpg"
+    },
+    "17": {
+      "src": "/assets/classes/portraits/class-17.webp",
+      "sourceType": "individual",
+      "className": "Prophet",
+      "originalFile": "prophet1-upskale__c9b71e6267.jpg"
+    },
+    "18": {
+      "src": "/assets/classes/race-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Elven Fighter",
+      "originalFile": null
+    },
+    "19": {
+      "src": "/assets/classes/portraits/class-19.webp",
+      "sourceType": "individual",
+      "className": "Elven Knight",
+      "originalFile": "elven-knight__73434005f4.jpg"
+    },
+    "20": {
+      "src": "/assets/classes/portraits/class-20.webp",
+      "sourceType": "individual",
+      "className": "Temple Knight",
+      "originalFile": "temple_knight__59798fc302.jpg"
+    },
+    "21": {
+      "src": "/assets/classes/portraits/class-21.webp",
+      "sourceType": "individual",
+      "className": "Sword Singer",
+      "originalFile": "swordsinger-1__c3c4e85b0e.jpg"
+    },
+    "22": {
+      "src": "/assets/classes/portraits/class-22.webp",
+      "sourceType": "individual",
+      "className": "Elven Scout",
+      "originalFile": "elven-scout__ba63937dfb.jpg"
+    },
+    "23": {
+      "src": "/assets/classes/portraits/class-23.webp",
+      "sourceType": "individual",
+      "className": "Plains Walker",
+      "originalFile": "plains-walker1-upskale__f790a59c3e.jpg"
+    },
+    "24": {
+      "src": "/assets/classes/portraits/class-24.webp",
+      "sourceType": "individual",
+      "className": "Silver Ranger",
+      "originalFile": "silver_ranger__34b52d9f66.jpg"
+    },
+    "25": {
+      "src": "/assets/classes/race-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Elven Mystic",
+      "originalFile": null
+    },
+    "26": {
+      "src": "/assets/classes/portraits/class-26.webp",
+      "sourceType": "individual",
+      "className": "Elven Wizard",
+      "originalFile": "elven-wizard__3ddaa77685.jpg"
+    },
+    "27": {
+      "src": "/assets/classes/race-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Spellsinger",
+      "originalFile": null
+    },
+    "28": {
+      "src": "/assets/classes/race-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Elemental Summoner",
+      "originalFile": null
+    },
+    "29": {
+      "src": "/assets/classes/race-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Elven Oracle",
+      "originalFile": null
+    },
+    "30": {
+      "src": "/assets/classes/portraits/class-30.webp",
+      "sourceType": "individual",
+      "className": "Elven Elder",
+      "originalFile": "elven_elder__e0e195fdf9.jpg"
+    },
+    "31": {
+      "src": "/assets/classes/race-dark-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Dark Fighter",
+      "originalFile": null
+    },
+    "32": {
+      "src": "/assets/classes/portraits/class-32.webp",
+      "sourceType": "individual",
+      "className": "Palus Knight",
+      "originalFile": "palus-knight__6a74701297.jpg"
+    },
+    "33": {
+      "src": "/assets/classes/portraits/class-33.webp",
+      "sourceType": "individual",
+      "className": "Shillien Knight",
+      "originalFile": "shillien-knight__e7e35c7e53.jpg"
+    },
+    "34": {
+      "src": "/assets/classes/portraits/class-34.webp",
+      "sourceType": "individual",
+      "className": "Bladedancer",
+      "originalFile": "blade_dancer__1b705fdf41.jpg"
+    },
+    "35": {
+      "src": "/assets/classes/portraits/class-35.webp",
+      "sourceType": "individual",
+      "className": "Assassin",
+      "originalFile": "assassin__aad56ea9e2.jpg"
+    },
+    "36": {
+      "src": "/assets/classes/portraits/class-36.webp",
+      "sourceType": "individual",
+      "className": "Abyss Walker",
+      "originalFile": "abyss-walker__528e507056.jpg"
+    },
+    "37": {
+      "src": "/assets/classes/portraits/class-37.webp",
+      "sourceType": "individual",
+      "className": "Phantom Ranger",
+      "originalFile": "phantom-ranger1-upskale__43feec9966.jpg"
+    },
+    "38": {
+      "src": "/assets/classes/race-dark-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Dark Mystic",
+      "originalFile": null
+    },
+    "39": {
+      "src": "/assets/classes/portraits/class-39.webp",
+      "sourceType": "individual",
+      "className": "Dark Wizard",
+      "originalFile": "dark-wizard__a17635cacb.jpg"
+    },
+    "40": {
+      "src": "/assets/classes/race-dark-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Spellhowler",
+      "originalFile": null
+    },
+    "41": {
+      "src": "/assets/classes/portraits/class-41.webp",
+      "sourceType": "individual",
+      "className": "Phantom Summoner",
+      "originalFile": "phantom-summoner__fe8f5d6acb.jpg"
+    },
+    "42": {
+      "src": "/assets/classes/race-dark-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Shillien Oracle",
+      "originalFile": null
+    },
+    "43": {
+      "src": "/assets/classes/race-dark-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Shillien Elder",
+      "originalFile": null
+    },
+    "44": {
+      "src": "/assets/classes/race-orc.webp",
+      "sourceType": "race-fallback",
+      "className": "Orc Fighter",
+      "originalFile": null
+    },
+    "45": {
+      "src": "/assets/classes/portraits/class-45.webp",
+      "sourceType": "individual",
+      "className": "Orc Raider",
+      "originalFile": "raider1__6c34f099a4.jpg"
+    },
+    "46": {
+      "src": "/assets/classes/portraits/class-46.webp",
+      "sourceType": "individual",
+      "className": "Destroyer",
+      "originalFile": "destroyer1upskale-upskale__12cf805459.jpg"
+    },
+    "47": {
+      "src": "/assets/classes/portraits/class-47.webp",
+      "sourceType": "individual",
+      "className": "Monk",
+      "originalFile": "monk__8bd17e6121.jpg"
+    },
+    "48": {
+      "src": "/assets/classes/portraits/class-48.webp",
+      "sourceType": "individual",
+      "className": "Tyrant",
+      "originalFile": "tyrant2__6090260727.jpg"
+    },
+    "49": {
+      "src": "/assets/classes/race-orc.webp",
+      "sourceType": "race-fallback",
+      "className": "Orc Mystic",
+      "originalFile": null
+    },
+    "50": {
+      "src": "/assets/classes/portraits/class-50.webp",
+      "sourceType": "individual",
+      "className": "Orc Shaman",
+      "originalFile": "orc-shaman__05170bdf97.jpg"
+    },
+    "51": {
+      "src": "/assets/classes/portraits/class-51.webp",
+      "sourceType": "individual",
+      "className": "Overlord",
+      "originalFile": "overlord1-upskale__d670d7c8ea.jpg"
+    },
+    "52": {
+      "src": "/assets/classes/portraits/class-52.webp",
+      "sourceType": "individual",
+      "className": "Warcryer",
+      "originalFile": "lore-warcryer-doomcryer-cover__b8432e67c8.webp"
+    },
+    "53": {
+      "src": "/assets/classes/race-dwarf.webp",
+      "sourceType": "race-fallback",
+      "className": "Dwarven Fighter",
+      "originalFile": null
+    },
+    "54": {
+      "src": "/assets/classes/portraits/class-54.webp",
+      "sourceType": "individual",
+      "className": "Scavenger",
+      "originalFile": "scavenger__f4d6df2bf1.jpg"
+    },
+    "55": {
+      "src": "/assets/classes/portraits/class-55.webp",
+      "sourceType": "individual",
+      "className": "Bounty Hunter",
+      "originalFile": "bounty_art__c5b7314907.jpg"
+    },
+    "56": {
+      "src": "/assets/classes/portraits/class-56.webp",
+      "sourceType": "individual",
+      "className": "Artisan",
+      "originalFile": "artisan__c29b5f49cd.jpg"
+    },
+    "57": {
+      "src": "/assets/classes/portraits/class-57.webp",
+      "sourceType": "individual",
+      "className": "Warsmith",
+      "originalFile": "warsmith1__4a4dd257d5.jpg"
+    },
+    "88": {
+      "src": "/assets/classes/portraits/class-88.webp",
+      "sourceType": "individual",
+      "className": "Duelist",
+      "originalFile": "duelist__7dad4a6e51.jpg"
+    },
+    "89": {
+      "src": "/assets/classes/portraits/class-89.webp",
+      "sourceType": "individual",
+      "className": "Dreadnought",
+      "originalFile": "dreadnought_skilldreadnought__48683b70ee.jpg"
+    },
+    "90": {
+      "src": "/assets/classes/portraits/class-90.webp",
+      "sourceType": "individual",
+      "className": "Phoenix Knight",
+      "originalFile": "phoenix-knight__895dea2c6d.jpg"
+    },
+    "91": {
+      "src": "/assets/classes/portraits/class-91.webp",
+      "sourceType": "individual",
+      "className": "Hell Knight",
+      "originalFile": "hell-knight__ac8021bc65.jpg"
+    },
+    "92": {
+      "src": "/assets/classes/portraits/class-92.webp",
+      "sourceType": "individual",
+      "className": "Sagittarius",
+      "originalFile": "sagittarius__ffe844a22c.jpg"
+    },
+    "93": {
+      "src": "/assets/classes/portraits/class-93.webp",
+      "sourceType": "individual",
+      "className": "Adventurer",
+      "originalFile": "adventurer__0d01684910.jpg"
+    },
+    "94": {
+      "src": "/assets/classes/portraits/class-94.webp",
+      "sourceType": "individual",
+      "className": "Archmage",
+      "originalFile": "archmage__6c850c12dc.jpg"
+    },
+    "95": {
+      "src": "/assets/classes/portraits/class-95.webp",
+      "sourceType": "individual",
+      "className": "Soultaker",
+      "originalFile": "soultaker2__6d8b083641.jpg"
+    },
+    "96": {
+      "src": "/assets/classes/portraits/class-96.webp",
+      "sourceType": "individual",
+      "className": "Arcana Lord",
+      "originalFile": "arcana-lord__cc62e448e5.jpg"
+    },
+    "97": {
+      "src": "/assets/classes/portraits/class-97.webp",
+      "sourceType": "individual",
+      "className": "Cardinal",
+      "originalFile": "cardinal__c53926dcc8.jpg"
+    },
+    "98": {
+      "src": "/assets/classes/portraits/class-98.webp",
+      "sourceType": "individual",
+      "className": "Hierophant",
+      "originalFile": "hierophant__f9edf3fc1d.jpg"
+    },
+    "99": {
+      "src": "/assets/classes/portraits/class-99.webp",
+      "sourceType": "individual",
+      "className": "Eva's Templar",
+      "originalFile": "evas-templar1__f2084f9fb4.jpg"
+    },
+    "100": {
+      "src": "/assets/classes/portraits/class-100.webp",
+      "sourceType": "individual",
+      "className": "Sword Muse",
+      "originalFile": "sword-muse__9b44ee12f9.jpg"
+    },
+    "101": {
+      "src": "/assets/classes/portraits/class-101.webp",
+      "sourceType": "individual",
+      "className": "Wind Rider",
+      "originalFile": "windrider1__23b9a18ce0.jpg"
+    },
+    "102": {
+      "src": "/assets/classes/race-elf.webp",
+      "sourceType": "race-fallback",
+      "className": "Moonlight Sentinel",
+      "originalFile": null
+    },
+    "103": {
+      "src": "/assets/classes/portraits/class-103.webp",
+      "sourceType": "individual",
+      "className": "Mystic Muse",
+      "originalFile": "mystic-muse__e5c9c60e7e.jpg"
+    },
+    "104": {
+      "src": "/assets/classes/portraits/class-104.webp",
+      "sourceType": "individual",
+      "className": "Elemental Master",
+      "originalFile": "elemental-master__654baac09f.jpg"
+    },
+    "105": {
+      "src": "/assets/classes/portraits/class-105.webp",
+      "sourceType": "individual",
+      "className": "Eva's Saint",
+      "originalFile": "evasaint__c7ae12b4d2.jpg"
+    },
+    "106": {
+      "src": "/assets/classes/portraits/class-106.webp",
+      "sourceType": "individual",
+      "className": "Shillien Templar",
+      "originalFile": "shillen_templar__41602145ed.jpg"
+    },
+    "107": {
+      "src": "/assets/classes/portraits/class-107.webp",
+      "sourceType": "individual",
+      "className": "Spectral Dancer",
+      "originalFile": "spectral-dancer__ba7ac026a3.jpg"
+    },
+    "108": {
+      "src": "/assets/classes/portraits/class-108.webp",
+      "sourceType": "individual",
+      "className": "Ghost Hunter",
+      "originalFile": "ghost-hunter__90e2894232.jpg"
+    },
+    "109": {
+      "src": "/assets/classes/portraits/class-109.webp",
+      "sourceType": "individual",
+      "className": "Ghost Sentinel",
+      "originalFile": "ghost_sentinel__beab4031fa.jpg"
+    },
+    "110": {
+      "src": "/assets/classes/portraits/class-110.webp",
+      "sourceType": "individual",
+      "className": "Storm Screamer",
+      "originalFile": "storm_screamer__4dd96c99e2.jpg"
+    },
+    "111": {
+      "src": "/assets/classes/portraits/class-111.webp",
+      "sourceType": "individual",
+      "className": "Spectral Master",
+      "originalFile": "spectral-master__d7e52b97cd.jpg"
+    },
+    "112": {
+      "src": "/assets/classes/portraits/class-112.webp",
+      "sourceType": "individual",
+      "className": "Shillien Saint",
+      "originalFile": "shillien-saint1__af5cbaff7d.jpg"
+    },
+    "113": {
+      "src": "/assets/classes/portraits/class-113.webp",
+      "sourceType": "individual",
+      "className": "Titan",
+      "originalFile": "orc_titan__768d3cfd2e.jpg"
+    },
+    "114": {
+      "src": "/assets/classes/portraits/class-114.webp",
+      "sourceType": "individual",
+      "className": "Grand Khavatari",
+      "originalFile": "grand-khavatari__3c623438e0.jpg"
+    },
+    "115": {
+      "src": "/assets/classes/portraits/class-115.webp",
+      "sourceType": "individual",
+      "className": "Dominator",
+      "originalFile": "dominator__303e5dfc99.jpg"
+    },
+    "116": {
+      "src": "/assets/classes/portraits/class-116.webp",
+      "sourceType": "individual",
+      "className": "Doom Cryer",
+      "originalFile": "lore-warcryer-doomcryer-cover__b8432e67c8.webp"
+    },
+    "117": {
+      "src": "/assets/classes/portraits/class-117.webp",
+      "sourceType": "individual",
+      "className": "Fortune Seeker",
+      "originalFile": "fortune-seeker__f95831af98.jpg"
+    },
+    "118": {
+      "src": "/assets/classes/portraits/class-118.webp",
+      "sourceType": "individual",
+      "className": "Maestro",
+      "originalFile": "maestro__cce4ae43c8.jpg"
+    }
+  }
+}

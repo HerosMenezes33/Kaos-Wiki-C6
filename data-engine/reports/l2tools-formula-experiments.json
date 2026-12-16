@@ -1,0 +1,268 @@
+{
+  "generatedAt": "2026-12-13T07:10:45.014Z",
+  "publicApiCrossValidation": {
+    "zakenSoulCrystal": {
+      "status": 200,
+      "data": {
+        "meta": {
+          "apiVersion": "1.0",
+          "chronicle": "Interlude",
+          "provenance": {
+            "chronicle": "Interlude",
+            "datasetId": "IL-REF-2026.08.1",
+            "source": "Interlude server datapack and game client files",
+            "summary": [
+              "Result-stage semantics: successful transition is stage N-1 to stage N.",
+              "Normalized and checked by L2Tools against the source files."
+            ],
+            "technicalBasis": "Game server/datapack files and game-client files, normalized into chronicle-specific reference datasets",
+            "fieldLineage": "Server-oriented transition rows are cross-checked against client-compatible crystal item IDs and stage names",
+            "displayMode": "Result-stage semantics: successful transition is stage N-1 to stage N",
+            "formulaSet": "soul-crystal-transition-il@1.0",
+            "evidenceStatus": "Documented retail-oriented lineage · normalized and validation-checked by L2Tools",
+            "lastReviewed": "2026-08-26"
+          },
+          "methodologyUrl": "https://l2tools.org/methodology",
+          "correctionsUrl": "https://l2tools.org/corrections",
+          "interpretation": "A resultStage N row represents a successful transition from N-1 to N."
+        },
+        "npc": {
+          "id": 29022,
+          "name": "Zaken",
+          "level": 60
+        },
+        "count": 2,
+        "transitions": [
+          {
+            "fromStage": 10,
+            "toStage": 11,
+            "resultStage": 11,
+            "chancePercent": 100,
+            "appliesTo": "full party",
+            "crystals": [
+              {
+                "color": "red",
+                "itemId": 5577,
+                "name": "Red Soul Crystal - Stage 11"
+              },
+              {
+                "color": "green",
+                "itemId": 5578,
+                "name": "Green Soul Crystal - Stage 11"
+              },
+              {
+                "color": "blue",
+                "itemId": 5579,
+                "name": "Blue Soul Crystal - Stage 11"
+              }
+            ]
+          },
+          {
+            "fromStage": 11,
+            "toStage": 12,
+            "resultStage": 12,
+            "chancePercent": 100,
+            "appliesTo": "full party",
+            "crystals": [
+              {
+                "color": "red",
+                "itemId": 5580,
+                "name": "Red Soul Crystal - Stage 12"
+              },
+              {
+                "color": "green",
+                "itemId": 5581,
+                "name": "Green Soul Crystal - Stage 12"
+              },
+              {
+                "color": "blue",
+                "itemId": 5582,
+                "name": "Blue Soul Crystal - Stage 12"
+              }
+            ]
+          }
+        ],
+        "snapshotDate": "2026-04-07T13:51:33.400Z"
+      }
+    },
+    "baiumSoulCrystal": {
+      "status": 404,
+      "data": null
+    },
+    "anakazelSoulCrystal": {
+      "status": 200,
+      "data": {
+        "meta": {
+          "apiVersion": "1.0",
+          "chronicle": "Interlude",
+          "provenance": {
+            "chronicle": "Interlude",
+            "datasetId": "IL-REF-2026.08.1",
+            "source": "Interlude server datapack and game client files",
+            "summary": [
+              "Result-stage semantics: successful transition is stage N-1 to stage N.",
+              "Normalized and checked by L2Tools against the source files."
+            ],
+            "technicalBasis": "Game server/datapack files and game-client files, normalized into chronicle-specific reference datasets",
+            "fieldLineage": "Server-oriented transition rows are cross-checked against client-compatible crystal item IDs and stage names",
+            "displayMode": "Result-stage semantics: successful transition is stage N-1 to stage N",
+            "formulaSet": "soul-crystal-transition-il@1.0",
+            "evidenceStatus": "Documented retail-oriented lineage · normalized and validation-checked by L2Tools",
+            "lastReviewed": "2026-08-26"
+          },
+          "methodologyUrl": "https://l2tools.org/methodology",
+          "correctionsUrl": "https://l2tools.org/corrections",
+          "interpretation": "A resultStage N row represents a successful transition from N-1 to N."
+        },
+        "npc": {
+          "id": 25338,
+          "name": "Anakazel",
+          "level": 78
+        },
+        "count": 1,
+        "transitions": [
+          {
+            "fromStage": 12,
+            "toStage": 13,
+            "resultStage": 13,
+            "chancePercent": 13,
+            "appliesTo": "full party",
+            "crystals": [
+              {
+                "color": "red",
+                "itemId": 5908,
+                "name": "Red Soul Crystal: Grade 13"
+              },
+              {
+                "color": "green",
+                "itemId": 5911,
+                "name": "Green Soul Crystal: Grade 13"
+              },
+              {
+                "color": "blue",
+                "itemId": 5914,
+                "name": "Blue Soul Crystal: Grade 13"
+              }
+            ]
+          }
+        ],
+        "snapshotDate": "2026-04-07T13:51:33.400Z"
+      }
+    },
+    "zakenNpc": {
+      "id": 29022,
+      "name": "Zaken",
+      "level": 60,
+      "provenance": {
+        "chronicle": "Interlude",
+        "datasetId": "IL-REF-2026.08.1",
+        "source": "Interlude server datapack and game client files",
+        "summary": [
+          "Normalized published values; no undocumented runtime formula is applied.",
+          "Normalized and checked by L2Tools against the source files."
+        ],
+        "technicalBasis": "Game server/datapack files and game-client files, normalized into chronicle-specific reference datasets",
+        "fieldLineage": "Identity uses chronicle-scoped numeric keys; combat, loot and spawn fields use the active server-oriented reference snapshot",
+        "displayMode": "Normalized published values; no undocumented runtime formula is applied",
+        "formulaSet": "npc-reference-pass-through-il@1.0 · loot-published-x1-il@1.0",
+        "evidenceStatus": "Documented retail-oriented lineage · normalized and validation-checked by L2Tools",
+        "lastReviewed": "2026-08-26"
+      }
+    },
+    "xpCurve70to80": {
+      "count": 11,
+      "sample": [
+        {
+          "level": 70,
+          "experienceToNextLevel": "44573349",
+          "cumulativeExperience": "429632402",
+          "lastModified": "2026-03-28T23:35:09.335Z"
+        },
+        {
+          "level": 71,
+          "experienceToNextLevel": "58486304",
+          "cumulativeExperience": "474205751",
+          "lastModified": "2026-03-28T23:35:09.335Z"
+        },
+        {
+          "level": 72,
+          "experienceToNextLevel": "73627039",
+          "cumulativeExperience": "532692055",
+          "lastModified": "2026-03-28T23:35:09.336Z"
+        },
+        {
+          "level": 73,
+          "experienceToNextLevel": "90057773",
+          "cumulativeExperience": "606319094",
+          "lastModified": "2026-03-28T23:35:09.337Z"
+        },
+        {
+          "level": 74,
+          "experienceToNextLevel": "107843105",
+          "cumulativeExperience": "696376867",
+          "lastModified": "2026-03-28T23:35:09.338Z"
+        }
+      ],
+      "provenance": {
+        "chronicle": "Interlude",
+        "datasetId": "IL-REF-2026.08.1",
+        "source": "Interlude server datapack and game client files",
+        "summary": [
+          "Per-level and cumulative experience values.",
+          "Normalized and checked by L2Tools against the source files."
+        ],
+        "technicalBasis": "Game server/datapack files and game-client files, normalized into chronicle-specific reference datasets",
+        "fieldLineage": "Chronicle-scoped progression table with deterministic cumulative-value checks",
+        "displayMode": "Per-level and cumulative experience values",
+        "formulaSet": "xp-table-il@1.0",
+        "evidenceStatus": "Documented retail-oriented lineage · normalized and validation-checked by L2Tools",
+        "lastReviewed": "2026-08-26"
+      }
+    }
+  },
+  "buildForgeExperiments": [
+    {
+      "label": "1-baseline",
+      "pairs": {
+        "CP": "42",
+        "HP": "107",
+        "MP": "39",
+        "Accuracy": "36",
+        "Evasion": "35",
+        "Critical": "≈ 4.5%",
+        "Speed": "139",
+        "STR": "41",
+        "DEX": "34",
+        "CON": "32",
+        "INT": "25",
+        "WIT": "12",
+        "MEN": "26"
+      },
+      "excerpt": "· Casting Spd. 226\n\nAll skills & details\n\nCHARACTER STATS\n\nAt a glance\nLIVE\nGear score\n100\nDetails & compare A/B\n\nFinal values. Total gain/loss in parentheses is already included.\n\nCP\n42\nHP\n107\nMP\n39\nP. Atk.\n4\nM. Atk.\n3\nP. Def.\n72\nM. Def.\n47\nAccuracy\n36\nEvasion\n35\nCritical\n≈ 4.5%\n45\nCrit Dmg\n5\nAtk. Spd.\n341\nCasting Spd.\n226\nSpeed\n139\nM. Critical\n1% · Mobius\n10\nATTRIBUTES\nSTR\n41\nDEX\n34\nCON\n32\nINT\n25\nWIT\n12\nMEN\n26\nExplore all bonus gains\n↓\n\n0 / 12 slots equipped\n\nYOUR EQUIPMENT\n\nFilter the complete sets below, or click a slot beside the character to choose one item.\n\nEquipment Sets\n\nChoose a grade and armor type to find a set. Click any slot on the character to edit one item.\n\nClear gear\nSet grade\nAll grades\nArmor type\nAll armor types\nSet\nNone\n\nWHAT YOUR BONUSES ADD\n\nBonus impact\nSame class · Same level · Same conditions\nAll bonuses\n0\nPassives\n0\nBuffs & toggles\n0\nDebuffs\n0\nSet bonuses\n0\nDyes\n0\nJewelry\n0\nWeapon SA\n0\n\nYour build compared with passives, buffs, toggles, debuffs, dyes, jewelry, armor set effects and weapon bonuses removed together. Weapon and armor base stats and enchantments are retained.\n\nNo calculated stat changes from this category in your current build.\n\nEach gain is"
+    },
+    {
+      "label": "2-level-76",
+      "pairs": {
+        "CP": "699",
+        "HP": "1,748",
+        "MP": "787",
+        "Accuracy": "(+3)",
+        "Evasion": "117",
+        "Critical": "≈ 4.5%",
+        "Speed": "139",
+        "STR": "41",
+        "DEX": "34",
+        "CON": "32",
+        "INT": "25",
+        "WIT": "12",
+        "MEN": "26",
+        "P. Atk": "+50%",
+        "P. Def": "+11%"
+      },
+      "excerpt": "sting Spd. 226\n\nAll skills & details\n\nCHARACTER STATS\n\nAt a glance\nLIVE\nGear score\n100\nDetails & compare A/B\n\nFinal values. Total gain/loss in parentheses is already included.\n\nCP\n699\nHP\n1,748\nMP\n787\nP. Atk.\n(+4)\n12\nM. Atk.\n12\nP. Def.\n(+14)\n146\nM. Def.\n87\nAccuracy\n(+3)\n121\nEvasion\n117\nCritical\n≈ 4.5%\n45\nCrit Dmg\n(+3)\n8\nAtk. Spd.\n341\nCasting Spd.\n226\nSpeed\n139\nM. Critical\n1% · Mobius\n10\nATTRIBUTES\nSTR\n41\nDEX\n34\nCON\n32\nINT\n25\nWIT\n12\nMEN\n26\nExplore all bonus gains\n↓\n\n0 / 12 slots equipped\n\nYOUR EQUIPMENT\n\nFilter the complete sets below, or click a slot beside the character to choose one item.\n\nEquipment Sets\n\nChoose a grade and armor type to find a set. Click any slot on the character to edit one item.\n\nClear gear\nSet grade\nAll grades\nArmor type\nAll armor types\nSet\nNone\n\nWHAT YOUR BONUSES ADD\n\nBonus impact\nSame class · Same level · Same conditions\nCritical Damage\n+60%\n5 → 8\nP. Atk\n+50%\n8 → 12\nP. Def\n+11%\n132 → 146\nAll bonuses\n3\nPassives\n3\nBuffs & toggles\n0\nDebuffs\n0\nSet bonuses\n0\nDyes\n0\nJewelry\n0\nWeapon SA\n0\n\nYour build compared with passives, buffs, toggles, debuffs, dyes, jewelry, armor set effects and weapon bonuses removed together. Weapon and armor base stats and enchantments are"
+    }
+  ],
+  "dyesPanelExcerpt": "e\nWeapon\nHe\nHelmet\nCh\nChest\nLe\nLegs\nGl\nGloves\nBo\nBoots\nOffhand\nNe\nNecklace\nEa\nEarring #1\nEa\nEarring #2\nRi\nRing #1\nRi\nRing #2\nReset view\n\nLeft drag: rotate · Right drag: move · Scroll: zoom\nSelect a slot to equip\n\nSkill animations & effects\nClick to play\nAttack Aura\nAnimation + effects\nDrain Health\nAnimation + effects\nDefense Aura\nAnimation + effects\nIdle\nAttack\nWalk\nRun\n\nSpeed follows your build · Atk. Spd. 341 · Casting Spd. 226\n\nAll skills & details\n\nCHARACTER STATS\n\nAt a glance\nLIVE\nGear score\n100\nDetails & compare A/B\n\nFinal values. Total gain/loss in parentheses is already included.\n\nCP\n699\nHP\n1,748\nMP\n787\nP. Atk.\n(+4)\n12\nM. Atk.\n12\nP. Def.\n(+14)\n146\nM. Def.\n87\nAccuracy\n(+3)\n121\nEvasion\n117\nCritical\n≈ 4.5%\n45\nCrit Dmg\n(+3)\n8\nAtk. Spd.\n341\nCasting Spd.\n226\nSpeed\n139\nM. Critical\n1% · Mo",
+  "teleportGiranToAdenExcerpt": "%\nEurope/Paris · 22:00-00:59\nSTARTS IN\n13:49:24\nTOTAL TRAVEL COST\nCopy link\n\n19 800\nAdena\n\nAbandoned Camp\nAden\n\n≈ 14 min 24 s\n\n3 steps\nCheapest\nIncludes walking\n\nCOMPARE ROUTES\n\nCheapest route (no SOE)\n19 800\n3 steps · walking · \n≈ 14 min 24 s\nFewest teleports\n52 000\n2 steps · walking · \n≈ 14 min 19 s\nCheapest + SOE\n22 020\n7 steps · SOE · \n≈ 1 min 35 s\nSOE + walking\n2 200\n11 steps · walking · SOE · \n≈ 34 min 16 s\nNo Gatekeepers\nWalking route\nRoads and paths\n\nStay on roads and paths where possible, even when the route is longer. Known SOE tricks, including swimming, are preserved.\n\nCharacter race for SOE\nHuman\n\nRegular SOE, without karma. Elf and Dark Elf returns depend on race.\n\nTravel time settings\nInterlude map\nSOE zones\nTerrain barriers\nDrag: pan · Wheel: zoom\nTerrain map\nWalk animation: Off\nFull map 3D\nExplore Aden\nAbandoned Camp\nAbandoned Coal Mines\nAlligator Island\nAncient Battleground\nAntharas' Lair\nBee Hive\nBlazing Swamp\nBreka's Stronghold\nCave of Trials\nColiseum\nCruma Marshlands\nCrypts of Disgrace\nDark Elf Village\nDen of Evil\nDevil's Isle\nDragon Valley\nDwarven Village\nEastern Mining Zone\nElven Forest\nElven Fortress\nElven Ruins\nElven Village\nFellmere Harvesting Grounds\nFiel",
+  "ssCraftCalculatorExcerpt": "on grade\nMatch your weapon's grade.\n1 crystal\n+\n3 Soul Ore\n156 shots\nOne craft · 40 MP\nTarget quantity\nHow much will it cost?\nAdena budget\nHow many can I make?\nMy crystals\nUse crystals I already own\nCrystals + budget\nUse mine, buy the rest\nHow many shots do you need?\nshots\n2\nSet your material prices\nSoul Ore\nOre unit price\nAdena\nSUGGESTED SOURCE\nHelvetia\nGiran Castle Town\n275\nAdena\nUse\nCrystal: D-Grade\nCrystal unit price\nAdena\nPaid for every crystal you use.\nSUGGESTED SOURCE\nAssassin Knife\n743 crystals / item · 449,900 Adena\n606\nAdena / cry\nUse\nWorkshop fee per craft\nAdena\n\nNPC references use the shop city; equipment uses Giran Castle Town and the toolbar tax (0%). Entered prices stay as you set them.\n\n3\nYour craft estimate\nSoulshot: D-grade\nTarget quantity\nCOST / SHOT\n9.17\nAdena\nShots produced\n1,092 \nTotal craft cost\n10,017 \n\n7 full crafts · 92 extra shots\n\nIf you owned the crystals\nCost per shot\n5.29 Adena\nOre and fees only\nAdena needed\n5,775 Adena\nSaves 4,242 Adena\nMaterials to buy\nSoul Ore\n275 Adena each\n21 TO BUY\n5,775 Adena\nCrystal: D-Grade\n606 Adena each\n7 TO BUY\n4,242 Adena\nWorkshop\n7 crafts × 0 Adena\n0 \nCrafting MP 280\nShot weight 3,276\nSale price per shot\nAdena\nEstimated "
+}

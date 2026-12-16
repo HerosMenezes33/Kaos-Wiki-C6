@@ -1,0 +1,167 @@
+{
+  "obsidianBefore": {
+    "mdTotal": 122,
+    "imgTotal": 64,
+    "canvasTotal": 4,
+    "orphanMdsCount": 0,
+    "orphanMds": [],
+    "unrefImgsCount": 0,
+    "unrefImgs": [],
+    "brokenCanvasLinksCount": 0,
+    "brokenCanvasLinks": [],
+    "mp3CompanionLocations": [
+      "KAOS-Atlas\\Referencias\\mp3-companion-1920.png"
+    ],
+    "zeroByteFiles": [
+      "Catalogo e Dados.md",
+      "Índice de conhecimento.md"
+    ]
+  },
+  "skillDiagnosis": [
+    {
+      "skill_id": 256,
+      "name": "Accuracy",
+      "operate_type": "OP_TOGGLE",
+      "max_lvl": 1,
+      "mp": 1,
+      "reuse": null,
+      "rng": null,
+      "pwr": null
+    },
+    {
+      "skill_id": 1085,
+      "name": "Acumen",
+      "operate_type": "OP_ACTIVE",
+      "max_lvl": 3,
+      "mp": 35,
+      "reuse": 6000,
+      "rng": 400,
+      "pwr": null
+    },
+    {
+      "skill_id": 4400,
+      "name": "Acumen",
+      "operate_type": "OP_ACTIVE",
+      "max_lvl": 3,
+      "mp": null,
+      "reuse": null,
+      "rng": 400,
+      "pwr": null
+    },
+    {
+      "skill_id": 28,
+      "name": "Aggression",
+      "operate_type": "OP_ACTIVE",
+      "max_lvl": 49,
+      "mp": 68,
+      "reuse": 3000,
+      "rng": 800,
+      "pwr": 1963
+    },
+    {
+      "skill_id": 1170,
+      "name": "Anchor",
+      "operate_type": "OP_ACTIVE",
+      "max_lvl": 13,
+      "mp": 55,
+      "reuse": 120000,
+      "rng": 400,
+      "pwr": 20
+    },
+    {
+      "skill_id": 406,
+      "name": "Angelic Icon",
+      "operate_type": "OP_ACTIVE",
+      "max_lvl": 3,
+      "mp": 170,
+      "reuse": 600000,
+      "rng": null,
+      "pwr": null
+    },
+    {
+      "skill_id": 146,
+      "name": "Anti Magic",
+      "operate_type": "OP_PASSIVE",
+      "max_lvl": 45,
+      "mp": null,
+      "reuse": null,
+      "rng": null,
+      "pwr": null
+    },
+    {
+      "skill_id": 1295,
+      "name": "Aqua Splash",
+      "operate_type": "OP_ACTIVE",
+      "max_lvl": 9,
+      "mp": 82,
+      "reuse": 20000,
+      "rng": 500,
+      "pwr": 54
+    }
+  ],
+  "skillTypesDist": [
+    {
+      "operate_type": "OP_ACTIVE",
+      "unique_skills": 1808
+    },
+    {
+      "operate_type": "OP_PASSIVE",
+      "unique_skills": 811
+    },
+    {
+      "operate_type": "OP_TOGGLE",
+      "unique_skills": 32
+    }
+  ],
+  "soulshotB": [
+    {
+      "id": 1465,
+      "name": "Soulshot: B-grade",
+      "type": "etcitem",
+      "grade": "B",
+      "icon_name": "etc_spirit_bullet_red_i00"
+    },
+    {
+      "id": 1806,
+      "name": "Recipe: Soulshot: B-Grade",
+      "type": "etcitem",
+      "grade": "NG",
+      "icon_name": "etc_recipe_red_i00"
+    },
+    {
+      "id": 5137,
+      "name": "Compressed Package of Soulshots: B-grade",
+      "type": "etcitem",
+      "grade": "NG",
+      "icon_name": "etc_pouch_yellow_i00"
+    },
+    {
+      "id": 5155,
+      "name": "Recipe: Soulshot (B) Compressed Package (100%)",
+      "type": "etcitem",
+      "grade": "NG",
+      "icon_name": "etc_recipe_red_i00"
+    },
+    {
+      "id": 5253,
+      "name": "Greater Compressed Package of Soulshots: B-grade",
+      "type": "etcitem",
+      "grade": "NG",
+      "icon_name": "etc_pouch_gray_i00"
+    },
+    {
+      "id": 5270,
+      "name": "Recipe: Greater Soulshot (B) Compressed Package(100%)",
+      "type": "etcitem",
+      "grade": "NG",
+      "icon_name": "etc_recipe_red_i00"
+    },
+    {
+      "id": 5789,
+      "name": "Soulshot: No Grade for Beginners",
+      "type": "etcitem",
+      "grade": "NG",
+      "icon_name": "etc_soulshot_none_for_rookie_i00"
+    }
+  ]
+}

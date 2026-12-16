@@ -1,0 +1,421 @@
+{
+  "generatedAt": "2026-12-13T06:18:06.857Z",
+  "auditScopeHonesty": "Auditoria estrutural e de arquivos reais executada automaticamente; revisão editorial linha-a-linha C6 e licenciamento comercial de assets de terceiros permanecem parcialmente pendentes conforme contadores abaixo.",
+  "lu4AndReferenceProbes": [
+    {
+      "url": "https://access.112312312.xyz/robots.txt",
+      "finalUrl": "https://access.112312312.xyz/robots.txt",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/plain; charset=utf-8",
+      "latencyMs": 836,
+      "title": null,
+      "hasCloudflareChallenge": false,
+      "bytesSampled": 1248,
+      "linksSample": [],
+      "scriptsSample": []
+    },
+    {
+      "url": "https://access.112312312.xyz/craft",
+      "finalUrl": "https://access.112312312.xyz/craft",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "latencyMs": 584,
+      "title": "Мастерская крафта",
+      "hasCloudflareChallenge": false,
+      "bytesSampled": 23480,
+      "linksSample": [
+        "https://access.112312312.xyz/craft",
+        "/combat/favicon.ico",
+        "/combat/favicon-16x16.png",
+        "/combat/favicon-32x32.png",
+        "/combat/apple-touch-icon.png",
+        "/combat/android-chrome-192x192.png",
+        "/combat/android-chrome-512x512.png",
+        "/craft-blueprint/blueprint.css?v=branch-colors-20261113",
+        "/craft-blueprint/alchemy.css?v=workshop-20261015"
+      ],
+      "scriptsSample": [
+        "/craft-blueprint/blueprint.js?v=branch-colors-20261113"
+      ]
+    },
+    {
+      "url": "https://access.112312312.xyz/combat",
+      "finalUrl": "https://access.112312312.xyz/combat",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "latencyMs": 262,
+      "title": "Planner · Lu4",
+      "hasCloudflareChallenge": false,
+      "bytesSampled": 43660,
+      "linksSample": [
+        "/combat/favicon.ico",
+        "/combat/favicon-16x16.png",
+        "/combat/favicon-32x32.png",
+        "/combat/apple-touch-icon.png",
+        "/combat/android-chrome-192x192.png",
+        "/combat/android-chrome-512x512.png",
+        "/combat/combat.css",
+        "/combat/equipment.css?v=lu4-20261212",
+        "/combat/effects.css?v=set-passives-20261007",
+        "/combat/wiki-theme.css"
+      ],
+      "scriptsSample": [
+        "/combat/combat.js?v=lu4-20261212"
+      ]
+    },
+    {
+      "url": "https://lineage2wiki.org/robots.txt",
+      "finalUrl": "https://lineage2wiki.org/robots.txt",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/plain",
+      "latencyMs": 56,
+      "title": null,
+      "hasCloudflareChallenge": false,
+      "bytesSampled": 130,
+      "linksSample": [],
+      "scriptsSample": []
+    },
+    {
+      "url": "https://lineage2wiki.org/interlude/class/",
+      "finalUrl": "https://lineage2wiki.org/interlude/class/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=UTF-8",
+      "latencyMs": 31,
+      "title": "Classes - Lineage 2 IL Skills - Lineage 2 IL Classes • lineage2wiki.org",
+      "hasCloudflareChallenge": false,
+      "bytesSampled": 60000,
+      "linksSample": [
+        "https://fonts.googleapis.com/css?family=Onest:wght@100..900",
+        "https://lineage2wiki.org/interlude/class/",
+        "/favicon-96x96.png",
+        "/favicon.svg",
+        "/favicon.ico",
+        "/apple-touch-icon.png",
+        "/site.webmanifest",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com",
+        "//lineage2wiki.org",
+        "https://lineage2wiki.org/wp-content/cache/min/1/wp-content/themes/wiki_theme/chronicle-770fe96f010cc2662f53e906af6a9708.css",
+        "/",
+        "/c1/",
+        "/c2/",
+        "/c3/",
+        "/c4/",
+        "/c5/",
+        "/interlude/",
+        "/kamael/",
+        "/hellbound/",
+        "/gracia1/",
+        "/gracia2/",
+        "/gracia-final/",
+        "/gracia-epilogue/",
+        "/freya/",
+        "/hi-five/",
+        "/interlude/monster/",
+        "/interlude/item/",
+        "/interlude/class/",
+        "/interlude/skill/clan/",
+        "/interlude/skill/augmentation/",
+        "/interlude/location/",
+        "/interlude/quest/",
+        "/interlude/recipe/",
+        "/interlude/manor/",
+        "/interlude/soul-crystal/",
+        "/interlude/world-map/",
+        "/interlude/calculator/",
+        "/interlude/shots-calculator/",
+        "/interlude/exp-calculator/",
+        "/interlude/guides/",
+        "/interlude/patch-notes/",
+        "/c1/class/",
+        "/c2/class/",
+        "/c3/class/",
+        "/c4/class/",
+        "/c5/class/",
+        "/kamael/class/",
+        "/hellbound/class/",
+        "/gracia1/class/",
+        "/gracia2/class/",
+        "/gracia-final/class/",
+        "/gracia-epilogue/class/",
+        "/freya/class/",
+        "/hi-five/class/",
+        "`/${getChronicleSlug()}/skill/${cls.name}/`",
+        "`/${getChronicleSlug()}/item/${item.item_id}/${slugify(item)}/`",
+        "`/${getChronicleSlug()}/skill/${skill.skill_id}/${slugify(skill)}/`",
+        "`/${getChronicleSlug()}/monster/${monster.npc_id}/${slugify(monster)}/`",
+        "`/${getChronicleSlug()}/quest/${quest.id}/${slugify({name:quest.title})}/`"
+      ],
+      "scriptsSample": [
+        "//lineage2wiki.org/wp-includes/js/jquery/jquery.min.js?ver=3.6.0",
+        "//lineage2wiki.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2",
+        "https://www.googletagmanager.com/gtag/js?id=G-B4VXPHDZ2W"
+      ]
+    },
+    {
+      "url": "https://lineage2wiki.org/interlude/item/",
+      "finalUrl": "https://lineage2wiki.org/interlude/item/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=UTF-8",
+      "latencyMs": 52,
+      "title": "Weapons - Lineage 2 IL Items • lineage2wiki.org",
+      "hasCloudflareChallenge": false,
+      "bytesSampled": 60000,
+      "linksSample": [
+        "https://fonts.googleapis.com/css?family=Onest:wght@100..900",
+        "https://lineage2wiki.org/interlude/item/",
+        "/favicon-96x96.png",
+        "/favicon.svg",
+        "/favicon.ico",
+        "/apple-touch-icon.png",
+        "/site.webmanifest",
+        "https://fonts.googleapis.com",
+        "https://fonts.gstatic.com",
+        "//lineage2wiki.org",
+        "https://lineage2wiki.org/wp-content/cache/min/1/wp-content/themes/wiki_theme/chronicle-770fe96f010cc2662f53e906af6a9708.css",
+        "/",
+        "/c1/",
+        "/c2/",
+        "/c3/",
+        "/c4/",
+        "/c5/",
+        "/interlude/",
+        "/kamael/",
+        "/hellbound/",
+        "/gracia1/",
+        "/gracia2/",
+        "/gracia-final/",
+        "/gracia-epilogue/",
+        "/freya/",
+        "/hi-five/",
+        "/interlude/monster/",
+        "/interlude/item/",
+        "/interlude/class/",
+        "/interlude/skill/clan/",
+        "/interlude/skill/augmentation/",
+        "/interlude/location/",
+        "/interlude/quest/",
+        "/interlude/recipe/",
+        "/interlude/manor/",
+        "/interlude/soul-crystal/",
+        "/interlude/world-map/",
+        "/interlude/calculator/",
+        "/interlude/shots-calculator/",
+        "/interlude/exp-calculator/",
+        "/interlude/guides/",
+        "/interlude/patch-notes/",
+        "/c1/item/",
+        "/c2/item/",
+        "/c3/item/",
+        "/c4/item/",
+        "/c5/item/",
+        "/kamael/item/",
+        "/hellbound/item/",
+        "/gracia1/item/",
+        "/gracia2/item/",
+        "/gracia-final/item/",
+        "/gracia-epilogue/item/",
+        "/freya/item/",
+        "/hi-five/item/",
+        "`/${getChronicleSlug()}/skill/${cls.name}/`",
+        "`/${getChronicleSlug()}/item/${item.item_id}/${slugify(item)}/`",
+        "`/${getChronicleSlug()}/skill/${skill.skill_id}/${slugify(skill)}/`",
+        "`/${getChronicleSlug()}/monster/${monster.npc_id}/${slugify(monster)}/`",
+        "`/${getChronicleSlug()}/quest/${quest.id}/${slugify({name:quest.title})}/`"
+      ],
+      "scriptsSample": [
+        "//lineage2wiki.org/wp-includes/js/jquery/jquery.min.js?ver=3.6.0",
+        "//lineage2wiki.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2",
+        "https://www.googletagmanager.com/gtag/js?id=G-B4VXPHDZ2W"
+      ]
+    }
+  ],
+  "databaseAudit": {
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "totalTables": 45,
+    "tableCounts": {
+      "armor_set_pieces": 183,
+      "armor_sets": 46,
+      "assets": 278,
+      "classes": 89,
+      "equipment": 0,
+      "import_history": 1,
+      "items": 1259,
+      "l2_armor_sets": 51,
+      "l2_buylists": 463,
+      "l2_classes": 89,
+      "l2_conflicts": 11,
+      "l2_drops": 29531,
+      "l2_hennas": 180,
+      "l2_hunting_zones": 209,
+      "l2_items": 9206,
+      "l2_multisells": 11,
+      "l2_npcs": 6472,
+      "l2_quests": 329,
+      "l2_recipes": 871,
+      "l2_regions": 19,
+      "l2_skills": 15308,
+      "l2_source_runs": 1,
+      "l2_spawns": 40878,
+      "l2_spellbooks": 334,
+      "locations": 219,
+      "maps": 1,
+      "mechanics_articles": 129,
+      "mechanics_formulas": 67,
+      "mechanics_tables": 457,
+      "monster_drops": 529,
+      "monster_spawns": 38,
+      "monster_spoils": 114,
+      "monsters": 38,
+      "npc_locations": 192,
+      "npcs": 476,
+      "quest_objectives": 1297,
+      "quest_requirements": 305,
+      "quest_rewards": 1284,
+      "quest_steps": 1229,
+      "quests": 265,
+      "recipe_ingredients": 60,
+      "recipes": 43,
+      "regions": 0,
+      "skills": 621,
+      "sources": 3
+    },
+    "dbJsonDivergences": [],
+    "entityCoverage": {
+      "recipes": {
+        "total": 43,
+        "withVerifiedMonsterProfile": 40,
+        "blacksmithNpcCrafted": 3,
+        "withVerifiedIngredientsFormula": 25,
+        "pendingIngredientsFormula": 18,
+        "c6PerRecordFormalSignOffStatus": "partial (25 material formulas verified; 15 shots & 3 blacksmith pending formal ingredient formula)",
+        "iconFileVerification": {
+          "checked": 43,
+          "existing": 43,
+          "missing": 0,
+          "withDimensions": 43,
+          "commercialLicenseConfirmed": 0,
+          "missingSample": []
+        }
+      },
+      "monsters": {
+        "total": 38,
+        "portraitFileVerification": {
+          "checked": 38,
+          "existing": 38,
+          "missing": 0,
+          "withDimensions": 38,
+          "commercialLicenseConfirmed": 0,
+          "missingSample": []
+        },
+        "spawnFileVerification": {
+          "checked": 38,
+          "existing": 38,
+          "missing": 0,
+          "withDimensions": 38,
+          "commercialLicenseConfirmed": 0,
+          "missingSample": []
+        },
+        "withCalibratedCentroid": 38
+      },
+      "quests": {
+        "total": 265,
+        "withExplicitLevel": 252,
+        "withoutExplicitLevel": 13,
+        "withStartingNpc": 261,
+        "withoutStartingNpc": 4
+      },
+      "armorSets": {
+        "totalInJson": 46,
+        "totalInSqlite": 46,
+        "totalPiecesInJson": 183,
+        "totalPiecesInSqlite": 183,
+        "withNumericPDef": 4,
+        "withoutNumericPDefInSource": 42,
+        "missingOriginalIcons": 175
+      },
+      "items": {
+        "total": 1259,
+        "declaredIconCount": 409,
+        "withoutLocalIcon": 850,
+        "iconFileVerification": {
+          "checked": 409,
+          "existing": 409,
+          "missing": 0,
+          "withDimensions": 409,
+          "commercialLicenseConfirmed": 0,
+          "missingSample": []
+        }
+      },
+      "skills": {
+        "total": 621,
+        "classesCount": 89,
+        "withoutLocalIcon": 621
+      },
+      "locations": {
+        "total": 219,
+        "withoutExactMapCoords": 219
+      },
+      "mechanicsArticles": {
+        "total": 129,
+        "inSqlite": 129,
+        "interludeConfirmed": 17,
+        "needsValidation": 109,
+        "formulasTotal": 67,
+        "formulasValidated": 2
+      }
+    }
+  },
+  "assetsAudit": {
+    "totalLocalFiles": 278,
+    "dimensionsVerifiedFiles": 278,
+    "totalBytes": 1874864,
+    "totalMB": 1.79,
+    "byCategory": {
+      "art": 4,
+      "items": 194,
+      "maps": 1,
+      "monsters": 38,
+      "spawns": 38,
+      "ui": 3
+    },
+    "corruptedCount": 0,
+    "duplicateGroups": [
+      {
+        "sha256": "d293724e5ae43be7d93b75fcebdc36af9c10de334c9722cf0c5e2cdd653ed69d",
+        "files": [
+          "/assets/monsters/20312.webp",
+          "/assets/monsters/20313.webp"
+        ]
+      },
+      {
+        "sha256": "1ae7eb133471c5e892cd5b3c52efed58abdc8f207fa43f1586f720b17eba501c",
+        "files": [
+          "/assets/monsters/20550.webp",
+          "/assets/monsters/20573.webp"
+        ]
+      },
+      {
+        "sha256": "77aa02015c9096d2e1697eab8c006f54cd183d08006f46a100a4a9f760481a7a",
+        "files": [
+          "/assets/monsters/22097.webp",
+          "/assets/monsters/22098.webp"
+        ]
+      }
+    ],
+    "projectOriginalAuthorizedCount": 7,
+    "legacyAssetsRequiringCommercialLicenseReview": 271,
+    "quarantinedExternalUrls": {
+      "l2ServeraDerivedFromInventory": 1525,
+      "pmfunSetIconsDerivedFromSetsAudit": 175,
+      "vindicationIconsAuthorizedDerived": 0
+    }
+  }
+}

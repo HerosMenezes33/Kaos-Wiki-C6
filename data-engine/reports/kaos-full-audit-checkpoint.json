@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "protocol": "KAOS Full Audit Protocol",
+  "startedAt": "2026-12-15T04:36:00-03:00",
+  "updatedAt": "2026-12-15T05:33:00-03:00",
+  "baselineBackup": "D:\\KAOS-Atlas-Backups\\2026-12-15_04-25_KAOS-Wiki-Unified-Standards-Editorial-Verified.zip",
+  "researchCorpus": {
+    "l2ServeraResourcesSuccess": 41033,
+    "enPages": 13354,
+    "enObIgrePages": 136,
+    "ruObIgrePages": 136,
+    "enQuestPages": 446,
+    "mirrorPort": 8094
+  },
+  "checkpoints": {
+    "01_preparation": "done",
+    "04_search_and_filters": "done",
+    "09_visual_standards": "done",
+    "05_contextual_article_icons": "done",
+    "03_auth_discord_google_leader": "done",
+    "02_full_localization_4_langs": "done",
+    "06_07_08_full_audit_and_fidelity": "done",
+    "11_skill_and_governance": "done",
+    "10_13_full_validation_and_backup": "done"
+  },
+  "finalBackup": {
+    "zipPath": "D:\\KAOS-Atlas-Backups\\2026-12-15_05-34_KAOS-Wiki-Full-Audit-4Langs-Verified.zip",
+    "bytes": 147497187,
+    "filesPacked": 4789,
+    "sha256": "712FCA2FB694E34BB9655CFCEA043702B6EEAED89E61E02E39AD9BC4300D1B6D",
+    "missingCount": 0,
+    "walShmCount": 0,
+    "sqliteIntegrity": "ok",
+    "fkErrors": 0,
+    "tables": 65
+  },
+  "finalMetrics": {
+    "sqliteIntegrity": "ok",
+    "fkErrors": 0,
+    "duplicateRecipeIds": 0,
+    "duplicateItemIds": 0,
+    "duplicateNpcIds": 0,
+    "ngWithInvalidCrystals": 0,
+    "saInvalidCrystalIds": 0,
+    "mechanicsArticles4Langs": 129,
+    "mechanicsCyrillicBleedPtEnEs": 0,
+    "mechanicsDistinctContextualIconSets": 129,
+    "vitestPassed": 107,
+    "vitestFailed": 0,
+    "serverTestsPassed": 6,
+    "serverTestsFailed": 0,
+    "e2ePassed": 157,
+    "e2eFailed": 0,
+    "e2eSkipped": 3,
+    "visualEvidenceCaptured": 11
+  }
+}

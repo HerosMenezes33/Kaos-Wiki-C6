@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-12-13T23:39:08.288Z",
+  "chronicle": "Lineage II Interlude C6",
+  "ok": true,
+  "activeOfficialCounts": {
+    "items": 9206,
+    "npcsTotal": 6472,
+    "monsters": 2927,
+    "raidBosses": 223,
+    "npcsNonMonster": 3322,
+    "skillsTotalDistinct": 2618,
+    "skillsPlayable": 677,
+    "skillsPlayableWithIcons": 677,
+    "classes": 89,
+    "recipes": 871,
+    "armorSetsDb": 51,
+    "questsDb": 328,
+    "questsCatalogActive": 341,
+    "questsTotalSteps": 2044,
+    "drops": 29531,
+    "spawns": 40878,
+    "huntingZones": 209,
+    "regions": 19,
+    "hennas": 180,
+    "buylists": 463,
+    "spellbooks": 334
+  },
+  "skillClassification": {
+    "byCategory": {
+      "player": 677,
+      "item": 328,
+      "equipment": 396,
+      "monster": 594,
+      "npc": 437,
+      "event": 186
+    },
+    "bySubCategory": {
+      "player:active": 210,
+      "player:buff": 184,
+      "player:debuff": 94,
+      "player:toggle": 24,
+      "player:passive": 95,
+      "player:clan": 25,
+      "player:song": 15,
+      "player:dance": 14,
+      "player:utility": 6,
+      "player:hero": 5,
+      "player:noblesse": 5,
+      "item:consumable-item": 328,
+      "equipment:set-or-sa": 396,
+      "monster:monster-active": 301,
+      "npc:npc-skill": 398,
+      "monster:monster-passive": 259,
+      "npc:npc-buff": 39,
+      "event:system-or-event": 185,
+      "monster:monster-special": 34,
+      "event:event": 1
+    },
+    "playableTotal": 677,
+    "playableWithIcons": 677,
+    "playableIconCoveragePct": 100,
+    "sharedCanonicalIconsApplied": 0
+  },
+  "npcEnrichment": {
+    "totalEnriched": 6472,
+    "withResistancesOrVulnerabilities": 4586,
+    "directLocalPortraits": 38,
+    "sharedModelLocalPortraits": 7,
+    "totalLocalPortraitsResolved": 45
+  },
+  "removedAndArchived": {
+    "archivePath": "data-engine/archive/non-interlude-removed.json",
+    "questsRemoved": 1,
+    "skillsRemoved": 33,
+    "atlasDropsRemoved": 0,
+    "assetFilesArchived": 2,
+    "platformCyrillicCleaned": 0
+  },
+  "questsAudit": {
+    "activeC6Quests": 341,
+    "archivedNonC6Quests": 1,
+    "totalSteps": 2044,
+    "rewardsVerifiedCount": 341,
+    "rewardsCoveragePct": 100,
+    "enrichedEmptyRewards": 0,
+    "cleanedGarbledSummaries": 0,
+    "editorialBreakdown": {
+      "verifiedGuide": 155,
+      "partialGuide": 186,
+      "inValidation": 0,
+      "incompatibleArchived": 1
+    }
+  }
+}

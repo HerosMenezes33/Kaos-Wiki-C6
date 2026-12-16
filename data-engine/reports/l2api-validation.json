@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "blockingErrors": [],
+  "anomalies": {
+    "multiRollChancesAbove100Pct": [
+      {
+        "npcId": 29019,
+        "npcName": "Antharas",
+        "itemId": 8620,
+        "chanceRaw": 2000000,
+        "chancePct": 200,
+        "note": "Mecânica aCis de multi-roll (>100%) em Epic Boss; preservado para validação cruzada PTS."
+      },
+      {
+        "npcId": 29066,
+        "npcName": "Antharas",
+        "itemId": 8620,
+        "chanceRaw": 1487600,
+        "chancePct": 148.76,
+        "note": "Mecânica aCis de multi-roll (>100%) em Epic Boss; preservado para validação cruzada PTS."
+      }
+    ]
+  },
+  "checks": {
+    "duplicateItemIds": 0,
+    "duplicateNpcIds": 0,
+    "invalidDropItems": 0,
+    "invalidDropNpcs": 0,
+    "negativeChances": 0,
+    "multiRollChancesAbove100PctCount": 2,
+    "invalidSpawnNpcs": 0,
+    "outOfBoundsCoords": 0,
+    "invalidRecipeProducts": 0,
+    "invalidRecipeIngredients": 0,
+    "invalidArmorSetPieces": 0,
+    "invalidHennaDyes": 0,
+    "invalidHennaClasses": 0,
+    "invalidSpellbookRefs": 0
+  }
+}

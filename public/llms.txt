@@ -1,0 +1,12 @@
+# KAOS Atlas
+
+KAOS Atlas is a Portuguese static database for Lineage II Interlude recipes, monsters, drops, spoil data, and spawn locations.
+
+The public application is read-only. It does not expose an API, authentication, user accounts, or server-side actions. All displayed game data and media are served from the same origin.
+
+Primary sections:
+- Recipe collection: materials, shots, and blacksmith recipes.
+- Bestiary: locally stored monster statistics, drop, and spoil tables.
+- Atlas: locally stored Aden map and spawn overlays.
+
+Users may filter the catalog and store a recipe checklist in their own browser.

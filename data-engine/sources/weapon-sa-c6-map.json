@@ -1,0 +1,3701 @@
+{
+  "4681": {
+    "baseItemId": 72,
+    "saName": "Critical Anger",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3025,
+    "effectEn": "Decreases player's HP by 12 while increasing P. Atk. by 248 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4682": {
+    "baseItemId": 72,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 86.",
+    "hasPvpBonus": false
+  },
+  "4683": {
+    "baseItemId": 72,
+    "saName": "Light",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Reduces a weapon's weight by half.",
+    "hasPvpBonus": false
+  },
+  "4684": {
+    "baseItemId": 73,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 6.",
+    "hasPvpBonus": false
+  },
+  "4685": {
+    "baseItemId": 73,
+    "saName": "Back Blow",
+    "color": "Green",
+    "stage": 6,
+    "skillId": 3018,
+    "effectEn": "Increases Critical Attack by 67 when attacking the enemy from behind.",
+    "hasPvpBonus": false
+  },
+  "4686": {
+    "baseItemId": 73,
+    "saName": "Rsk. Evasion",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 7 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4687": {
+    "baseItemId": 74,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 82.",
+    "hasPvpBonus": false
+  },
+  "4688": {
+    "baseItemId": 74,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 6,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 194 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4689": {
+    "baseItemId": 74,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4690": {
+    "baseItemId": 131,
+    "saName": "Critical Damage",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 194 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4691": {
+    "baseItemId": 131,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "15% chance that target will be poisoned during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4692": {
+    "baseItemId": 131,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4693": {
+    "baseItemId": 133,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 82.",
+    "hasPvpBonus": false
+  },
+  "4694": {
+    "baseItemId": 133,
+    "saName": "Critical Drain",
+    "color": "Green",
+    "stage": 6,
+    "skillId": 3022,
+    "effectEn": "User absorbs 9 HP from target during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4695": {
+    "baseItemId": 133,
+    "saName": "Critical Poison",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "15% chance that target will be poisoned during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4696": {
+    "baseItemId": 75,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 5.",
+    "hasPvpBonus": false
+  },
+  "4697": {
+    "baseItemId": 75,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 77.",
+    "hasPvpBonus": false
+  },
+  "4698": {
+    "baseItemId": 75,
+    "saName": "Critical Damage",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 213 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4699": {
+    "baseItemId": 76,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 77.",
+    "hasPvpBonus": false
+  },
+  "4700": {
+    "baseItemId": 76,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4701": {
+    "baseItemId": 76,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 12% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4702": {
+    "baseItemId": 77,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 77.",
+    "hasPvpBonus": false
+  },
+  "4703": {
+    "baseItemId": 77,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 213 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4704": {
+    "baseItemId": 77,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4705": {
+    "baseItemId": 134,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4706": {
+    "baseItemId": 134,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 77.",
+    "hasPvpBonus": false
+  },
+  "4707": {
+    "baseItemId": 134,
+    "saName": "Light",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Reduces a weapon's weight by half.",
+    "hasPvpBonus": false
+  },
+  "4708": {
+    "baseItemId": 135,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 73.",
+    "hasPvpBonus": false
+  },
+  "4709": {
+    "baseItemId": 135,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 231 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4710": {
+    "baseItemId": 135,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4711": {
+    "baseItemId": 71,
+    "saName": "Critical Damage",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 174 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4712": {
+    "baseItemId": 71,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 86.",
+    "hasPvpBonus": false
+  },
+  "4713": {
+    "baseItemId": 71,
+    "saName": "Light",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Reduces a weapon's weight by half.",
+    "hasPvpBonus": false
+  },
+  "4714": {
+    "baseItemId": 142,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 5.",
+    "hasPvpBonus": false
+  },
+  "4715": {
+    "baseItemId": 142,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 68.",
+    "hasPvpBonus": false
+  },
+  "4716": {
+    "baseItemId": 142,
+    "saName": "Back Blow",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 3018,
+    "effectEn": "Increases Critical Attack by 56 when attacking the enemy from behind.",
+    "hasPvpBonus": false
+  },
+  "4717": {
+    "baseItemId": 79,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 64.",
+    "hasPvpBonus": false
+  },
+  "4718": {
+    "baseItemId": 79,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 262 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4719": {
+    "baseItemId": 79,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": false
+  },
+  "4723": {
+    "baseItemId": 78,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4724": {
+    "baseItemId": 78,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 247 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4725": {
+    "baseItemId": 78,
+    "saName": "Focus",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 68.",
+    "hasPvpBonus": false
+  },
+  "4726": {
+    "baseItemId": 89,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4727": {
+    "baseItemId": 89,
+    "saName": "Rsk.Focus",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 138 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4728": {
+    "baseItemId": 89,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 8%.",
+    "hasPvpBonus": false
+  },
+  "4729": {
+    "baseItemId": 160,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 20 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4730": {
+    "baseItemId": 160,
+    "saName": "Rsk.Focus",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 138 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4731": {
+    "baseItemId": 160,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 8%.",
+    "hasPvpBonus": false
+  },
+  "4732": {
+    "baseItemId": 161,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 20 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4733": {
+    "baseItemId": 161,
+    "saName": "Rsk.Focus",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 138 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4734": {
+    "baseItemId": 161,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 8%.",
+    "hasPvpBonus": false
+  },
+  "4735": {
+    "baseItemId": 173,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 20 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4736": {
+    "baseItemId": 173,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4737": {
+    "baseItemId": 173,
+    "saName": "Rsk.Focus",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 138 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4738": {
+    "baseItemId": 2502,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 22 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4739": {
+    "baseItemId": 2502,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 6,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4740": {
+    "baseItemId": 2502,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4741": {
+    "baseItemId": 162,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 24 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4742": {
+    "baseItemId": 162,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4743": {
+    "baseItemId": 162,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4744": {
+    "baseItemId": 2503,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 26 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4745": {
+    "baseItemId": 2503,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4746": {
+    "baseItemId": 2503,
+    "saName": "Rsk. Focus",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 115 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4747": {
+    "baseItemId": 91,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 28 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4748": {
+    "baseItemId": 91,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4749": {
+    "baseItemId": 91,
+    "saName": "Rsk. Focus",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 107 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4750": {
+    "baseItemId": 171,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3012,
+    "effectEn": "Enhances P. Atk. by 30 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4751": {
+    "baseItemId": 171,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4752": {
+    "baseItemId": 171,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": false
+  },
+  "4753": {
+    "baseItemId": 175,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "4754": {
+    "baseItemId": 175,
+    "saName": "Rsk. Focus",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3027,
+    "effectEn": "Increases Critical Attack by 99 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4755": {
+    "baseItemId": 175,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": false
+  },
+  "4759": {
+    "baseItemId": 226,
+    "saName": "Critical Bleed",
+    "color": "Red",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "12% chance that target will bleed during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4760": {
+    "baseItemId": 226,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "4% chance that target will be poisoned during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4761": {
+    "baseItemId": 226,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 13% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4762": {
+    "baseItemId": 232,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 90.",
+    "hasPvpBonus": false
+  },
+  "4763": {
+    "baseItemId": 232,
+    "saName": "Back Blow",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3018,
+    "effectEn": "Increases Critical Attack by 109 when attacking the enemy from behind.",
+    "hasPvpBonus": false
+  },
+  "4765": {
+    "baseItemId": 227,
+    "saName": "Critical Bleed",
+    "color": "Red",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "12% chance that target will bleed critical attack.",
+    "hasPvpBonus": false
+  },
+  "4766": {
+    "baseItemId": 227,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "4% chance that target will be poisoned during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4768": {
+    "baseItemId": 231,
+    "saName": "Evasion",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4769": {
+    "baseItemId": 231,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 81.",
+    "hasPvpBonus": false
+  },
+  "4770": {
+    "baseItemId": 231,
+    "saName": "Back Blow",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3018,
+    "effectEn": "Increases Critical Attack by 97 when attacking the enemy from behind.",
+    "hasPvpBonus": false
+  },
+  "4771": {
+    "baseItemId": 233,
+    "saName": "Evasion",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4772": {
+    "baseItemId": 233,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 81.",
+    "hasPvpBonus": false
+  },
+  "4773": {
+    "baseItemId": 233,
+    "saName": "Critical Bleed",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "10% chance that target will bleed during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4774": {
+    "baseItemId": 228,
+    "saName": "Critical Bleed",
+    "color": "Red",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "10% chance that target will bleed during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4775": {
+    "baseItemId": 228,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "3% chance that target will be poisoned during critical attack",
+    "hasPvpBonus": false
+  },
+  "4777": {
+    "baseItemId": 229,
+    "saName": "Evasion",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4778": {
+    "baseItemId": 229,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 71.",
+    "hasPvpBonus": false
+  },
+  "4779": {
+    "baseItemId": 229,
+    "saName": "Back Blow",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 3018,
+    "effectEn": "Increases Critical Attack by 86 when attacking the enemy from behind.",
+    "hasPvpBonus": false
+  },
+  "4780": {
+    "baseItemId": 234,
+    "saName": "Critical Bleed",
+    "color": "Red",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "10% chance that target will bleed during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4781": {
+    "baseItemId": 234,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "3% chance that target will be poisoned during critical attack",
+    "hasPvpBonus": false
+  },
+  "4789": {
+    "baseItemId": 263,
+    "saName": "Critical Drain",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3022,
+    "effectEn": "User absorbs 6 HP from target during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4790": {
+    "baseItemId": 263,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "8% chance that target will be poisoned during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4791": {
+    "baseItemId": 263,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 13% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4792": {
+    "baseItemId": 265,
+    "saName": "Rsk. Evasion",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 6 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4793": {
+    "baseItemId": 265,
+    "saName": "Rsk. Haste",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 12% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4794": {
+    "baseItemId": 265,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4795": {
+    "baseItemId": 266,
+    "saName": "Critical Drain",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3022,
+    "effectEn": "User absorbs 10 HP from target during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4796": {
+    "baseItemId": 266,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "7% chance that target will be poisoned during critical attack",
+    "hasPvpBonus": false
+  },
+  "4797": {
+    "baseItemId": 266,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 11% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4798": {
+    "baseItemId": 4233,
+    "saName": "Rsk. Evasion",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 7 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4799": {
+    "baseItemId": 4233,
+    "saName": "Rsk. Haste",
+    "color": "Green",
+    "stage": 6,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 12% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4800": {
+    "baseItemId": 4233,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "4801": {
+    "baseItemId": 267,
+    "saName": "Critical Poison",
+    "color": "Red",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "7% chance that target will be poisoned during critical attack",
+    "hasPvpBonus": false
+  },
+  "4802": {
+    "baseItemId": 267,
+    "saName": "Rsk. Evasion",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 6 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4803": {
+    "baseItemId": 267,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 10% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4804": {
+    "baseItemId": 268,
+    "saName": "Critical Drain",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3022,
+    "effectEn": "User absorbs 14 HP from target during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4805": {
+    "baseItemId": 268,
+    "saName": "Critical Poison",
+    "color": "Green",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "6% chance that target will be poisoned during critical attack",
+    "hasPvpBonus": false
+  },
+  "4806": {
+    "baseItemId": 268,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 9% when HP drops to 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4810": {
+    "baseItemId": 281,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 5.",
+    "hasPvpBonus": false
+  },
+  "4811": {
+    "baseItemId": 281,
+    "saName": "Evasion",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4812": {
+    "baseItemId": 281,
+    "saName": "Quick Recovery",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": 164,
+    "effectEn": "Reduces re-use delay by approximately 17%.",
+    "hasPvpBonus": false
+  },
+  "4813": {
+    "baseItemId": 282,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 5.",
+    "hasPvpBonus": false
+  },
+  "4814": {
+    "baseItemId": 282,
+    "saName": "Miser",
+    "color": "Green",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "There is a 30% rate of probability the number of soulshots consumed is reduced to 7.",
+    "hasPvpBonus": false
+  },
+  "4815": {
+    "baseItemId": 282,
+    "saName": "Quick Recovery",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 164,
+    "effectEn": "Reduces re-use delay by approximately 20%.",
+    "hasPvpBonus": false
+  },
+  "4816": {
+    "baseItemId": 4816,
+    "saName": "Evasion",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4817": {
+    "baseItemId": 4816,
+    "saName": "Miser",
+    "color": "Green",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "There is a 30% rate of probability the number of soulshots consumed is reduced to 7.",
+    "hasPvpBonus": false
+  },
+  "4818": {
+    "baseItemId": 4816,
+    "saName": "Cheap Shot",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "When launching a general attack, there is a 46% probability that MP consumption will be decreased to 2.",
+    "hasPvpBonus": false
+  },
+  "4819": {
+    "baseItemId": 283,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 4.",
+    "hasPvpBonus": false
+  },
+  "4820": {
+    "baseItemId": 283,
+    "saName": "Evasion",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4821": {
+    "baseItemId": 283,
+    "saName": "Miser",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "There is a 30% rate of probability the number of soulshots consumed is reduced to 8.",
+    "hasPvpBonus": false
+  },
+  "4822": {
+    "baseItemId": 286,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 4.",
+    "hasPvpBonus": false
+  },
+  "4823": {
+    "baseItemId": 286,
+    "saName": "Miser",
+    "color": "Green",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "There is a 30% rate of probability the number of soulshots consumed is reduced to 9.",
+    "hasPvpBonus": false
+  },
+  "4824": {
+    "baseItemId": 286,
+    "saName": "Cheap Shot",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "When launching a general attack, there is a 34% probability that MP consumption will be decreased to 1.",
+    "hasPvpBonus": false
+  },
+  "4825": {
+    "baseItemId": 284,
+    "saName": "Evasion",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3009,
+    "effectEn": "Increases Evasion by 2.",
+    "hasPvpBonus": false
+  },
+  "4826": {
+    "baseItemId": 284,
+    "saName": "Critical Bleed",
+    "color": "Green",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "30% chance that target will bleed during critical attack.",
+    "hasPvpBonus": false
+  },
+  "4827": {
+    "baseItemId": 284,
+    "saName": "Miser",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "There is a 30% rate of probability the number of soulshots consumed is reduced to 2.",
+    "hasPvpBonus": false
+  },
+  "4828": {
+    "baseItemId": 287,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by 3.",
+    "hasPvpBonus": false
+  },
+  "4829": {
+    "baseItemId": 287,
+    "saName": "Quick Recovery",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 164,
+    "effectEn": "Reduces re-use delay by approximately 13%.",
+    "hasPvpBonus": false
+  },
+  "4830": {
+    "baseItemId": 287,
+    "saName": "Cheap Shot",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "When launching a general attack, there is a 42% probability that MP consumption will be decreased to 2.",
+    "hasPvpBonus": false
+  },
+  "4834": {
+    "baseItemId": 96,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3012,
+    "effectEn": "Increases P. Atk. by 20 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4835": {
+    "baseItemId": 96,
+    "saName": "Critical Stun",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3016,
+    "effectEn": "18% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4836": {
+    "baseItemId": 96,
+    "saName": "Light",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Reduces a weapon's weight by half.",
+    "hasPvpBonus": false
+  },
+  "4837": {
+    "baseItemId": 298,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3012,
+    "effectEn": "Increases P. Atk. by 20 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4838": {
+    "baseItemId": 298,
+    "saName": "Critical Stun",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3016,
+    "effectEn": "18% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4839": {
+    "baseItemId": 298,
+    "saName": "Towering Blow",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4840": {
+    "baseItemId": 302,
+    "saName": "Critical Stun",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3016,
+    "effectEn": "18% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4841": {
+    "baseItemId": 302,
+    "saName": "Towering Blow",
+    "color": "Green",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4842": {
+    "baseItemId": 302,
+    "saName": "Wide Blow",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Broadens angle of attack.",
+    "hasPvpBonus": false
+  },
+  "4843": {
+    "baseItemId": 94,
+    "saName": "Critical Stun",
+    "color": "Red",
+    "stage": 6,
+    "skillId": 3016,
+    "effectEn": "17% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4844": {
+    "baseItemId": 94,
+    "saName": "Towering Blow",
+    "color": "Green",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4845": {
+    "baseItemId": 94,
+    "saName": "Light",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "Reduces a weapon's weight by half.",
+    "hasPvpBonus": false
+  },
+  "4846": {
+    "baseItemId": 301,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3012,
+    "effectEn": "Increases P. Atk. by 24 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4847": {
+    "baseItemId": 301,
+    "saName": "Critical Stun",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3016,
+    "effectEn": "16% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4848": {
+    "baseItemId": 301,
+    "saName": "Towering Blow",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4849": {
+    "baseItemId": 303,
+    "saName": "Critical Stun",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3016,
+    "effectEn": "16% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4850": {
+    "baseItemId": 303,
+    "saName": "Towering Blow",
+    "color": "Green",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4851": {
+    "baseItemId": 303,
+    "saName": "Wide Blow",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Broadens angle of attack.",
+    "hasPvpBonus": false
+  },
+  "4852": {
+    "baseItemId": 299,
+    "saName": "Critical Stun",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3016,
+    "effectEn": "15% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4853": {
+    "baseItemId": 299,
+    "saName": "Towering Blow",
+    "color": "Green",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4854": {
+    "baseItemId": 299,
+    "saName": "Wide Blow",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Broadens angle of attack.",
+    "hasPvpBonus": false
+  },
+  "4855": {
+    "baseItemId": 300,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3012,
+    "effectEn": "Increases P. Atk. by 28 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4856": {
+    "baseItemId": 300,
+    "saName": "Critical Stun",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3016,
+    "effectEn": "14% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4857": {
+    "baseItemId": 300,
+    "saName": "Light",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "Reduces a weapon's weight by half.",
+    "hasPvpBonus": false
+  },
+  "4858": {
+    "baseItemId": 97,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3012,
+    "effectEn": "Increases P. Atk. by 30 while reducing maximum HP by 15%.",
+    "hasPvpBonus": false
+  },
+  "4859": {
+    "baseItemId": 97,
+    "saName": "Critical Stun",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3016,
+    "effectEn": "13% chance of stun effect during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "4860": {
+    "baseItemId": 97,
+    "saName": "Towering Blow",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "Increases the effect area of the weapon.",
+    "hasPvpBonus": false
+  },
+  "4864": {
+    "baseItemId": 191,
+    "saName": "Magic Regeneration",
+    "color": "Red",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Regenerates target's HP with a 30% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4865": {
+    "baseItemId": 191,
+    "saName": "Mental Shield",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4866": {
+    "baseItemId": 191,
+    "saName": "Magic Hold",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4867": {
+    "baseItemId": 192,
+    "saName": "Rsk. Evasion",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 7 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4868": {
+    "baseItemId": 192,
+    "saName": "Mana Up",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3014,
+    "effectEn": "Increases base MP by 30%.",
+    "hasPvpBonus": false
+  },
+  "4869": {
+    "baseItemId": 192,
+    "saName": "Bodily Blessing",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Blessed Body upon the target with a 20% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4870": {
+    "baseItemId": 194,
+    "saName": "Magic Poison",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 8% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4871": {
+    "baseItemId": 194,
+    "saName": "Magic Weakness",
+    "color": "Green",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 8% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4872": {
+    "baseItemId": 194,
+    "saName": "Magic Chaos",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Curse of Chaos against the target with a 8% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4873": {
+    "baseItemId": 195,
+    "saName": "Magic Hold",
+    "color": "Red",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4874": {
+    "baseItemId": 195,
+    "saName": "Magic Poison",
+    "color": "Green",
+    "stage": 6,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 8% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4875": {
+    "baseItemId": 195,
+    "saName": "Magic Weakness",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 8% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4876": {
+    "baseItemId": 197,
+    "saName": "Magic Regeneration",
+    "color": "Red",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts HP Regeneration magic upon the target with a 30% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4877": {
+    "baseItemId": 197,
+    "saName": "Mental Shield",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4878": {
+    "baseItemId": 197,
+    "saName": "Magic Hold",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4879": {
+    "baseItemId": 199,
+    "saName": "Rsk. Evasion",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 6 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4880": {
+    "baseItemId": 199,
+    "saName": "Magic Poison",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4881": {
+    "baseItemId": 199,
+    "saName": "Magic Weakness",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4882": {
+    "baseItemId": 200,
+    "saName": "Magic Hold",
+    "color": "Red",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4883": {
+    "baseItemId": 200,
+    "saName": "Magic Poison",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4884": {
+    "baseItemId": 200,
+    "saName": "Magic Weakness",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4885": {
+    "baseItemId": 203,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%",
+    "hasPvpBonus": false
+  },
+  "4886": {
+    "baseItemId": 203,
+    "saName": "Magic Weakness",
+    "color": "Green",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4887": {
+    "baseItemId": 203,
+    "saName": "Magic Chaos",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Curse of Chaos against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4888": {
+    "baseItemId": 204,
+    "saName": "Magic Regeneration",
+    "color": "Red",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Regenerates target's HP with a 30% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4889": {
+    "baseItemId": 204,
+    "saName": "Mental Shield",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4890": {
+    "baseItemId": 204,
+    "saName": "Magic Hold",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4891": {
+    "baseItemId": 205,
+    "saName": "Rsk. Evasion",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3028,
+    "effectEn": "Increases Evasion by 6 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "4892": {
+    "baseItemId": 205,
+    "saName": "Mana Up",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%",
+    "hasPvpBonus": false
+  },
+  "4893": {
+    "baseItemId": 205,
+    "saName": "Bodily Blessing",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Casts Blessed Body magic upon the target with a 20% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4894": {
+    "baseItemId": 206,
+    "saName": "Magic Poison",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4895": {
+    "baseItemId": 206,
+    "saName": "Magic Weakness",
+    "color": "Green",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4896": {
+    "baseItemId": 206,
+    "saName": "Magic Chaos",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Casts Curse of Chaos against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4897": {
+    "baseItemId": 92,
+    "saName": "Magic Regeneration",
+    "color": "Red",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "Casts HP Regeneration magic upon the target with a 30% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4898": {
+    "baseItemId": 92,
+    "saName": "Mental Shield",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4899": {
+    "baseItemId": 92,
+    "saName": "Magic Hold",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "4900": {
+    "baseItemId": 210,
+    "saName": "Magic Focus",
+    "color": "Red",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "Casts Focus magic upon the target with a 20% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4901": {
+    "baseItemId": 210,
+    "saName": "Bodily Blessing",
+    "color": "Green",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "Casts Blessed Body magic upon the target with a 20% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "4902": {
+    "baseItemId": 210,
+    "saName": "Magic Poison",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 6% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "5596": {
+    "baseItemId": 212,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "5597": {
+    "baseItemId": 212,
+    "saName": "Conversion",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": true
+  },
+  "5598": {
+    "baseItemId": 212,
+    "saName": "Acumen",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": true
+  },
+  "5599": {
+    "baseItemId": 2504,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 61.",
+    "hasPvpBonus": true
+  },
+  "5600": {
+    "baseItemId": 2504,
+    "saName": "Critical Bleed",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3020,
+    "effectEn": "During a critical attack, increases probability of drawing target's blood by 42%.",
+    "hasPvpBonus": true
+  },
+  "5601": {
+    "baseItemId": 2504,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3032,
+    "effectEn": "When HP drops to 60% or below, increases Atk. Spd. by 11%.",
+    "hasPvpBonus": true
+  },
+  "5602": {
+    "baseItemId": 164,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "5603": {
+    "baseItemId": 164,
+    "saName": "Anger",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3012,
+    "effectEn": "Decreases maximum HP by 15% and increases P. Atk. by 32.",
+    "hasPvpBonus": true
+  },
+  "5604": {
+    "baseItemId": 164,
+    "saName": "Critical Drain",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "During a critical attack, absorbs 19 HP from target.",
+    "hasPvpBonus": true
+  },
+  "5605": {
+    "baseItemId": 213,
+    "saName": "Conversion",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": true
+  },
+  "5606": {
+    "baseItemId": 213,
+    "saName": "Magic Damage",
+    "color": "Green",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "Grants a 30% chance to boost damage to Power 8 when using bad magic.",
+    "hasPvpBonus": true
+  },
+  "5607": {
+    "baseItemId": 213,
+    "saName": "Acumen",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": true
+  },
+  "5608": {
+    "baseItemId": 288,
+    "saName": "Light",
+    "color": "Red",
+    "stage": 11,
+    "skillId": null,
+    "effectEn": "The weight of a weapon will decrease by 30%.",
+    "hasPvpBonus": true
+  },
+  "5609": {
+    "baseItemId": 288,
+    "saName": "Critical Bleed",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3020,
+    "effectEn": "During a critical attack, increases probability of drawing target's blood by 35%.",
+    "hasPvpBonus": true
+  },
+  "5610": {
+    "baseItemId": 288,
+    "saName": "Mana Up",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "5611": {
+    "baseItemId": 289,
+    "saName": "Cheap Shot",
+    "color": "Red",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "During a general attack, 2 MP will be consumed at the probability rate of 38%.",
+    "hasPvpBonus": true
+  },
+  "5612": {
+    "baseItemId": 289,
+    "saName": "Quick Recovery",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 164,
+    "effectEn": "Decreases re-use delay by about 15%.",
+    "hasPvpBonus": true
+  },
+  "5613": {
+    "baseItemId": 289,
+    "saName": "Critical Poison",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3024,
+    "effectEn": "During a critical attack, poisons a target with a 18% chance of success.",
+    "hasPvpBonus": true
+  },
+  "5614": {
+    "baseItemId": 235,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 67.",
+    "hasPvpBonus": true
+  },
+  "5615": {
+    "baseItemId": 235,
+    "saName": "Back Blow",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3018,
+    "effectEn": "When attacking a target from behind, increases Critical Attack by 37%.",
+    "hasPvpBonus": true
+  },
+  "5616": {
+    "baseItemId": 235,
+    "saName": "Critical Bleed",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3020,
+    "effectEn": "During a critical attack, increases chance of drawing target's blood by 12%.",
+    "hasPvpBonus": true
+  },
+  "5617": {
+    "baseItemId": 236,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by about 4.",
+    "hasPvpBonus": false
+  },
+  "5618": {
+    "baseItemId": 236,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3023,
+    "effectEn": "During a critical attack, increases P. Atk. by 200.",
+    "hasPvpBonus": true
+  },
+  "5619": {
+    "baseItemId": 236,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3032,
+    "effectEn": "When HP drops to 60% or below, increases Atk. Spd. by 11%.",
+    "hasPvpBonus": true
+  },
+  "5620": {
+    "baseItemId": 269,
+    "saName": "Haste",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": true
+  },
+  "5621": {
+    "baseItemId": 269,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 61.",
+    "hasPvpBonus": true
+  },
+  "5622": {
+    "baseItemId": 269,
+    "saName": "Anger",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3012,
+    "effectEn": "Decreases maximum HP by 15% and increases P. Atk. by 38.",
+    "hasPvpBonus": true
+  },
+  "5623": {
+    "baseItemId": 270,
+    "saName": "Rsk. Evasion",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3028,
+    "effectEn": "When HP drops to 60% or below, increases Evasion by 6.",
+    "hasPvpBonus": true
+  },
+  "5624": {
+    "baseItemId": 270,
+    "saName": "Guidance",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by about 5.",
+    "hasPvpBonus": true
+  },
+  "5625": {
+    "baseItemId": 270,
+    "saName": "Health",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "5626": {
+    "baseItemId": 98,
+    "saName": "Haste",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": true
+  },
+  "5627": {
+    "baseItemId": 98,
+    "saName": "Critical Stun",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3016,
+    "effectEn": "Has a 25% chance to stun during a critical attack.",
+    "hasPvpBonus": true
+  },
+  "5628": {
+    "baseItemId": 98,
+    "saName": "Wide Blow",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": null,
+    "effectEn": "Broadens the angle of attack.",
+    "hasPvpBonus": true
+  },
+  "5632": {
+    "baseItemId": 305,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by about 4.",
+    "hasPvpBonus": true
+  },
+  "5633": {
+    "baseItemId": 305,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "5634": {
+    "baseItemId": 305,
+    "saName": "Wide Blow",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "Broadens the angle of attack.",
+    "hasPvpBonus": true
+  },
+  "5635": {
+    "baseItemId": 80,
+    "saName": "Critical Poison",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3024,
+    "effectEn": "During a critical attack, poisons a target with a 10% chance of success.",
+    "hasPvpBonus": true
+  },
+  "5636": {
+    "baseItemId": 80,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": true
+  },
+  "5637": {
+    "baseItemId": 80,
+    "saName": "Anger",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3012,
+    "effectEn": "Decreases maximum HP by 15% and increases P. Atk. by 31.",
+    "hasPvpBonus": true
+  },
+  "5638": {
+    "baseItemId": 150,
+    "saName": "Magic Power",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3073,
+    "effectEn": "When using magic, it increases MP Consumption by15% and M. Atk. B increases by 153.",
+    "hasPvpBonus": true
+  },
+  "5639": {
+    "baseItemId": 150,
+    "saName": "Magic Paralyze",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3075,
+    "effectEn": "When using bad magic, paralyzes target with a 5% chance of success.",
+    "hasPvpBonus": true
+  },
+  "5640": {
+    "baseItemId": 150,
+    "saName": "Empower",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3072,
+    "effectEn": "Increases M. Atk. by 30.",
+    "hasPvpBonus": true
+  },
+  "5641": {
+    "baseItemId": 151,
+    "saName": "Magic Power",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3073,
+    "effectEn": "When using magic, it increases MP Consumption by 15% and increases M. Atk. by 167.",
+    "hasPvpBonus": true
+  },
+  "5642": {
+    "baseItemId": 151,
+    "saName": "Magic Silence",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3074,
+    "effectEn": "When using bad magic against a target, casts Silence upon target with a 10% chance of success.",
+    "hasPvpBonus": true
+  },
+  "5643": {
+    "baseItemId": 151,
+    "saName": "Acumen",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": true
+  },
+  "5644": {
+    "baseItemId": 81,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "5645": {
+    "baseItemId": 81,
+    "saName": "Critical Bleed",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3020,
+    "effectEn": "During a critical attack, increases probability of drawing target's blood by 24%.",
+    "hasPvpBonus": true
+  },
+  "5646": {
+    "baseItemId": 81,
+    "saName": "Critical Drain",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3022,
+    "effectEn": "During a critical attack, absorbs 11 HP from target.",
+    "hasPvpBonus": true
+  },
+  "5647": {
+    "baseItemId": 2500,
+    "saName": "Critical Damage",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3023,
+    "effectEn": "During a critical attack, increases P. Atk. by 326.",
+    "hasPvpBonus": true
+  },
+  "5648": {
+    "baseItemId": 2500,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "5649": {
+    "baseItemId": 2500,
+    "saName": "Rsk. Focus",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3027,
+    "effectEn": "When HP drops to 60% or below, increases Critical Attack by 130.",
+    "hasPvpBonus": true
+  },
+  "6307": {
+    "baseItemId": 132,
+    "saName": "Guidance",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3007,
+    "effectEn": "Increases the accuracy rate to 5.",
+    "hasPvpBonus": false
+  },
+  "6308": {
+    "baseItemId": 132,
+    "saName": "Critical Drain",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3022,
+    "effectEn": "Absorbs HP +9 from target during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "6309": {
+    "baseItemId": 132,
+    "saName": "Health",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "6310": {
+    "baseItemId": 145,
+    "saName": "Empower",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3072,
+    "effectEn": "Increases M. Atk. by 24.",
+    "hasPvpBonus": false
+  },
+  "6311": {
+    "baseItemId": 145,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3073,
+    "effectEn": "Increases MP consumption by 15% and increases M. Atk. by 99 during magic use.",
+    "hasPvpBonus": false
+  },
+  "6312": {
+    "baseItemId": 145,
+    "saName": "Magic Silence",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Increases the chances of causing Silence by 10% when using Dark Magic.",
+    "hasPvpBonus": false
+  },
+  "6313": {
+    "baseItemId": 84,
+    "saName": "Acumen",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": false
+  },
+  "6314": {
+    "baseItemId": 84,
+    "saName": "Conversion",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": false
+  },
+  "6315": {
+    "baseItemId": 84,
+    "saName": "Magic Paralyze",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Increases the chances of causing paralysis by 5% when using Dark Magic upon a target.",
+    "hasPvpBonus": false
+  },
+  "6347": {
+    "baseItemId": 5286,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 73.",
+    "hasPvpBonus": false
+  },
+  "6348": {
+    "baseItemId": 5286,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "Increases P. Atk. by 270 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "6349": {
+    "baseItemId": 5286,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": false
+  },
+  "6356": {
+    "baseItemId": 232,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Increases Atk. Spd. by 13% when HP falls below 60%.",
+    "hasPvpBonus": false
+  },
+  "6357": {
+    "baseItemId": 227,
+    "saName": "Rsk. Haste",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "Increases Atk. Spd. by 12% when HP falls below 60%.",
+    "hasPvpBonus": false
+  },
+  "6358": {
+    "baseItemId": 228,
+    "saName": "Critical Damage",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. to 140 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "6359": {
+    "baseItemId": 234,
+    "saName": "Critical Damage",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. to 160 during a critical attack.",
+    "hasPvpBonus": false
+  },
+  "6581": {
+    "baseItemId": 6364,
+    "saName": "Haste",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": true
+  },
+  "6582": {
+    "baseItemId": 6364,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "6583": {
+    "baseItemId": 6364,
+    "saName": "Focus",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3010,
+    "effectEn": "Increases critical chance by 84.",
+    "hasPvpBonus": true
+  },
+  "6584": {
+    "baseItemId": 6365,
+    "saName": "HP Drain",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3568,
+    "effectEn": "Restores 3% of melee damage inflicted upon the enemy to your own HP.",
+    "hasPvpBonus": true
+  },
+  "6585": {
+    "baseItemId": 6365,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "6586": {
+    "baseItemId": 6365,
+    "saName": "HP Regeneration",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3569,
+    "effectEn": "Increases HP regeneration rate.",
+    "hasPvpBonus": true
+  },
+  "6587": {
+    "baseItemId": 6366,
+    "saName": "Empower",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3072,
+    "effectEn": "Increases M. Atk. by 60.",
+    "hasPvpBonus": true
+  },
+  "6588": {
+    "baseItemId": 6366,
+    "saName": "MP Regeneration",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3576,
+    "effectEn": "Increases MP regeneration rate.",
+    "hasPvpBonus": true
+  },
+  "6589": {
+    "baseItemId": 6366,
+    "saName": "Magic Hold",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3577,
+    "effectEn": "Increases the chances of causing Dryad Root by 20% when using dark magic upon a target.",
+    "hasPvpBonus": true
+  },
+  "6590": {
+    "baseItemId": 6367,
+    "saName": "Crt. Damage",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 265 during a critical attack.",
+    "hasPvpBonus": true
+  },
+  "6591": {
+    "baseItemId": 6367,
+    "saName": "HP Drain",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3568,
+    "effectEn": "Restores 3% of melee damage inflicted upon the enemy to your own HP.",
+    "hasPvpBonus": true
+  },
+  "6592": {
+    "baseItemId": 6367,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": true
+  },
+  "6593": {
+    "baseItemId": 6368,
+    "saName": "Cheap Shot",
+    "color": "Red",
+    "stage": 13,
+    "skillId": null,
+    "effectEn": null,
+    "hasPvpBonus": false
+  },
+  "6594": {
+    "baseItemId": 6368,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3010,
+    "effectEn": null,
+    "hasPvpBonus": false
+  },
+  "6595": {
+    "baseItemId": 6368,
+    "saName": "Crt. Slow",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3574,
+    "effectEn": null,
+    "hasPvpBonus": false
+  },
+  "6596": {
+    "baseItemId": 6369,
+    "saName": "HP Regeneration",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3569,
+    "effectEn": "Increases HP regeneration rate.",
+    "hasPvpBonus": true
+  },
+  "6597": {
+    "baseItemId": 6369,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "6598": {
+    "baseItemId": 6369,
+    "saName": "HP Drain",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3568,
+    "effectEn": "Restores 3% of melee damage inflicted upon the enemy to your own HP.",
+    "hasPvpBonus": true
+  },
+  "6599": {
+    "baseItemId": 6370,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "6600": {
+    "baseItemId": 6370,
+    "saName": "Guidance",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3007,
+    "effectEn": "Increases Accuracy by about 5.",
+    "hasPvpBonus": true
+  },
+  "6601": {
+    "baseItemId": 6370,
+    "saName": "Haste",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": true
+  },
+  "6602": {
+    "baseItemId": 6371,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3010,
+    "effectEn": "Increases critical chance by 80.",
+    "hasPvpBonus": true
+  },
+  "6603": {
+    "baseItemId": 6371,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "6604": {
+    "baseItemId": 6371,
+    "saName": "Crt. Stun",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3016,
+    "effectEn": "Produces a stun effect at a rate of about 25% during a critical attack.",
+    "hasPvpBonus": true
+  },
+  "6605": {
+    "baseItemId": 6372,
+    "saName": "Haste",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 7%.",
+    "hasPvpBonus": true
+  },
+  "6606": {
+    "baseItemId": 6372,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "6607": {
+    "baseItemId": 6372,
+    "saName": "Focus",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3010,
+    "effectEn": "Increases critical chance by 84.",
+    "hasPvpBonus": true
+  },
+  "6608": {
+    "baseItemId": 6579,
+    "saName": "Acumen",
+    "color": "Red",
+    "stage": 13,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": true
+  },
+  "6609": {
+    "baseItemId": 6579,
+    "saName": "MP Regeneration",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3576,
+    "effectEn": "Increases MP regeneration rate.",
+    "hasPvpBonus": true
+  },
+  "6610": {
+    "baseItemId": 6579,
+    "saName": "Mana Up",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "7576": {
+    "baseItemId": 7575,
+    "saName": "Cheap Shot",
+    "color": "Red",
+    "stage": 13,
+    "skillId": null,
+    "effectEn": "During a general attack, 1 MP will be consumed 26% of the time.",
+    "hasPvpBonus": true
+  },
+  "7577": {
+    "baseItemId": 7575,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 13,
+    "skillId": 3010,
+    "effectEn": "Increases Critical Attack by 88.",
+    "hasPvpBonus": true
+  },
+  "7578": {
+    "baseItemId": 7575,
+    "saName": "Critical Slow",
+    "color": "Blue",
+    "stage": 13,
+    "skillId": 3574,
+    "effectEn": "During a critical attack, you Slow your target temporarily.",
+    "hasPvpBonus": true
+  },
+  "7701": {
+    "baseItemId": 193,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": false
+  },
+  "7702": {
+    "baseItemId": 193,
+    "saName": "Magic Hold",
+    "color": "Green",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "7703": {
+    "baseItemId": 193,
+    "saName": "Magic Shield",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "7704": {
+    "baseItemId": 196,
+    "saName": "Empower",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3072,
+    "effectEn": "Increases M. Atk. by 24.",
+    "hasPvpBonus": false
+  },
+  "7705": {
+    "baseItemId": 196,
+    "saName": "Rsk., Evasion",
+    "color": "Green",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Increases Evasion by 7 when HP becomes 60% or lower.",
+    "hasPvpBonus": false
+  },
+  "7706": {
+    "baseItemId": 196,
+    "saName": "Blessed Body",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 1045,
+    "effectEn": "Casts Blessed Body upon the target with a 20% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "7707": {
+    "baseItemId": 174,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3073,
+    "effectEn": "When using magic, the amount of MP consumption increases by 15% and M. Atk. also increases by 99.",
+    "hasPvpBonus": false
+  },
+  "7708": {
+    "baseItemId": 174,
+    "saName": "Magic Poison",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "7709": {
+    "baseItemId": 174,
+    "saName": "Magic Weakness",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "7710": {
+    "baseItemId": 201,
+    "saName": "Acumen",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": false
+  },
+  "7711": {
+    "baseItemId": 201,
+    "saName": "Magic Mental Shield",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "7712": {
+    "baseItemId": 201,
+    "saName": "Magic Hold",
+    "color": "Red",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "7713": {
+    "baseItemId": 202,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%",
+    "hasPvpBonus": false
+  },
+  "7714": {
+    "baseItemId": 202,
+    "saName": "Magic Silence",
+    "color": "Green",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "When using bad magic against a target, casts Silence upon target with a 10% chance of success.",
+    "hasPvpBonus": false
+  },
+  "7715": {
+    "baseItemId": 202,
+    "saName": "Conversion",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": false
+  },
+  "7716": {
+    "baseItemId": 198,
+    "saName": "Acumen",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": false
+  },
+  "7717": {
+    "baseItemId": 198,
+    "saName": "Magic Silence",
+    "color": "Red",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "When using bad magic against a target, casts Silence upon target with a 10% chance of success.",
+    "hasPvpBonus": false
+  },
+  "7718": {
+    "baseItemId": 198,
+    "saName": "Magic Paralyze",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "When using bad magic, paralyzes target with a 5% chance of success.",
+    "hasPvpBonus": false
+  },
+  "7719": {
+    "baseItemId": 95,
+    "saName": "Critical Stun",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3016,
+    "effectEn": "During a critical attack, produces a stun effect at the rate of about 25%.",
+    "hasPvpBonus": false
+  },
+  "7720": {
+    "baseItemId": 95,
+    "saName": "Towering Blow",
+    "color": "Green",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Increases attack range.",
+    "hasPvpBonus": false
+  },
+  "7721": {
+    "baseItemId": 95,
+    "saName": "Wide Blow",
+    "color": "Red",
+    "stage": 7,
+    "skillId": null,
+    "effectEn": "Broadens angle of attack.",
+    "hasPvpBonus": false
+  },
+  "7722": {
+    "baseItemId": 148,
+    "saName": "Acumen",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": false
+  },
+  "7723": {
+    "baseItemId": 148,
+    "saName": "Magic Weakness",
+    "color": "Green",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "7724": {
+    "baseItemId": 148,
+    "saName": "Magic Regeneration",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 1044,
+    "effectEn": "Casts Regeneration upon the target with a 30% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "7810": {
+    "baseItemId": 242,
+    "saName": "Mana Up",
+    "color": "Blue",
+    "stage": 6,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": false
+  },
+  "7811": {
+    "baseItemId": 242,
+    "saName": "Magic Hold",
+    "color": "Red",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root magic against the target with a 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "7812": {
+    "baseItemId": 242,
+    "saName": "Magic Silence",
+    "color": "Green",
+    "stage": 6,
+    "skillId": null,
+    "effectEn": "When using bad magic against a target, casts Silence upon target with a 10% chance of success.",
+    "hasPvpBonus": false
+  },
+  "7813": {
+    "baseItemId": 243,
+    "saName": "Magic Regeneration",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 1044,
+    "effectEn": "Casts HP Regeneration magic upon the target with a 30% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "7814": {
+    "baseItemId": 243,
+    "saName": "Mental Shield",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield magic upon the target with a 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "7815": {
+    "baseItemId": 243,
+    "saName": "Magic Weakness",
+    "color": "Green",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with a 7% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "8102": {
+    "baseItemId": 7882,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases critical attack rate by 77.",
+    "hasPvpBonus": false
+  },
+  "8103": {
+    "baseItemId": 7882,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "8104": {
+    "baseItemId": 7882,
+    "saName": "Critical Drain",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3022,
+    "effectEn": "Absorbs 9 HP from a target when one makes a critical attack.",
+    "hasPvpBonus": false
+  },
+  "8105": {
+    "baseItemId": 7883,
+    "saName": "Critical Drain",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3022,
+    "effectEn": "Absorbs 8 HP from a target when one makes a critical attack.",
+    "hasPvpBonus": false
+  },
+  "8106": {
+    "baseItemId": 7883,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "8107": {
+    "baseItemId": 7883,
+    "saName": "Critical Bleed",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "When launching a regular critical attack, it causes the target to bleed with a success rate of 24%.",
+    "hasPvpBonus": false
+  },
+  "8108": {
+    "baseItemId": 7884,
+    "saName": "Haste",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by 6%.",
+    "hasPvpBonus": true
+  },
+  "8109": {
+    "baseItemId": 7884,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3023,
+    "effectEn": "Inflicts additional damage during a critical attack by 297.",
+    "hasPvpBonus": true
+  },
+  "8110": {
+    "baseItemId": 7884,
+    "saName": "Focus",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3010,
+    "effectEn": "Increases critical attack rate by 61.",
+    "hasPvpBonus": true
+  },
+  "8111": {
+    "baseItemId": 7887,
+    "saName": "Acumen",
+    "color": "Red",
+    "stage": 5,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": false
+  },
+  "8112": {
+    "baseItemId": 7887,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 5,
+    "skillId": 3073,
+    "effectEn": "When using magic, increases MP Consumption by 15% and M. Atk. by 75.",
+    "hasPvpBonus": false
+  },
+  "8113": {
+    "baseItemId": 7887,
+    "saName": "Magic Weakness",
+    "color": "Blue",
+    "stage": 5,
+    "skillId": null,
+    "effectEn": "Casts Curse Weakness against the target with an 8% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "8114": {
+    "baseItemId": 7888,
+    "saName": "Empower",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3072,
+    "effectEn": "Increases M. Atk. by 26.",
+    "hasPvpBonus": false
+  },
+  "8115": {
+    "baseItemId": 7888,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 3073,
+    "effectEn": "When using magic, increases MP Consumption by 15% and M. Atk. by 112.",
+    "hasPvpBonus": false
+  },
+  "8116": {
+    "baseItemId": 7888,
+    "saName": "Magic Silence",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "When using bad magic on a target, it silences the target with a success rate of 10%.",
+    "hasPvpBonus": false
+  },
+  "8117": {
+    "baseItemId": 7889,
+    "saName": "Acumen",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": false
+  },
+  "8118": {
+    "baseItemId": 7889,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3073,
+    "effectEn": "When using magic, increases MP Consumption by 15% and M. Atk. by 139.",
+    "hasPvpBonus": false
+  },
+  "8119": {
+    "baseItemId": 7889,
+    "saName": "Conversion",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": false
+  },
+  "8120": {
+    "baseItemId": 7897,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "8121": {
+    "baseItemId": 7897,
+    "saName": "Anger",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3012,
+    "effectEn": "Decreases maximum HP by 15% and increases P. Atk. by 26.",
+    "hasPvpBonus": false
+  },
+  "8122": {
+    "baseItemId": 7897,
+    "saName": "Critical Bleed",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "During a critical attack, it causes the enemy to start to bleed with a success rate of 42%.",
+    "hasPvpBonus": false
+  },
+  "8123": {
+    "baseItemId": 7898,
+    "saName": "Focus",
+    "color": "Blue",
+    "stage": 7,
+    "skillId": 3010,
+    "effectEn": "Increases critical attack rate by 77.",
+    "hasPvpBonus": false
+  },
+  "8124": {
+    "baseItemId": 7898,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 7,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by 7%.",
+    "hasPvpBonus": false
+  },
+  "8125": {
+    "baseItemId": 7898,
+    "saName": "Critical Drain",
+    "color": "Red",
+    "stage": 7,
+    "skillId": 3022,
+    "effectEn": "Absorbs 9 HP from a target when one makes a critical attack.",
+    "hasPvpBonus": false
+  },
+  "8126": {
+    "baseItemId": 7899,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "8127": {
+    "baseItemId": 7899,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Sp.d by 6%.",
+    "hasPvpBonus": true
+  },
+  "8128": {
+    "baseItemId": 7899,
+    "saName": "Critical Drain",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3022,
+    "effectEn": "Absorbs 18 HP from a target when one makes a critical attack.",
+    "hasPvpBonus": true
+  },
+  "8129": {
+    "baseItemId": 7900,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 9,
+    "skillId": 3010,
+    "effectEn": "Increases critical attack rate by 68.",
+    "hasPvpBonus": false
+  },
+  "8130": {
+    "baseItemId": 7900,
+    "saName": "Anger",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 3012,
+    "effectEn": "Decreases Maximum HP 15% and increases P. Atk. by 28.",
+    "hasPvpBonus": false
+  },
+  "8131": {
+    "baseItemId": 7900,
+    "saName": "Critical Bleed",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "During a regular critical attack, it causes the enemy to start to bleed with a success rate of 41%.",
+    "hasPvpBonus": false
+  },
+  "8132": {
+    "baseItemId": 7901,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": false
+  },
+  "8133": {
+    "baseItemId": 7901,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 10,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by 6%.",
+    "hasPvpBonus": false
+  },
+  "8134": {
+    "baseItemId": 7901,
+    "saName": "Rsk. Focus",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3027,
+    "effectEn": "Critical attack rate increases by 99 when the character's HP falls to 60% or below.",
+    "hasPvpBonus": false
+  },
+  "8135": {
+    "baseItemId": 7902,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "8136": {
+    "baseItemId": 7902,
+    "saName": "Anger",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3012,
+    "effectEn": "Decreases maximum HP by 15% and increases P. Atk. by 11% and damage inflicted during PvP.",
+    "hasPvpBonus": false
+  },
+  "8137": {
+    "baseItemId": 7902,
+    "saName": "Rsk. Haste",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3032,
+    "effectEn": "Atk. Spd. increases by 11% when HP falls to 60% or below.",
+    "hasPvpBonus": true
+  },
+  "8138": {
+    "baseItemId": 7891,
+    "saName": "Conversion",
+    "color": "Red",
+    "stage": 8,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": false
+  },
+  "8139": {
+    "baseItemId": 7891,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 8,
+    "skillId": 3073,
+    "effectEn": "When using magic, increases MP Consumption by 15%, and M. Atk. by 112.",
+    "hasPvpBonus": false
+  },
+  "8140": {
+    "baseItemId": 7891,
+    "saName": "Magic Hold",
+    "color": "Blue",
+    "stage": 8,
+    "skillId": null,
+    "effectEn": "When using bad magic, casting Dryad Root is done at the rate of 10% probability.",
+    "hasPvpBonus": false
+  },
+  "8141": {
+    "baseItemId": 7892,
+    "saName": "Acumen",
+    "color": "Blue",
+    "stage": 9,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd by 15%.",
+    "hasPvpBonus": false
+  },
+  "8142": {
+    "baseItemId": 7892,
+    "saName": "Magic Mental Shield",
+    "color": "Green",
+    "stage": 9,
+    "skillId": 1035,
+    "effectEn": "Casts Mental Shield against the target with 50% chance of success when using good magic.",
+    "hasPvpBonus": false
+  },
+  "8143": {
+    "baseItemId": 7892,
+    "saName": "Magic Hold",
+    "color": "Red",
+    "stage": 9,
+    "skillId": null,
+    "effectEn": "Casts Dryad Root against the target with 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "8144": {
+    "baseItemId": 7893,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 10,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": false
+  },
+  "8145": {
+    "baseItemId": 7893,
+    "saName": "Magic Silence",
+    "color": "Green",
+    "stage": 10,
+    "skillId": null,
+    "effectEn": "Casts Silence against the target with 10% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "8146": {
+    "baseItemId": 7893,
+    "saName": "Conversion",
+    "color": "Blue",
+    "stage": 10,
+    "skillId": 3048,
+    "effectEn": "Increases the maximum MP by 60% and decreases the maximum HP by 40%.",
+    "hasPvpBonus": false
+  },
+  "8147": {
+    "baseItemId": 7894,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 11,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "8148": {
+    "baseItemId": 7894,
+    "saName": "Magic Poison",
+    "color": "Green",
+    "stage": 11,
+    "skillId": 129,
+    "effectEn": "Casts Curse Poison against the target with an X% chance of success when using bad magic.",
+    "hasPvpBonus": false
+  },
+  "8149": {
+    "baseItemId": 7894,
+    "saName": "Acumen",
+    "color": "Blue",
+    "stage": 11,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": true
+  },
+  "8150": {
+    "baseItemId": 7895,
+    "saName": "Acumen",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3047,
+    "effectEn": "Increases Casting Spd. by 15%.",
+    "hasPvpBonus": true
+  },
+  "8151": {
+    "baseItemId": 7895,
+    "saName": "Magic Power",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3073,
+    "effectEn": "Increases MP Consumption by 15%, M. Atk. by 167 and damage inflicted during PvP.",
+    "hasPvpBonus": false
+  },
+  "8152": {
+    "baseItemId": 7895,
+    "saName": "Magic Silence",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3074,
+    "effectEn": "Casts Silence against the target with 10% chance of success when using bad magic.",
+    "hasPvpBonus": true
+  },
+  "8788": {
+    "baseItemId": 8678,
+    "saName": "Haste",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by 6%.",
+    "hasPvpBonus": true
+  },
+  "8789": {
+    "baseItemId": 8678,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "8790": {
+    "baseItemId": 8678,
+    "saName": "Critical Poison",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3024,
+    "effectEn": "Increases the possibility that the target will be poisoned by 15% during a regular critical attack.",
+    "hasPvpBonus": true
+  },
+  "8791": {
+    "baseItemId": 8679,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3010,
+    "effectEn": "Increases Critical by 61.",
+    "hasPvpBonus": true
+  },
+  "8792": {
+    "baseItemId": 8679,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by 6%.",
+    "hasPvpBonus": true
+  },
+  "8793": {
+    "baseItemId": 8679,
+    "saName": "Health",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "8794": {
+    "baseItemId": 8680,
+    "saName": "Health",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "8795": {
+    "baseItemId": 8680,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by 6%.",
+    "hasPvpBonus": true
+  },
+  "8796": {
+    "baseItemId": 8680,
+    "saName": "Focus",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3010,
+    "effectEn": "Increases Critical by 61.",
+    "hasPvpBonus": true
+  },
+  "8797": {
+    "baseItemId": 8681,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3010,
+    "effectEn": "Increases Critical by 61.",
+    "hasPvpBonus": true
+  },
+  "8798": {
+    "baseItemId": 8681,
+    "saName": "Health",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3013,
+    "effectEn": "Increases maximum HP by 25%.",
+    "hasPvpBonus": true
+  },
+  "8799": {
+    "baseItemId": 8681,
+    "saName": "Anger",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3012,
+    "effectEn": "Decreases maximum HP by 15% and increases P. Atk. by 32.",
+    "hasPvpBonus": true
+  },
+  "8800": {
+    "baseItemId": 8682,
+    "saName": "Focus",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3010,
+    "effectEn": "Increases critical attack rate by 67.",
+    "hasPvpBonus": true
+  },
+  "8801": {
+    "baseItemId": 8682,
+    "saName": "Critical Damage",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3023,
+    "effectEn": "Increases P. Atk. by 200 during a critical attack.",
+    "hasPvpBonus": true
+  },
+  "8802": {
+    "baseItemId": 8682,
+    "saName": "Back Blow",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3018,
+    "effectEn": "Increases the critical attack rate by 37 when attacking a target from behind.",
+    "hasPvpBonus": true
+  },
+  "8803": {
+    "baseItemId": 8683,
+    "saName": "Critical Stun",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3016,
+    "effectEn": "Increases the chance of stun effect by 25% during a critical attack.",
+    "hasPvpBonus": true
+  },
+  "8804": {
+    "baseItemId": 8683,
+    "saName": "Towering Blow",
+    "color": "Green",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "Increases the possibility of increasing attack range.",
+    "hasPvpBonus": true
+  },
+  "8805": {
+    "baseItemId": 8683,
+    "saName": "Wild Blow",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "Increases the possibility of broadening the angle of attack.",
+    "hasPvpBonus": true
+  },
+  "8806": {
+    "baseItemId": 8684,
+    "saName": "Cheap Shot",
+    "color": "Red",
+    "stage": 12,
+    "skillId": null,
+    "effectEn": "Decreases MP consumption by 1 at a 30% probability during an ordinary attack.",
+    "hasPvpBonus": true
+  },
+  "8807": {
+    "baseItemId": 8684,
+    "saName": "Focus",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3010,
+    "effectEn": "Increases Critical by 61.",
+    "hasPvpBonus": true
+  },
+  "8808": {
+    "baseItemId": 8684,
+    "saName": "Quick Recovery",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 164,
+    "effectEn": "Decreases re-use delay by about 17%.",
+    "hasPvpBonus": true
+  },
+  "8809": {
+    "baseItemId": 8685,
+    "saName": "Rsk. Haste",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3032,
+    "effectEn": "Increases Atk. Spd. by 11% when HP falls below 60%.",
+    "hasPvpBonus": true
+  },
+  "8810": {
+    "baseItemId": 8685,
+    "saName": "Haste",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3036,
+    "effectEn": "Increases Atk. Spd. by about 6%.",
+    "hasPvpBonus": true
+  },
+  "8811": {
+    "baseItemId": 8685,
+    "saName": "Critical Drain",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3022,
+    "effectEn": "Increases the possibility of absorbing 14 HP during a critical attack.",
+    "hasPvpBonus": true
+  },
+  "8812": {
+    "baseItemId": 8686,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "8813": {
+    "baseItemId": 8686,
+    "saName": "Magic Mental Shield",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 1035,
+    "effectEn": "Increases the chances of causing Mental Shield by 50% when using good magic upon a target.",
+    "hasPvpBonus": true
+  },
+  "8814": {
+    "baseItemId": 8686,
+    "saName": "Magic Focus",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 1077,
+    "effectEn": "Increases the chances of causing Focus by 20% when using good magic upon a target.",
+    "hasPvpBonus": true
+  },
+  "8815": {
+    "baseItemId": 8687,
+    "saName": "Conversion",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3048,
+    "effectEn": "Increases maximum MP by 60% and decreases maximum HP by 40%.",
+    "hasPvpBonus": true
+  },
+  "8816": {
+    "baseItemId": 8687,
+    "saName": "Mana Up",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "8817": {
+    "baseItemId": 8687,
+    "saName": "Magic Silence",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 3074,
+    "effectEn": "Increases the chances of causing Sleep by 10% when using bad magic upon a target.",
+    "hasPvpBonus": true
+  },
+  "8818": {
+    "baseItemId": 8688,
+    "saName": "Mana Up",
+    "color": "Red",
+    "stage": 12,
+    "skillId": 3014,
+    "effectEn": "Increases maximum MP by 30%.",
+    "hasPvpBonus": true
+  },
+  "8819": {
+    "baseItemId": 8688,
+    "saName": "Acumen",
+    "color": "Green",
+    "stage": 12,
+    "skillId": 3047,
+    "effectEn": "Increases casting speed by 15%.",
+    "hasPvpBonus": true
+  },
+  "8820": {
+    "baseItemId": 8688,
+    "saName": "Magic Mental Shield",
+    "color": "Blue",
+    "stage": 12,
+    "skillId": 1035,
+    "effectEn": "Increases the chances of causing Mental Shield by 50% when using good magic upon a target.",
+    "hasPvpBonus": true
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "generatedAt": "2026-12-15T07:58:49.054Z",
+  "standard": "KAOS Full Localization Standard",
+  "locales": [
+    "pt-BR",
+    "en-US",
+    "ru-RU",
+    "es-ES"
+  ],
+  "uiMessagesParity": {
+    "pt-BR": {
+      "keys": 65,
+      "missingCount": 0,
+      "missingKeys": [],
+      "coveragePct": 100
+    },
+    "en-US": {
+      "keys": 65,
+      "missingCount": 0,
+      "missingKeys": [],
+      "coveragePct": 100
+    },
+    "ru-RU": {
+      "keys": 65,
+      "missingCount": 0,
+      "missingKeys": [],
+      "coveragePct": 100
+    },
+    "es-ES": {
+      "keys": 65,
+      "missingCount": 0,
+      "missingKeys": [],
+      "coveragePct": 100
+    }
+  },
+  "mechanicsArticles4Langs": {
+    "pt": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 0,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    },
+    "en": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 0,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    },
+    "ru": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 128,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    },
+    "es": {
+      "exists": true,
+      "articles": 129,
+      "cyrillicArticles": 0,
+      "cyrillicBleedClean": true,
+      "coveragePct": 100
+    }
+  },
+  "mechanicsMetadata4Langs": {
+    "pt": {
+      "filled": 129,
+      "total": 129,
+      "coveragePct": 100
+    },
+    "en": {
+      "filled": 129,
+      "total": 129,
+      "coveragePct": 100
+    },
+    "ru": {
+      "filled": 129,
+      "total": 129,
+      "coveragePct": 100
+    },
+    "es": {
+      "filled": 129,
+      "total": 129,
+      "coveragePct": 100
+    }
+  },
+  "moduleChecks": [
+    {
+      "module": "Global Navigation & Core UI",
+      "file": "src/lib/i18n.ts",
+      "langs": [
+        "pt-BR",
+        "en-US",
+        "ru-RU",
+        "es-ES"
+      ]
+    },
+    {
+      "module": "Portal & Module Hero Headers",
+      "file": "src/lib/heroAndPortalI18n.ts",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Unified Encyclopedia C6",
+      "file": "src/modules/encyclopedia/encyclopediaTypes.ts",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Armor Sets C6",
+      "file": "src/modules/sets/setsI18n.ts",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Weapon Special Abilities",
+      "file": "src/modules/weapons/WeaponSpecialAbilitiesAtlas.tsx",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Mechanics & Guides (129 articles)",
+      "file": "src/modules/mechanics/GameMechanicsAtlas.tsx",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Auth Modal (Discord + Google Leader)",
+      "file": "src/components/KaosAuthModal.tsx",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Global Footer",
+      "file": "src/components/GlobalFooter.tsx",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    },
+    {
+      "module": "Admin Console (Isolated :4174)",
+      "file": "admin/src/AdminApp.tsx",
+      "langs": [
+        "pt",
+        "en",
+        "ru",
+        "es"
+      ]
+    }
+  ],
+  "honestPendingNotes": [
+    "Dynamic quest step prose (341 quests, 2,052 steps) retains canonical English/PT-BR verified step text in quests-reconciled.json; full RU/ES step-by-step prose translation remains tracked transparently rather than masked with silent fallback.",
+    "Internal deep prose inside tools/calculators/Clan Tools keeps official L2 Interlude C6 nomenclature and core labels translated while internal tool logic remains strictly untouched per Section 12."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-13T23:39:08.288Z",
+  "canonicalSource": "database/kaos-atlas.sqlite + src/data/quests-reconciled.json",
+  "sqliteIntegrity": "ok",
+  "countsComparison": {
+    "armorSets": {
+      "sqlite_l2_armor_sets": 51,
+      "sets_json_pmfun": 46,
+      "sets_json_pieces": 183,
+      "note": "l2_armor_sets (51) inclui Clan Oath (3) e Apella (3) da aCis C6 além dos 46 sets PMfun em sets.json."
+    },
+    "quests": {
+      "sqlite_l2_quests_acis": 328,
+      "quests_reconciled_active_c6": 341,
+      "archived_non_c6": 1,
+      "note": "328 quests presentes no aCis + 13 quests adicionais do índice L2-Servera/cliente = 341 quests oficiais Interlude C6 (#127 Kamael arquivada)."
+    },
+    "recipes": {
+      "crafter_v3_curated": 43,
+      "sqlite_l2_recipes_full_c6": 871,
+      "note": "43 receitas curadas preservadas no Recipes Crafter V3 (/side) vs 871 receitas totais C6 na Database/Craft Workshop."
+    },
+    "mechanics": {
+      "totalArticles": 129,
+      "interludeCompatible": 0,
+      "partialOrPending": 129
+    }
+  },
+  "nonC6RemainingInActiveCatalog": {
+    "quests": 0,
+    "skillsTestOrDeleted": 0,
+    "kamaelItemsInAtlas": 0,
+    "kamaelPngsInPublic": 0
+  }
+}
