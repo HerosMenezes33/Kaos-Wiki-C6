@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.1.0",
+  "generatedAt": "2026-12-17T05:24:27Z",
+  "chronicle": "Lineage II Interlude C6",
+  "excludedNonC6": [
+    {
+      "id": 127,
+      "name": "Kamael: A Window to the Future",
+      "reason": "Kamael chronicle"
+    }
+  ],
+  "before": {
+    "totalQuests": 341,
+    "humanFilterResultBefore": 1,
+    "elfFilterResultBefore": 1,
+    "darkElfFilterResultBefore": 0,
+    "orcFilterResultBefore": 12,
+    "dwarfFilterResultBefore": 0,
+    "markedTodasAsRacasBefore": 315
+  },
+  "after": {
+    "totalQuests": 341,
+    "duplicates": 0,
+    "byRace": {
+      "human": 258,
+      "elf": 258,
+      "dark-elf": 257,
+      "orc": 245,
+      "dwarf": 237
+    },
+    "byRaceEligibilityStatus": {
+      "universal": 219,
+      "specific": 122
+    },
+    "byClassEligibilityStatus": {
+      "universal": 269,
+      "specific": 72
+    },
+    "byQuestType": {
+      "class_transfer": 72,
+      "special": 32,
+      "material": 30,
+      "normal": 207
+    },
+    "unclassified": 0,
+    "byFamily": {
+      "starter": 59,
+      "general": 32,
+      "access": 20,
+      "class": 72,
+      "repeatable": 111,
+      "equipment": 35,
+      "clan": 12
+    }
+  },
+  "dbMigration": {
+    "kaos-public-c6.sqlite": {
+      "l2_quests": {
+        "addedColumns": [],
+        "insertedRows": 13,
+        "updatedRows": 328,
+        "totalRows": 341,
+        "byQuestType": {
+          "class_transfer": 72,
+          "material": 30,
+          "normal": 207,
+          "special": 32
+        },
+        "byRaceEligibilityStatus": {
+          "specific": 122,
+          "universal": 219
+        },
+        "byClassEligibilityStatus": {
+          "specific": 72,
+          "universal": 269
+        }
+      },
+      "quests": {
+        "addedColumns": [],
+        "updatedRows": 213,
+        "backfilledGameQuestIds": 42,
+        "unmappedEditorialCompilationRows": 52,
+        "totalRows": 265
+      }
+    },
+    "kaos-atlas.sqlite": {
+      "l2_quests": {
+        "addedColumns": [],
+        "insertedRows": 13,
+        "updatedRows": 328,
+        "totalRows": 341,
+        "byQuestType": {
+          "class_transfer": 72,
+          "material": 30,
+          "normal": 207,
+          "special": 32
+        },
+        "byRaceEligibilityStatus": {
+          "specific": 122,
+          "universal": 219
+        },
+        "byClassEligibilityStatus": {
+          "specific": 72,
+          "universal": 269
+        }
+      },
+      "quests": {
+        "addedColumns": [],
+        "updatedRows": 213,
+        "backfilledGameQuestIds": 42,
+        "unmappedEditorialCompilationRows": 52,
+        "totalRows": 265
+      }
+    }
+  },
+  "backupDir": "D:\\Projetos\\KAOS-Atlas\\database\\backups\\pre-quest-audit-20261217-021037"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:58:49.054Z",
+  "generatedAt": "2026-12-18T21:14:21.701Z",
   "standard": "KAOS Full Localization Standard",
   "locales": [
     "pt-BR",
@@ -9,25 +9,25 @@
   ],
   "uiMessagesParity": {
     "pt-BR": {
-      "keys": 65,
+      "keys": 66,
       "missingCount": 0,
       "missingKeys": [],
       "coveragePct": 100
     },
     "en-US": {
-      "keys": 65,
+      "keys": 66,
       "missingCount": 0,
       "missingKeys": [],
       "coveragePct": 100
     },
     "ru-RU": {
-      "keys": 65,
+      "keys": 66,
       "missingCount": 0,
       "missingKeys": [],
       "coveragePct": 100
     },
     "es-ES": {
-      "keys": 65,
+      "keys": 66,
       "missingCount": 0,
       "missingKeys": [],
       "coveragePct": 100

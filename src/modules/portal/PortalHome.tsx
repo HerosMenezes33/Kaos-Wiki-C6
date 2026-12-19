@@ -1,6 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
-import { ItemIcon } from '../../components/visual/KaosVisualKit'
-import { GlobalContextualHeroHeader } from '../../components/GlobalContextualHeroHeader'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { SponsorPlacement } from '../../components/supporters/SponsorBanner'
 import { PORTAL_SEMANTIC_MEDIA } from '../../data/portalSemanticMedia'
 import { isCampaignVisibleNow, loadEditorialState } from '../../lib/editorialStore'
@@ -8,20 +6,9 @@ import { PORTAL_CARDS_COPY, resolveShortLang } from '../../lib/heroAndPortalI18n
 import { formatLocaleDate } from '../../lib/i18n'
 import { useI18n } from '../../lib/i18nContext'
 import {
-  classifyItemRolePt,
-  fetchApiItems,
-  fetchApiMonsters,
-  fetchApiSkills,
   fetchKaosApiCounts,
-  formatOperateTypePt,
-  type ApiItemRow,
-  type ApiMonsterRow,
-  type ApiSkillSummary,
   type KaosApiCounts,
 } from '../../lib/kaosApiClient'
-import type { smartSearch } from '../../lib/smartSearch'
-
-type SmartSearchResult = ReturnType<typeof smartSearch>
 
 interface PortalHomeProps {
   onNavigate: (to: string) => void
@@ -38,52 +25,11 @@ const OFFLINE_FALLBACK_COUNTS = {
 
 export function PortalHome({ onNavigate }: PortalHomeProps) {
   const { locale, t } = useI18n()
-  const [globalQuery, setGlobalQuery] = useState('')
   const [liveCounts, setLiveCounts] = useState<KaosApiCounts | null>(null)
   const [countsStatus, setCountsStatus] = useState<'loading' | 'live' | 'offline'>('loading')
-  const [liveQuickHits, setLiveQuickHits] = useState<{ items: ApiItemRow[]; monsters: ApiMonsterRow[]; skills: ApiSkillSummary[] }>({
-    items: [],
-    monsters: [],
-    skills: [],
-  })
-  const [searchResponse, setSearchResponse] = useState<SmartSearchResult | null>(null)
-  const [quickSearchLoading, setQuickSearchLoading] = useState(false)
-  const [quickActiveIdx, setQuickActiveIdx] = useState(-1)
+  const [videoPaused, setVideoPaused] = useState(false)
+  const videoRef = useRef<HTMLVideoElement | null>(null)
   const editorial = useMemo(() => loadEditorialState(), [])
-
-  useEffect(() => {
-    const trimmed = globalQuery.trim()
-    setQuickActiveIdx(-1)
-    if (trimmed.length < 2) {
-      setLiveQuickHits({ items: [], monsters: [], skills: [] })
-      setSearchResponse(null)
-      setQuickSearchLoading(false)
-      return
-    }
-    const ctrl = new AbortController()
-    const timer = window.setTimeout(async () => {
-      setQuickSearchLoading(true)
-      const [itRes, mobRes, skRes, localMod] = await Promise.all([
-        fetchApiItems({ q: trimmed, limit: 6 }, ctrl.signal),
-        fetchApiMonsters({ q: trimmed, limit: 4 }, ctrl.signal),
-        fetchApiSkills({ q: trimmed, category: 'all', limit: 4 }, ctrl.signal),
-        import('../../lib/smartSearch').catch(() => null),
-      ])
-      if (!ctrl.signal.aborted) {
-        setLiveQuickHits({
-          items: itRes?.items ?? [],
-          monsters: mobRes?.items ?? [],
-          skills: skRes?.items ?? [],
-        })
-        setSearchResponse(localMod ? localMod.smartSearch(trimmed, { limit: 10 }) : null)
-        setQuickSearchLoading(false)
-      }
-    }, 120)
-    return () => {
-      window.clearTimeout(timer)
-      ctrl.abort()
-    }
-  }, [globalQuery])
 
   useEffect(() => {
     const ctrl = new AbortController()
@@ -97,97 +43,6 @@ export function PortalHome({ onNavigate }: PortalHomeProps) {
     })
     return () => ctrl.abort()
   }, [])
-
-  const searchHits = useMemo(() => {
-    const merged: Array<{
-      id: string
-      kind: string
-      title: string
-      subtitle: string
-      route: string
-      grade?: string | null
-      assetKind: 'item' | 'recipe' | 'monster' | 'skill' | 'armor-piece' | null
-      canonicalId: string | number | null
-      iconKey?: string | null
-    }> = []
-    const seen = new Set<string>()
-    for (const item of liveQuickHits.items) {
-      const role = classifyItemRolePt(item)
-      const isRec = role === 'Item Receita'
-      const k = `item:${item.id}`
-      if (seen.has(k)) continue
-      seen.add(k)
-      merged.push({
-        id: k,
-        kind: isRec ? 'Receita' : role,
-        title: item.name,
-        subtitle: `${item.grade && item.grade !== 'NONE' ? `Grade ${item.grade} · ` : ''}${item.p_atk ? `P.Atk ${item.p_atk}` : item.p_def ? `P.Def ${item.p_def}` : role}`,
-        route: `/items/${item.id}`,
-        grade: item.grade && item.grade !== 'NONE' ? item.grade : null,
-        assetKind: isRec ? 'recipe' : 'item',
-        canonicalId: item.id,
-        iconKey: item.icon_file ?? item.icon_name,
-      })
-    }
-    for (const mob of liveQuickHits.monsters) {
-      const k = `mob:${mob.id}`
-      if (seen.has(k)) continue
-      seen.add(k)
-      merged.push({
-        id: k,
-        kind: mob.is_raid_boss ? 'Raid Boss' : 'Monstro',
-        title: mob.name,
-        subtitle: `Nível ${mob.level} · ${mob.drop_count ?? 0} drops · ${mob.spoil_count ?? 0} spoils`,
-        route: `/monsters/${mob.id}`,
-        assetKind: 'monster',
-        canonicalId: mob.id,
-        iconKey: mob.portrait_file,
-      })
-    }
-    for (const sk of liveQuickHits.skills) {
-      const k = `skill:${sk.skill_id}`
-      if (seen.has(k)) continue
-      seen.add(k)
-      merged.push({
-        id: k,
-        kind: 'Skill',
-        title: sk.name,
-        subtitle: `${formatOperateTypePt(sk.operate_type)} · Máx. Nv. ${sk.max_level}`,
-        route: `/skills/${sk.skill_id}`,
-        assetKind: 'skill',
-        canonicalId: sk.skill_id,
-        iconKey: sk.icon_file,
-      })
-    }
-    for (const hit of searchResponse?.hits ?? []) {
-      if (merged.some((m) => m.title.toLowerCase() === hit.title.toLowerCase())) continue
-      const idMatch = hit.id.match(/:(\d+)$/) ?? hit.route.match(/\/(\d+)$/)
-      const canonicalHitId = hit.gameId ? String(hit.gameId) : (idMatch?.[1] ?? null)
-      const hitAssetKind =
-        hit.kind === 'Monstro' || hit.kind === 'Raid Boss'
-          ? 'monster'
-          : hit.kind === 'Recipe'
-            ? 'recipe'
-            : hit.kind === 'Armor Set' || hit.kind === 'Peça de Set'
-              ? 'armor-piece'
-              : hit.kind === 'Item'
-                ? 'item'
-                : hit.kind === 'Skill'
-                  ? 'skill'
-                  : null
-      merged.push({
-        id: hit.id,
-        kind: hit.kind,
-        title: hit.title,
-        subtitle: hit.subtitle,
-        route: hit.route,
-        grade: hit.grade ?? null,
-        assetKind: hitAssetKind,
-        canonicalId: canonicalHitId,
-      })
-    }
-    return merged.slice(0, 12)
-  }, [liveQuickHits, searchResponse])
 
   const publishedPosts = useMemo(
     () =>
@@ -375,92 +230,56 @@ export function PortalHome({ onNavigate }: PortalHomeProps) {
   ]
 
   return (
-    <div className="portal-page" id="catalogo">
-      <GlobalContextualHeroHeader
-        ariaLabel="Portal KAOS WIKI"
-        eyebrow={t('hero.eyebrow')}
-        title={editorial.hero.title || t('hero.title')}
-        description={t('hero.tagline')}
-        searchPlaceholder={t('hero.searchPlaceholder')}
-        searchInputId="portal-search-input"
-        searchLabel="Pesquisa global no KAOS WIKI"
-        isPrimarySearchLandmark
-        searchValue={globalQuery}
-        onSearchChange={setGlobalQuery}
-        onSearchSubmit={(trimmed) => onNavigate(`/search/${encodeURIComponent(trimmed)}`)}
-        onSearchKeyDown={(e) => {
-          if (searchHits.length === 0) return
-          if (e.key === 'ArrowDown') {
-            e.preventDefault()
-            setQuickActiveIdx((idx) => (idx + 1) % searchHits.length)
-          } else if (e.key === 'ArrowUp') {
-            e.preventDefault()
-            setQuickActiveIdx((idx) => (idx <= 0 ? searchHits.length - 1 : idx - 1))
-          } else if (e.key === 'Enter' && quickActiveIdx >= 0 && searchHits[quickActiveIdx]) {
-            e.preventDefault()
-            onNavigate(searchHits[quickActiveIdx].route)
-          }
-        }}
-        clearLabel={t('common.clear')}
-        backgroundSrc="/assets/art/bg-aden-pixel.png"
-        scrimOpacity={editorial.hero.scrimOpacity}
-        searchResultsSlot={
-          globalQuery.trim().length >= 2 && (searchHits.length > 0 || quickSearchLoading) ? (
-            <div className="portal-search-results" role="region" aria-label="Resultados da pesquisa global">
-              <div className="portal-search-head">
-                <strong>
-                  {quickSearchLoading
-                    ? 'Buscando na database Interlude C6…'
-                    : `${Math.max(searchResponse?.totalMatches ?? 0, searchHits.length)} resultado(s)`}
-                  {searchResponse?.didYouMean ? ` ("${searchResponse.didYouMean}")` : ''}
-                </strong>
-                <button type="button" className="pill" onClick={() => onNavigate(`/search/${encodeURIComponent(globalQuery)}`)}>
-                  Ver todos no Smart Search →
-                </button>
-              </div>
-              <div className="portal-search-grid">
-                {searchHits.map((hit, idx) => (
-                  <button
-                    key={hit.id}
-                    type="button"
-                    className={`portal-search-hit ${quickActiveIdx === idx ? 'is-kb-active' : ''}`}
-                    onClick={() => onNavigate(hit.route)}
-                  >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                      {hit.assetKind && hit.canonicalId && (
-                        <ItemIcon
-                          entityKind={hit.assetKind}
-                          canonicalId={hit.canonicalId}
-                          iconKey={hit.iconKey}
-                          name={hit.title}
-                          size={28}
-                        />
-                      )}
-                      <div style={{ minWidth: 0 }}>
-                        <span className="hit-kind">
-                          {hit.kind}{hit.grade ? ` · ${hit.grade}` : ''}
-                        </span>
-                        <strong style={{ display: 'block' }}>{hit.title}</strong>
-                      </div>
-                    </div>
-                    <small>{hit.subtitle}</small>
-                  </button>
-                ))}
-              </div>
-            </div>
-          ) : null
-        }
-        quickLinks={[
-          { label: t('hero.ctaCrafter'), href: '/side', primary: true },
-          { label: t('hero.ctaWorkshop'), href: '/workshop' },
-          { label: t('hero.ctaSimulator'), href: '/simulator' },
-          { label: t('hero.ctaSets'), href: '/sets' },
-          { label: 'Luxury Shop (Giran)', href: '/luxury' },
-          { label: 'Feed & Contribuições', href: '/community' },
-        ]}
-        quickLinksAriaLabel="Atalhos rápidos do KAOS WIKI"
-        onNavigate={onNavigate}
-      />
+    <div className="portal-page is-scenic-hero" id="catalogo">
+      <header
+        className="kaos-scenic-hero is-portal-dion"
+        aria-label="KAOS WIKI — Interlude C6"
+        data-testid="portal-scenic-hero"
+      >
+        <h1 className="sr-only">KAOS WIKI — INTERLUDE C6</h1>
+        <div
+          className="kaos-scenic-hero-bg is-portal-dion"
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-portal-dion-c6.webp')" }}
+          role="img"
+          aria-label="KAOS WIKI — Interlude C6 (Dion Castle Town Panorama)"
+        />
+        <div className="kaos-scenic-hero-fade is-portal-dion" aria-hidden="true" />
+      </header>
+
+      <div className="portal-scenic-body">
+        <section className="portal-video-hero" aria-label="Apresentação KAOS WIKI" data-testid="portal-video-hero">
+          <video
+            ref={videoRef}
+            className="portal-video-hero-media"
+            src="/assets/media/kaos-wiki-portal-trailer.mp4"
+            poster="/assets/media/kaos-wiki-portal-poster.jpg"
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="metadata"
+          />
+          <div className="portal-video-hero-controls">
+            <button
+              type="button"
+              className="portal-video-ctrl-btn"
+              aria-label={videoPaused ? 'Reproduzir vídeo' : 'Pausar vídeo'}
+              onClick={() => {
+                const v = videoRef.current
+                if (!v) return
+                if (v.paused) {
+                  v.play().catch(() => {})
+                  setVideoPaused(false)
+                } else {
+                  v.pause()
+                  setVideoPaused(true)
+                }
+              }}
+            >
+              {videoPaused ? '▶ Reproduzir' : '⏸ Pausar'}
+            </button>
+          </div>
+        </section>
 
       <section className="portal-section" aria-labelledby="portal-modules-heading">
         <header className="portal-section-head">
@@ -566,6 +385,7 @@ export function PortalHome({ onNavigate }: PortalHomeProps) {
           <button type="button" className="pill" onClick={() => onNavigate('/search')}>{t('nav.search')}</button>
         </div>
       </footer>
+      </div>
     </div>
   )
 }

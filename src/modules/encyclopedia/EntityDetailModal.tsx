@@ -3,8 +3,19 @@ import { ContextualMapModal } from '../../components/ContextualMapModal'
 import { GlobalCommentSection } from '../../components/forms'
 import { ItemRelationshipEngine } from '../../components/ItemRelationshipEngine'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
+import {
+  ItemDropLocationsModal,
+  type DropLocationTarget,
+} from '../../components/tables/ItemDropLocationsModal'
 import { CrystallizationCell, ItemRecipeIcons } from '../../components/tables/KaosItemTableKit'
-import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
+import {
+  AttributeBadge,
+  GradeBadge,
+  ItemIcon,
+  LocationBackdrop,
+  QuestTypeIcon,
+  RichAttributeText,
+} from '../../components/visual/KaosVisualKit'
 import { L2_CHARACTER_RIGS, type Viewer3dStatus } from '../../components/visual/L2ModelViewer3D'
 import {
   AUGMENTATION_C6_BY_GRADE,
@@ -447,6 +458,7 @@ export function EntityDetailModal({
   const [model3dStatus, setModel3dStatus] = useState<Viewer3dStatus>('loading')
   const [model3dMeta, setModel3dMeta] = useState<{ meshes: number; triangles: number; kind?: string } | null>(null)
   const [mapPoint, setMapPoint] = useState<{ title: string; subtitle: string; entitySlug: string } | null>(null)
+  const [dropMapTarget, setDropMapTarget] = useState<DropLocationTarget | null>(null)
   const prevFocusRef = useRef<HTMLElement | null>(null)
   const bodyScrollRef = useRef<HTMLDivElement>(null)
 
@@ -645,7 +657,43 @@ export function EntityDetailModal({
                     ID #{it.id} ⧉
                   </button>
                 </div>
-                <h2 className="kaos-ev2-title">{it.name}</h2>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+                  <h2 className="kaos-ev2-title" style={{ margin: 0 }}>{it.name}</h2>
+                  <button
+                    type="button"
+                    className="kaos-tool-pill is-map"
+                    data-testid="entity-detail-map-btn"
+                    title="Ver drops, chances (melhor para pior) e localização no mapa 2D"
+                    onClick={() =>
+                      setDropMapTarget({
+                        itemId: it.id,
+                        itemName: it.name,
+                        iconName: it.icon_name,
+                        grade: it.grade,
+                      })
+                    }
+                    style={{
+                      border: '1px solid rgba(244, 201, 93, 0.55)',
+                      background: 'linear-gradient(135deg, rgba(244, 201, 93, 0.2), rgba(217, 119, 6, 0.14))',
+                      color: '#fde68a',
+                      cursor: 'pointer',
+                      padding: '5px 11px',
+                      fontSize: '0.78rem',
+                      fontWeight: 700,
+                    }}
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+                      <circle cx="12" cy="11" r="2.2" />
+                    </svg>
+                    <span>
+                      Mapa
+                      {(res.droppedBy?.length || 0) + (res.spoiledBy?.length || 0) > 0
+                        ? ` (${(res.droppedBy?.length || 0) + (res.spoiledBy?.length || 0)})`
+                        : ''}
+                    </span>
+                  </button>
+                </div>
                 {res.recipes.length > 0 && (
                   <div className="kaos-ev2-recipe-strip">
                     <ItemRecipeIcons itemId={it.id} iconSize={26} />
@@ -1366,8 +1414,13 @@ export function EntityDetailModal({
 
     return (
       <div className="kaos-ev2-body" ref={bodyScrollRef}>
-        <section className={`kaos-ev2-hero ${theme?.className ?? ''}`} data-testid="ev2-npc-hero">
+        <section className={`kaos-ev2-hero kaos-loc-host ${theme?.className ?? ''}`} data-testid="ev2-npc-hero">
           {theme?.bgImage && <img src={theme.bgImage} alt="" aria-hidden="true" className="kaos-ev2-hero-bg" />}
+          <LocationBackdrop
+            coords={firstSpawn ? { x: firstSpawn.x, y: firstSpawn.y } : null}
+            allowCoordFallback
+            variant="hero-panel"
+          />
           <div className="kaos-ev2-hero-scrim" aria-hidden="true" />
 
           <div className="kaos-ev2-hero-left">
@@ -1494,7 +1547,12 @@ export function EntityDetailModal({
                     {res.bossMeta?.locationName && <p><strong>Localização:</strong> {res.bossMeta.locationName}</p>}
                     {res.bossMeta?.accessQuest && <p><strong>Acesso / Quest:</strong> {res.bossMeta.accessQuest}</p>}
                     {res.bossMeta?.minionsHint && <p><strong>Minions:</strong> {res.bossMeta.minionsHint}</p>}
-                    {res.bossMeta?.mechanics && <p><strong>Mecânicas:</strong> {res.bossMeta.mechanics}</p>}
+                    {res.bossMeta?.mechanics && (
+                      <p>
+                        <strong>Mecânicas:</strong>{' '}
+                        <RichAttributeText text={res.bossMeta.mechanics} iconSize={16} locale={locale} />
+                      </p>
+                    )}
                     {res.bossMeta?.respawnRetail && <p><strong>Respawn (C6):</strong> {res.bossMeta.respawnRetail}</p>}
                     {res.soulCrystal && (
                       <p>
@@ -1513,12 +1571,12 @@ export function EntityDetailModal({
                   <h4>Atributos Base, Resistências &amp; Skills</h4>
                   {n.baseStats && (
                     <div className="kaos-enc-ing-chips" style={{ marginBottom: 8 }}>
-                      <span className="kaos-enc-tag">STR {n.baseStats.str}</span>
-                      <span className="kaos-enc-tag">CON {n.baseStats.con}</span>
-                      <span className="kaos-enc-tag">DEX {n.baseStats.dex}</span>
-                      <span className="kaos-enc-tag">INT {n.baseStats.int}</span>
-                      <span className="kaos-enc-tag">WIT {n.baseStats.wit}</span>
-                      <span className="kaos-enc-tag">MEN {n.baseStats.men}</span>
+                      <AttributeBadge stat="STR" value={n.baseStats.str} size={20} locale={locale} />
+                      <AttributeBadge stat="CON" value={n.baseStats.con} size={20} locale={locale} />
+                      <AttributeBadge stat="DEX" value={n.baseStats.dex} size={20} locale={locale} />
+                      <AttributeBadge stat="INT" value={n.baseStats.int} size={20} locale={locale} />
+                      <AttributeBadge stat="WIT" value={n.baseStats.wit} size={20} locale={locale} />
+                      <AttributeBadge stat="MEN" value={n.baseStats.men} size={20} locale={locale} />
                     </div>
                   )}
                   {((n.resistances && n.resistances.length > 0) || (n.vulnerabilities && n.vulnerabilities.length > 0)) && (
@@ -1572,6 +1630,16 @@ export function EntityDetailModal({
                           onNavigate(buildRoute('quests', String(q.id)))
                         }}
                       >
+                        <QuestTypeIcon
+                          quest={{
+                            id: q.id,
+                            nameEn: q.name,
+                            slug: String(q.id),
+                          }}
+                          size={18}
+                          locale={locale}
+                          decorative
+                        />
                         <span>#{q.id} {q.name}</span>
                         {q.level && <small>Lv.{q.level}+</small>}
                       </button>
@@ -1854,6 +1922,12 @@ export function EntityDetailModal({
             onClose()
             onNavigate(to)
           }}
+        />
+      )}
+      {dropMapTarget && (
+        <ItemDropLocationsModal
+          target={dropMapTarget}
+          onClose={() => setDropMapTarget(null)}
         />
       )}
     </>

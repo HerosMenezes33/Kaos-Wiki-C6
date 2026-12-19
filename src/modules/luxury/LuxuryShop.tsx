@@ -1,7 +1,7 @@
 import { Fragment, useEffect, useMemo, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
-import { ContextualShowcase, LUXURY_SHOP_SHOWCASE_ITEMS } from '../../components/ContextualShowcase'
-import { GlobalContextualHeroHeader } from '../../components/GlobalContextualHeroHeader'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import { KaosStickyFilterBar } from '../../components/tables/KaosStickyFilterBar'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import {
   ContextualToolsCell,
@@ -685,45 +685,26 @@ export function LuxuryShop({ onNavigate }: LuxuryShopProps) {
   }, [products, category])
 
   return (
-    <div className="companion-page" id="catalogo" data-standard="KAOS-Calculator-UIUX-Standard">
-      <GlobalContextualHeroHeader
-        ariaLabel="Luxury Shop — Giran Castle Town"
-        eyebrow="LINEAGE II INTERLUDE C6 · GIRAN CASTLE TOWN"
-        title="LUXURY SHOP"
-        description="Catálogo oficial de Trader Galladucci e Trader Alexandria com custos reais em Cristais C/D, calculadora econômica e lista de compras."
-        searchPlaceholder={copy.searchPlaceholder}
-        searchInputId="kaos-luxury-hero-search"
-        searchLabel="Buscar produto na Luxury Shop"
-        enableGlobalWikiSearch
-        onSearchSubmit={(val) => onNavigate(`/search/${encodeURIComponent(val)}`)}
-        quickLinks={[
-          { label: copy.setsLinkBtn, href: '/sets', primary: true },
-          { label: 'Enciclopédia C6', href: '/encyclopedia' },
-          { label: 'Craft Workshop', href: '/workshop' },
-          { label: copy.openMapBtn, href: '/map/giran' },
-        ]}
-        quickLinksAriaLabel="Atalhos relacionados à Luxury Shop"
-        onNavigate={onNavigate}
-        backgroundSrc="/assets/hero-banners/hero-luxury.webp"
-        backgroundPosition="center 24%"
-        scrimOpacity={0.72}
-        rightPanelSlot={
-          <ContextualShowcase
-            items={LUXURY_SHOP_SHOWCASE_ITEMS}
-            onNavigate={onNavigate}
-            heading={{
-              pt: 'Guias & Economia da Luxury Shop',
-              en: 'Luxury Shop Guides & Economy',
-              ru: 'Гайды и экономика Luxury Shop',
-              es: 'Guías y Economía de Luxury Shop',
-            }}
-            testId="luxury-contextual-showcase"
-          />
-        }
-      />
+    <div className="companion-page is-scenic-hero" id="catalogo" data-standard="KAOS-Calculator-UIUX-Standard">
+      <header
+        className="kaos-scenic-hero is-luxury-c6"
+        aria-label="Luxury Shop — Interlude C6"
+        data-testid="luxury-scenic-hero"
+      >
+        <h1 className="sr-only">LUXURY SHOP — GIRAN CASTLE TOWN</h1>
+        <div
+          className="kaos-scenic-hero-bg is-luxury-c6"
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-luxury-shop-c6-v2-4k.webp')" }}
+          role="img"
+          aria-label="Luxury Shop — Interlude C6 Panorama"
+        />
+        <div className="kaos-scenic-hero-fade is-luxury-c6" aria-hidden="true" />
+      </header>
 
-      {/* KAOS Calculator UI/UX Standard (Sections 03 & 05): Immediately below Hero Header, zero redundant banner */}
-      <section className="kaos-luxury-calc-shell" aria-label={copy.calcEyebrow} data-testid="luxury-crystal-calculator">
+      {/* KAOS Global Content Container: Calculadora de Cristais + Comparação de Mercado + Catálogo integrados */}
+      <KaosContentContainer data-testid="luxury-global-container">
+        <KaosContentSection>
+          <section className="kaos-luxury-calc-shell" aria-label={copy.calcEyebrow} data-testid="luxury-crystal-calculator">
         <div className="kaos-luxury-calc-topbar">
           <span className="eyebrow">{copy.calcEyebrow}</span>
           <div className="kaos-luxury-calc-actions">
@@ -907,23 +888,27 @@ export function LuxuryShop({ onNavigate }: LuxuryShopProps) {
             </div>
           </article>
         </div>
-      </section>
+          </section>
+        </KaosContentSection>
 
-      <div className="companion-grid kaos-luxury-grid is-fullwidth-stack is-modal-layout">
-        {/* Top: Full-width Unified Catalog Table (0px horizontal scroll across desktop viewports) */}
-        <section className="kaos-catalog-panel kaos-luxury-catalog-box" style={{ minHeight: 540 }}>
-          <VisualCategoryFilterStrip
-            options={visualFilterOptions}
-            activeId={category}
-            onSelect={(id) => {
-              setCategory(id as 'all' | LuxuryProduct['category'])
-              setQuery('')
-              setPage(1)
-            }}
-            ariaLabel="Categorias visuais da Luxury Shop"
-            iconSize={40}
-            className="kaos-luxury-visual-strip"
-          />
+        <KaosContentSection flush>
+          <div className="companion-grid kaos-luxury-grid is-fullwidth-stack is-modal-layout">
+            {/* Top: Full-width Unified Catalog Table (0px horizontal scroll across desktop viewports) */}
+            <section className="kaos-catalog-panel kaos-luxury-catalog-box" style={{ minHeight: 540 }}>
+          <KaosStickyFilterBar ariaLabel="Categorias visuais da Luxury Shop" testId="luxury-sticky-filter-bar">
+            <VisualCategoryFilterStrip
+              options={visualFilterOptions}
+              activeId={category}
+              onSelect={(id) => {
+                setCategory(id as 'all' | LuxuryProduct['category'])
+                setQuery('')
+                setPage(1)
+              }}
+              ariaLabel="Categorias visuais da Luxury Shop"
+              iconSize={40}
+              className="kaos-luxury-visual-strip"
+            />
+          </KaosStickyFilterBar>
           <CompactGradeFilterBar
             title="Grade C6"
             items={(['B', 'C', 'D', 'NG'] as const).map((g) => ({
@@ -1175,9 +1160,10 @@ export function LuxuryShop({ onNavigate }: LuxuryShopProps) {
               </div>
             </>
           )}
-        </section>
-
-      </div>
+            </section>
+          </div>
+        </KaosContentSection>
+      </KaosContentContainer>
 
       {/* Shopping List Modal (Correction 01 — Removed permanent bottom panel) */}
       {shoppingListOpen && (

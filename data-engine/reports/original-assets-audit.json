@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T03:02:46.949Z",
-  "ok": true,
+  "generatedAt": "2026-12-19T02:16:30.577Z",
+  "ok": false,
   "honestyPolicy": "Estados de validação separados estritamente: Mapeada != Disponível != Verificada != Aprovada comercialmente. Nunca contabilizar URLs remotas não baixadas como verificadas. Editorial Cover Assets do Portal separados estritamente dos Original Entity Assets da Wiki.",
   "editorialCoverAssets": {
     "manifestPath": "src/data/editorial-covers-manifest.json",
@@ -139,17 +139,26 @@
         "isInGameScreenshot": false,
         "exists": true,
         "integrityOk": true,
-        "bytes": 309201
+        "bytes": 783704
       }
     ]
   },
   "physicalIntegrity": {
-    "totalFilesScanned": 1298,
-    "totalCachedIconsScanned": 1384,
-    "corruptedFilesCount": 0,
-    "corruptedFiles": [],
+    "totalFilesScanned": 6965,
+    "totalCachedIconsScanned": 3981,
+    "corruptedFilesCount": 2,
+    "corruptedFiles": [
+      {
+        "file": "public\\assets\\l2-icons\\skill4717.png",
+        "reason": "Magic bytes PNG inválidos"
+      },
+      {
+        "file": "data-engine\\cache\\icons\\skill4717.png",
+        "reason": "Magic bytes PNG inválidos"
+      }
+    ],
     "localItemPngs": 199,
-    "serverCachedApiIcons": 1384,
+    "serverCachedApiIcons": 3981,
     "localMonsterWebps": 38,
     "localMonsterUniqueBinaryHashes": 35,
     "localMonsterSharedModelsResolved": 38,
@@ -169,116 +178,116 @@
       "category": "Items (Total Geral C6)",
       "total": 9206,
       "localAuthorized": 2560,
-      "serverCachedVerified": 4091,
+      "serverCachedVerified": 6439,
       "apiGatewayAvailable": 6613,
       "totalResolvable": 9173,
       "missing": 33,
       "incorrect": 0,
       "localCoveragePct": 27.81,
-      "availableCoveragePct": 72.25,
+      "availableCoveragePct": 97.75,
       "mappedCoveragePct": 99.64,
       "effectiveCoveragePct": 99.64,
       "validationStates": {
         "mapped": 9173,
-        "available": 6651,
-        "loaded": 6651,
-        "verified": 6651,
+        "available": 8999,
+        "loaded": 8999,
+        "verified": 8999,
         "approved": 0,
         "unavailable": 33
       },
-      "cause": "2560 locais + 4091 em cache físico verificado + 2522 mapeados via Gateway sob demanda (33 sem icon_name na fonte aCis) · Catálogo oficial Interlude C6"
+      "cause": "2560 locais + 6439 em cache físico verificado + 174 mapeados via Gateway sob demanda (33 sem icon_name na fonte aCis) · Catálogo oficial Interlude C6"
     },
     {
       "category": "Weapons",
       "total": 1217,
       "localAuthorized": 88,
-      "serverCachedVerified": 1073,
+      "serverCachedVerified": 1116,
       "apiGatewayAvailable": 1116,
       "totalResolvable": 1204,
       "missing": 13,
       "incorrect": 0,
       "localCoveragePct": 7.23,
-      "availableCoveragePct": 95.4,
+      "availableCoveragePct": 98.93,
       "mappedCoveragePct": 98.93,
       "effectiveCoveragePct": 98.93,
       "validationStates": {
         "mapped": 1204,
-        "available": 1161,
-        "loaded": 1161,
-        "verified": 1161,
+        "available": 1204,
+        "loaded": 1204,
+        "verified": 1204,
         "approved": 0,
         "unavailable": 13
       },
-      "cause": "88 locais + 1073 em cache físico verificado + 43 mapeados via Gateway sob demanda (13 sem icon_name na fonte aCis) · 13 itens internos de punho/NPC sem ícone na aCis"
+      "cause": "88 locais + 1116 em cache físico verificado + 0 mapeados via Gateway sob demanda (13 sem icon_name na fonte aCis) · 13 itens internos de punho/NPC sem ícone na aCis"
     },
     {
       "category": "Armors",
       "total": 920,
       "localAuthorized": 109,
-      "serverCachedVerified": 669,
+      "serverCachedVerified": 806,
       "apiGatewayAvailable": 811,
       "totalResolvable": 920,
       "missing": 0,
       "incorrect": 0,
       "localCoveragePct": 11.85,
-      "availableCoveragePct": 84.57,
+      "availableCoveragePct": 99.46,
       "mappedCoveragePct": 100,
       "effectiveCoveragePct": 100,
       "validationStates": {
         "mapped": 920,
-        "available": 778,
-        "loaded": 778,
-        "verified": 778,
+        "available": 915,
+        "loaded": 915,
+        "verified": 915,
         "approved": 0,
         "unavailable": 0
       },
-      "cause": "109 locais + 669 em cache físico verificado + 142 mapeados via Gateway sob demanda · 100% mapeadas"
+      "cause": "109 locais + 806 em cache físico verificado + 5 mapeados via Gateway sob demanda · 100% mapeadas"
     },
     {
       "category": "Accessories",
       "total": 205,
       "localAuthorized": 10,
-      "serverCachedVerified": 123,
+      "serverCachedVerified": 193,
       "apiGatewayAvailable": 193,
       "totalResolvable": 203,
       "missing": 2,
       "incorrect": 0,
       "localCoveragePct": 4.88,
-      "availableCoveragePct": 64.88,
+      "availableCoveragePct": 99.02,
       "mappedCoveragePct": 99.02,
       "effectiveCoveragePct": 99.02,
       "validationStates": {
         "mapped": 203,
-        "available": 133,
-        "loaded": 133,
-        "verified": 133,
+        "available": 203,
+        "loaded": 203,
+        "verified": 203,
         "approved": 0,
         "unavailable": 2
       },
-      "cause": "10 locais + 123 em cache físico verificado + 70 mapeados via Gateway sob demanda (2 sem icon_name na fonte aCis) · 2 itens internos sem ícone na aCis"
+      "cause": "10 locais + 193 em cache físico verificado + 0 mapeados via Gateway sob demanda (2 sem icon_name na fonte aCis) · 2 itens internos sem ícone na aCis"
     },
     {
       "category": "Materials & EtcItems",
       "total": 5884,
       "localAuthorized": 1487,
-      "serverCachedVerified": 2118,
+      "serverCachedVerified": 4210,
       "apiGatewayAvailable": 4379,
       "totalResolvable": 5866,
       "missing": 18,
       "incorrect": 0,
       "localCoveragePct": 25.27,
-      "availableCoveragePct": 61.27,
+      "availableCoveragePct": 96.82,
       "mappedCoveragePct": 99.69,
       "effectiveCoveragePct": 99.69,
       "validationStates": {
         "mapped": 5866,
-        "available": 3605,
-        "loaded": 3605,
-        "verified": 3605,
+        "available": 5697,
+        "loaded": 5697,
+        "verified": 5697,
         "approved": 0,
         "unavailable": 18
       },
-      "cause": "1487 locais + 2118 em cache físico verificado + 2261 mapeados via Gateway sob demanda (18 sem icon_name na fonte aCis) · 18 itens de evento/erva sem ícone na aCis"
+      "cause": "1487 locais + 4210 em cache físico verificado + 169 mapeados via Gateway sob demanda (18 sem icon_name na fonte aCis) · 18 itens de evento/erva sem ícone na aCis"
     },
     {
       "category": "Recipes (Catálogo C6)",
@@ -307,70 +316,70 @@
       "category": "Life Stones",
       "total": 40,
       "localAuthorized": 32,
-      "serverCachedVerified": 2,
+      "serverCachedVerified": 8,
       "apiGatewayAvailable": 8,
       "totalResolvable": 40,
       "missing": 0,
       "incorrect": 0,
       "localCoveragePct": 80,
-      "availableCoveragePct": 85,
+      "availableCoveragePct": 100,
       "mappedCoveragePct": 100,
       "effectiveCoveragePct": 100,
       "validationStates": {
         "mapped": 40,
-        "available": 34,
-        "loaded": 34,
-        "verified": 34,
+        "available": 40,
+        "loaded": 40,
+        "verified": 40,
         "approved": 0,
         "unavailable": 0
       },
-      "cause": "32 locais + 2 em cache físico verificado + 6 mapeados via Gateway sob demanda · 100% mapeadas"
+      "cause": "32 locais + 8 em cache físico verificado + 0 mapeados via Gateway sob demanda · 100% mapeadas"
     },
     {
       "category": "Skills Jogáveis C6 (Player)",
       "total": 677,
       "localAuthorized": 0,
-      "serverCachedVerified": 279,
+      "serverCachedVerified": 670,
       "apiGatewayAvailable": 670,
       "totalResolvable": 670,
       "missing": 7,
       "incorrect": 0,
       "localCoveragePct": 0,
-      "availableCoveragePct": 41.21,
+      "availableCoveragePct": 98.97,
       "mappedCoveragePct": 98.97,
       "effectiveCoveragePct": 98.97,
       "validationStates": {
         "mapped": 670,
-        "available": 279,
-        "loaded": 279,
-        "verified": 279,
+        "available": 670,
+        "loaded": 670,
+        "verified": 670,
         "approved": 0,
         "unavailable": 7
       },
-      "cause": "279 em cache físico verificado + 391 mapeadas via Gateway sob demanda · 7 sem ícone na fonte aCis · 670/677 referências comprovadas na L2API; 7 aguardam skillgrp.txt (0 chutes por nome; 0 aprovadas comercialmente)"
+      "cause": "670 em cache físico verificado + 0 mapeadas via Gateway sob demanda · 7 sem ícone na fonte aCis · 670/677 referências comprovadas na L2API; 7 aguardam skillgrp.txt (0 chutes por nome; 0 aprovadas comercialmente)"
     },
     {
       "category": "Skills Técnicas (Raid/Mob/NPC/Item/Eq/Evt)",
       "total": 1941,
       "localAuthorized": 0,
-      "serverCachedVerified": 13,
+      "serverCachedVerified": 131,
       "apiGatewayAvailable": 141,
       "totalResolvable": 141,
       "missing": 1800,
       "incorrect": 0,
       "localCoveragePct": 0,
-      "availableCoveragePct": 0.67,
+      "availableCoveragePct": 6.75,
       "mappedCoveragePct": 7.26,
       "effectiveCoveragePct": 7.26,
       "validationStates": {
         "mapped": 141,
-        "available": 13,
-        "loaded": 13,
-        "verified": 13,
+        "available": 131,
+        "loaded": 131,
+        "verified": 131,
         "approved": 0,
         "unavailable": 1800
       },
-      "cause": "13 em cache físico verificado + 128 mapeadas via Gateway sob demanda · 1800 sem ícone na fonte aCis · Separadas em 6 universos próprios; 33 skills de teste/Deleted arquivadas; 1.800 aguardam skillgrp.txt"
+      "cause": "131 em cache físico verificado + 10 mapeadas via Gateway sob demanda · 1800 sem ícone na fonte aCis · Separadas em 6 universos próprios; 33 skills de teste/Deleted arquivadas; 1.800 aguardam skillgrp.txt"
     },
     {
       "category": "Monsters (Comuns C6)",
@@ -485,7 +494,7 @@
         "approved": 0,
         "unavailable": 341
       },
-      "cause": "324/341 quests possuem ícones originais nas recompensas; screenshots reais in-game das localizações permanecem 0/341 (pendentes de captura própria autorizada; 537 imagens L2-Servera em quarentena)"
+      "cause": "329/341 quests possuem ícones originais nas recompensas; screenshots reais in-game das localizações permanecem 0/341 (pendentes de captura própria autorizada; 537 imagens L2-Servera em quarentena)"
     }
   ]
 }

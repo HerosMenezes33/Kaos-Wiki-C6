@@ -3066,7 +3066,7 @@ html[data-theme="light"] .kaos-compare-select select {
   .kaos-overview-grid,
   .kaos-equip-grid,
   .kaos-compare-bonuses {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (max-width: 640px) {
@@ -3403,6 +3403,24 @@ html[data-theme="light"] .kaos-recipe-drop-list a { color: #1a5490; }
   object-fit: contain;
   /* KAOS Visual Engine Standard: smooth high-quality resampling avoids non-integer nearest-neighbor aliasing on 64x64 and 32x32 icons */
   image-rendering: auto;
+  filter: none;
+  transform: none;
+}
+.kaos-enhanced-armor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border-radius: 5px;
+}
+.kaos-enhanced-armor-icon img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
   filter: none;
   transform: none;
 }
@@ -3835,6 +3853,18 @@ html[data-theme="light"] .kaos-wsa-dialog { background: #ffffff; border-color: #
 html[data-theme="light"] .kaos-ire-node,
 html[data-theme="light"] .kaos-ire-plan { background: #f5f8fc; border-color: #d6e2ef; }
 html[data-theme="light"] .kaos-ire-sa-detail p { color: #2b445e; }
+
+.kaos-qe-shell.is-top-aligned,
+.kaos-sets-page.is-top-aligned,
+.companion-page.is-top-aligned {
+  padding-top: 12px;
+}
+
+.kaos-qe-shell.is-top-aligned > .kaos-content-container,
+.kaos-sets-page.is-top-aligned > .kaos-content-container,
+.companion-page.is-top-aligned > .kaos-content-container {
+  margin-top: 0;
+}
 
 @media (max-width: 900px) {
   .kaos-wsa-cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -4802,6 +4832,19 @@ html[data-theme='light'] .kaos-enc-bar .pager button {
   .kaos-enc-hero-panels {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* Shared table-row host for Encyclopedia Bosses / NPCs / Monsters with verified C6 scenery */
+tr.kaos-enc-loc-row {
+  position: relative;
+  clip-path: inset(0);
+}
+tr.kaos-enc-loc-row td {
+  position: static;
+}
+tr.kaos-enc-loc-row td > *:not(.kaos-loc-backdrop) {
+  position: relative;
+  z-index: 1;
 }
 
 @media (max-width: 760px) {
@@ -8748,6 +8791,18 @@ html[data-theme='light'] .kaos-special-filter-caption {
   }
 }
 
+.kaos-qe-shell.is-top-aligned,
+.kaos-sets-page.is-top-aligned,
+.companion-page.is-top-aligned {
+  padding-top: 12px;
+}
+
+.kaos-qe-shell.is-top-aligned > .kaos-content-container,
+.kaos-sets-page.is-top-aligned > .kaos-content-container,
+.companion-page.is-top-aligned > .kaos-content-container {
+  margin-top: 0;
+}
+
 @media (max-width: 900px) {
   .kaos-luxury-grid.is-fullwidth-stack .kaos-luxury-side-panel {
     grid-template-columns: minmax(0, 1fr);
@@ -8955,10 +9010,126 @@ html[data-theme='light'] .kaos-currency.is-loss {
   gap: 3px;
 }
 
-/* 3. Unified Single-Row Weapon & Category Filter Bar (Section 7) */
+/* 3. Unified Single-Row Weapon & Category Filter Bar (Section 7 — Shared Sticky Mechanism) */
+.kaos-sticky-filter-sentinel {
+  height: 1px;
+  margin-bottom: -1px;
+  pointer-events: none;
+}
+
 .kaos-filter-bar-unified {
+  position: sticky;
+  top: var(--kaos-sticky-header-offset, 62px);
+  z-index: 45;
   inline-size: 100%;
   margin-block-end: 12px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: rgba(10, 16, 29, 0.92);
+  border: 1px solid rgba(114, 168, 228, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 24px rgba(4, 9, 20, 0.36);
+  transition: box-shadow 150ms ease, border-color 150ms ease, background 150ms ease;
+}
+
+.kaos-filter-bar-unified.is-stuck {
+  border-color: rgba(148, 190, 238, 0.34);
+  box-shadow: 0 14px 32px rgba(4, 9, 20, 0.56);
+}
+
+.kaos-filter-bar-unified > .kaos-wsa-visual-strip,
+.kaos-filter-bar-unified > .kaos-sets-visual-strip,
+.kaos-filter-bar-unified > .kaos-luxury-visual-strip {
+  margin-bottom: 0;
+}
+
+html[data-theme='light'] .kaos-filter-bar-unified {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme='light'] .kaos-filter-bar-unified.is-stuck {
+  border-color: rgba(15, 23, 42, 0.22);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+}
+
+.kaos-ct-sticky-filters {
+  position: sticky;
+  top: 62px;
+  z-index: 45;
+  padding: 8px 12px;
+  margin: -8px -12px 12px;
+  border-radius: 12px;
+  background: rgba(10, 16, 29, 0.94);
+  border-bottom: 1px solid rgba(148, 190, 238, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 12px 28px rgba(4, 9, 20, 0.42);
+}
+
+/* Sticky category cards bar on Quests, Sets, Luxury and Special Abilities (NOT Portal or Items/Encyclopedia) */
+.kaos-content-container > .kaos-content-section:has(> .kaos-cat-cards-section) {
+  position: sticky;
+  top: 62px;
+  z-index: 44;
+  background: rgba(10, 16, 29, 0.95);
+  border-bottom: 1px solid rgba(148, 190, 238, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 24px rgba(4, 9, 20, 0.36);
+}
+
+/* On /skills, only RaceSelectionStrip is sticky — keep the top quest-category cards non-sticky */
+.kaos-skills-page .kaos-content-container > .kaos-content-section:has(> .kaos-cat-cards-section) {
+  position: static;
+  box-shadow: none;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+html[data-theme='light'] .kaos-content-container > .kaos-content-section:has(> .kaos-cat-cards-section) {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme='light'] .kaos-ct-sticky-filters {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 768px) {
+  .kaos-filter-bar-unified {
+    position: sticky;
+    top: var(--kaos-sticky-header-offset, 62px);
+    padding: 6px 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  .kaos-filter-bar-unified > .kaos-wsa-visual-strip,
+  .kaos-filter-bar-unified > .kaos-sets-visual-strip,
+  .kaos-filter-bar-unified > .kaos-luxury-visual-strip,
+  .kaos-filter-bar-unified > .kaos-subtype-strip.is-unified-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    width: max-content;
+    min-width: 100%;
+  }
+  .kaos-filter-bar-unified .kaos-subtype-btn {
+    flex: 0 0 auto;
+    min-width: 82px;
+    padding: 6px 8px;
+  }
+  .kaos-ct-sticky-filters,
+  .kaos-content-container > .kaos-content-section:has(> .kaos-cat-cards-section) {
+    position: static;
+    box-shadow: none;
+  }
 }
 .kaos-subtype-strip.is-unified-row {
   display: grid;
@@ -10489,21 +10660,21 @@ html[data-theme='light'] .kaos-ct-archetype-label {
   border-bottom: 1px solid rgba(112, 168, 224, 0.14);
 }
 .kaos-ct-stage-col {
-  flex: 0 0 138px;
-  width: 138px;
+  flex: 0 0 126px;
+  width: 126px;
   display: flex;
   align-items: center;
-  gap: 5px;
-  font-size: 10.5px;
+  gap: 4px;
+  font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   white-space: nowrap;
 }
-.kaos-ct-stage-col.is-tier-0 { flex: 0 0 134px; width: 134px; color: #94a3b8; }
-.kaos-ct-stage-col.is-tier-1 { flex: 0 0 138px; width: 138px; color: #60a5fa; }
-.kaos-ct-stage-col.is-tier-2 { flex: 0 0 162px; width: 162px; color: #4ade80; }
-.kaos-ct-stage-col.is-tier-3 { flex: 0 0 162px; width: 162px; color: #facc15; }
+.kaos-ct-stage-col.is-tier-0 { flex: 0 0 118px; width: 118px; color: #94a3b8; }
+.kaos-ct-stage-col.is-tier-1 { flex: 0 0 126px; width: 126px; color: #60a5fa; }
+.kaos-ct-stage-col.is-tier-2 { flex: 0 0 144px; width: 144px; color: #4ade80; }
+.kaos-ct-stage-col.is-tier-3 { flex: 0 0 144px; width: 144px; color: #facc15; }
 html[data-theme='light'] .kaos-ct-stage-col.is-tier-0 { color: #64748b; }
 html[data-theme='light'] .kaos-ct-stage-col.is-tier-1 { color: #1d4ed8; }
 html[data-theme='light'] .kaos-ct-stage-col.is-tier-2 { color: #15803d; }
@@ -10544,14 +10715,14 @@ html[data-theme='light'] .kaos-ct-stage-col.is-tier-3 { color: #a16207; }
 }
 
 .kaos-ct-node {
-  width: 138px !important;
-  min-width: 138px !important;
-  max-width: 138px !important;
-  min-block-size: 44px !important;
-  padding: 4px 6px 4px 5px !important;
-  gap: 6px !important;
+  width: 126px !important;
+  min-width: 126px !important;
+  max-width: 126px !important;
+  min-block-size: 42px !important;
+  padding: 4px 5px 4px 5px !important;
+  gap: 5px !important;
   border-radius: 8px !important;
-  font-size: 12.5px !important;
+  font-size: 12px !important;
   font-weight: 650 !important;
   box-sizing: border-box;
   overflow: visible !important;
@@ -10559,24 +10730,24 @@ html[data-theme='light'] .kaos-ct-stage-col.is-tier-3 { color: #a16207; }
   transition: border-color 140ms ease, background 140ms ease, opacity 140ms ease, box-shadow 140ms ease !important;
 }
 .kaos-ct-node.is-tier-0 {
-  width: 134px !important;
-  min-width: 134px !important;
-  max-width: 134px !important;
+  width: 118px !important;
+  min-width: 118px !important;
+  max-width: 118px !important;
 }
 .kaos-ct-node.is-tier-1 {
-  width: 138px !important;
-  min-width: 138px !important;
-  max-width: 138px !important;
+  width: 126px !important;
+  min-width: 126px !important;
+  max-width: 126px !important;
 }
 .kaos-ct-node.is-tier-2 {
-  width: 162px !important;
-  min-width: 162px !important;
-  max-width: 162px !important;
+  width: 144px !important;
+  min-width: 144px !important;
+  max-width: 144px !important;
 }
 .kaos-ct-node.is-tier-3 {
-  width: 162px !important;
-  min-width: 162px !important;
-  max-width: 162px !important;
+  width: 144px !important;
+  min-width: 144px !important;
+  max-width: 144px !important;
 }
 .kaos-ct-node-icon {
   inline-size: 32px !important;
@@ -10680,7 +10851,7 @@ html[data-theme='light'] .kaos-ct-node.is-tier-3 {
 .kaos-ct-preview-card {
   position: fixed;
   z-index: 140;
-  width: 372px;
+  width: 412px;
   max-width: calc(100vw - 24px);
   max-height: calc(100vh - 88px);
   overflow-y: auto;
@@ -10890,13 +11061,13 @@ html[data-theme='light'] .kaos-ct-preview-reqs-note { color: #3c546e; }
 }
 .kaos-ct-preview-mark-row {
   display: grid;
-  grid-template-columns: 22px minmax(0, 1fr) auto;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
   align-items: center;
-  gap: 7px;
-  padding: 5px 6px;
-  border-radius: 7px;
-  background: rgba(9, 16, 28, 0.62);
-  border: 1px solid rgba(114, 168, 228, 0.16);
+  gap: 9px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(9, 16, 28, 0.68);
+  border: 1px solid rgba(114, 168, 228, 0.22);
 }
 html[data-theme='light'] .kaos-ct-preview-mark-row {
   background: #ffffff;
@@ -10906,13 +11077,13 @@ html[data-theme='light'] .kaos-ct-preview-mark-row {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 2px;
 }
 .kaos-ct-preview-mark-info strong {
-  font-size: 0.73rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: #eef5ff;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 html[data-theme='light'] .kaos-ct-preview-mark-info strong { color: #0f2034; }
 .kaos-ct-mark-qty {
@@ -12398,6 +12569,19 @@ html[data-theme='light'] .kaos-about-share-card {
   }
 }
 
+/* Shared table-row host for Encyclopedia Bosses / NPCs / Monsters with verified C6 scenery */
+tr.kaos-enc-loc-row {
+  position: relative;
+  clip-path: inset(0);
+}
+tr.kaos-enc-loc-row td {
+  position: static;
+}
+tr.kaos-enc-loc-row td > *:not(.kaos-loc-backdrop) {
+  position: relative;
+  z-index: 1;
+}
+
 @media (max-width: 760px) {
   .kaos-about-identity-hero,
   .kaos-about-principles-grid,
@@ -12713,6 +12897,10 @@ html[data-theme='light'] .kaos-embed-interactive-box {
   min-width: 0;
 }
 
+.kaos-race-card[data-race-id="Todas"] .kaos-race-card-copy {
+  max-width: 100%;
+}
+
 .kaos-race-card-name {
   display: inline-flex;
   align-items: center;
@@ -12725,6 +12913,9 @@ html[data-theme='light'] .kaos-embed-interactive-box {
 }
 
 .kaos-race-selected-pip {
+  margin-inline-start: 5px;
+  vertical-align: middle;
+  line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -12836,14 +13027,39 @@ html[data-theme='light'] .kaos-class-topbar {
 
 .kaos-class-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.95fr) minmax(0, 1.05fr);
-  gap: 16px;
-  padding: 16px;
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 1.04fr) minmax(0, 1fr);
+  gap: 14px;
+  padding: 14px 16px;
   border-radius: 0;
   border: 0;
   background: transparent;
   box-shadow: none;
-  align-items: stretch;
+  align-items: start;
+}
+
+.kaos-class-hero.is-no-reqs {
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+}
+
+.kaos-class-hero-center.is-reqs-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 54px;
+}
+
+.kaos-class-hero-center.is-reqs-col .kaos-ct-preview-reqs {
+  width: 100%;
+}
+
+@media (max-width: 1080px) {
+  .kaos-class-hero,
+  .kaos-class-hero.is-no-reqs {
+    grid-template-columns: 1fr;
+  }
+  .kaos-class-hero-center.is-reqs-col {
+    padding-top: 0;
+  }
 }
 
 html[data-theme='light'] .kaos-class-hero {
@@ -12995,11 +13211,16 @@ html[data-theme='light'] .kaos-class-attr-cell dd {
 .kaos-class-hero-right {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 10px;
   padding: 12px 14px;
   border-radius: 10px;
   border: 1px solid rgba(112, 168, 224, 0.18);
   background: rgba(12, 20, 34, 0.68);
+}
+
+.kaos-class-hero-right .kaos-ct-preview-reqs {
+  margin-top: 2px;
 }
 
 html[data-theme='light'] .kaos-class-hero-right {
@@ -13659,7 +13880,8 @@ html[data-theme='light'] .kaos-footer-share-btn {
 
 @media (max-width: 720px) {
   .kaos-footer-right-group {
-    width: 100%;
+    width: auto;
+    align-self: stretch;
     justify-content: space-between;
     margin-top: 8px;
   }
@@ -14451,5 +14673,1433 @@ html[data-theme='light'] .kaos-ev2-mat-copy small { color: #8c5c0c; }
     animation: none !important;
     transition: none !important;
     transform: none !important;
+  }
+}
+
+/* ============================================================================
+   KAOS Unified Visual Components — QuestIcon, RaceIcon & AttributeBadge
+   ============================================================================ */
+.kaos-quest-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.kaos-quest-icon-img {
+  display: block;
+  object-fit: contain;
+  image-rendering: auto;
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+
+.kaos-quest-icon-wrap.is-special .kaos-quest-icon-img {
+  border: 1px solid rgba(232, 189, 98, 0.8);
+  box-shadow: 0 0 0 1px rgba(232, 189, 98, 0.22);
+}
+
+.kaos-race-chip.is-unknown {
+  padding: 2px 8px;
+  color: #fbbf24;
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.kaos-quest-icon-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--kaos-ink, #e8f1fb);
+}
+
+/* RaceIcon & RaceBadgeList */
+.kaos-race-list {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  vertical-align: middle;
+}
+
+.kaos-race-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px 2px 3px;
+  border-radius: 999px;
+  background: rgba(16, 28, 46, 0.85);
+  border: 1px solid rgba(116, 168, 224, 0.28);
+  color: #dce9f8;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.kaos-race-chip.is-compact {
+  padding: 1px 6px 1px 2px;
+  font-size: 0.71rem;
+}
+
+.kaos-race-chip:not(.has-label) {
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.kaos-race-chip.is-all {
+  padding: 2px 8px;
+  color: #a6bed8;
+  border-color: rgba(116, 168, 224, 0.22);
+}
+
+.kaos-race-chip-img {
+  display: block;
+  border-radius: 5px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.kaos-race-all-text {
+  font-size: 0.75rem;
+  color: #b4c8e0;
+  margin-left: 2px;
+}
+
+/* AttributeIcon, AttributeBadge & RichAttributeText */
+.kaos-attr-icon {
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
+  border-radius: 3px;
+  image-rendering: auto;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.42);
+}
+
+.kaos-attr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px 2px 3px;
+  border-radius: 6px;
+  background: rgba(15, 25, 42, 0.84);
+  border: 1px solid rgba(114, 164, 220, 0.28);
+  color: #e4effc;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.kaos-attr-badge.tone-positive {
+  border-color: rgba(52, 211, 153, 0.42);
+  background: rgba(14, 46, 36, 0.76);
+  color: #86efac;
+}
+
+.kaos-attr-badge.tone-negative {
+  border-color: rgba(248, 113, 113, 0.42);
+  background: rgba(54, 18, 24, 0.76);
+  color: #fca5a5;
+}
+
+.kaos-attr-code {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.kaos-attr-val {
+  font-weight: 800;
+}
+
+.kaos-attr-suffix {
+  font-size: 0.72rem;
+  opacity: 0.86;
+}
+
+.kaos-rich-attr-text {
+  display: inline;
+  line-height: 1.5;
+}
+
+.kaos-attr-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  padding: 1px 5px 1px 2px;
+  margin: 0 2px;
+  border-radius: 5px;
+  background: rgba(15, 25, 42, 0.72);
+  border: 1px solid rgba(114, 164, 220, 0.22);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.kaos-attr-inline.tone-positive {
+  background: rgba(14, 46, 36, 0.68);
+  border-color: rgba(52, 211, 153, 0.36);
+  color: #86efac;
+}
+
+.kaos-attr-inline.tone-negative {
+  background: rgba(54, 18, 24, 0.68);
+  border-color: rgba(248, 113, 113, 0.36);
+  color: #fca5a5;
+}
+
+.kaos-attr-inline-text {
+  white-space: nowrap;
+}
+
+/* Light Theme Compatibility for QuestIcon, RaceIcon & AttributeBadge */
+html[data-theme='light'] .kaos-quest-icon-label {
+  color: #13253a;
+}
+
+html[data-theme='light'] .kaos-race-chip {
+  background: #f0f5fb;
+  border-color: #c2d3e6;
+  color: #152b42;
+}
+
+html[data-theme='light'] .kaos-race-chip.is-all {
+  color: #415b76;
+}
+
+html[data-theme='light'] .kaos-race-all-text {
+  color: #36506b;
+}
+
+html[data-theme='light'] .kaos-attr-badge,
+html[data-theme='light'] .kaos-attr-inline {
+  background: #eff4fa;
+  border-color: #c2d2e4;
+  color: #152b42;
+}
+
+html[data-theme='light'] .kaos-attr-badge.tone-positive,
+html[data-theme='light'] .kaos-attr-inline.tone-positive {
+  background: #e5f7ee;
+  border-color: #8ed8b4;
+  color: #14633c;
+}
+
+html[data-theme='light'] .kaos-attr-badge.tone-negative,
+html[data-theme='light'] .kaos-attr-inline.tone-negative {
+  background: #fdecec;
+  border-color: #ebb0b0;
+  color: #9e1f1f;
+}
+
+/* ============================================================================
+ * KAOS LOCATION BACKDROP SYSTEM (Global Design Tokens — ADR-043)
+ * Single reusable panoramic Interlude C6 scenery layer for Quests, Steps,
+ * NPCs, Monsters, Raid/Grand Bosses, Dungeons, Teleports, Cities & Smart Farm.
+ * ============================================================================ */
+:root {
+  --kaos-loc-row-start: 41%;
+  --kaos-loc-row-opacity: 0.72;
+  --kaos-loc-step-opacity: 0.64;
+  --kaos-loc-card-opacity: 0.56;
+  --kaos-loc-hero-opacity: 0.52;
+  --kaos-loc-mask-row: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.24) 18%, rgba(0, 0, 0, 0.78) 54%, #000 100%);
+  --kaos-loc-mask-step: linear-gradient(90deg, rgba(0, 0, 0, 0) 10%, rgba(0, 0, 0, 0.16) 34%, rgba(0, 0, 0, 0.72) 68%, #000 100%);
+  --kaos-loc-mask-card: linear-gradient(90deg, rgba(0, 0, 0, 0) 14%, rgba(0, 0, 0, 0.22) 42%, rgba(0, 0, 0, 0.76) 76%, #000 100%);
+  --kaos-loc-mask-hero: linear-gradient(90deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.42) 38%, rgba(0, 0, 0, 0.84) 76%, #000 100%);
+}
+
+html[data-theme='light'] {
+  --kaos-loc-row-opacity: 0.42;
+  --kaos-loc-step-opacity: 0.36;
+  --kaos-loc-card-opacity: 0.34;
+  --kaos-loc-hero-opacity: 0.34;
+}
+
+.kaos-loc-host {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.kaos-loc-host > *:not(.kaos-loc-backdrop) {
+  position: relative;
+  z-index: 1;
+}
+
+.kaos-loc-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  border-radius: inherit;
+  user-select: none;
+}
+
+.kaos-loc-backdrop-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  filter: saturate(1.08) contrast(1.04);
+  transition: opacity 180ms ease;
+}
+
+/* Variant 1: Continuous Quest Catalog Table Row (starts at Localização -> Progresso)
+ * Vertical 4px inset + subtle separator ensures consecutive rows never visually merge. */
+.kaos-loc-backdrop.is-table-row {
+  inset: 4px 0 4px var(--kaos-loc-row-start);
+  border-radius: 0 8px 8px 0;
+  opacity: var(--kaos-loc-row-opacity);
+  -webkit-mask-image: var(--kaos-loc-mask-row);
+  mask-image: var(--kaos-loc-mask-row);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -1px 0 rgba(0, 0, 0, 0.48);
+}
+
+/* Variant 2: Quest Individual Step Card (right panoramic fade matching L2Tools reference) */
+.kaos-loc-backdrop.is-step-card {
+  inset: 0;
+  opacity: var(--kaos-loc-step-opacity);
+  -webkit-mask-image: var(--kaos-loc-mask-step);
+  mask-image: var(--kaos-loc-mask-step);
+}
+
+/* Variant 3: Entity / NPC / Monster / Boss / Dungeon / City Cards & Rows */
+.kaos-loc-backdrop.is-entity-card,
+.kaos-loc-backdrop.is-teleport-stop,
+.kaos-loc-backdrop.is-farm-card {
+  inset: 0;
+  opacity: var(--kaos-loc-card-opacity);
+  -webkit-mask-image: var(--kaos-loc-mask-card);
+  mask-image: var(--kaos-loc-mask-card);
+}
+
+/* Variant 4: Hero Panel / Modal Header Backdrop */
+.kaos-loc-backdrop.is-hero-panel {
+  inset: 0;
+  opacity: var(--kaos-loc-hero-opacity);
+  -webkit-mask-image: var(--kaos-loc-mask-hero);
+  mask-image: var(--kaos-loc-mask-hero);
+}
+
+/* Shared table-row host for Encyclopedia Bosses / NPCs / Monsters with verified C6 scenery */
+tr.kaos-enc-loc-row {
+  position: relative;
+  clip-path: inset(0);
+}
+tr.kaos-enc-loc-row td {
+  position: static;
+}
+tr.kaos-enc-loc-row td > *:not(.kaos-loc-backdrop) {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --kaos-loc-row-start: 28%;
+  }
+  .kaos-loc-backdrop.is-step-card {
+    opacity: 0.44;
+    -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 4%, rgba(0, 0, 0, 0.22) 45%, #000 100%);
+    mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 4%, rgba(0, 0, 0, 0.22) 45%, #000 100%);
+  }
+  html[data-theme='light'] .kaos-loc-backdrop.is-step-card {
+    opacity: 0.28;
+  }
+}
+
+/* ============================================================================
+   KAOS SCENIC HERO HEADER (L2Servera Reference Pilot — Skills & Classes C6)
+   Full-bleed panoramic illustration + seamless bottom dissolve + overlapping container
+   ============================================================================ */
+.kaos-skills-page.is-scenic-hero {
+  position: relative;
+  padding-top: 0;
+}
+
+.kaos-scenic-hero {
+  position: absolute;
+  top: -16px;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  height: clamp(480px, 34vw, 680px);
+  overflow: hidden;
+  background: #070d18;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.kaos-scenic-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  transform: translateZ(0);
+}
+
+.kaos-scenic-hero-fade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.14) 0%,
+    rgba(7, 13, 24, 0) 16%,
+    rgba(7, 13, 24, 0.04) 56%,
+    rgba(7, 13, 24, 0.54) 80%,
+    rgba(7, 13, 24, 0.92) 94%,
+    #070d18 100%
+  );
+}
+
+.kaos-scenic-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.kaos-scenic-hero-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px 5px 12px;
+  border-radius: 10px;
+  flex: 1 1 320px;
+  max-width: 480px;
+  background: rgba(8, 15, 29, 0.72);
+  border: 1px solid rgba(244, 201, 93, 0.34);
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.kaos-scenic-hero-search:focus-within {
+  border-color: rgba(244, 201, 93, 0.78);
+  background: rgba(8, 15, 29, 0.88);
+}
+
+.kaos-scenic-hero-search-ico {
+  color: #f4c95d;
+  flex-shrink: 0;
+}
+
+.kaos-scenic-hero-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #f8fafc;
+  font-size: 0.82rem;
+  padding: 4px 0;
+}
+
+.kaos-scenic-hero-search input::placeholder {
+  color: rgba(203, 213, 225, 0.78);
+}
+
+.kaos-scenic-hero-search-go {
+  border: 1px solid rgba(244, 201, 93, 0.55);
+  background: rgba(244, 201, 93, 0.18);
+  color: #fde68a;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.kaos-scenic-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.kaos-scenic-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #e2e8f0;
+  background: rgba(8, 15, 29, 0.68);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+}
+
+.kaos-scenic-hero-pill:hover {
+  border-color: rgba(244, 201, 93, 0.65);
+  color: #fde68a;
+  background: rgba(12, 22, 42, 0.86);
+}
+
+.kaos-scenic-hero-pill.is-primary {
+  border-color: rgba(244, 201, 93, 0.58);
+  background: rgba(244, 201, 93, 0.18);
+  color: #fde68a;
+}
+
+/* Inline Global Search in Top Navbar (between KAOS WIKI brand and Wiki nav) */
+.portal-video-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1920 / 620;
+  max-height: 440px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #04060c;
+  border: 1px solid rgba(229, 184, 87, 0.3);
+  box-shadow: 0 20px 54px rgba(4, 9, 20, 0.55);
+}
+
+.portal-video-hero-media {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  background: #04060c;
+}
+
+.portal-video-hero-controls {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  gap: 8px;
+  z-index: 4;
+}
+
+.portal-video-ctrl-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 213, 122, 0.42);
+  background: rgba(7, 11, 20, 0.78);
+  color: #f8fafc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.portal-video-ctrl-btn:hover {
+  background: rgba(229, 184, 87, 0.24);
+  border-color: rgba(246, 213, 122, 0.8);
+}
+
+.kaos-header-inline-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 9px;
+  background: rgba(15, 25, 44, 0.78);
+  border: 1px solid rgba(114, 168, 228, 0.28);
+  width: clamp(190px, 18vw, 280px);
+  color: #94a3b8;
+  transition: border-color 140ms ease, background 140ms ease, box-shadow 140ms ease;
+}
+
+.kaos-header-search-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: min(440px, 86vw);
+  z-index: 9000;
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(10, 16, 28, 0.98);
+  border: 1px solid rgba(229, 184, 87, 0.36);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.72);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow: hidden;
+}
+
+.kaos-header-search-list {
+  max-height: min(360px, 60vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244, 201, 93, 0.55) rgba(15, 23, 42, 0.55);
+}
+
+.kaos-header-search-list::-webkit-scrollbar {
+  width: 7px;
+}
+
+.kaos-header-search-list::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.55);
+  border-radius: 999px;
+}
+
+.kaos-header-search-list::-webkit-scrollbar-thumb {
+  background: rgba(244, 201, 93, 0.52);
+  border-radius: 999px;
+}
+
+.kaos-header-search-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 201, 93, 0.8);
+}
+
+.kaos-header-search-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #f1f5f9;
+  text-align: left;
+  cursor: pointer;
+  transition: background 110ms ease;
+}
+
+.kaos-header-search-item:hover,
+.kaos-header-search-item.is-active {
+  background: rgba(229, 184, 87, 0.14);
+}
+
+.kaos-header-search-kind {
+  flex: 0 0 auto;
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  color: #f4c95d;
+  border: 1px solid rgba(244, 201, 93, 0.28);
+}
+
+.kaos-header-search-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 1px;
+}
+
+.kaos-header-search-main strong {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kaos-header-search-main small {
+  font-size: 0.71rem;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kaos-header-search-all {
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 0 0 8px 8px;
+  background: transparent;
+  color: #f4c95d;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.kaos-header-search-all:hover {
+  background: rgba(244, 201, 93, 0.1);
+}
+
+.kaos-header-search-empty {
+  padding: 12px 10px;
+  font-size: 0.78rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+html[data-theme='light'] .kaos-header-search-dropdown {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.16);
+}
+
+html[data-theme='light'] .kaos-header-search-item {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .kaos-header-search-main strong {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .kaos-header-search-kind {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+.kaos-header-inline-search:focus-within {
+  border-color: rgba(244, 201, 93, 0.65);
+  background: rgba(10, 18, 34, 0.94);
+  color: #f4c95d;
+  box-shadow: 0 0 0 2px rgba(244, 201, 93, 0.14);
+}
+
+.kaos-header-inline-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #f1f5f9;
+  font-size: 0.78rem;
+  padding: 1px 0;
+}
+
+.kaos-header-inline-search input::placeholder {
+  color: rgba(148, 163, 184, 0.82);
+}
+
+html[data-theme='light'] .portal-video-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1920 / 620;
+  max-height: 440px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #04060c;
+  border: 1px solid rgba(229, 184, 87, 0.3);
+  box-shadow: 0 20px 54px rgba(4, 9, 20, 0.55);
+}
+
+.portal-video-hero-media {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  background: #04060c;
+}
+
+.portal-video-hero-controls {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  gap: 8px;
+  z-index: 4;
+}
+
+.portal-video-ctrl-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 213, 122, 0.42);
+  background: rgba(7, 11, 20, 0.78);
+  color: #f8fafc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.portal-video-ctrl-btn:hover {
+  background: rgba(229, 184, 87, 0.24);
+  border-color: rgba(246, 213, 122, 0.8);
+}
+
+.kaos-header-inline-search {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+html[data-theme='light'] .kaos-header-inline-search input {
+  color: #0f172a;
+}
+
+@media (max-width: 1120px) {
+  .portal-video-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1920 / 620;
+  max-height: 440px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #04060c;
+  border: 1px solid rgba(229, 184, 87, 0.3);
+  box-shadow: 0 20px 54px rgba(4, 9, 20, 0.55);
+}
+
+.portal-video-hero-media {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  background: #04060c;
+}
+
+.portal-video-hero-controls {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  gap: 8px;
+  z-index: 4;
+}
+
+.portal-video-ctrl-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 213, 122, 0.42);
+  background: rgba(7, 11, 20, 0.78);
+  color: #f8fafc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.portal-video-ctrl-btn:hover {
+  background: rgba(229, 184, 87, 0.24);
+  border-color: rgba(246, 213, 122, 0.8);
+}
+
+.kaos-header-inline-search {
+    display: none;
+  }
+}
+
+.kaos-skills-page.is-scenic-hero > .kaos-content-container {
+  position: relative;
+  z-index: 4;
+  margin-top: 12px;
+  background: rgba(9, 16, 29, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(148, 190, 238, 0.26);
+  box-shadow: 0 -16px 52px rgba(4, 9, 20, 0.52);
+}
+
+html[data-theme='light'] .kaos-skills-page.is-scenic-hero > .kaos-content-container {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[data-theme='light'] .kaos-scenic-hero {
+  background: #f4f7fb;
+}
+
+html[data-theme='light'] .kaos-scenic-hero-fade {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(7, 13, 24, 0.12) 0%,
+      rgba(7, 13, 24, 0) 24%,
+      rgba(244, 247, 251, 0.12) 66%,
+      rgba(244, 247, 251, 0.86) 88%,
+      #f4f7fb 100%
+    );
+}
+
+.kaos-qe-shell.is-top-aligned,
+.kaos-sets-page.is-top-aligned,
+.companion-page.is-top-aligned {
+  padding-top: 12px;
+}
+
+.kaos-qe-shell.is-top-aligned > .kaos-content-container,
+.kaos-sets-page.is-top-aligned > .kaos-content-container,
+.companion-page.is-top-aligned > .kaos-content-container {
+  margin-top: 0;
+}
+
+@media (max-width: 900px) {
+  .kaos-scenic-hero {
+    height: 240px;
+  }
+  .kaos-scenic-hero-bg {
+    background-position: 78% top;
+  }
+  .kaos-skills-page.is-scenic-hero > .kaos-content-container {
+    margin-top: 10px;
+  }
+}
+
+/* ==========================================================================
+   /portal — KAOS WIKI Interlude C6 (Dion Gate 3:1 Scenic Hero)
+   Scoped exclusively to .portal-page.is-scenic-hero (zero impact on other pages)
+   ========================================================================== */
+.portal-page.is-scenic-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-top: 0;
+}
+
+.kaos-scenic-hero.is-portal-dion {
+  height: clamp(480px, 34vw, 680px);
+  background: #070d18;
+}
+
+.kaos-scenic-hero-bg.is-portal-dion {
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.kaos-scenic-hero-fade.is-portal-dion {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.10) 0%,
+    rgba(7, 13, 24, 0) 14%,
+    rgba(7, 13, 24, 0.03) 54%,
+    rgba(7, 13, 24, 0.48) 78%,
+    rgba(7, 13, 24, 0.90) 93%,
+    #070d18 100%
+  );
+}
+
+.portal-scenic-body {
+  position: relative;
+  z-index: 4;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.portal-command-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(148, 190, 238, 0.16);
+}
+
+.portal-command-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 660px;
+  padding: 8px 12px 8px 14px;
+  border-radius: 11px;
+  background: rgba(8, 15, 29, 0.78);
+  border: 1px solid rgba(244, 201, 93, 0.36);
+  transition: border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
+}
+
+.portal-command-search:focus-within {
+  border-color: rgba(244, 201, 93, 0.82);
+  background: rgba(8, 15, 29, 0.94);
+  box-shadow: 0 0 0 3px rgba(244, 201, 93, 0.14);
+}
+
+.portal-command-search-ico {
+  color: #f4c95d;
+  flex-shrink: 0;
+}
+
+.portal-command-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #f8fafc;
+  font-size: 0.9rem;
+  padding: 2px 0;
+}
+
+.portal-command-search input::placeholder {
+  color: rgba(203, 213, 225, 0.78);
+}
+
+.portal-command-clear {
+  border: 0;
+  background: rgba(148, 163, 184, 0.18);
+  color: #e2e8f0;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portal-command-clear:hover {
+  background: rgba(244, 201, 93, 0.28);
+  color: #fde68a;
+}
+
+.portal-command-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 9000;
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(10, 16, 28, 0.98);
+  border: 1px solid rgba(229, 184, 87, 0.38);
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.74);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.portal-command-status {
+  padding: 12px 14px;
+  font-size: 0.84rem;
+  color: #cbd5e1;
+}
+
+.portal-command-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.portal-command-shortcuts .kaos-scenic-hero-pill {
+  cursor: pointer;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+}
+
+/* Light theme support exclusively for /portal scenic hero */
+html[data-theme='light'] .kaos-scenic-hero.is-portal-dion {
+  background: #f4f7fb;
+}
+
+html[data-theme='light'] .kaos-scenic-hero-fade.is-portal-dion {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.08) 0%,
+    rgba(7, 13, 24, 0) 20%,
+    rgba(244, 247, 251, 0.14) 64%,
+    rgba(244, 247, 251, 0.88) 88%,
+    #f4f7fb 100%
+  );
+}
+
+html[data-theme='light'] .portal-scenic-body {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+html[data-theme='light'] .portal-command-bar {
+  border-bottom-color: rgba(15, 23, 42, 0.10);
+}
+
+html[data-theme='light'] .portal-command-search {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(180, 128, 28, 0.38);
+}
+
+html[data-theme='light'] .portal-command-search:focus-within {
+  background: #ffffff;
+  border-color: #b45309;
+  box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.12);
+}
+
+html[data-theme='light'] .portal-command-search-ico {
+  color: #b45309;
+}
+
+html[data-theme='light'] .portal-command-search input {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .portal-command-search input::placeholder {
+  color: #64748b;
+}
+
+html[data-theme='light'] .portal-command-dropdown {
+  background: #ffffff;
+  border-color: rgba(180, 128, 28, 0.32);
+  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.16);
+}
+
+html[data-theme='light'] .portal-command-status {
+  color: #475569;
+}
+
+html[data-theme='light'] .portal-command-shortcuts .kaos-scenic-hero-pill {
+  background: rgba(248, 250, 252, 0.94);
+  color: #1e293b;
+  border-color: rgba(15, 23, 42, 0.16);
+}
+
+html[data-theme='light'] .portal-command-shortcuts .kaos-scenic-hero-pill:hover {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: rgba(180, 128, 28, 0.55);
+}
+
+html[data-theme='light'] .portal-command-shortcuts .kaos-scenic-hero-pill.is-primary {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: rgba(180, 128, 28, 0.55);
+}
+
+/* Mobile responsiveness for /portal scenic hero */
+@media (max-width: 900px) {
+  .kaos-scenic-hero.is-portal-dion {
+    height: 240px;
+  }
+  .kaos-scenic-hero-bg.is-portal-dion {
+    background-position: 2% top;
+  }
+  .portal-scenic-body {
+    margin-top: 10px;
+    padding: 0;
+  }
+}
+
+/* ==========================================================================
+   /quests — QUESTS Interlude C6 (4K 3:1 Scenic Hero)
+   Scoped exclusively to .kaos-qe-shell.is-scenic-hero
+   ========================================================================== */
+.kaos-qe-shell.is-scenic-hero {
+  position: relative;
+}
+
+.kaos-scenic-hero.is-quests-c6 {
+  height: clamp(480px, 34vw, 680px);
+  background: #070d18;
+}
+
+.kaos-scenic-hero-bg.is-quests-c6 {
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.kaos-scenic-hero-fade.is-quests-c6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.06) 0%,
+    rgba(7, 13, 24, 0) 16%,
+    rgba(7, 13, 24, 0.02) 56%,
+    rgba(7, 13, 24, 0.42) 80%,
+    rgba(7, 13, 24, 0.88) 94%,
+    #070d18 100%
+  );
+}
+
+.kaos-qe-shell.is-scenic-hero > .kaos-content-container {
+  position: relative;
+  z-index: 4;
+  margin-top: 12px;
+  background: rgba(9, 16, 29, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(148, 190, 238, 0.26);
+  box-shadow: 0 -16px 52px rgba(4, 9, 20, 0.52);
+}
+
+html[data-theme='light'] .kaos-scenic-hero.is-quests-c6 {
+  background: #f4f7fb;
+}
+
+html[data-theme='light'] .kaos-scenic-hero-fade.is-quests-c6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.06) 0%,
+    rgba(7, 13, 24, 0) 22%,
+    rgba(244, 247, 251, 0.10) 64%,
+    rgba(244, 247, 251, 0.84) 88%,
+    #f4f7fb 100%
+  );
+}
+
+html[data-theme='light'] .kaos-qe-shell.is-scenic-hero > .kaos-content-container {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (max-width: 900px) {
+  .kaos-scenic-hero.is-quests-c6 {
+    height: 240px;
+  }
+  .kaos-scenic-hero-bg.is-quests-c6 {
+    background-position: 2% top;
+  }
+  .kaos-qe-shell.is-scenic-hero > .kaos-content-container {
+    margin-top: 10px;
+  }
+}
+
+/* ==========================================================================
+   /special-abilities & /sets — 4K 3:1 Scenic Heroes
+   Scoped exclusively to .kaos-sets-page.is-scenic-hero
+   ========================================================================== */
+.kaos-sets-page.is-scenic-hero {
+  position: relative;
+}
+
+.kaos-scenic-hero.is-special-abilities-c6,
+.kaos-scenic-hero.is-armor-sets-c6 {
+  height: clamp(480px, 34vw, 680px);
+  background: #070d18;
+}
+
+.kaos-scenic-hero-bg.is-special-abilities-c6,
+.kaos-scenic-hero-bg.is-armor-sets-c6 {
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.kaos-scenic-hero-fade.is-special-abilities-c6,
+.kaos-scenic-hero-fade.is-armor-sets-c6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.06) 0%,
+    rgba(7, 13, 24, 0) 16%,
+    rgba(7, 13, 24, 0.02) 56%,
+    rgba(7, 13, 24, 0.42) 80%,
+    rgba(7, 13, 24, 0.88) 94%,
+    #070d18 100%
+  );
+}
+
+.kaos-sets-page.is-scenic-hero > .kaos-content-container {
+  position: relative;
+  z-index: 4;
+  margin-top: 12px;
+  background: rgba(9, 16, 29, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(148, 190, 238, 0.26);
+  box-shadow: 0 -16px 52px rgba(4, 9, 20, 0.52);
+}
+
+html[data-theme='light'] .kaos-scenic-hero.is-special-abilities-c6,
+html[data-theme='light'] .kaos-scenic-hero.is-armor-sets-c6 {
+  background: #f4f7fb;
+}
+
+html[data-theme='light'] .kaos-scenic-hero-fade.is-special-abilities-c6,
+html[data-theme='light'] .kaos-scenic-hero-fade.is-armor-sets-c6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.06) 0%,
+    rgba(7, 13, 24, 0) 22%,
+    rgba(244, 247, 251, 0.10) 64%,
+    rgba(244, 247, 251, 0.84) 88%,
+    #f4f7fb 100%
+  );
+}
+
+html[data-theme='light'] .kaos-sets-page.is-scenic-hero > .kaos-content-container {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (max-width: 900px) {
+  .kaos-scenic-hero.is-special-abilities-c6,
+  .kaos-scenic-hero.is-armor-sets-c6 {
+    height: 240px;
+  }
+  .kaos-scenic-hero-bg.is-special-abilities-c6,
+  .kaos-scenic-hero-bg.is-armor-sets-c6 {
+    background-position: 2% top;
+  }
+  .kaos-sets-page.is-scenic-hero > .kaos-content-container {
+    margin-top: 10px;
+  }
+}
+
+/* ==========================================================================
+   /luxury & /encyclopedia — 4K 3:1 Scenic Heroes (V2 Approved)
+   Scoped exclusively to .companion-page.is-scenic-hero & .kaos-enc-page.is-scenic-hero
+   ========================================================================== */
+.companion-page.is-scenic-hero,
+.kaos-enc-page.is-scenic-hero {
+  position: relative;
+}
+
+.kaos-scenic-hero.is-luxury-c6,
+.kaos-scenic-hero.is-encyclopedia-c6 {
+  height: clamp(480px, 34vw, 680px);
+  background: #070d18;
+}
+
+.kaos-scenic-hero-bg.is-luxury-c6,
+.kaos-scenic-hero-bg.is-encyclopedia-c6 {
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.kaos-scenic-hero-fade.is-luxury-c6,
+.kaos-scenic-hero-fade.is-encyclopedia-c6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.06) 0%,
+    rgba(7, 13, 24, 0) 16%,
+    rgba(7, 13, 24, 0.02) 56%,
+    rgba(7, 13, 24, 0.42) 80%,
+    rgba(7, 13, 24, 0.88) 94%,
+    #070d18 100%
+  );
+}
+
+.companion-page.is-scenic-hero > .kaos-content-container,
+.kaos-enc-page.is-scenic-hero > .kaos-content-container {
+  position: relative;
+  z-index: 4;
+  margin-top: 12px;
+  background: rgba(9, 16, 29, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(148, 190, 238, 0.26);
+  box-shadow: 0 -16px 52px rgba(4, 9, 20, 0.52);
+}
+
+.kaos-enc-scenic-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kaos-enc-scenic-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+html[data-theme='light'] .kaos-scenic-hero.is-luxury-c6,
+html[data-theme='light'] .kaos-scenic-hero.is-encyclopedia-c6 {
+  background: #f4f7fb;
+}
+
+html[data-theme='light'] .kaos-scenic-hero-fade.is-luxury-c6,
+html[data-theme='light'] .kaos-scenic-hero-fade.is-encyclopedia-c6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 13, 24, 0.06) 0%,
+    rgba(7, 13, 24, 0) 22%,
+    rgba(244, 247, 251, 0.10) 64%,
+    rgba(244, 247, 251, 0.84) 88%,
+    #f4f7fb 100%
+  );
+}
+
+html[data-theme='light'] .companion-page.is-scenic-hero > .kaos-content-container,
+html[data-theme='light'] .kaos-enc-page.is-scenic-hero > .kaos-content-container {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[data-theme='light'] .kaos-enc-page.is-scenic-hero .kaos-enc-nav-top strong,
+html[data-theme='light'] .kaos-enc-page.is-scenic-hero .kaos-enc-scenic-meta,
+html[data-theme='light'] .kaos-enc-page.is-scenic-hero .kaos-enc-scenic-meta strong {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .kaos-enc-page.is-scenic-hero .kaos-enc-nav-desc {
+  color: #475569;
+}
+
+@media (max-width: 900px) {
+  .kaos-scenic-hero.is-luxury-c6,
+  .kaos-scenic-hero.is-encyclopedia-c6 {
+    height: 240px;
+  }
+  .kaos-scenic-hero-bg.is-luxury-c6,
+  .kaos-scenic-hero-bg.is-encyclopedia-c6 {
+    background-position: 2% top;
+  }
+  .companion-page.is-scenic-hero > .kaos-content-container,
+  .kaos-enc-page.is-scenic-hero > .kaos-content-container {
+    margin-top: 10px;
+  }
+}
+
+/* Compact single-row horizontal scroll for shared KaosStickyFilterBar on mobile (<= 768px) */
+@media (max-width: 768px) {
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] {
+    position: sticky;
+    top: var(--kaos-sticky-header-offset, 62px);
+    padding: 6px 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] .kaos-wsa-visual-strip,
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] .kaos-sets-visual-strip,
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] .kaos-luxury-visual-strip,
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] .kaos-subtype-strip {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 6px;
+    width: max-content !important;
+    min-width: 100%;
+    margin-bottom: 0;
+  }
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] .kaos-subtype-btn,
+  .kaos-filter-bar-unified[data-sticky-filter-bar='true'] button {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    inline-size: auto !important;
+    min-width: 92px;
+    padding: 6px 10px;
   }
 }

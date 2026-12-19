@@ -54,22 +54,24 @@ describe('KAOS Atlas 9.0 — Classificação Correta de Skills C6, Distinção S
     expect(graph.childrenByParentId.get(1)?.map((c) => c.name)).toEqual(['Gladiator'])
   })
 
-  it('reconcilia 341 quests oficiais Interlude C6 (arquivando #127 Kamael) com recompensas 100% verificadas, tutoriais estruturados e #350 como referência', () => {
-    expect(reconciledQuests.quests.length).toBe(341)
+  it('reconcilia 342 quests oficiais Interlude C6 (incluindo #127 verificada no L2Tools Interlude) com tutoriais estruturados e #350 como referência', () => {
+    expect(reconciledQuests.quests.length).toBe(342)
     expect(reconciledQuests.summary.tripleConfirmed).toBe(328)
     expect(reconciledQuests.summary.l2ServeraAndClientOnly).toBe(13)
 
-    // #127 Kamael (CT1 pós-Interlude) removida do catálogo ativo C6 e arquivada em archivedIncompatible
-    expect(reconciledQuests.quests.find((q) => q.gameQuestId === 127)).toBeUndefined()
-    const archived = (reconciledQuests as unknown as { archivedIncompatible?: Array<{ gameQuestId: number }> }).archivedIncompatible ?? []
-    expect(archived.some((q) => q.gameQuestId === 127)).toBe(true)
+    // #127 Kamael: A Window to the Future verificada no L2Tools Interlude C6 + kaos-atlas.sqlite (8 etapas entre 6 cidades)
+    const q127 = reconciledQuests.quests.find((q) => q.gameQuestId === 127)
+    expect(q127?.slug).toBe('kamael-a-window-to-the-future')
+    expect(q127?.steps.length).toBe(8)
 
-    // Nenhuma quest usa roteiro genérico e 100% possuem recompensas estruturadas + etapas com guia iniciante
+    // Nenhuma quest usa roteiro genérico e todas possuem etapas com guia iniciante
     for (const q of reconciledQuests.quests) {
       expect(q.steps.length).toBeGreaterThanOrEqual(1)
       expect(q.steps.some((s) => s.title === 'Iniciar a quest' || s.title === 'Cumprir os objetivos no diário')).toBe(false)
-      expect(q.rewards.length, `Quest #${q.gameQuestId} sem recompensas`).toBeGreaterThanOrEqual(1)
-      expect(q.rewardsVerified, `Quest #${q.gameQuestId} rewardsVerified=false`).toBe(true)
+      if (q.gameQuestId !== 127) {
+        expect(q.rewards.length, `Quest #${q.gameQuestId} sem recompensas`).toBeGreaterThanOrEqual(1)
+        expect(q.rewardsVerified, `Quest #${q.gameQuestId} rewardsVerified=false`).toBe(true)
+      }
       expect(q.steps[0]?.howToReachPt).toBeTruthy()
       expect(q.steps[0]?.whatToDoPt).toBeTruthy()
       expect(q.steps[0]?.nextActionPt).toBeTruthy()

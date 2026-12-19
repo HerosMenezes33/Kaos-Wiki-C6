@@ -1,10 +1,7 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
-import {
-  ContextualQuestShowcase,
-  SPECIAL_ABILITIES_CONTEXTUAL_QUESTS,
-} from '../../components/ContextualQuestShowcase'
-import { GlobalContextualHeroHeader } from '../../components/GlobalContextualHeroHeader'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import { KaosStickyFilterBar } from '../../components/tables/KaosStickyFilterBar'
 import { ItemRelationshipEngine } from '../../components/ItemRelationshipEngine'
 import {
   ContextualToolsCell,
@@ -17,7 +14,7 @@ import {
   VisualCategoryFilterStrip,
   type VisualCategoryFilterOption,
 } from '../../components/tables/KaosItemTableKit'
-import { CompactGradeFilterBar, GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
+import { CompactGradeFilterBar, GradeBadge, ItemIcon, RichAttributeText } from '../../components/visual/KaosVisualKit'
 import weaponSaJson from '../../data/weapon-sa-c6.json'
 import { resolveShortLang, type ShortLang } from '../../lib/heroAndPortalI18n'
 import { useI18n } from '../../lib/i18nContext'
@@ -368,76 +365,54 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
   }, [query, weaponType, stageFilter, locale])
 
   return (
-    <div className="kaos-sets-page" data-standard="KAOS-Visual-Hierarchy-Semantic-Standard">
-      <GlobalContextualHeroHeader
-        ariaLabel="Weapon Special Abilities C6"
-        eyebrow="LINEAGE II INTERLUDE C6"
-        title="WEAPON SPECIAL ABILITIES"
-        description={wCopy.desc}
-        searchPlaceholder={wCopy.search}
-        searchInputId="kaos-wsa-hero-search"
-        searchLabel={wCopy.search}
-        enableGlobalWikiSearch
-        onSearchSubmit={(v) => onNavigate(`/search/${encodeURIComponent(v)}`)}
-        clearLabel={wCopy.clear}
-        quickLinks={[
-          { label: 'Quest #350 Soul Crystal', href: '/quests/350', primary: true },
-          { label: 'Soul Crystal Leveling', href: '/craft/soul-crystal' },
-          { label: 'Enciclopédia C6', href: '/encyclopedia' },
-          { label: 'Simulador', href: '/simulator' },
-        ]}
-        quickLinksAriaLabel="Atalhos relacionados a Weapon Special Abilities"
-        onNavigate={onNavigate}
-        backgroundSrc="/assets/hero-banners/hero-special-abilities.webp"
-        backgroundPosition="center 20%"
-        scrimOpacity={0.72}
-        metaIndicatorsSlot={
-          <div className="kaos-hero-meta-stack">
-            <div className="kaos-hero-indicators">
-              <span><strong>{bundle.audit.baseWeaponsWithSA}</strong> {wCopy.weaponsLabel}</span>
-              <span aria-hidden="true">·</span>
-              <span><strong>{bundle.audit.totalSaVariants}</strong> {wCopy.variantsLabel}</span>
-              <span aria-hidden="true">·</span>
-              <span><strong>{bundle.audit.totalRecipesLinked}</strong> {wCopy.recipesLabel}</span>
-            </div>
-          </div>
-        }
-        rightPanelSlot={
-          <ContextualQuestShowcase
-            quests={SPECIAL_ABILITIES_CONTEXTUAL_QUESTS}
-            onNavigate={onNavigate}
-          />
-        }
-      />
-
-      <section className="kaos-sets-catalog kaos-catalog-panel" id="catalogo" aria-label="Tabela Interativa de Weapon Special Abilities C6">
-        <VisualCategoryFilterStrip
-          options={[
-            {
-              id: '',
-              label: resolveShortLang(locale) === 'en' ? 'All' : resolveShortLang(locale) === 'ru' ? 'Все' : 'Todas',
-              iconFile: 'etc_pouch_brown_i00.png',
-              count: Object.values(countsByType).reduce((sum, n) => sum + n, 0),
-              tooltip: wCopy.catHead,
-            },
-            ...WEAPON_CATEGORIES.map((cat): VisualCategoryFilterOption => ({
-              id: cat.id,
-              label: wCopy.groupLabels[cat.id] ?? cat.label,
-              iconFile: cat.repIcon,
-              canonicalId: cat.repItemId,
-              count: countsByType[cat.id] ?? 0,
-              tooltip: `${wCopy.groupLabels[cat.id] ?? cat.label} (${countsByType[cat.id] ?? 0})`,
-            })),
-          ]}
-          activeId={weaponType}
-          onSelect={(id) => {
-            setWeaponType(id as WeaponSaRecord['weaponType'] | '')
-            setPage(1)
-          }}
-          ariaLabel={wCopy.catHead}
-          iconSize={40}
-          className="kaos-wsa-visual-strip"
+    <div className="kaos-sets-page is-scenic-hero" data-standard="KAOS-Visual-Hierarchy-Semantic-Standard">
+      <header
+        className="kaos-scenic-hero is-special-abilities-c6"
+        aria-label="Special Abilities — Interlude C6"
+        data-testid="wsa-scenic-hero"
+      >
+        <h1 className="sr-only">WEAPON SPECIAL ABILITIES — LINEAGE II INTERLUDE C6</h1>
+        <div
+          className="kaos-scenic-hero-bg is-special-abilities-c6"
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-special-abilities-c6-4k.webp')" }}
+          role="img"
+          aria-label="Special Abilities — Interlude C6 (Giran Panorama)"
         />
+        <div className="kaos-scenic-hero-fade is-special-abilities-c6" aria-hidden="true" />
+      </header>
+
+      <KaosContentContainer id="catalogo" data-testid="wsa-global-container">
+        <KaosContentSection flush>
+          <section className="kaos-sets-catalog kaos-catalog-panel" aria-label="Tabela Interativa de Weapon Special Abilities C6">
+        <KaosStickyFilterBar ariaLabel={wCopy.catHead} testId="wsa-sticky-filter-bar">
+          <VisualCategoryFilterStrip
+            options={[
+              {
+                id: '',
+                label: resolveShortLang(locale) === 'en' ? 'All' : resolveShortLang(locale) === 'ru' ? 'Все' : 'Todas',
+                iconFile: 'etc_pouch_brown_i00.png',
+                count: Object.values(countsByType).reduce((sum, n) => sum + n, 0),
+                tooltip: wCopy.catHead,
+              },
+              ...WEAPON_CATEGORIES.map((cat): VisualCategoryFilterOption => ({
+                id: cat.id,
+                label: wCopy.groupLabels[cat.id] ?? cat.label,
+                iconFile: cat.repIcon,
+                canonicalId: cat.repItemId,
+                count: countsByType[cat.id] ?? 0,
+                tooltip: `${wCopy.groupLabels[cat.id] ?? cat.label} (${countsByType[cat.id] ?? 0})`,
+              })),
+            ]}
+            activeId={weaponType}
+            onSelect={(id) => {
+              setWeaponType(id as WeaponSaRecord['weaponType'] | '')
+              setPage(1)
+            }}
+            ariaLabel={wCopy.catHead}
+            iconSize={40}
+            className="kaos-wsa-visual-strip"
+          />
+        </KaosStickyFilterBar>
 
         <CompactGradeFilterBar
           title={wCopy.gradeHead}
@@ -612,7 +587,7 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
                         ) : null}
                         <strong>{variant.saName}</strong>
                       </span>
-                      <small>{variant.shortEffect || variant.effect}</small>
+                      <small><RichAttributeText text={variant.shortEffect || variant.effect} iconSize={15} locale={locale} /></small>
                     </button>
                   ) : (
                     <span className="kaos-wsa-cell-empty" aria-hidden="true">—</span>
@@ -700,7 +675,7 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
                               ) : null}
                               <strong>{w.specialAbilities[0].saName}</strong>
                             </span>
-                            <small>{w.specialAbilities[0].shortEffect || w.specialAbilities[0].effect}</small>
+                            <small><RichAttributeText text={w.specialAbilities[0].shortEffect || w.specialAbilities[0].effect} iconSize={15} locale={locale} /></small>
                           </button>
                         ) : (
                           <span className="kaos-wsa-cell-empty" aria-hidden="true">—</span>
@@ -824,7 +799,9 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
           onClose={() => setMapOpen(false)}
           onNavigate={onNavigate}
         />
-      </section>
+          </section>
+        </KaosContentSection>
+      </KaosContentContainer>
 
       {/* Pop-up Interativo SA + Item Relationship Engine */}
       <dialog

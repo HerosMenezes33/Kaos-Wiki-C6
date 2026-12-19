@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "chronicle": "Interlude C6",
-  "generatedAt": "2026-12-15T11:21:26.162Z",
+  "generatedAt": "2026-12-19T01:59:28.656Z",
   "audit": {
-    "generatedAt": "2026-12-15T11:21:26.162Z",
+    "generatedAt": "2026-12-19T01:59:28.656Z",
     "domain": "kaos-c6-reconciled",
     "sourceUrl": "https://l2-servera.com/en/kategorii/ob-igre/all-sets-intelude/",
     "fromCache": true,
@@ -332,7 +332,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.156Z"
+      "fetchedAt": "2026-12-19T01:59:28.641Z"
     },
     {
       "id": "set:devotion-set",
@@ -701,7 +701,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.157Z"
+      "fetchedAt": "2026-12-19T01:59:28.643Z"
     },
     {
       "id": "set:mithril-set",
@@ -1014,7 +1014,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.157Z"
+      "fetchedAt": "2026-12-19T01:59:28.644Z"
     },
     {
       "id": "set:brigandine-set",
@@ -1717,7 +1717,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.157Z"
+      "fetchedAt": "2026-12-19T01:59:28.644Z"
     },
     {
       "id": "set:reinforced-leather-set",
@@ -1991,7 +1991,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.157Z"
+      "fetchedAt": "2026-12-19T01:59:28.644Z"
     },
     {
       "id": "set:manticore-set",
@@ -2584,7 +2584,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.157Z"
+      "fetchedAt": "2026-12-19T01:59:28.645Z"
     },
     {
       "id": "set:knowledge-set",
@@ -2854,7 +2854,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.157Z"
+      "fetchedAt": "2026-12-19T01:59:28.645Z"
     },
     {
       "id": "set:elven-mithril-set",
@@ -3404,7 +3404,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.645Z"
     },
     {
       "id": "set:chain-mail-set",
@@ -4117,7 +4117,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.646Z"
     },
     {
       "id": "set:composite-set",
@@ -4657,7 +4657,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.647Z"
     },
     {
       "id": "set:full-plate-set",
@@ -5226,7 +5226,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.647Z"
     },
     {
       "id": "set:tempered-mithril-set",
@@ -5790,7 +5790,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.647Z"
     },
     {
       "id": "set:plated-leather-set",
@@ -6283,7 +6283,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.647Z"
     },
     {
       "id": "set:theca-leather-set",
@@ -6827,7 +6827,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.647Z"
     },
     {
       "id": "set:drake-leather-set",
@@ -7197,7 +7197,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.647Z"
     },
     {
       "id": "set:karmian-set",
@@ -7709,7 +7709,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.648Z"
     },
     {
       "id": "set:demon-set",
@@ -8162,7 +8162,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.648Z"
     },
     {
       "id": "set:divine-set",
@@ -8754,7 +8754,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.158Z"
+      "fetchedAt": "2026-12-19T01:59:28.648Z"
     },
     {
       "id": "set:heavy-zubei-set",
@@ -10001,7 +10001,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.648Z"
     },
     {
       "id": "set:light-zubei-set",
@@ -11181,7 +11181,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.648Z"
     },
     {
       "id": "set:zubei-robe-set",
@@ -12399,7 +12399,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.649Z"
     },
     {
       "id": "set:heavy-avadon-set",
@@ -13918,7 +13918,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.649Z"
     },
     {
       "id": "set:light-avadon-set",
@@ -14945,7 +14945,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.649Z"
     },
     {
       "id": "set:avadon-robe-set",
@@ -15960,7 +15960,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.649Z"
     },
     {
       "id": "set:heavy-blue-wolf-set",
@@ -17276,7 +17276,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.159Z"
+      "fetchedAt": "2026-12-19T01:59:28.650Z"
     },
     {
       "id": "set:light-blue-wolf-set",
@@ -18343,7 +18343,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.652Z"
     },
     {
       "id": "set:blue-wolf-robe-set",
@@ -19621,7 +19621,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:heavy-doom-set",
@@ -20974,7 +20974,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:light-doom-set",
@@ -22047,7 +22047,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:doom-robe-set",
@@ -23345,7 +23345,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:dark-crystal-heavy-set",
@@ -24476,7 +24476,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:dark-crystal-light-set",
@@ -25415,7 +25415,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:dark-crystal-robe-set",
@@ -26228,7 +26228,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:tallum-heavy-set",
@@ -26977,7 +26977,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.653Z"
     },
     {
       "id": "set:tallum-light-set",
@@ -27727,7 +27727,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:tallum-robe-set",
@@ -28705,7 +28705,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.160Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:nightmare-heavy-set",
@@ -29652,7 +29652,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:nightmare-light-set",
@@ -30403,7 +30403,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:nightmare-robe-set",
@@ -31153,7 +31153,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:majestic-heavy-set",
@@ -31904,7 +31904,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:majestic-light-set",
@@ -32656,7 +32656,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:majestic-robe-set",
@@ -33407,7 +33407,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:imperial-crusader-heavy-armor-set",
@@ -34303,7 +34303,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:draconic-leather-light-armor-set",
@@ -34903,7 +34903,7 @@
         "l2-servera (all-sets-intelude)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.654Z"
     },
     {
       "id": "set:major-arcana-robe-set",
@@ -35504,7 +35504,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.655Z"
     },
     {
       "id": "set:clan-oath-heavy-set",
@@ -35634,7 +35634,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.655Z"
     },
     {
       "id": "set:clan-oath-light-set",
@@ -35764,7 +35764,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.655Z"
     },
     {
       "id": "set:clan-oath-robe-set",
@@ -35894,7 +35894,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.655Z"
     },
     {
       "id": "set:apella-heavy-set",
@@ -36059,7 +36059,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.161Z"
+      "fetchedAt": "2026-12-19T01:59:28.655Z"
     },
     {
       "id": "set:apella-light-set",
@@ -36224,7 +36224,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.162Z"
+      "fetchedAt": "2026-12-19T01:59:28.656Z"
     },
     {
       "id": "set:apella-robe-set",
@@ -36389,7 +36389,7 @@
         "l2api-acis-interlude (l2_armor_sets + l2_items + l2_recipes + l2_drops)",
         "pmfun-legacy-slugs-unseal"
       ],
-      "fetchedAt": "2026-12-15T11:21:26.162Z"
+      "fetchedAt": "2026-12-19T01:59:28.656Z"
     }
   ]
 }

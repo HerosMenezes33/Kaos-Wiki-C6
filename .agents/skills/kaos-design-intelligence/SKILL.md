@@ -1,4 +1,4 @@
----
+﻿---
 name: kaos-design-intelligence
 description: KAOS Design Intelligence V2 — Coordenador oficial de Design Research, Design System medieval editorial premium, Anti-AI-Slop, Motion Intelligence, qualidade de imagens/ícones/3D, acessibilidade, performance e auditoria visual automatizada para o ecossistema KAOS.
 version: 2.0.0
@@ -37,8 +37,44 @@ node D:\Projetos\Skills\KAOS-Design-Intelligence\scripts\design-intelligence-cli
 node D:\Projetos\Skills\KAOS-Design-Intelligence\tests\validate-skill.mjs
 ```
 
-## 4. Integração Multi-Agente
+## 4. Regras Permanentes de Componentização, Quests, Raças & Atributos (ADR-042)
+
+- **Regra Permanente de Componentização:** Sempre reutilizar os componentes compartilhados do Design System em `src/components/visual/` — nunca criar versões independentes de um mesmo padrão visual.
+- **`QuestIcon` (`src/components/visual/QuestIcon.tsx`):**
+  - Classificação oficial pela natureza da quest (nunca pela recompensa): **Pergaminho de Quest** (`/assets/quests/quest-scroll.png`) para Quests de Classe, Subclass, Raid Bosses, Grand Bosses e Noblesse; **Pergaminho de Contrato** (`/assets/quests/contract-scroll.png`) para todas as demais quests.
+  - Ícones temáticos medievais padronizados (sem emojis): **Objetivos** (`/assets/quests/section-objectives.png` — bússola medieval), **Diálogos** (`/assets/quests/section-dialogs.png` — pergaminho, pena e balões) e **Recompensas** (`/assets/quests/section-rewards.png` — bolsa medieval de moedas).
+  - Páginas individuais de quests seguem obrigatoriamente a ordem lógica de 7 seções (`1. Informações Gerais` com fundo regional + busca/filtro translúcido e navegação fixa integrada → `2. Requisitos` → `3. Objetivos` → `4. Etapas e Progresso` → `5. Diálogos com NPCs` → `6. Recompensas` → `7. Localização e Mapas` ao final da página, preservando a localização resumida na listagem).
+- **`RaceIcon` & `RaceBadgeList` (`src/components/visual/RaceIcon.tsx`):** medalhões HD das 5 raças Interlude C6 (`/assets/races/race-{human,elf,dark-elf,orc,dwarf}.png`) reutilizados globalmente em restrições de quests, classes, filtros e simuladores.
+- **`AttributeIcon`, `AttributeBadge` & `RichAttributeText` (`src/components/visual/AttributeBadge.tsx`):** ícones HD Studio V2 em `/assets/attributes/statbonus_{con,dex,int,men,str,wit}.png` (originais `28×28` preservados em `originals/`) obrigatórios sempre que `CON/DEX/INT/MEN/STR/WIT` forem exibidos (Armor Sets, Armas/Armaduras, Classes, Skills, Dyes, Monstros/Bosses, Simuladores, Comparadores, Mecânicas e Artigos), preservando sinais `+`/`-`, cores semânticas e fórmulas.
+- **Recursos Monetários & Progressão:** sempre usar ícones locais verificados para Adena, Ancient Adena, CRP, SP, XP e Cristais via `CurrencyValue` / `ResourceAmount`.
+
+## 5. Integração Multi-Agente
 
 - **Canonical Root:** `D:\Projetos\Skills\KAOS-Design-Intelligence`
 - **Mirror Ativo no Projeto (Codex / Gemini / Antigravity / Orca):** `D:\Projetos\KAOS-Atlas\.agents\skills\kaos-design-intelligence\SKILL.md`
 - **Inventário Oficial:** registrado em `D:\Projetos\Skills\SKILLS-INVENTORY.json` e `D:\Obsidian\Kaos\02 - Ferramentas de Desenvolvimento\Skills\`.
+
+---
+
+## ADR-043 — KAOS Location Backdrop System (Padrão Global Permanente)
+
+- **Regra definitiva:** Uma única biblioteca de cenários (src/data/location-backdrop-catalog.json + src/lib/locationCatalog.ts), um único componente visual reutilizável (LocationBackdrop em src/components/visual/LocationBackdrop.tsx, reexportado por KaosVisualKit.tsx) e um único conjunto de design tokens em src/site-chrome.css (--kaos-loc-*) para toda a KAOS Wiki.
+- **Acervo oficial verificado:** 37 cenários panorâmicos reais do Lineage II Interlude C6 extraídos do L2Tools (D:\KAOS-Research\L2Tools\raw\), otimizados sem distorção em public/assets/locations/c6/<id>.webp (1280x576). Proibido substituir por arte genérica, IA generativa ou outra cidade.
+- **Aplicação obrigatória:**
+  - Listagem de Quests (/quests): camada contínua da coluna Localização até Progresso (ariant="table-row"), com respiro vertical (inset: 4px 0 4px) e separador de 2px entre linhas.
+  - Etapas de Quests (/quests/:slug): ariant="step-card" por etapa, resolvendo localidades distintas em quests multi-região.
+  - Expansão global: NPCs, Monstros, Raid Bosses, Grand Bosses (EntityDetailModal, MonsterAtlas, RaidBossCenter, UnifiedEncyclopedia), Dungeons/Cidades (KaosInteractiveMap), Teleports (PlannersHub) e Smart Farm (SmartFarmVisual).
+- **Localidades sem imagem verificada:** Permanecem com fundo neutro e registradas na fila oficial do Research Engine (D:\KAOS-Research\L2Tools\manifests\pending-location-scenery-queue.json).
+
+---
+
+## ADR-045 — KAOS Quest System V2 (4 Níveis Visuais + Elegibilidade Tipada)
+
+- **Componente global obrigatório (`QuestTypeIcon` em `src/components/visual/QuestIcon.tsx`):** reutilizado em listagem, filtros, páginas individuais, pré-requisitos, quests relacionadas e referências cruzadas (`ItemRelationshipEngine`, `EntityDetailModal`, `MonsterAtlas`, `RecipeDetailModal`).
+- **4 classificações visuais (prioridade estrita `1 > 2 > 3 > 4`):**
+  1. **Quests de Transferência de Classe (`class_transfer`):** `/assets/quests/quest-scroll.png?v=ref3` (72 quests: 1ª/2ª/3ª profissão C6).
+  2. **Quests Especiais (`special`):** `/assets/l2-icons/etc_royal_membership_i00.png` com borda dourada discreta `.is-special` (32 quests: Subclass, Noblesse, acesso a Grand/Raid Bosses, Soul Crystal `#350` e cadeia épica).
+  3. **Quests de Materiais (`material`):** `/assets/items/etc_lump_white_i00.png` (30 quests cujo propósito principal é craft/materiais/recipes; ícones individuais de itens preservados na coluna Recompensas).
+  4. **Quests Normais (`normal`):** `/assets/quests/contract-scroll.png?v=ref3` (207 quests).
+- **Legenda superior interativa (4 idiomas PT/EN/ES/RU):** funciona como filtro clicável independente dos 10 cards de categoria detalhada, preservando `LocationBackdrop` (ADR-043) e estado vazio limpo sem scrollbar.
+- **Elegibilidade tipada (`parseRaceEligibility` / `matchesRaceFilter`):** distingue explicitamente `universal`, `specific` e `unknown` para raça e classe; universais aparecem nos 5 filtros de raça e `unknown` nunca vaza para filtros específicos.

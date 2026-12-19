@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { ContextualShowcase, type ContextualShowcaseItem } from '../../components/ContextualShowcase'
-import { GlobalContextualHeroHeader } from '../../components/GlobalContextualHeroHeader'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import {
   CategoryFilterCard,
   type SemanticCategoryTone,
@@ -116,81 +115,6 @@ const CLASS_QUEST_CARDS: Array<{
     title: { pt: 'Subclass', en: 'Subclass', ru: 'Сабкласс', es: 'Subclase' },
     desc: { pt: "Fate's Whisper & Mimir's Elixir", en: "Fate's Whisper & Mimir's Elixir", ru: "Fate's Whisper и Mimir's Elixir", es: "Fate's Whisper y Mimir's Elixir" },
     match: (q) => SUBCLASS_IDS.has(q.id),
-  },
-]
-
-const SKILLS_HERO_SHOWCASE_ITEMS: ContextualShowcaseItem[] = [
-  {
-    id: 'skills-simulator',
-    type: 'tool',
-    tone: 'gold',
-    route: '/simulator',
-    category: { pt: 'SIMULADOR DE BUILD C6', en: 'C6 BUILD SIMULATOR', ru: 'СИМУЛЯТОР БИЛДА C6', es: 'SIMULADOR DE BUILD C6' },
-    title: {
-      pt: 'Character Simulator — Dyes, Buffs & Status Reais',
-      en: 'Character Simulator — Dyes, Buffs & Real Stats',
-      ru: 'Симулятор персонажа — Тату, бафы и статы',
-      es: 'Character Simulator — Dyes, Buffs y Stats Reales',
-    },
-    description: {
-      pt: 'Teste todas as 89 classes Interlude C6 com sets, armas com SA, dyes (+4/-4) e buffs de party em tempo real.',
-      en: 'Test all 89 Interlude C6 classes with armor sets, SA weapons, dyes (+4/-4) and party buffs live.',
-      ru: 'Тестируйте все 89 классов Interlude C6 с сетами, оружием с SA, татуировками и партийными бафами.',
-      es: 'Prueba las 89 clases de Interlude C6 con sets, armas SA, dyes (+4/-4) y buffs en tiempo real.',
-    },
-    backgroundSrc: '/assets/hero-banners/hero-simulator.webp',
-    backgroundPosition: 'center 24%',
-    resources: [
-      { canonicalId: 6622, name: "Secret Book of Giants", iconKey: 'etc_codex_of_giant_i00.png' },
-    ],
-  },
-  {
-    id: 'skills-subclass',
-    type: 'quest',
-    tone: 'orange',
-    route: '/quests/234',
-    category: { pt: 'SUBCLASS · LV. 75+', en: 'SUBCLASS · LV. 75+', ru: 'САБКЛАСС · 75+', es: 'SUBCLASS · NV. 75+' },
-    title: {
-      pt: "Fate's Whisper (#234) & Mimir's Elixir (#235)",
-      en: "Fate's Whisper (#234) & Mimir's Elixir (#235)",
-      ru: "Fate's Whisper (#234) и Mimir's Elixir (#235)",
-      es: "Fate's Whisper (#234) y Mimir's Elixir (#235)",
-    },
-    description: {
-      pt: 'Roteiro completo de Cabrio, Hallate, Kernon, Golkonda e Baium para liberar até 3 subclasses no Interlude C6.',
-      en: 'Complete Cabrio, Hallate, Kernon, Golkonda and Baium guide to unlock up to 3 subclasses in C6.',
-      ru: 'Полный маршрут по боссам Cabrio, Hallate, Kernon, Golkonda и Baium для открытия сабкласса C6.',
-      es: 'Guía completa de Cabrio, Hallate, Kernon, Golkonda y Baium para desbloquear subclases en C6.',
-    },
-    backgroundSrc: '/assets/portal-covers/cover-subclass.webp',
-    backgroundPosition: 'center 22%',
-    resources: [
-      { canonicalId: 5011, name: 'Star of Destiny', iconKey: 'etc_badge_gold_i00.png' },
-    ],
-  },
-  {
-    id: 'skills-noblesse',
-    type: 'quest',
-    tone: 'teal',
-    route: '/quests/241',
-    category: { pt: 'NOBLESSE · BARAKIEL', en: 'NOBLESSE · BARAKIEL', ru: 'НУБЛЕС · БАРАКИЭЛЬ', es: 'NOBLESSE · BARAKIEL' },
-    title: {
-      pt: 'Possessor of a Precious Soul (#241–247)',
-      en: 'Possessor of a Precious Soul (#241–247)',
-      ru: 'Possessor of a Precious Soul (#241–247)',
-      es: 'Possessor of a Precious Soul (#241–247)',
-    },
-    description: {
-      pt: 'As 4 partes da jornada Noblesse, abate do Raid Boss Barakiel e acesso oficial à Grand Olympiad.',
-      en: 'All 4 chapters of the Noblesse chain, Barakiel raid boss and Grand Olympiad unlock.',
-      ru: 'Все 4 части цепочки Нублеса, рейд на Barakiel и официальный доступ к Великой Олимпиаде.',
-      es: 'Los 4 capítulos de Noblesse, raid Barakiel y acceso oficial a la Grand Olympiad.',
-    },
-    backgroundSrc: '/assets/portal-covers/cover-noblesse.webp',
-    backgroundPosition: 'center 22%',
-    resources: [
-      { canonicalId: 7694, name: 'Noblesse Tiara', iconKey: 'accessory_noblesse_tiara_i00.png' },
-    ],
   },
 ]
 
@@ -608,83 +532,58 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
   const totalAllCategories = Object.values(categoryCounts).reduce((a, b) => a + b, 0)
 
   return (
-    <div className="module-shell kaos-skills-page" id="catalogo">
-      <GlobalContextualHeroHeader
-        ariaLabel={heroCfg?.title ?? 'Skills & Classes'}
-        eyebrow={heroCfg?.eyebrow ?? 'LINEAGE II INTERLUDE C6 · PROFISSÕES & HABILIDADES'}
-        title={heroCfg?.title ?? 'SKILLS & CLASSES'}
-        description={
-          heroCfg?.description ??
-          'Árvore interativa das 5 raças e 89 profissões C6 com habilidades por nível, custo real de SP e catálogo global.'
-        }
-        searchPlaceholder={heroCfg?.searchPlaceholder ?? 'Pesquisar classes, habilidades, IDs e spellbooks…'}
-        searchInputId="kaos-skills-hero-search"
-        searchLabel={heroCfg?.searchPlaceholder ?? 'Pesquisar na KAOS Wiki'}
-        enableGlobalWikiSearch
-        onSearchSubmit={(trimmed) => onNavigate(`/search/${encodeURIComponent(trimmed)}`)}
-        quickLinks={
-          heroCfg?.quickLinks ?? [
-            { label: 'Simulador', href: '/simulator', primary: true },
-            { label: 'Armor Sets C6', href: '/sets' },
-            { label: 'Quests de Classe', href: '/quests?category=class-1' },
-            { label: 'Luxury Shop', href: '/luxury' },
-          ]
-        }
-        quickLinksAriaLabel="Atalhos de Classes & Skills"
-        onNavigate={onNavigate}
-        backgroundSrc="/assets/hero-banners/hero-skills.webp"
-        backgroundPosition="center 20%"
-        scrimOpacity={0.68}
-        rightPanelSlot={
-          <ContextualShowcase
-            items={SKILLS_HERO_SHOWCASE_ITEMS}
-            onNavigate={onNavigate}
-            heading={
-              lang === 'en'
-                ? 'Class & Build Guides — Interlude C6'
-                : lang === 'ru'
-                  ? 'Гайды по классам — Interlude C6'
-                  : lang === 'es'
-                    ? 'Guías de Clases y Builds — Interlude C6'
-                    : 'Guias de Classes & Builds — Interlude C6'
-            }
-            autoRotateMs={12000}
-            testId="skills-hero-showcase"
-          />
-        }
-      />
-
-      {/* Horizontal 5-Card Class Evolution Quests Strip (Moved cleanly below Hero, matching /quests pattern) */}
-      <section
-        className="kaos-cat-cards-section"
-        aria-label={
-          lang === 'en'
-            ? 'Class Evolution Quests'
-            : lang === 'ru'
-              ? 'Квесты эволюции профессий'
-              : lang === 'es'
-                ? 'Quests de Evolución de Clase'
-                : 'Quests de Evolução de Classe'
-        }
-        data-testid="skills-hero-quests-panel"
+    <div className="module-shell kaos-skills-page is-scenic-hero" id="catalogo">
+      {/* L2Servera-inspired Full-Bleed Scenic Hero Header — Ivory Tower C6 Pilot (Skills & Classes) */}
+      <header
+        className="kaos-scenic-hero"
+        aria-label={heroCfg?.title ?? 'Skills & Classes'}
+        data-testid="skills-scenic-hero"
       >
-        <div className="kaos-cat-cards-grid">
-          {CLASS_QUEST_CARDS.map((card) => (
-            <CategoryFilterCard
-              key={card.id}
-              id={card.id}
-              title={card.title[lang]}
-              description={`${card.desc[lang]} · ${card.stageBadge}`}
-              count={classQuestCounts[card.id] ?? 0}
-              tone={card.tone}
-              iconItemId={card.iconId}
-              iconKey={card.iconKey}
-              onClick={() => onNavigate(`/quests?category=${card.id}`)}
-            />
-          ))}
-        </div>
-      </section>
+        <h1 className="sr-only">{heroCfg?.title ?? 'SKILLS & CLASSES — INTERLUDE C6'}</h1>
+        <div
+          className="kaos-scenic-hero-bg"
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-skills-ivory-c6.webp?v=c6tower')" }}
+          role="img"
+          aria-label="Ivory Tower — Skills & Classes Interlude C6"
+        />
+        <div className="kaos-scenic-hero-fade" aria-hidden="true" />
+      </header>
 
+      {/* KAOS Global Content Container (Raised translucent glass overlapping panoramic Ivory Tower banner) */}
+      <KaosContentContainer data-testid="skills-global-container">
+        <KaosContentSection>
+          <section
+            className="kaos-cat-cards-section"
+            aria-label={
+              lang === 'en'
+                ? 'Class Evolution Quests'
+                : lang === 'ru'
+                  ? 'Квесты эволюции профессий'
+                  : lang === 'es'
+                    ? 'Quests de Evolución de Clase'
+                    : 'Quests de Evolução de Classe'
+            }
+            data-testid="skills-hero-quests-panel"
+          >
+            <div className="kaos-cat-cards-grid">
+              {CLASS_QUEST_CARDS.map((card) => (
+                <CategoryFilterCard
+                  key={card.id}
+                  id={card.id}
+                  title={card.title[lang]}
+                  description={`${card.desc[lang]} · ${card.stageBadge}`}
+                  count={classQuestCounts[card.id] ?? 0}
+                  tone={card.tone}
+                  iconItemId={card.iconId}
+                  iconKey={card.iconKey}
+                  onClick={() => onNavigate(`/quests?category=${card.id}`)}
+                />
+              ))}
+            </div>
+          </section>
+        </KaosContentSection>
+
+        <KaosContentSection>
       {viewTab === 'skills' && (
         <form className="toolbar" role="search" onSubmit={(e) => e.preventDefault()}>
           <button
@@ -821,13 +720,15 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
           </div>
         ) : (
         <section className="kaos-ct-shell" aria-label="Árvore Evolutiva de Classes Interlude C6">
-          {/* 2. KAOS Cinematic Race Selection System */}
-          <RaceSelectionStrip
-            activeRace={activeRace}
-            raceCounts={raceCounts}
-            lang={lang}
-            onSelect={(id) => setActiveRace(id)}
-          />
+          <div className="kaos-ct-sticky-filters" data-testid="skills-sticky-filters">
+            {/* 2. KAOS Cinematic Race Selection System */}
+            <RaceSelectionStrip
+              activeRace={activeRace}
+              raceCounts={raceCounts}
+              lang={lang}
+              onSelect={(id) => setActiveRace(id)}
+            />
+          </div>
 
           {/* 3 & 4. Buscador contextual + Catálogo de Skills + Legenda das etapas evolutivas */}
           <div className="kaos-ct-search-panel">
@@ -1226,6 +1127,8 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
           </aside>
         </div>
       )}
+        </KaosContentSection>
+      </KaosContentContainer>
     </div>
   )
 }

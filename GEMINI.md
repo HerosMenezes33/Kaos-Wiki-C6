@@ -147,3 +147,8 @@ Antes de iniciar tarefas, consultar `D:/Obsidian/Kaos/Biblioteca KAOS/04 - Aplic
 ### KAOS Visual Renaissance, Design Intelligence V2 & Pipeline Permanente de Recursos (ADR-043 · Regra Permanente)
 - **Pipeline obrigatório:** `Pesquisa → Procedência → Qualidade → Tratamento → Design → Integração → Performance → Validação`.
 - **KAOS-Design-Intelligence V2:** `D:\Projetos\Skills\KAOS-Design-Intelligence` (mirror `.agents/skills/kaos-design-intelligence/SKILL.md`, validada via `tests/validate-skill.mjs`), Asset Registry (`data-engine/visual-engine/ASSET-REGISTRY.json`), KAOS 3D Engine (`scripts/kaos-3d-batch-renderer.mjs`), Motion Intelligence V2 CSS-first e certificação consolidada `data-engine/reports/kaos-visual-renaissance-certification.md`.
+
+
+### KAOS Modo Gamer, Execução Silenciosa & Dota 2 Auto-Guard (ADR-044 · Regra Permanente)
+- **Execução 100% oculta:** todas as tarefas agendadas KAOS devem usar `wscript.exe //B //Nologo "D:\KAOS-Research\KaosControl\kaos-silent-runner.vbs"` (zero janelas de terminal).
+- **Respeito a `state.json` (`mode == "gamer"`) e `dota2.exe`:** obrigatório em todos os watchdogs, scrapers e launchers KAOS (`D:\KAOS-Research\KaosControl\kaos-mode-controller.ps1` + `KAOS-Dota2-AutoGuard`).

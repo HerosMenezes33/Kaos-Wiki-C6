@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import { GradeBadge } from '../../components/visual/KaosVisualKit'
 import { KaosItemCell, KaosItemTable } from '../../components/tables/KaosItemTableKit'
 import { buildRoute } from '../../lib/router'
@@ -50,24 +51,28 @@ export function CraftAtlas({ selectedSlug, onNavigate }: CraftAtlasProps) {
 
   return (
     <div className="module-shell">
-      <nav className="companion-tabs" aria-label="Ferramentas de Craft e Planejamento" style={{ marginBottom: 8 }}>
-        <button type="button" className={`companion-tab ${activeTab === 'tree' ? 'is-active' : ''}`} aria-pressed={activeTab === 'tree'} onClick={() => setActiveTab('tree')}>
-          Árvore de Craft
-        </button>
-        <button type="button" className={`companion-tab ${activeTab === 'teleport' ? 'is-active' : ''}`} aria-pressed={activeTab === 'teleport'} onClick={() => setActiveTab('teleport')}>
-          Teleport Planner
-        </button>
-        <button type="button" className={`companion-tab ${activeTab === 'soul-crystal' ? 'is-active' : ''}`} aria-pressed={activeTab === 'soul-crystal'} onClick={() => setActiveTab('soul-crystal')}>
-          Soul Crystal Planner
-        </button>
-        <button type="button" className={`companion-tab ${activeTab === 'economics' ? 'is-active' : ''}`} aria-pressed={activeTab === 'economics'} onClick={() => setActiveTab('economics')}>
-          Shots & Cristalização
-        </button>
-        <button type="button" className={`companion-tab ${activeTab === 'market' ? 'is-active' : ''}`} aria-pressed={activeTab === 'market'} onClick={() => setActiveTab('market')}>
-          Market Center
-        </button>
-      </nav>
+      <KaosContentContainer data-testid="craft-atlas-global-container">
+        <KaosContentSection>
+          <nav className="companion-tabs" aria-label="Ferramentas de Craft e Planejamento" style={{ marginBottom: 0 }}>
+            <button type="button" className={`companion-tab ${activeTab === 'tree' ? 'is-active' : ''}`} aria-pressed={activeTab === 'tree'} onClick={() => setActiveTab('tree')}>
+              Árvore de Craft
+            </button>
+            <button type="button" className={`companion-tab ${activeTab === 'teleport' ? 'is-active' : ''}`} aria-pressed={activeTab === 'teleport'} onClick={() => setActiveTab('teleport')}>
+              Teleport Planner
+            </button>
+            <button type="button" className={`companion-tab ${activeTab === 'soul-crystal' ? 'is-active' : ''}`} aria-pressed={activeTab === 'soul-crystal'} onClick={() => setActiveTab('soul-crystal')}>
+              Soul Crystal Planner
+            </button>
+            <button type="button" className={`companion-tab ${activeTab === 'economics' ? 'is-active' : ''}`} aria-pressed={activeTab === 'economics'} onClick={() => setActiveTab('economics')}>
+              Shots & Cristalização
+            </button>
+            <button type="button" className={`companion-tab ${activeTab === 'market' ? 'is-active' : ''}`} aria-pressed={activeTab === 'market'} onClick={() => setActiveTab('market')}>
+              Market Center
+            </button>
+          </nav>
+        </KaosContentSection>
 
+        <KaosContentSection>
       {activeTab !== 'tree' ? (
         <PlannersHub mode={activeTab} onNavigate={onNavigate} />
       ) : (
@@ -249,6 +254,8 @@ export function CraftAtlas({ selectedSlug, onNavigate }: CraftAtlasProps) {
       </div>
         </>
       )}
+        </KaosContentSection>
+      </KaosContentContainer>
     </div>
   )
 }

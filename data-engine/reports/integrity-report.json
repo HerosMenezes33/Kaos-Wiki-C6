@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAt": "2026-12-15T10:27:00.310Z",
+  "checkedAt": "2026-12-19T02:50:04.950Z",
   "counts": {
     "quests": 265,
     "monsters": 38,
@@ -12,7 +12,7 @@
     "skills": 621,
     "spawnCentroidsCalibrated": 38,
     "maps": 1,
-    "assets": 1283,
+    "assets": 6459,
     "recipeIngredients": 60,
     "monsterDrops": 527,
     "monsterSpoils": 114,

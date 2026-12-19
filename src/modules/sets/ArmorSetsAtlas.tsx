@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
-import { ARMOR_SETS_SHOWCASE_ITEMS, ContextualShowcase } from '../../components/ContextualShowcase'
-import { GlobalContextualHeroHeader } from '../../components/GlobalContextualHeroHeader'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import { KaosStickyFilterBar } from '../../components/tables/KaosStickyFilterBar'
 import { GlobalFilterButton, GlobalFilterGroup, type FilterTone } from '../../components/GlobalFilterButton'
 import { FilterPaginationBar, VisualCategoryFilterStrip } from '../../components/tables/KaosItemTableKit'
 import { CompactGradeFilterBar, GradeBadge, ItemIcon, type PieceOwnershipState } from '../../components/visual/KaosVisualKit'
@@ -251,64 +251,21 @@ export function ArmorSetsAtlas({ selectedSlug, onNavigate }: ArmorSetsAtlasProps
   }
 
   return (
-    <div className="kaos-sets-page">
-      <GlobalContextualHeroHeader
-        ariaLabel={copy.title}
-        eyebrow={copy.eyebrow}
-        title={copy.title}
-        description={copy.subtitle}
-        searchPlaceholder={copy.searchPlaceholder}
-        searchInputId="kaos-sets-hero-search"
-        searchLabel={copy.searchLabel}
-        enableGlobalWikiSearch
-        onSearchSubmit={(q) => onNavigate(`/search/${encodeURIComponent(q)}`)}
-        clearLabel={copy.clear}
-        quickLinks={[
-          { label: copy.quickSim, href: '/simulator', primary: true },
-          { label: copy.quickLuxury, href: '/luxury' },
-          { label: copy.quickWorkshop, href: '/workshop' },
-          { label: copy.quickItems, href: '/items' },
-        ]}
-        quickLinksAriaLabel="Atalhos relacionados a Armor Sets C6"
-        onNavigate={onNavigate}
-        backgroundSrc="/assets/hero-banners/hero-sets.webp"
-        backgroundPosition="center 20%"
-        scrimOpacity={0.72}
-        metaIndicatorsSlot={
-          <div className="kaos-hero-meta-stack">
-            <div className="kaos-hero-indicators" aria-label="Resumo verificado da base C6">
-              <span>
-                <strong>{counts.total}</strong> {copy.indSets}
-              </span>
-              <span aria-hidden="true">·</span>
-              <span>
-                <strong>{ALL_BOSS_JEWELRY.length}</strong> {copy.bossJewelryTitle}
-              </span>
-              <span aria-hidden="true">·</span>
-              <span>
-                <strong>{counts.gradesCount}</strong> {copy.indGrades}
-              </span>
-              <span aria-hidden="true">·</span>
-              <span>
-                <strong>{counts.craftable}</strong> {copy.indCraftable}
-              </span>
-            </div>
-          </div>
-        }
-        rightPanelSlot={
-          <ContextualShowcase
-            items={ARMOR_SETS_SHOWCASE_ITEMS}
-            onNavigate={onNavigate}
-            heading={{
-              pt: 'Guias & Mecânicas de Equipamentos',
-              en: 'Equipment Guides & Mechanics',
-              ru: 'Гайды и механики экипировки',
-              es: 'Guías y Mecánicas de Equipo',
-            }}
-            testId="sets-contextual-showcase"
-          />
-        }
-      />
+    <div className="kaos-sets-page is-scenic-hero">
+      <header
+        className="kaos-scenic-hero is-armor-sets-c6"
+        aria-label={copy.title}
+        data-testid="sets-scenic-hero"
+      >
+        <h1 className="sr-only">{copy.title}</h1>
+        <div
+          className="kaos-scenic-hero-bg is-armor-sets-c6"
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-armor-sets-c6-4k.webp')" }}
+          role="img"
+          aria-label="Armor Sets & Boss Jewelry — Interlude C6 (Original Art Inspired by Giran Forge)"
+        />
+        <div className="kaos-scenic-hero-fade is-armor-sets-c6" aria-hidden="true" />
+      </header>
 
       {activeSet ? (
         <ArmorSetDetailView
@@ -328,12 +285,15 @@ export function ArmorSetsAtlas({ selectedSlug, onNavigate }: ArmorSetsAtlasProps
           onNavigate={onNavigate}
         />
       ) : (
-        <section className="kaos-sets-catalog kaos-catalog-panel" id="catalogo" aria-label="Catálogo de Armor Sets e Boss Jewelry Interlude C6">
-          <VisualCategoryFilterStrip
-            ariaLabel={copy.catTitle}
-            activeId={armorType || 'ALL'}
-            iconSize={40}
-            className="kaos-wsa-visual-strip kaos-sets-visual-strip"
+        <KaosContentContainer id="catalogo" data-testid="sets-global-container">
+          <KaosContentSection flush>
+            <section className="kaos-sets-catalog kaos-catalog-panel" aria-label="Catálogo de Armor Sets e Boss Jewelry Interlude C6">
+          <KaosStickyFilterBar ariaLabel={copy.catTitle} testId="sets-sticky-filter-bar">
+            <VisualCategoryFilterStrip
+              ariaLabel={copy.catTitle}
+              activeId={armorType || 'ALL'}
+              iconSize={40}
+              className="kaos-wsa-visual-strip kaos-sets-visual-strip"
             options={[
               {
                 id: 'ALL',
@@ -383,6 +343,7 @@ export function ArmorSetsAtlas({ selectedSlug, onNavigate }: ArmorSetsAtlasProps
               }
             }}
           />
+          </KaosStickyFilterBar>
           {armorType !== 'BossJewelry' && (
             <CompactGradeFilterBar
               title={copy.gradesTitle}
@@ -618,7 +579,9 @@ export function ArmorSetsAtlas({ selectedSlug, onNavigate }: ArmorSetsAtlasProps
               )}
             </>
           )}
-        </section>
+            </section>
+          </KaosContentSection>
+        </KaosContentContainer>
       )}
 
       <PieceRecipeModal

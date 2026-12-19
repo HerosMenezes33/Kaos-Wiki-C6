@@ -2,9 +2,11 @@ import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import { RecipePercentIcon } from '../../components/tables/KaosItemTableKit'
 import {
   AcquisitionMethodBadge,
+  EnhancedArmorIcon,
   ClanReputationAmount,
   GradeBadge,
   ItemIcon,
+  RichAttributeText,
 } from '../../components/visual/KaosVisualKit'
 import { useI18n } from '../../lib/i18nContext'
 import { buildRoute } from '../../lib/router'
@@ -138,8 +140,7 @@ export function ArmorSetCard({
           aria-label={`Ampliar imagem de ${set.nameEn}`}
           onClick={() => (onZoomSetImage ? onZoomSetImage(set) : onViewDetails(set))}
         >
-          <ItemIcon
-            entityKind="armor-piece"
+          <EnhancedArmorIcon
             canonicalId={repPiece?.itemId ?? set.slug}
             iconKey={repPiece?.iconFile}
             name={set.nameEn}
@@ -297,7 +298,7 @@ export function ArmorSetCard({
             <span className="kaos-bonus-values">
               {set.setBonuses.map((b) => (
                 <span key={b} className={isPenaltyBonus(b) ? 'is-penalty' : 'is-gain'}>
-                  {b}
+                  <RichAttributeText text={b} iconSize={17} locale={locale} />
                 </span>
               ))}
             </span>
@@ -308,7 +309,9 @@ export function ArmorSetCard({
             <span className="kaos-bonus-label">{copy.shieldBonus}:</span>
             <span className="kaos-bonus-values">
               {set.shieldBonuses.map((b) => (
-                <span key={b}>{b}</span>
+                <span key={b}>
+                  <RichAttributeText text={b} iconSize={17} locale={locale} />
+                </span>
               ))}
             </span>
           </div>
@@ -318,7 +321,9 @@ export function ArmorSetCard({
             <span className="kaos-bonus-label">{copy.enchant6Bonus}:</span>
             <span className="kaos-bonus-values">
               {set.enchantBonuses.map((b) => (
-                <span key={b}>{b}</span>
+                <span key={b}>
+                  <RichAttributeText text={b} iconSize={17} locale={locale} />
+                </span>
               ))}
             </span>
           </div>

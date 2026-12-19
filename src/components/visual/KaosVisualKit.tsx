@@ -106,6 +106,67 @@ export function ItemIcon({
 }
 
 /** Alias semântico global do Design System (Seção 12 — GameIcon) */
+export interface EnhancedArmorIconProps extends Pick<ItemIconProps, 'canonicalId' | 'iconKey' | 'name' | 'decorative'> {
+  size?: number
+}
+
+/**
+ * Pixel-perfect integer upscale of the original 32x32 Interlude C6 client icon.
+ * It preserves every source pixel and never invents or replaces artwork.
+ */
+export function EnhancedArmorIcon({
+  canonicalId,
+  iconKey,
+  name,
+  size = 64,
+  decorative = false,
+}: EnhancedArmorIconProps) {
+  const [failed, setFailed] = useState(false)
+  const cleanIcon = String(iconKey ?? '').trim().toLowerCase()
+  const safeIcon = /^[a-z0-9_]+\.png$/.test(cleanIcon) ? cleanIcon : ''
+  const enhancedUrl = safeIcon
+    ? size <= 32
+      ? `/assets/l2-icons/${safeIcon}`
+      : `/assets/armor-icons-enhanced/${size > 64 ? '4x' : '2x'}/${safeIcon}`
+    : ''
+
+  useEffect(() => {
+    setFailed(false)
+  }, [enhancedUrl])
+
+  if (!enhancedUrl || failed) {
+    return (
+      <ItemIcon
+        entityKind="armor-piece"
+        canonicalId={canonicalId}
+        iconKey={iconKey}
+        name={name}
+        size={size}
+        decorative={decorative}
+      />
+    )
+  }
+
+  return (
+    <span
+      className="kaos-enhanced-armor-icon"
+      style={{ width: size, height: size, minWidth: size, minHeight: size }}
+      title={`${name} · ícone original Interlude C6 restaurado em escala inteira`}
+    >
+      <img
+        src={enhancedUrl}
+        alt={decorative ? '' : name}
+        aria-hidden={decorative ? true : undefined}
+        width={size}
+        height={size}
+        loading="lazy"
+        decoding="async"
+        onError={() => setFailed(true)}
+      />
+    </span>
+  )
+}
+
 export { ItemIcon as GameIcon, type ItemIconProps as GameIconProps }
 
 export interface GradeBadgeProps {
@@ -761,3 +822,63 @@ export function AcquisitionMethodBadge({
     </span>
   )
 }
+
+export {
+  QuestIcon,
+  QuestTypeIcon,
+  QUEST_ICON_ASSETS,
+  QUEST_TYPE_ASSETS,
+  QUEST_SECTION_ICON_ASSETS,
+  QUEST_TYPE_ORDER,
+  CLASS_1_QUEST_IDS,
+  CLASS_2_QUEST_IDS,
+  CLASS_3_QUEST_IDS,
+  CLASS_TRANSFER_QUEST_IDS,
+  SPECIAL_QUEST_IDS,
+  MATERIAL_QUEST_IDS,
+  classifyQuestType,
+  classifyQuestIconKind,
+  type QuestType,
+  type QuestSectionIconKind,
+  type QuestIconKind,
+  type QuestTypeIconProps,
+  type QuestIconProps,
+  type QuestClassificationInput,
+} from './QuestIcon'
+
+export {
+  RaceIcon,
+  RaceBadgeList,
+  RACE_ICON_ASSETS,
+  ALL_C6_RACES,
+  normalizeRaceId,
+  parseRaceList,
+  parseRaceEligibility,
+  matchesRaceFilter,
+  type RaceId,
+  type RaceEligibilityStatus,
+  type RaceEligibilityInput,
+  type ParsedRaceEligibility,
+  type RaceIconProps,
+  type RaceBadgeListProps,
+} from './RaceIcon'
+
+export {
+  AttributeIcon,
+  AttributeBadge,
+  RichAttributeText,
+  BASE_ATTRIBUTE_KEYS,
+  BASE_ATTRIBUTE_ASSETS,
+  normalizeBaseAttribute,
+  type BaseAttributeKey,
+  type AttributeIconProps,
+  type AttributeBadgeProps,
+  type RichAttributeTextProps,
+} from './AttributeBadge'
+
+export {
+  LocationBackdrop,
+  useResolvedLocationBackdrop,
+  type LocationBackdropProps,
+  type LocationBackdropVariant,
+} from './LocationBackdrop'

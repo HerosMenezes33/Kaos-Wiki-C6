@@ -1,5 +1,12 @@
 import { lazy, Suspense, useMemo, useState } from 'react'
-import { GradeBadge } from '../../components/visual/KaosVisualKit'
+import {
+  AttributeBadge,
+  AttributeIcon,
+  GradeBadge,
+  RaceIcon,
+  RichAttributeText,
+  type BaseAttributeKey,
+} from '../../components/visual/KaosVisualKit'
 import { L2_CHARACTER_RIGS } from '../../components/visual/L2ModelViewer3D'
 import { loadCompanionState } from '../../lib/companionStorage'
 
@@ -243,7 +250,10 @@ export function CharacterSimulator() {
             <span className="eyebrow">{result.profileName} · ENGINE {result.engineVersion}</span>
             <h3>{title}</h3>
           </div>
-          <span className="hit-kind">Nv. {build.level} · {build.className}</span>
+          <span className="hit-kind" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <RaceIcon race={template.raceLabel} size={18} showLabel={false} />
+            Nv. {build.level} · {build.className}
+          </span>
         </div>
 
         {/* RACE, CLASS, LEVEL, GEAR & ENCHANT */}
@@ -362,7 +372,9 @@ export function CharacterSimulator() {
           </div>
           {build.dyes.map((dye, idx) => (
             <div key={idx} className="sim-dye-row">
-              <span>Slot {idx + 1}: +</span>
+              <span>Slot {idx + 1}:</span>
+              <AttributeIcon stat={dye.plusStat.toUpperCase() as BaseAttributeKey} size={20} />
+              <span>+</span>
               <select
                 aria-label={`Atributo positivo da Dye ${idx + 1}`}
                 value={dye.plusStat}
@@ -386,7 +398,9 @@ export function CharacterSimulator() {
                   setBuild({ ...build, dyes: next })
                 }}
               />
-              <span> / −</span>
+              <span> /</span>
+              <AttributeIcon stat={dye.minusStat.toUpperCase() as BaseAttributeKey} size={20} />
+              <span>−</span>
               <select
                 aria-label={`Atributo negativo da Dye ${idx + 1}`}
                 value={dye.minusStat}
@@ -460,12 +474,22 @@ export function CharacterSimulator() {
           </div>
 
           <div className="sim-base-grid">
-            {statOptions.map((k) => (
-              <div key={k} className="sim-base-cell">
-                <span>{k.toUpperCase()}</span>
-                <strong>{result.effectiveStats[k]}</strong>
-              </div>
-            ))}
+            {statOptions.map((k) => {
+              const statKey = k.toUpperCase() as BaseAttributeKey
+              const baseVal = template.baseStats[k]
+              const effVal = result.effectiveStats[k]
+              const delta = effVal - baseVal
+              return (
+                <div key={k} className="sim-base-cell">
+                  <AttributeBadge
+                    stat={statKey}
+                    value={effVal}
+                    suffix={delta !== 0 ? `(${delta > 0 ? `+${delta}` : delta})` : undefined}
+                    size={22}
+                  />
+                </div>
+              )
+            })}
           </div>
 
           <dl className="meta-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
@@ -578,7 +602,11 @@ export function CharacterSimulator() {
                     </div>
                     <p><code>{b.expression}</code></p>
                     <ul className="bonus-list">
-                      {b.steps.map((st) => <li key={st}>{st}</li>)}
+                      {b.steps.map((st) => (
+                        <li key={st}>
+                          <RichAttributeText text={st} iconSize={16} />
+                        </li>
+                      ))}
                     </ul>
                   </article>
                 ))}

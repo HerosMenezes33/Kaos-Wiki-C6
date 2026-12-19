@@ -1,6 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
-import { ItemIcon } from '../../components/visual/KaosVisualKit'
+import {
+  ExperienceAmount,
+  ItemIcon,
+  SkillPointsAmount,
+} from '../../components/visual/KaosVisualKit'
 import { fetchApiMonsters } from '../../lib/kaosApiClient'
 import { useI18n } from '../../lib/i18nContext'
 import { compareMobsC6, type ComparableMobInput } from '../../lib/mobComparatorEngineC6'
@@ -229,13 +233,17 @@ export function MobComparatorTool({ onNavigate }: MobComparatorToolProps) {
                 <td><strong>EXP (×{xpRate})</strong></td>
                 {comparison.mobs.map((m) => (
                   <td key={m.id} className="is-num" style={{ color: comparison.bestByMetric.highestExpId === m.id ? '#4ade80' : undefined, fontWeight: comparison.bestByMetric.highestExpId === m.id ? 700 : undefined }}>
-                    {m.scaledExp !== null ? m.scaledExp.toLocaleString('pt-BR') : '—'}
+                    {m.scaledExp !== null ? <ExperienceAmount amount={m.scaledExp} size={18} showUnit={false} locale={locale} /> : '—'}
                   </td>
                 ))}
               </tr>
               <tr>
                 <td><strong>SP (×{spRate})</strong></td>
-                {comparison.mobs.map((m) => <td key={m.id} className="is-num">{m.scaledSp !== null ? m.scaledSp.toLocaleString('pt-BR') : '—'}</td>)}
+                {comparison.mobs.map((m) => (
+                  <td key={m.id} className="is-num">
+                    {m.scaledSp !== null ? <SkillPointsAmount amount={m.scaledSp} size={18} showUnit={false} locale={locale} /> : '—'}
+                  </td>
+                ))}
               </tr>
               <tr>
                 <td><strong>Eficiência XP / HP</strong></td>

@@ -242,6 +242,15 @@ function runDijkstra(
   }
 }
 
+export function planTeleportRoute(
+  fromId: string,
+  toId: string,
+  mode: 'cheapest' | 'fewest-hops',
+  options: { playerLevel?: number; costMultiplier?: number; edges?: TeleportEdge[]; disabledEdgeIds?: string[] } = {},
+): TeleportRouteResult {
+  return runDijkstra(fromId, toId, mode, options)
+}
+
 export function compareTeleportRoutes(
   fromId: string,
   toId: string,

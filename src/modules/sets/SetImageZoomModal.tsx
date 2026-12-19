@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
+import { EnhancedArmorIcon, GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
 import type { ArmorSetRecord } from '../../types/sets'
 import { pickRepresentativePiece } from './ArmorSetCard'
 
@@ -44,8 +44,7 @@ export function SetImageZoomModal({ open, set, onClose }: SetImageZoomModalProps
       <div className="kaos-recipe-dialog-head">
         <div className="kaos-recipe-dialog-titlewrap">
           <div className="kaos-zoom-hero-icon">
-            <ItemIcon
-              entityKind="armor-piece"
+            <EnhancedArmorIcon
               canonicalId={rep?.itemId ?? set.slug}
               iconKey={rep?.iconFile}
               name={set.nameEn}
@@ -56,7 +55,7 @@ export function SetImageZoomModal({ open, set, onClose }: SetImageZoomModalProps
             <div className="kaos-setcard-meta">
               <GradeBadge grade={set.grade} compact />
               <span className={`kaos-type-chip is-${set.armorType.toLowerCase()}`}>{set.armorType}</span>
-              <span className="kaos-recipe-meta-sub">Interlude C6 · Escala 2× pixel-perfect (32×32 nativo)</span>
+              <span className="kaos-recipe-meta-sub">Interlude C6 · ícone original restaurado em escala 2× pixel-perfect</span>
             </div>
             <h2 id="kaos-zoom-dialog-title">{set.nameEn}</h2>
           </div>

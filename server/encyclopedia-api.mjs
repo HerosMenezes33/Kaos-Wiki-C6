@@ -1603,23 +1603,31 @@ export function dispatchEncyclopediaApi(req, res, sub, urlObj, db, sendJson, get
       const droppedBy = db
         .prepare(`
           SELECT d.npc_id, d.npc_name, d.min_count, d.max_count, d.chance_pct,
-                 n.level, n.npc_type, n.is_raid_boss
+                 n.level, n.npc_type, n.is_raid_boss, n.aggro,
+                 (SELECT s.x FROM l2_spawns s WHERE s.npc_id = d.npc_id LIMIT 1) AS spawn_x,
+                 (SELECT s.y FROM l2_spawns s WHERE s.npc_id = d.npc_id LIMIT 1) AS spawn_y,
+                 (SELECT s.z FROM l2_spawns s WHERE s.npc_id = d.npc_id LIMIT 1) AS spawn_z,
+                 (SELECT COUNT(*) FROM l2_spawns s WHERE s.npc_id = d.npc_id) AS spawn_count
           FROM l2_drops d
           LEFT JOIN l2_npcs n ON n.id = d.npc_id
           WHERE d.item_id = ? AND d.kind = 'Drop'
-          ORDER BY COALESCE(n.is_raid_boss, 0) DESC, d.chance_pct DESC
-          LIMIT 60
+          ORDER BY d.chance_pct DESC, COALESCE(n.level, 0) ASC
+          LIMIT 120
         `)
         .all(id)
       const spoiledBy = db
         .prepare(`
           SELECT d.npc_id, d.npc_name, d.min_count, d.max_count, d.chance_pct,
-                 n.level, n.npc_type, n.is_raid_boss
+                 n.level, n.npc_type, n.is_raid_boss, n.aggro,
+                 (SELECT s.x FROM l2_spawns s WHERE s.npc_id = d.npc_id LIMIT 1) AS spawn_x,
+                 (SELECT s.y FROM l2_spawns s WHERE s.npc_id = d.npc_id LIMIT 1) AS spawn_y,
+                 (SELECT s.z FROM l2_spawns s WHERE s.npc_id = d.npc_id LIMIT 1) AS spawn_z,
+                 (SELECT COUNT(*) FROM l2_spawns s WHERE s.npc_id = d.npc_id) AS spawn_count
           FROM l2_drops d
           LEFT JOIN l2_npcs n ON n.id = d.npc_id
           WHERE d.item_id = ? AND d.kind = 'Spoil'
-          ORDER BY d.chance_pct DESC
-          LIMIT 60
+          ORDER BY d.chance_pct DESC, COALESCE(n.level, 0) ASC
+          LIMIT 120
         `)
         .all(id)
       const ingIconStmt = db.prepare('SELECT icon_name, grade FROM l2_items WHERE id = ?')

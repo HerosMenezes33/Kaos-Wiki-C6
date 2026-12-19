@@ -11,6 +11,7 @@ import {
 import type { GoogleUserProfile } from '../../lib/googleAuth'
 
 interface CommunityFeedHubProps {
+  initialKind?: string
   googleUser?: GoogleUserProfile | null
   onRequestGoogleAuth?: (actionLabel: string) => void
   onNavigate?: (to: string) => void
@@ -53,10 +54,10 @@ const KIND_LABELS: Record<string, string> = {
   correction: 'Evidência de Correção',
 }
 
-export function CommunityFeedHub({ googleUser = null, onRequestGoogleAuth, onNavigate }: CommunityFeedHubProps) {
+export function CommunityFeedHub({ initialKind = '', googleUser = null, onRequestGoogleAuth, onNavigate }: CommunityFeedHubProps) {
   const [feed, setFeed] = useState<PublicFeedItem[]>([])
   const [contributions, setContributions] = useState<ApprovedContribution[]>([])
-  const [filterKind, setFilterKind] = useState<string>('')
+  const [filterKind, setFilterKind] = useState(['news', 'patch-note', 'update', 'guide'].includes(initialKind) ? initialKind : '')
   const [searchQuery, setSearchQuery] = useState('')
   const [contribModalOpen, setContribModalOpen] = useState(false)
   const [loading, setLoading] = useState(true)

@@ -1,0 +1,1853 @@
+{
+  "schemaVersion": "1.0.0",
+  "standard": "KAOS-LOCATION-BACKDROP-SYSTEM-V1",
+  "generatedAt": "2026-12-17T04:24:02Z",
+  "sourceEngine": "D:\\KAOS-Research\\L2Tools\\database\\research.sqlite",
+  "summary": {
+    "originalImagesFound": 37,
+    "validatedImages": 37,
+    "associatedLocalitiesInWiki": 21,
+    "associatedReferencesInWiki": 560,
+    "pendingLocalities": 42,
+    "highPriorityPending": 17
+  },
+  "locations": [
+    {
+      "id": "giran-castle-town",
+      "canonicalName": "Giran Castle Town",
+      "aliases": [
+        "Giran",
+        "Town of Giran",
+        "Giran Town",
+        "Giran Castle",
+        "Cidade de Giran",
+        "Ciudad de Giran",
+        "Гиран",
+        "Город Гиран"
+      ],
+      "translations": {
+        "pt": "Giran Castle Town",
+        "en": "Giran Castle Town",
+        "ru": "Гиран",
+        "es": "Giran Castle Town"
+      },
+      "category": "city",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\01ca11ce4b1d8515f3ccb6e4800a3c96d03d16b8227fb2ff564e83ff65562468",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/giran-castle-town.webp",
+      "originalSha256": "01ca11ce4b1d8515f3ccb6e4800a3c96d03d16b8227fb2ff564e83ff65562468",
+      "optimizedPath": "/assets/locations/c6/giran-castle-town.webp",
+      "optimizedSha256": "203e52dc1c96cb4911af4abeb3a055900c54a8c5ea51d8a38b809a08b185a904",
+      "optimizedBytes": 85816,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "56% 64%",
+      "coords": {
+        "x": 83400,
+        "y": 147943
+      }
+    },
+    {
+      "id": "town-of-dion",
+      "canonicalName": "Town of Dion",
+      "aliases": [
+        "Dion",
+        "Dion Castle Town",
+        "Dion Town",
+        "Cidade de Dion",
+        "Ciudad de Dion",
+        "Дион",
+        "Город Дион"
+      ],
+      "translations": {
+        "pt": "Town of Dion",
+        "en": "Town of Dion",
+        "ru": "Дион",
+        "es": "Town of Dion"
+      },
+      "category": "city",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\0c47b4d642c132fa325c71ce7a1b434d9786932186b99a4158ff7d217214bc04",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/town-of-dion.webp",
+      "originalSha256": "0c47b4d642c132fa325c71ce7a1b434d9786932186b99a4158ff7d217214bc04",
+      "optimizedPath": "/assets/locations/c6/town-of-dion.webp",
+      "optimizedSha256": "bfdb38b1e4704e9debc39580fec5a6a5321f6de9ede09a8498abfe9b024bf1aa",
+      "optimizedBytes": 101568,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 62%",
+      "coords": {
+        "x": 15670,
+        "y": 142983
+      }
+    },
+    {
+      "id": "town-of-gludio",
+      "canonicalName": "Town of Gludio",
+      "aliases": [
+        "Gludio",
+        "Gludio Castle Town",
+        "Gludio Town",
+        "Cidade de Gludio",
+        "Ciudad de Gludio",
+        "Глудио",
+        "Город Глудио"
+      ],
+      "translations": {
+        "pt": "Town of Gludio",
+        "en": "Town of Gludio",
+        "ru": "Глудио",
+        "es": "Town of Gludio"
+      },
+      "category": "city",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\21d5f08119d7a76a404ed89d978cc7ecc6b37aeb135a470d5193737738986871",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/town-of-gludio.webp",
+      "originalSha256": "21d5f08119d7a76a404ed89d978cc7ecc6b37aeb135a470d5193737738986871",
+      "optimizedPath": "/assets/locations/c6/town-of-gludio.webp",
+      "optimizedSha256": "a5163a5f64fb9aa0d3797bc3444a7cd0a51d8704ef8e336d35577728aa11b3c5",
+      "optimizedBytes": 91618,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 62%",
+      "coords": {
+        "x": -12672,
+        "y": 122776
+      }
+    },
+    {
+      "id": "town-of-oren",
+      "canonicalName": "Town of Oren",
+      "aliases": [
+        "Oren",
+        "Oren Castle Town",
+        "Oren Town",
+        "Cidade de Oren",
+        "Ciudad de Oren",
+        "Орен",
+        "Город Орен"
+      ],
+      "translations": {
+        "pt": "Town of Oren",
+        "en": "Town of Oren",
+        "ru": "Орен",
+        "es": "Town of Oren"
+      },
+      "category": "city",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\ff4531fcbf90a2eeb53489d07aa51745846f102df2713d9e04b38b3f3122d383",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/town-of-oren.webp",
+      "originalSha256": "ff4531fcbf90a2eeb53489d07aa51745846f102df2713d9e04b38b3f3122d383",
+      "optimizedPath": "/assets/locations/c6/town-of-oren.webp",
+      "optimizedSha256": "5b233120d016d1ef629e6ef0cab668354906b907b3993f8a7d402500804af71d",
+      "optimizedBytes": 86092,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 58%",
+      "coords": {
+        "x": 82956,
+        "y": 53162
+      }
+    },
+    {
+      "id": "gludin-village",
+      "canonicalName": "Gludin Village",
+      "aliases": [
+        "Gludin",
+        "Gludin Town",
+        "Gludin Harbor",
+        "Vila de Gludin",
+        "Глудин",
+        "Деревня Глудин"
+      ],
+      "translations": {
+        "pt": "Gludin Village",
+        "en": "Gludin Village",
+        "ru": "Деревня Глудин",
+        "es": "Gludin Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\05b26fb6bea61e30647cc1a281fbb6593c369def329eb2c9178d618f07b3d2cf",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/gludin-village.webp",
+      "originalSha256": "05b26fb6bea61e30647cc1a281fbb6593c369def329eb2c9178d618f07b3d2cf",
+      "optimizedPath": "/assets/locations/c6/gludin-village.webp",
+      "optimizedSha256": "65f12aac5523684768983483f91f5beffd85c1f2cff598a8278f4088e8a2cccd",
+      "optimizedBytes": 68146,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 64%",
+      "coords": {
+        "x": -80826,
+        "y": 149775
+      }
+    },
+    {
+      "id": "talking-island-village",
+      "canonicalName": "Talking Island Village",
+      "aliases": [
+        "Talking Island",
+        "Talking Island Harbor",
+        "Ilha Falante",
+        "Говорящий Остров",
+        "Деревня Говорящего Острова"
+      ],
+      "translations": {
+        "pt": "Talking Island Village",
+        "en": "Talking Island Village",
+        "ru": "Говорящий Остров",
+        "es": "Talking Island Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\1d1cf0e7d5076410561334893f938f9389eaa8813d398f710d17203e2a92ef9e",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/talking-island-village.webp",
+      "originalSha256": "1d1cf0e7d5076410561334893f938f9389eaa8813d398f710d17203e2a92ef9e",
+      "optimizedPath": "/assets/locations/c6/talking-island-village.webp",
+      "optimizedSha256": "9363a5b28b8d0a7c3281e446ad93ddaa4f64f88b6e49f0d6adac9aa22505087a",
+      "optimizedBytes": 94170,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 64%",
+      "coords": {
+        "x": -84141,
+        "y": 244623
+      }
+    },
+    {
+      "id": "elven-village",
+      "canonicalName": "Elven Village",
+      "aliases": [
+        "Elven Town",
+        "Vila dos Elfos",
+        "Vila Élfica",
+        "Эльфийская Деревня"
+      ],
+      "translations": {
+        "pt": "Elven Village",
+        "en": "Elven Village",
+        "ru": "Эльфийская Деревня",
+        "es": "Elven Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\aa789b8012647c0ead5f17a1567bcbddf4a5d8638389a326c9a8db7048ccde50",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/elven-village.webp",
+      "originalSha256": "aa789b8012647c0ead5f17a1567bcbddf4a5d8638389a326c9a8db7048ccde50",
+      "optimizedPath": "/assets/locations/c6/elven-village.webp",
+      "optimizedSha256": "62103e99ec4d2640af31937d8d3c324aa9059217637c7e2cad30a84fa983b4f9",
+      "optimizedBytes": 114550,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "56% 62%",
+      "coords": {
+        "x": 46934,
+        "y": 51467
+      }
+    },
+    {
+      "id": "dark-elven-village",
+      "canonicalName": "Dark Elven Village",
+      "aliases": [
+        "Dark Elf Village",
+        "Dark Elven Town",
+        "Vila dos Elfos Negros",
+        "Деревня Темных Эльфов",
+        "Деревня Тёмных Эльфов"
+      ],
+      "translations": {
+        "pt": "Dark Elven Village",
+        "en": "Dark Elven Village",
+        "ru": "Деревня Темных Эльфов",
+        "es": "Dark Elven Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\6cd7295931094c92ee2229e269569679690442b388c483e44e5afbf8fff8dcaf",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/dark-elven-village.webp",
+      "originalSha256": "6cd7295931094c92ee2229e269569679690442b388c483e44e5afbf8fff8dcaf",
+      "optimizedPath": "/assets/locations/c6/dark-elven-village.webp",
+      "optimizedSha256": "a4bf1928d3c4de08b9baedc16c3ab1976d854483cb00e4ea940c0406a0e1b909",
+      "optimizedBytes": 174654,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 58%",
+      "coords": {
+        "x": 12181,
+        "y": 16675
+      }
+    },
+    {
+      "id": "orc-village",
+      "canonicalName": "Orc Village",
+      "aliases": [
+        "Vila dos Orcs",
+        "Деревня Орков"
+      ],
+      "translations": {
+        "pt": "Orc Village",
+        "en": "Orc Village",
+        "ru": "Деревня Орков",
+        "es": "Orc Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\33999fc0cb9e82717fe39143f877374688cc534707ce728b37e80f4194e38138",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/orc-village.webp",
+      "originalSha256": "33999fc0cb9e82717fe39143f877374688cc534707ce728b37e80f4194e38138",
+      "optimizedPath": "/assets/locations/c6/orc-village.webp",
+      "optimizedSha256": "dafcf286891466d547260e632e22e470851212778108602d0528fc0b37a38767",
+      "optimizedBytes": 97826,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "58% 60%",
+      "coords": {
+        "x": -44836,
+        "y": -112524
+      }
+    },
+    {
+      "id": "dwarven-village",
+      "canonicalName": "Dwarven Village",
+      "aliases": [
+        "Dwarf Village",
+        "Vila dos Anões",
+        "Деревня Гномов"
+      ],
+      "translations": {
+        "pt": "Dwarven Village",
+        "en": "Dwarven Village",
+        "ru": "Деревня Гномов",
+        "es": "Dwarven Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\37166de2285ebbd1ac3d7103b8f1a410fae71850557c5bb39f2b5427dbd1f714",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/dwarven-village.webp",
+      "originalSha256": "37166de2285ebbd1ac3d7103b8f1a410fae71850557c5bb39f2b5427dbd1f714",
+      "optimizedPath": "/assets/locations/c6/dwarven-village.webp",
+      "optimizedSha256": "ab6d57934085f24c361146139cba5ffb6f1a52d80ca95cade4e8303dd14ded95",
+      "optimizedBytes": 76992,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "50% 60%",
+      "coords": {
+        "x": 115113,
+        "y": -178212
+      }
+    },
+    {
+      "id": "hunters-village",
+      "canonicalName": "Hunters Village",
+      "aliases": [
+        "Hunter Village",
+        "Hunters' Village",
+        "Vila dos Caçadores",
+        "Деревня Охотников"
+      ],
+      "translations": {
+        "pt": "Hunters Village",
+        "en": "Hunters Village",
+        "ru": "Деревня Охотников",
+        "es": "Hunters Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\53929bf0ffdf4d4a00c31665c418603a9fd6ef00c7926c1a4d6e907ec0beaec4",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/hunters-village.webp",
+      "originalSha256": "53929bf0ffdf4d4a00c31665c418603a9fd6ef00c7926c1a4d6e907ec0beaec4",
+      "optimizedPath": "/assets/locations/c6/hunters-village.webp",
+      "optimizedSha256": "1a7b41dee27f96cd88ae5518d01baa5da1f8055a92bede4f554102a8deb0dbfe",
+      "optimizedBytes": 75314,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "50% 60%",
+      "coords": {
+        "x": 117110,
+        "y": 76883
+      }
+    },
+    {
+      "id": "floran-village",
+      "canonicalName": "Floran Village",
+      "aliases": [
+        "Floran",
+        "Деревня Флоран"
+      ],
+      "translations": {
+        "pt": "Floran Village",
+        "en": "Floran Village",
+        "ru": "Деревня Флоран",
+        "es": "Floran Village"
+      },
+      "category": "village",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\d16def8e6bde12160074dc23c6da8674855c32ca9023fed255ab7652304a59b1",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/floran-village.webp",
+      "originalSha256": "d16def8e6bde12160074dc23c6da8674855c32ca9023fed255ab7652304a59b1",
+      "optimizedPath": "/assets/locations/c6/floran-village.webp",
+      "optimizedSha256": "b30ce94cb642013762abd4ac20c27c4f4ae014ab48e376762a0c481ec4526c1f",
+      "optimizedBytes": 95516,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 64%",
+      "coords": {
+        "x": 17838,
+        "y": 170274
+      }
+    },
+    {
+      "id": "elven-forest",
+      "canonicalName": "Elven Forest",
+      "aliases": [
+        "Floresta Élfica",
+        "Эльфийский Лес"
+      ],
+      "translations": {
+        "pt": "Elven Forest",
+        "en": "Elven Forest",
+        "ru": "Эльфийский Лес",
+        "es": "Elven Forest"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\a0d15c01a3b4b536f7c9079d0237c8a6a75b4c40004334f9a3817432542231ca",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/elven-forest.webp",
+      "originalSha256": "a0d15c01a3b4b536f7c9079d0237c8a6a75b4c40004334f9a3817432542231ca",
+      "optimizedPath": "/assets/locations/c6/elven-forest.webp",
+      "optimizedSha256": "f3d90e66094eaaf3f1beae82f7bb2669727f9cd58109d16e11a9da38548d13aa",
+      "optimizedBytes": 99922,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 62%",
+      "coords": {
+        "x": 29110,
+        "y": 74900
+      }
+    },
+    {
+      "id": "cruma-tower",
+      "canonicalName": "Cruma Tower",
+      "aliases": [
+        "Cruma",
+        "Cruma Tower 1st Floor",
+        "Cruma Tower 2nd Floor",
+        "Cruma Tower 3rd Floor",
+        "Torre de Cruma",
+        "Башня Крумы"
+      ],
+      "translations": {
+        "pt": "Cruma Tower",
+        "en": "Cruma Tower",
+        "ru": "Башня Крумы",
+        "es": "Cruma Tower"
+      },
+      "category": "dungeon",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\31565ae690cbd28d71865c1049c97de0d3d80a48031c31af5d61e90c7dda7df1",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/cruma-tower.webp",
+      "originalSha256": "31565ae690cbd28d71865c1049c97de0d3d80a48031c31af5d61e90c7dda7df1",
+      "optimizedPath": "/assets/locations/c6/cruma-tower.webp",
+      "optimizedSha256": "56199d7cc8c4e8831a4c10dd41518dc7f45d94b2aaf4964e95a861090b7f317f",
+      "optimizedBytes": 68420,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "46% 52%",
+      "coords": {
+        "x": 17724,
+        "y": 114004
+      }
+    },
+    {
+      "id": "cruma-marshlands",
+      "canonicalName": "Cruma Marshlands",
+      "aliases": [
+        "Pântanos de Cruma",
+        "Топи Крумы"
+      ],
+      "translations": {
+        "pt": "Cruma Marshlands",
+        "en": "Cruma Marshlands",
+        "ru": "Топи Крумы",
+        "es": "Cruma Marshlands"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\3e24e5eeebc08cbfa3e204296b846d9a297658dfc05aee00a1a610fb7aec4252",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/cruma-marshlands.webp",
+      "originalSha256": "3e24e5eeebc08cbfa3e204296b846d9a297658dfc05aee00a1a610fb7aec4252",
+      "optimizedPath": "/assets/locations/c6/cruma-marshlands.webp",
+      "optimizedSha256": "7feae2ba874b6260a58b7f70294a558f16bb5d9619cbdf6433ca328afdd9423e",
+      "optimizedBytes": 85840,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 54%",
+      "coords": {
+        "x": 11300,
+        "y": 115200
+      }
+    },
+    {
+      "id": "forgotten-temple",
+      "canonicalName": "Forgotten Temple",
+      "aliases": [
+        "Templo Esquecido",
+        "Забытый Храм"
+      ],
+      "translations": {
+        "pt": "Forgotten Temple",
+        "en": "Forgotten Temple",
+        "ru": "Забытый Храм",
+        "es": "Forgotten Temple"
+      },
+      "category": "dungeon",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\5a9309a2bafe0f878003d5c7cf44ac1bd4ba98986dfb6e4acf9f95d359860f0c",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/forgotten-temple.webp",
+      "originalSha256": "5a9309a2bafe0f878003d5c7cf44ac1bd4ba98986dfb6e4acf9f95d359860f0c",
+      "optimizedPath": "/assets/locations/c6/forgotten-temple.webp",
+      "optimizedSha256": "5dc02951cdd53245c5bf19ea5b375f42de5660e36fd9a3042c2f2b4c419a815c",
+      "optimizedBytes": 124910,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 58%",
+      "coords": {
+        "x": -52840,
+        "y": 191100
+      }
+    },
+    {
+      "id": "execution-grounds",
+      "canonicalName": "Execution Grounds",
+      "aliases": [
+        "EG",
+        "Земля Казненных",
+        "Земля Казнённых"
+      ],
+      "translations": {
+        "pt": "Execution Grounds",
+        "en": "Execution Grounds",
+        "ru": "Земля Казненных",
+        "es": "Execution Grounds"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\3dd26a0a43e0d1ce33591376f769be03ad824f7588acd8dc4e1708981aa2dbc5",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/execution-grounds.webp",
+      "originalSha256": "3dd26a0a43e0d1ce33591376f769be03ad824f7588acd8dc4e1708981aa2dbc5",
+      "optimizedPath": "/assets/locations/c6/execution-grounds.webp",
+      "optimizedSha256": "30c87b30f5c4bc091ae8fd1d1feca4eb2201032be6170cf93f8e57ab17fa37a5",
+      "optimizedBytes": 89474,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 60%",
+      "coords": {
+        "x": 45600,
+        "y": 148300
+      }
+    },
+    {
+      "id": "mithril-mines",
+      "canonicalName": "Mithril Mines",
+      "aliases": [
+        "Mithril Mines / Dwarf Dungeon",
+        "Mithril Mine",
+        "Minas de Mithril",
+        "Мифриловый Рудник"
+      ],
+      "translations": {
+        "pt": "Mithril Mines",
+        "en": "Mithril Mines",
+        "ru": "Мифриловый Рудник",
+        "es": "Mithril Mines"
+      },
+      "category": "dungeon",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\ba6c8c5621a9dafd2a4937bb11f0e79bf919a91170e9d553cde4c5d7b88ced81",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/mithril-mines.webp",
+      "originalSha256": "ba6c8c5621a9dafd2a4937bb11f0e79bf919a91170e9d553cde4c5d7b88ced81",
+      "optimizedPath": "/assets/locations/c6/mithril-mines.webp",
+      "optimizedSha256": "82f3287173d647c92088cc8e5083467c4171296715ba599fca2491e0a8b5900c",
+      "optimizedBytes": 76432,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "50% 52%",
+      "coords": {
+        "x": 171946,
+        "y": -173352
+      }
+    },
+    {
+      "id": "the-ant-nest",
+      "canonicalName": "The Ant Nest",
+      "aliases": [
+        "Ant Nest",
+        "Ant's Nest",
+        "Queen Ant's Lair",
+        "Ninho das Formigas",
+        "Муравейник"
+      ],
+      "translations": {
+        "pt": "The Ant Nest",
+        "en": "The Ant Nest",
+        "ru": "Муравейник",
+        "es": "The Ant Nest"
+      },
+      "category": "dungeon",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\592d8240a3fa2ab1dc4204f4bcc34a12dd863beddf8b93c835173181fa07b7b4",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/the-ant-nest.webp",
+      "originalSha256": "592d8240a3fa2ab1dc4204f4bcc34a12dd863beddf8b93c835173181fa07b7b4",
+      "optimizedPath": "/assets/locations/c6/the-ant-nest.webp",
+      "optimizedSha256": "594b1f41e7c9a862ec4dd6b05acdd4130f4b83c9e62ccbc87f378d541ffaa351",
+      "optimizedBytes": 90144,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 56%",
+      "coords": {
+        "x": -16730,
+        "y": 175600
+      }
+    },
+    {
+      "id": "wasteland",
+      "canonicalName": "Wasteland",
+      "aliases": [
+        "The Wastelands",
+        "Wastelands",
+        "Пустошь"
+      ],
+      "translations": {
+        "pt": "Wasteland",
+        "en": "Wasteland",
+        "ru": "Пустошь",
+        "es": "Wasteland"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\706b65310aa9c5eac5dbdc291901c5bbb0a237a8525b92a22fa44b872d90f43c",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/wasteland.webp",
+      "originalSha256": "706b65310aa9c5eac5dbdc291901c5bbb0a237a8525b92a22fa44b872d90f43c",
+      "optimizedPath": "/assets/locations/c6/wasteland.webp",
+      "optimizedSha256": "f61ff9aafc090057f072b9453111a6d79283ee53d7965d29ee8d08f31ccd5c4a",
+      "optimizedBytes": 64780,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 58%",
+      "coords": {
+        "x": -16700,
+        "y": 209400
+      }
+    },
+    {
+      "id": "wasteland-jax-s-camp",
+      "canonicalName": "Wasteland (Jax's Camp)",
+      "aliases": [
+        "Jax's Camp",
+        "Southern Entrance of Wasteland"
+      ],
+      "translations": {
+        "pt": "Wasteland (Jax's Camp)",
+        "en": "Wasteland (Jax's Camp)",
+        "ru": "Пустошь (Лагерь Джакса)",
+        "es": "Wasteland (Jax's Camp)"
+      },
+      "category": "landmark",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\52185d92b0fc6596d09cdb9cd36e00bd48e6ae0d23349b057a4f6f79a99cb6d1",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/wasteland-jax-s-camp.webp",
+      "originalSha256": "52185d92b0fc6596d09cdb9cd36e00bd48e6ae0d23349b057a4f6f79a99cb6d1",
+      "optimizedPath": "/assets/locations/c6/wasteland-jax-s-camp.webp",
+      "optimizedSha256": "fc5a1fc079bc94d5ef3545bead952818b26b37cf3bd13a5e12682c64fc84a04e",
+      "optimizedBytes": 105902,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 62%",
+      "coords": {
+        "x": -24900,
+        "y": 209200
+      }
+    },
+    {
+      "id": "ivory-tower",
+      "canonicalName": "Ivory Tower",
+      "aliases": [
+        "Ivory Tower Crater",
+        "Torre de Marfim",
+        "Башня Слоновой Кости"
+      ],
+      "translations": {
+        "pt": "Ivory Tower",
+        "en": "Ivory Tower",
+        "ru": "Башня Слоновой Кости",
+        "es": "Ivory Tower"
+      },
+      "category": "landmark",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\a5e946decb25f638f0193175bb0b814ea78f531d3700c21afda152397d1631ce",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/ivory-tower.webp",
+      "originalSha256": "a5e946decb25f638f0193175bb0b814ea78f531d3700c21afda152397d1631ce",
+      "optimizedPath": "/assets/locations/c6/ivory-tower.webp",
+      "optimizedSha256": "ef8a642dfcad5ce0d58cbeaacc31a8164b8d0a973f2e26bc708dba11200bb749",
+      "optimizedBytes": 68214,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "46% 52%",
+      "coords": {
+        "x": 85337,
+        "y": 12728
+      }
+    },
+    {
+      "id": "sea-of-spores",
+      "canonicalName": "Sea of Spores",
+      "aliases": [
+        "Orfen's Lair",
+        "Mar de Esporos",
+        "Море Спор"
+      ],
+      "translations": {
+        "pt": "Sea of Spores",
+        "en": "Sea of Spores",
+        "ru": "Море Спор",
+        "es": "Sea of Spores"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\0901e333a3e061df91df10e966e863c8cc733b70082c8b6c555d12412afac3c9",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/sea-of-spores.webp",
+      "originalSha256": "0901e333a3e061df91df10e966e863c8cc733b70082c8b6c555d12412afac3c9",
+      "optimizedPath": "/assets/locations/c6/sea-of-spores.webp",
+      "optimizedSha256": "472382c4077f1f7aabaadc5316c068594ff1666cb9a46f1c95f9226c1f0c258a",
+      "optimizedBytes": 110822,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 56%",
+      "coords": {
+        "x": 64328,
+        "y": 26803
+      }
+    },
+    {
+      "id": "death-pass",
+      "canonicalName": "Death Pass",
+      "aliases": [
+        "Passagem da Morte",
+        "Долина Смерти"
+      ],
+      "translations": {
+        "pt": "Death Pass",
+        "en": "Death Pass",
+        "ru": "Долина Смерти",
+        "es": "Death Pass"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\65e80c131cf30e1cb45c49bfdd7e4bb62c8252a6e6c2012f3cf0398720e327bd",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/death-pass.webp",
+      "originalSha256": "65e80c131cf30e1cb45c49bfdd7e4bb62c8252a6e6c2012f3cf0398720e327bd",
+      "optimizedPath": "/assets/locations/c6/death-pass.webp",
+      "optimizedSha256": "a6e65929651304350eafded6b9f2c4c78893155b4b34de1a8f905cd1f0b7f10e",
+      "optimizedBytes": 82666,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 60%",
+      "coords": {
+        "x": 70000,
+        "y": 126600
+      }
+    },
+    {
+      "id": "timak-outpost",
+      "canonicalName": "Timak Outpost",
+      "aliases": [
+        "Timak Orc Outpost",
+        "Аванпост Тимак"
+      ],
+      "translations": {
+        "pt": "Timak Outpost",
+        "en": "Timak Outpost",
+        "ru": "Аванпост Тимак",
+        "es": "Timak Outpost"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\3a311af15ceb9a1dc05f178ce6f5716ecfe06b666422f76c25a8e55f47790664",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/timak-outpost.webp",
+      "originalSha256": "3a311af15ceb9a1dc05f178ce6f5716ecfe06b666422f76c25a8e55f47790664",
+      "optimizedPath": "/assets/locations/c6/timak-outpost.webp",
+      "optimizedSha256": "9c2c41c7780285a16aac1f295a556775866a6fc710d8b4ebec693c089e62b75c",
+      "optimizedBytes": 81918,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "58% 60%",
+      "coords": {
+        "x": 67000,
+        "y": 71000
+      }
+    },
+    {
+      "id": "dion-arena",
+      "canonicalName": "Dion Arena",
+      "aliases": [
+        "Monster Derby Track Arena",
+        "Арена Диона"
+      ],
+      "translations": {
+        "pt": "Dion Arena",
+        "en": "Dion Arena",
+        "ru": "Арена Диона",
+        "es": "Dion Arena"
+      },
+      "category": "arena",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\a1f2c79e09960e71fefcb00beb065b6d851739e58317a22a1512e77fe0463a5a",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/dion-arena.webp",
+      "originalSha256": "a1f2c79e09960e71fefcb00beb065b6d851739e58317a22a1512e77fe0463a5a",
+      "optimizedPath": "/assets/locations/c6/dion-arena.webp",
+      "optimizedSha256": "c98099fa8652a3d759b20a5ea9d339849dcbcdd5e3e7d4d39d2d3fdbcb742448",
+      "optimizedBytes": 175884,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "50% 56%",
+      "coords": {
+        "x": 12312,
+        "y": 182752
+      }
+    },
+    {
+      "id": "hunters-valley",
+      "canonicalName": "Hunters Valley",
+      "aliases": [
+        "Hunter's Valley",
+        "Vale dos Caçadores",
+        "Долина Охотников"
+      ],
+      "translations": {
+        "pt": "Hunters Valley",
+        "en": "Hunters Valley",
+        "ru": "Долина Охотников",
+        "es": "Hunters Valley"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\a97a99771c50c6b9e8b346264f9555f04a9b2d102312b51aeadf6f1a81ec4e2d",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/hunters-valley.webp",
+      "originalSha256": "a97a99771c50c6b9e8b346264f9555f04a9b2d102312b51aeadf6f1a81ec4e2d",
+      "optimizedPath": "/assets/locations/c6/hunters-valley.webp",
+      "optimizedSha256": "45b9b82c6318b95b9f5858bc792c3b935c2f7c3dab2529b2970bc9b2b5910844",
+      "optimizedBytes": 111056,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 58%",
+      "coords": {
+        "x": 124900,
+        "y": 61900
+      }
+    },
+    {
+      "id": "immortal-plateau-southern-region",
+      "canonicalName": "Immortal Plateau, Southern Region",
+      "aliases": [
+        "Immortal Plateau",
+        "Immortal Plateau Southern Region",
+        "Immortal Plateau, Northern Region",
+        "Плато Бессмертия"
+      ],
+      "translations": {
+        "pt": "Immortal Plateau, Southern Region",
+        "en": "Immortal Plateau, Southern Region",
+        "ru": "Плато Бессмертия (Юг)",
+        "es": "Immortal Plateau, Southern Region"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\f67566b9eb287c25e8eab81ab12d7e7a890b75bfed856c03a71fd5ed6ddb05d0",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/immortal-plateau-southern-region.webp",
+      "originalSha256": "f67566b9eb287c25e8eab81ab12d7e7a890b75bfed856c03a71fd5ed6ddb05d0",
+      "optimizedPath": "/assets/locations/c6/immortal-plateau-southern-region.webp",
+      "optimizedSha256": "d1d565ba657a3627b78b111417e3c349d8bad0701a5aa8ee60a002fb5c1f3ac8",
+      "optimizedBytes": 84916,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 60%",
+      "coords": {
+        "x": -44000,
+        "y": -84000
+      }
+    },
+    {
+      "id": "undine-waterfall",
+      "canonicalName": "Undine Waterfall",
+      "aliases": [
+        "Водопад Ундины"
+      ],
+      "translations": {
+        "pt": "Undine Waterfall",
+        "en": "Undine Waterfall",
+        "ru": "Водопад Ундины",
+        "es": "Undine Waterfall"
+      },
+      "category": "landmark",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\6f28690b24560128440998716c39996aed9610423e42b0283e11bc6242f0f873",
+      "originalPathKey": "/images/quest-scenery/interlude-v1/undine-waterfall.webp",
+      "originalSha256": "6f28690b24560128440998716c39996aed9610423e42b0283e11bc6242f0f873",
+      "optimizedPath": "/assets/locations/c6/undine-waterfall.webp",
+      "optimizedSha256": "a427eb8536238fb85a626d307a7e339a90e78b8f1dc710ad90a6530fb2757d9e",
+      "optimizedBytes": 85406,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "62% 54%",
+      "coords": {
+        "x": 11500,
+        "y": 46500
+      }
+    },
+    {
+      "id": "bee-hive",
+      "canonicalName": "Bee Hive",
+      "aliases": [
+        "Beehive",
+        "Пасека"
+      ],
+      "translations": {
+        "pt": "Bee Hive",
+        "en": "Bee Hive",
+        "ru": "Пасека",
+        "es": "Bee Hive"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\20c8155e19cae0e11843dbae7512a6c0edaa1f27f2e73f890b1e66ac20ed71ca",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/bee-hive.webp",
+      "originalSha256": "20c8155e19cae0e11843dbae7512a6c0edaa1f27f2e73f890b1e66ac20ed71ca",
+      "optimizedPath": "/assets/locations/c6/bee-hive.webp",
+      "optimizedSha256": "95f3141affde70c5aef5904a4349a67a559629c9aad7dca637d008c77ef2b7a4",
+      "optimizedBytes": 101204,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 60%",
+      "coords": {
+        "x": 20800,
+        "y": 188200
+      }
+    },
+    {
+      "id": "breka-s-stronghold",
+      "canonicalName": "Breka's Stronghold",
+      "aliases": [
+        "Breka Stronghold",
+        "Укрепление Бреки"
+      ],
+      "translations": {
+        "pt": "Breka's Stronghold",
+        "en": "Breka's Stronghold",
+        "ru": "Укрепление Бреки",
+        "es": "Breka's Stronghold"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\7c24ac8b40681c7475ca1ba19dc672d8878e27daa9c1e85b703a28bc2e0beba7",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/breka-s-stronghold.webp",
+      "originalSha256": "7c24ac8b40681c7475ca1ba19dc672d8878e27daa9c1e85b703a28bc2e0beba7",
+      "optimizedPath": "/assets/locations/c6/breka-s-stronghold.webp",
+      "optimizedSha256": "3b93ded44b1c13aec3bc33001e176c0a285940e4955a036700b262bb703ba49f",
+      "optimizedBytes": 86148,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 60%",
+      "coords": {
+        "x": 85500,
+        "y": 131400
+      }
+    },
+    {
+      "id": "floran-agricultural-area",
+      "canonicalName": "Floran Agricultural Area",
+      "aliases": [
+        "Floran Plains",
+        "Угодья Флорана"
+      ],
+      "translations": {
+        "pt": "Floran Agricultural Area",
+        "en": "Floran Agricultural Area",
+        "ru": "Угодья Флорана",
+        "es": "Floran Agricultural Area"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\5f77e7e5c00c97457c0c44fa126d542fe036a54e65ce7469ff9f8412e2b8efe9",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/floran-agricultural-area.webp",
+      "originalSha256": "5f77e7e5c00c97457c0c44fa126d542fe036a54e65ce7469ff9f8412e2b8efe9",
+      "optimizedPath": "/assets/locations/c6/floran-agricultural-area.webp",
+      "optimizedSha256": "6278dbaa42a45c05f07a4601be751691d45a5cadb50193541d4af1cc492f754c",
+      "optimizedBytes": 94830,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 62%",
+      "coords": {
+        "x": 14600,
+        "y": 162400
+      }
+    },
+    {
+      "id": "fortress-of-resistance",
+      "canonicalName": "Fortress of Resistance",
+      "aliases": [
+        "Partisan's Hideaway",
+        "Крепость Партизан"
+      ],
+      "translations": {
+        "pt": "Fortress of Resistance",
+        "en": "Fortress of Resistance",
+        "ru": "Крепость Партизан",
+        "es": "Fortress of Resistance"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\0f79d928172749f6c62cb7eb109120737bd320310a1cd024fbccf67b37434911",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/fortress-of-resistance.webp",
+      "originalSha256": "0f79d928172749f6c62cb7eb109120737bd320310a1cd024fbccf67b37434911",
+      "optimizedPath": "/assets/locations/c6/fortress-of-resistance.webp",
+      "optimizedSha256": "e2b1cff0c23d25d5a799d38a6f967b8f4ea08623cb7d43606b759bb109e47faf",
+      "optimizedBytes": 121196,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "52% 58%",
+      "coords": {
+        "x": 47600,
+        "y": 109400
+      }
+    },
+    {
+      "id": "gorgon-flower-garden",
+      "canonicalName": "Gorgon Flower Garden",
+      "aliases": [
+        "Gorgon Garden",
+        "Сад Горгон"
+      ],
+      "translations": {
+        "pt": "Gorgon Flower Garden",
+        "en": "Gorgon Flower Garden",
+        "ru": "Сад Горгон",
+        "es": "Gorgon Flower Garden"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\c73bc0f7835cfe5f008369db6df4bbd4753c9adbbca789cb8a2e3111b7869d8b",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/gorgon-flower-garden.webp",
+      "originalSha256": "c73bc0f7835cfe5f008369db6df4bbd4753c9adbbca789cb8a2e3111b7869d8b",
+      "optimizedPath": "/assets/locations/c6/gorgon-flower-garden.webp",
+      "optimizedSha256": "817f68a9ea0caee4928887b682bc497d28f7c5167d07d699cf801573934e025b",
+      "optimizedBytes": 86314,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "50% 60%",
+      "coords": {
+        "x": 114300,
+        "y": 134400
+      }
+    },
+    {
+      "id": "orc-barracks",
+      "canonicalName": "Orc Barracks",
+      "aliases": [
+        "Turek Orc Camp",
+        "Лагерь Орков"
+      ],
+      "translations": {
+        "pt": "Orc Barracks",
+        "en": "Orc Barracks",
+        "ru": "Лагерь Орков",
+        "es": "Orc Barracks"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\1352c94c59e7dcb9716129c1d06d76a5de73a7ec0915b405a327fe913abe13cd",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/orc-barracks.webp",
+      "originalSha256": "1352c94c59e7dcb9716129c1d06d76a5de73a7ec0915b405a327fe913abe13cd",
+      "optimizedPath": "/assets/locations/c6/orc-barracks.webp",
+      "optimizedSha256": "7af346baf176c9a10cd9886954c665c889999c08a5a1ad8a1d089ffdb409e278",
+      "optimizedBytes": 87824,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 62%",
+      "coords": {
+        "x": -90000,
+        "y": 108000
+      }
+    },
+    {
+      "id": "plains-of-the-lizardmen",
+      "canonicalName": "Plains of the Lizardmen",
+      "aliases": [
+        "Plains of Lizardmen",
+        "Долина Ящеров"
+      ],
+      "translations": {
+        "pt": "Plains of the Lizardmen",
+        "en": "Plains of the Lizardmen",
+        "ru": "Долина Ящеров",
+        "es": "Plains of the Lizardmen"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\b12a153a1c61261359f0855bddaa9da290e151b81d799f941b57d3f3d29379f1",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/plains-of-the-lizardmen.webp",
+      "originalSha256": "b12a153a1c61261359f0855bddaa9da290e151b81d799f941b57d3f3d29379f1",
+      "optimizedPath": "/assets/locations/c6/plains-of-the-lizardmen.webp",
+      "optimizedSha256": "f73c04acad1a9438d10f5a2b8eec53ccad4e8ba2a51e8e41ce2134378d6a001e",
+      "optimizedBytes": 63302,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 60%",
+      "coords": {
+        "x": 87200,
+        "y": 85400
+      }
+    },
+    {
+      "id": "spider-nest",
+      "canonicalName": "Spider Nest",
+      "aliases": [
+        "Arachnid Nest",
+        "Гнездо Пауков"
+      ],
+      "translations": {
+        "pt": "Spider Nest",
+        "en": "Spider Nest",
+        "ru": "Гнездо Пауков",
+        "es": "Spider Nest"
+      },
+      "category": "hunting_ground",
+      "originalPath": "D:\\KAOS-Research\\L2Tools\\raw\\6ddb445c92c816012aa3a1da69e42bd1899c534324ea61c379b53fa561fe52b5",
+      "originalPathKey": "/images/transfer-guide-scenery/th-v3/spider-nest.webp",
+      "originalSha256": "6ddb445c92c816012aa3a1da69e42bd1899c534324ea61c379b53fa561fe52b5",
+      "optimizedPath": "/assets/locations/c6/spider-nest.webp",
+      "optimizedSha256": "4e55a1c15f12b57504993bc3a39c70f4f8960da8bcce45443c1cc166beacd576",
+      "optimizedBytes": 67656,
+      "source": "L2Tools Interlude C6",
+      "originalResolution": "1600x720",
+      "optimizedResolution": "1280x576",
+      "validationStatus": "verified",
+      "focalPoint": "54% 58%",
+      "coords": {
+        "x": -48300,
+        "y": 54600
+      }
+    }
+  ],
+  "pendingLocations": [
+    {
+      "id": "town-of-goddard",
+      "canonicalName": "Town of Goddard",
+      "validationStatus": "pending",
+      "referencesCount": 123,
+      "modules": [
+        "quest_steps",
+        "quests",
+        "teleports",
+        "world_regions"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "town-of-aden",
+      "canonicalName": "Town of Aden",
+      "validationStatus": "pending",
+      "referencesCount": 67,
+      "modules": [
+        "quest_steps",
+        "quests",
+        "teleports",
+        "world_regions"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "hot-springs",
+      "canonicalName": "Hot Springs",
+      "validationStatus": "pending",
+      "referencesCount": 51,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "rune-township",
+      "canonicalName": "Rune Township",
+      "validationStatus": "pending",
+      "referencesCount": 47,
+      "modules": [
+        "quest_steps",
+        "quests",
+        "teleports",
+        "world_regions"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "imperial-tomb",
+      "canonicalName": "Imperial Tomb",
+      "validationStatus": "pending",
+      "referencesCount": 34,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "wall-of-argos",
+      "canonicalName": "Wall of Argos",
+      "validationStatus": "pending",
+      "referencesCount": 28,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "tower-of-insolence",
+      "canonicalName": "Tower of Insolence",
+      "validationStatus": "pending",
+      "referencesCount": 23,
+      "modules": [
+        "dungeons",
+        "quest_steps",
+        "quests",
+        "teleports"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "heine",
+      "canonicalName": "Heine",
+      "validationStatus": "pending",
+      "referencesCount": 19,
+      "modules": [
+        "quest_steps",
+        "quests",
+        "teleports",
+        "world_regions"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "ketra-orc-outpost",
+      "canonicalName": "Ketra Orc Outpost",
+      "validationStatus": "pending",
+      "referencesCount": 16,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "primeval-isle",
+      "canonicalName": "Primeval Isle",
+      "validationStatus": "pending",
+      "referencesCount": 16,
+      "modules": [
+        "quest_steps",
+        "quests",
+        "world_regions"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "town-of-schuttgart",
+      "canonicalName": "Town of Schuttgart",
+      "validationStatus": "pending",
+      "referencesCount": 16,
+      "modules": [
+        "quest_steps",
+        "quests",
+        "teleports",
+        "world_regions"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "four-sepulchers",
+      "canonicalName": "Four Sepulchers",
+      "validationStatus": "pending",
+      "referencesCount": 13,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "dragon-valley",
+      "canonicalName": "Dragon Valley",
+      "validationStatus": "pending",
+      "referencesCount": 12,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "elven-ruins",
+      "canonicalName": "Elven Ruins",
+      "validationStatus": "pending",
+      "referencesCount": 11,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "swamp-of-screams",
+      "canonicalName": "Swamp of Screams",
+      "validationStatus": "pending",
+      "referencesCount": 11,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "antharas-lair",
+      "canonicalName": "Antharas' Lair",
+      "validationStatus": "pending",
+      "referencesCount": 10,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "forest-of-the-dead",
+      "canonicalName": "Forest of the Dead",
+      "validationStatus": "pending",
+      "referencesCount": 10,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "high",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "school-of-dark-arts",
+      "canonicalName": "School of Dark Arts",
+      "validationStatus": "pending",
+      "referencesCount": 7,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "forge-of-the-gods",
+      "canonicalName": "Forge of the Gods",
+      "validationStatus": "pending",
+      "referencesCount": 6,
+      "modules": [
+        "dungeons",
+        "quest_steps",
+        "quests",
+        "teleports"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "valley-of-saints",
+      "canonicalName": "Valley of Saints",
+      "validationStatus": "pending",
+      "referencesCount": 6,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "cave-of-trials",
+      "canonicalName": "Cave of Trials",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "cemetery",
+      "canonicalName": "Cemetery",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "devil-s-isle",
+      "canonicalName": "Devil's Isle",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "dimensional-rift",
+      "canonicalName": "Dimensional Rift",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "fields-of-massacre",
+      "canonicalName": "Fields of Massacre",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "giants-cave",
+      "canonicalName": "Giants Cave",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "monastery-of-silence",
+      "canonicalName": "Monastery of Silence",
+      "validationStatus": "pending",
+      "referencesCount": 5,
+      "modules": [
+        "dungeons",
+        "quest_steps",
+        "teleports"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "forest-of-mirrors",
+      "canonicalName": "Forest of Mirrors",
+      "validationStatus": "pending",
+      "referencesCount": 4,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "pavel-ruins",
+      "canonicalName": "Pavel Ruins",
+      "validationStatus": "pending",
+      "referencesCount": 4,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "abandoned-coal-mines",
+      "canonicalName": "Abandoned Coal Mines",
+      "validationStatus": "pending",
+      "referencesCount": 3,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "field-of-silence",
+      "canonicalName": "Field of Silence",
+      "validationStatus": "pending",
+      "referencesCount": 3,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "plunderous-plains",
+      "canonicalName": "Plunderous Plains",
+      "validationStatus": "pending",
+      "referencesCount": 3,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "silent-valley",
+      "canonicalName": "Silent Valley",
+      "validationStatus": "pending",
+      "referencesCount": 3,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "medium",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "alligator-island",
+      "canonicalName": "Alligator Island",
+      "validationStatus": "pending",
+      "referencesCount": 2,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "blazing-swamp",
+      "canonicalName": "Blazing Swamp",
+      "validationStatus": "pending",
+      "referencesCount": 2,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "field-of-whispers",
+      "canonicalName": "Field of Whispers",
+      "validationStatus": "pending",
+      "referencesCount": 2,
+      "modules": [
+        "quest_steps",
+        "quests"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "forsaken-plains",
+      "canonicalName": "Forsaken Plains",
+      "validationStatus": "pending",
+      "referencesCount": 2,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "garden-of-eva",
+      "canonicalName": "Garden of Eva",
+      "validationStatus": "pending",
+      "referencesCount": 2,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "catacumbas",
+      "canonicalName": "Catacumbas",
+      "validationStatus": "pending",
+      "referencesCount": 1,
+      "modules": [
+        "quest_steps"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "giran-harbor",
+      "canonicalName": "Giran Harbor",
+      "validationStatus": "pending",
+      "referencesCount": 1,
+      "modules": [
+        "world_regions"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "pagan-temple",
+      "canonicalName": "Pagan Temple",
+      "validationStatus": "pending",
+      "referencesCount": 1,
+      "modules": [
+        "dungeons"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    },
+    {
+      "id": "stakato-nest",
+      "canonicalName": "Stakato Nest",
+      "validationStatus": "pending",
+      "referencesCount": 1,
+      "modules": [
+        "quests"
+      ],
+      "priority": "normal",
+      "recommendedSources": [
+        "L2Tools Interlude C6",
+        "L2Servera C6",
+        "Verified Interlude C6 Client Capture"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
 import {
   classifyItemRolePt,
@@ -203,6 +204,8 @@ export function ItemAtlas({ selectedSlug, onNavigate }: ItemAtlasProps) {
 
   return (
     <div className="module-shell" id="catalogo">
+      <KaosContentContainer data-testid="items-global-container">
+        <KaosContentSection>
       <form className="toolbar" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="search-field">
           <svg className="search-icon" viewBox="0 0 20 20" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8">
@@ -600,6 +603,8 @@ export function ItemAtlas({ selectedSlug, onNavigate }: ItemAtlasProps) {
           )}
         </aside>
       </div>
+        </KaosContentSection>
+      </KaosContentContainer>
     </div>
   )
 }

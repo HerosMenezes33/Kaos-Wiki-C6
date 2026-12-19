@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 700" width="2200" height="700">
+  <rect width="2200" height="700" fill="#000000"/>
+  <g transform="translate(60,0)"><g xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs><filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9.6" result="blur"/><feComposite in="SourceGraphic" in2="blur" operator="over"/></filter></defs>
+  <rect width="640" height="640" fill="#000000"/>
+  <rect x="288" y="76.8" width="64" height="486.4" fill="#FFD700"/>
+  <path d="M 288 179.20000000000002 L 588.8 115.20000000000002 M 288 460.79999999999995 L 588.8 524.8" stroke="#FFD700" stroke-width="54.4" stroke-linecap="round" fill="none"/>
+  <circle cx="588.8" cy="115.20000000000002" r="16.64" fill="#FFD700"/>
+  <circle cx="588.8" cy="524.8" r="16.64" fill="#FFD700"/>
+  <circle cx="288" cy="179.20000000000002" r="16.64" fill="#FFD700"/>
+  <circle cx="288" cy="460.79999999999995" r="16.64" fill="#FFD700"/>
+  <circle cx="288" cy="320" r="18.304000000000002" fill="#FFD700"/>
+</g></g>
+  <g transform="translate(760, 20)"><g xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 660" width="1300" height="660">
+  <rect width="1300" height="660" fill="transparent"/>
+  <!-- K -->
+  <rect x="66" y="118.8" width="92.4" height="422.40000000000003" fill="#FFD700"/>
+  <path d="M 66 277.2 L 250.8 198 M 66 277.2 L 250.8 356.40000000000003" stroke="#FFD700" stroke-width="92.4" stroke-linecap="round" fill="none"/>
+  <circle cx="66" cy="277.2" r="46.2" fill="#FFD700"/>
+  <!-- A -->
+  <g transform="translate(343.2,0)">
+    <path d="M 0 541.1999999999999 L 92.4 118.8 L 184.8 541.1999999999999 Z" fill="#FFD700"/>
+    <rect x="33" y="290.4" width="118.8" height="92.4" fill="#FFD700"/>
+  </g>
+  <!-- O -->
+  <g transform="translate(528,0)">
+    <path d="M 0 541.1999999999999 L 92.4 118.8 L 184.8 541.1999999999999 L 92.4 541.1999999999999 Z" fill="none" stroke="#FFD700" stroke-width="92.4" stroke-linejoin="round"/>
+  </g>
+  <!-- S -->
+  <g transform="translate(712.8,0)">
+    <path d="M 184.8 145.2 L 0 145.2 L 0 277.2 L 184.8 277.2 L 184.8 409.2 L 0 409.2 L 0 541.1999999999999 L 184.8 541.1999999999999" fill="#FFD700"/>
+  </g>
+  <!-- Atlas dots -->
+  <circle cx="211.2" cy="607.2" r="46.2" fill="#FFD700"/>
+  <circle cx="396" cy="607.2" r="46.2" fill="#FFD700"/>
+  <circle cx="580.8000000000001" cy="607.2" r="46.2" fill="#FFD700"/>
+</g></g>
+</svg>

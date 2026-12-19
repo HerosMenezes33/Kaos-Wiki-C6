@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "explainer-video": {
+      "commit": "87e202fa6ffae90bac864def87792cfb425f0c62",
+      "computedHash": "26093371e43b7e4f3b49e9b28934d58041456e886e49989fe5096d38ba236d28",
+      "skillPath": "skills/explainer-video/SKILL.md",
+      "source": "doorlessai/explainer-video",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

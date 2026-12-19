@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
 import { KaosItemCell, KaosItemTable } from '../../components/tables/KaosItemTableKit'
@@ -525,8 +526,10 @@ export function CraftWorkshop({ selectedSlug, onNavigate }: CraftWorkshopProps) 
         </div>
       </section>
 
-      {/* Workspace 3 Colunas: Catálogo Visual | Canvas Interativo | Planejamento & Lista de Compras */}
-      <div className="workshop-3col-grid">
+      {/* KAOS Global Content Container — Craft Workshop 3 Colunas */}
+      <KaosContentContainer data-testid="workshop-global-container">
+        <KaosContentSection>
+          <div className="workshop-3col-grid">
         {/* Coluna 1: Catálogo Visual de Receitas */}
         <aside className="l2-window-box workshop-catalog-col" aria-label="Catálogo visual de receitas">
           <div className="filter-pills" style={{ marginBottom: 8 }}>
@@ -1252,7 +1255,9 @@ export function CraftWorkshop({ selectedSlug, onNavigate }: CraftWorkshopProps) 
             </>
           )}
         </aside>
-      </div>
+          </div>
+        </KaosContentSection>
+      </KaosContentContainer>
     </div>
   )
 }

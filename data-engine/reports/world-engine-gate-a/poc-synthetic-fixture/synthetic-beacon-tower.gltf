@@ -1,0 +1,106 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "KAOS-World-Engine-GateA-Synthetic-PoC (MIT)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "SyntheticBeaconTower"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "BeaconMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "KaosBrassPBR",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.88,
+          0.72,
+          0.32,
+          1
+        ],
+        "metallicFactor": 0.45,
+        "roughnessFactor": 0.35
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,AAAAvwAAAAAAAAC/AAAAPwAAAAAAAAC/AAAAPwAAAAAAAAA/AAAAvwAAAAAAAAA/mpmZvjMzsz+amZm+mpmZPjMzsz+amZm+mpmZPjMzsz+amZk+mpmZvjMzsz+amZk+AAAAAM3MDEAAAAAAMzMzv83MTD4zMzO/MzMzP83MTD4zMzO/MzMzP83MTD4zMzM/MzMzv83MTD4zMzM/mpkZvwAAAD+amRm/mpkZPwAAAD+amRm/mpkZPwAAAD+amRk/mpkZvwAAAD+amRk/AAAAAAAAgD8AAAAAAAABAAUAAAAFAAQAAQACAAYAAQAGAAUAAgADAAcAAgAHAAYAAwAAAAQAAwAEAAcABAAFAAgABQAGAAgABgAHAAgABwAEAAgA",
+      "byteLength": 288
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 108,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 108,
+      "byteLength": 108,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 216,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 9,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        2.2,
+        0.5
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 9,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ]
+}

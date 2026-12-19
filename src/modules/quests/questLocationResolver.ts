@@ -1,9 +1,14 @@
 import type { ReconciledQuestDetail, ReconciledQuestSummary } from '../../lib/kaosApiClient'
+import { classifyQuestType, QUEST_TYPE_ASSETS, type QuestType } from '../../components/visual/QuestIcon'
+import { normalizeCanonicalLocationName, resolveLocationBackdrop } from '../../lib/locationCatalog'
 
 export interface QuestLocationVisual {
+  id: string | null
   name: string
-  imageSrc: string
+  imageSrc: string | null
+  focalPoint: string
   accent: string
+  verified: boolean
 }
 
 interface TownCentroid {
@@ -23,7 +28,7 @@ const C6_TOWN_CENTROIDS: TownCentroid[] = [
   { name: 'Town of Gludio', x: -12672, y: 122776 },
   { name: 'Town of Dion', x: 15670, y: 142983 },
   { name: 'Floran Village', x: 17838, y: 170274 },
-  { name: 'Town of Giran', x: 83400, y: 147943 },
+  { name: 'Giran Castle Town', x: 83400, y: 147943 },
   { name: 'Heine', x: 111409, y: 219364 },
   { name: 'Town of Oren', x: 82956, y: 53162 },
   { name: 'Ivory Tower', x: 85337, y: 12728 },
@@ -35,23 +40,14 @@ const C6_TOWN_CENTROIDS: TownCentroid[] = [
   { name: 'Primeval Isle', x: 10468, y: -24569 },
 ]
 
-// Authorized local artwork per Interlude C6 region (zero external hotlinks)
-const REGION_ART_MAP: Array<{ match: RegExp; imageSrc: string; accent: string }> = [
-  { match: /dark elven|dark elf/i, imageSrc: '/assets/hero-banners/hero-quests.webp', accent: '#a855f7' },
-  { match: /elven village|elven ruins|elven forest/i, imageSrc: '/assets/hero-banners/hero-sets.webp', accent: '#38bdf8' },
-  { match: /talking island/i, imageSrc: '/assets/mechanics-media/211006-l2-news-header-sneakpeek_aden-0fe8c37989.jpg', accent: '#60a5fa' },
-  { match: /orc|ketra|varka/i, imageSrc: '/assets/mechanics-media/orcs-5dc0a569d3.jpg', accent: '#f97316' },
-  { match: /dwarf|dwarven|schuttgart/i, imageSrc: '/assets/mechanics-media/sayaart-zykvpjmae8qlvsug7xspl-schuttgart_c-2fcdb059b0.jpg', accent: '#eab308' },
-  { match: /giran/i, imageSrc: '/assets/hero-banners/hero-luxury.webp', accent: '#f59e0b' },
-  { match: /aden|ivory|toi|tower of insolence/i, imageSrc: '/assets/mechanics-covers/castle-siege-b972805b.jpg', accent: '#fbbf24' },
-  { match: /goddard|forge|hot springs|wall of argos/i, imageSrc: '/assets/hero-banners/hero-workshop.webp', accent: '#ef4444' },
-  { match: /rune|swamp|forest of the dead|stakato/i, imageSrc: '/assets/hero-banners/hero-encyclopedia-bestiary.webp', accent: '#c084fc' },
-  { match: /dion|floran|cruma/i, imageSrc: '/assets/mechanics-media/castle-siege2-1000x417-cb9e74879a.jpg', accent: '#22c55e' },
-  { match: /gludio|gludin|wasteland|ant nest/i, imageSrc: '/assets/mechanics-media/castle-siege3-5abbb95934.jpg', accent: '#3b82f6' },
-  { match: /oren|hunters|dragon valley|antharas/i, imageSrc: '/assets/mechanics-media/castle-siege4-1000x563-da76c48332.jpg', accent: '#14b8a6' },
-  { match: /heine|innadril|alligator|garden of eva/i, imageSrc: '/assets/hero-banners/hero-map.webp', accent: '#06b6d4' },
-  { match: /primeval/i, imageSrc: '/assets/hero-banners/hero-farm.webp', accent: '#10b981' },
-]
+const CATEGORY_ACCENT: Record<string, string> = {
+  city: '#f59e0b',
+  village: '#38bdf8',
+  dungeon: '#a855f7',
+  hunting_ground: '#22c55e',
+  arena: '#ef4444',
+  landmark: '#eab308',
+}
 
 export function resolveQuestLocationName(
   rawLocation?: string | null,
@@ -59,18 +55,7 @@ export function resolveQuestLocationName(
 ): string {
   const s = (rawLocation ?? '').trim()
   if (s) {
-    const low = s.toLowerCase()
-    if (low === 'giran' || low === 'giran castle town' || low === 'town of giran') return 'Town of Giran'
-    if (low === 'dion' || low === 'town of dion') return 'Town of Dion'
-    if (low === 'oren' || low === 'town of oren') return 'Town of Oren'
-    if (low === 'gludio' || low === 'town of gludio') return 'Town of Gludio'
-    if (low === 'gludin' || low === 'gludin village') return 'Gludin Village'
-    if (low === 'talking island' || low === 'talking island village') return 'Talking Island Village'
-    if (low === 'aden' || low === 'town of aden') return 'Town of Aden'
-    if (low === 'rune' || low === 'rune township') return 'Rune Township'
-    if (low === 'goddard' || low === 'town of goddard') return 'Town of Goddard'
-    if (low === 'schuttgart' || low === 'town of schuttgart') return 'Town of Schuttgart'
-    return s
+    return normalizeCanonicalLocationName(s)
   }
   if (coords && Number.isFinite(coords.x) && Number.isFinite(coords.y)) {
     let best: TownCentroid = C6_TOWN_CENTROIDS[0]
@@ -89,48 +74,67 @@ export function resolveQuestLocationName(
   return 'Aden (Interlude C6)'
 }
 
+/**
+ * Resolves verified Interlude C6 panoramic location scenery via the unified locationCatalog.
+ * Never substitutes generic art or another city when the locality is pending extraction.
+ */
 export function getQuestLocationVisual(
   rawLocation?: string | null,
   coords?: { x: number; y: number } | null,
 ): QuestLocationVisual {
   const name = resolveQuestLocationName(rawLocation, coords)
-  for (const entry of REGION_ART_MAP) {
-    if (entry.match.test(name)) {
-      return { name, imageSrc: entry.imageSrc, accent: entry.accent }
+  const hasExplicitName = Boolean(rawLocation && rawLocation.trim())
+  const verified = hasExplicitName
+    ? resolveLocationBackdrop({ name, allowCoordFallback: false })
+    : resolveLocationBackdrop({ coords, allowCoordFallback: true }) ??
+      resolveLocationBackdrop({ name, allowCoordFallback: false })
+  if (verified) {
+    return {
+      id: verified.id,
+      name: verified.canonicalName,
+      imageSrc: verified.optimizedPath,
+      focalPoint: verified.focalPoint,
+      accent: CATEGORY_ACCENT[verified.category] ?? '#60a5fa',
+      verified: true,
     }
   }
-  return { name, imageSrc: '/assets/maps/aden-interlude.jpg', accent: '#60a5fa' }
+  return {
+    id: null,
+    name,
+    imageSrc: null,
+    focalPoint: '50% 60%',
+    accent: '#60a5fa',
+    verified: false,
+  }
 }
 
 /**
- * Resolves an authentic Lineage II Interlude C6 icon for each quest row
- * (prioritizing verified reward/quest item icons, then official family scroll/emblem icons).
+ * Resolves the official standardized KAOS 4-tier quest classification icon:
+ * 1. class_transfer (Class Transfer Scroll)
+ * 2. special (Special Golden Royal Document)
+ * 3. material (Official C6 Material Icon)
+ * 4. normal (Contract Scroll)
  */
 export function resolveQuestIcon(quest: ReconciledQuestSummary | ReconciledQuestDetail): {
   canonicalId: number | string
   iconKey: string
+  kind: QuestType
+  path: string
 } {
-  const qid = 'gameQuestId' in quest ? quest.gameQuestId : quest.id
-  if (qid === 168) return { canonicalId: 1153, iconKey: 'etc_scroll_white_i00.png' } // Deliver Supplies (Jenna's Letter)
-  if (qid === 350) return { canonicalId: 4629, iconKey: 'etc_crystal_red_i00.png' } // Enhance Your Weapon
-  if (qid === 234 || qid === 235) return { canonicalId: 5011, iconKey: 'etc_badge_gold_i00.png' } // Subclass
-  if (qid === 241 || qid === 242 || qid === 246 || qid === 247) {
-    return { canonicalId: 7694, iconKey: 'accessory_noblesse_tiara_i00.png' } // Noblesse
+  const kind = classifyQuestType(quest)
+  const asset = QUEST_TYPE_ASSETS[kind]
+  const iconKeyMap: Record<QuestType, string> = {
+    class_transfer: 'etc_roll_of_paper_red_i00.png',
+    special: 'etc_royal_membership_i00.png',
+    material: 'etc_pouch_yellow_i00.png',
+    normal: 'etc_paper_white_i00.png',
   }
-
-  // Use first real item reward icon if available
-  const firstItemReward = (quest.rewards ?? []).find((r) => r.icon && r.gameItemId)
-  if (firstItemReward?.icon && firstItemReward.gameItemId) {
-    return { canonicalId: firstItemReward.gameItemId, iconKey: firstItemReward.icon }
+  return {
+    canonicalId: kind,
+    iconKey: iconKeyMap[kind],
+    kind,
+    path: asset.path,
   }
-
-  const fam = quest.family
-  if (fam === 'class') return { canonicalId: 1206, iconKey: 'etc_mark_of_challenger_i00.png' }
-  if (fam === 'clan') return { canonicalId: 3874, iconKey: 'etc_crest_red_i00.png' }
-  if (fam === 'access') return { canonicalId: 4295, iconKey: 'etc_piece_of_cloth_red_i00.png' }
-  if (fam === 'equipment') return { canonicalId: 1666, iconKey: 'etc_recipe_white_i00.png' }
-  if (fam === 'repeatable') return { canonicalId: 57, iconKey: 'etc_scroll_of_resurrection_i00.png' }
-  return { canonicalId: 706, iconKey: 'etc_letter_red_i00.png' }
 }
 
 /**

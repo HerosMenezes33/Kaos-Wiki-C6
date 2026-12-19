@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { KaosInteractiveMap } from '../../components/KaosInteractiveMap'
-import { ItemIcon } from '../../components/visual/KaosVisualKit'
+import { ItemIcon, LocationBackdrop } from '../../components/visual/KaosVisualKit'
 import { loadCompanionState } from '../../lib/companionStorage'
 import { emitConfirmedEvent } from '../../lib/eventEngine'
 import {
@@ -385,7 +385,12 @@ export function SmartFarmVisual({
           <section className="l2-window-box" aria-label="Detalhes de drops, spoils e mapa">
             {activeMonster ? (
               <>
-                <div className="window-head-row">
+                <div className="window-head-row kaos-loc-host" style={{ padding: '10px 12px', borderRadius: 10 }}>
+                  <LocationBackdrop
+                    coords={selectedDetail?.spawns?.[0] ? { x: selectedDetail.spawns[0].x, y: selectedDetail.spawns[0].y } : null}
+                    allowCoordFallback
+                    variant="farm-card"
+                  />
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                     <ItemIcon entityKind="monster" canonicalId={activeMonster.id} name={activeMonster.name} size={42} />
                     <div>

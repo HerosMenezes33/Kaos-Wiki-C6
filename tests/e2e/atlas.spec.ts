@@ -138,7 +138,7 @@ test('portal (/portal), 4 idiomas, Craft Workshop (/workshop), Simulador (/simul
 
   await page.goto('/sets')
   await expect(page.getByText('51/51 sets')).toBeVisible()
-  await expect(page.getByRole('heading', { name: 'ARMOR SETS C6' })).toBeVisible()
+  await expect(page.getByTestId('sets-scenic-hero').getByRole('heading')).toBeVisible()
   const setsA11y = await new AxeBuilder({ page }).analyze()
   expect(setsA11y.violations).toEqual([])
 

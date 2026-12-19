@@ -1,5 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { ItemIcon } from './visual/KaosVisualKit'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { GpsPlaybackBar } from './map/GpsPlaybackBar'
+import { GpsRouteOverlay } from './map/GpsRouteOverlay'
+import { TerrainCanvasRenderer } from './map/TerrainCanvasRenderer'
+import { ItemIcon, LocationBackdrop } from './visual/KaosVisualKit'
 import type { AuthSession } from '../lib/authRbac'
 import { useI18n } from '../lib/i18nContext'
 import {
@@ -9,14 +12,51 @@ import {
   LAYER_BY_ID,
   loadMapManagerState,
   mapCatalog,
+  mapPercentToWorld,
   PRECISION_LABELS,
+  worldToMapPercent,
   type MapLayerId,
   type MapMarker,
 } from '../lib/mapEngine'
+import {
+  exportRouteForVideoEngine,
+  formatEtaDuration,
+} from '../lib/navigation/navigationEngine'
+import { getNavUiCopy } from '../lib/navigation/navigationI18n'
+import {
+  DEFAULT_NAV_OPTIONS,
+  type DecodedTerrainOverview,
+  type MapViewMode,
+  type NavMode,
+  type NavModeComparison,
+  type NavOptions,
+  type NavRouteResult,
+  type NavWaypoint,
+} from '../lib/navigation/navigationTypes'
+import {
+  computeNavigationRouteAsync,
+  loadTerrainOverview,
+} from '../lib/navigation/navigationWorkerClient'
+import { useGpsPlayback } from '../lib/navigation/useGpsPlayback'
+import { INTERLUDE_TELEPORT_NODES } from '../lib/teleportPlanner'
 import { useToast } from '../lib/toastContext'
+
+const World3DExplorer = lazy(() =>
+  import('./map/World3DExplorer').then((m) => ({ default: m.World3DExplorer })),
+)
 
 const MAP_FAVS_KEY = 'kaos-atlas:map-favorites:v1'
 const MAP_ROUTE_KEY = 'kaos-atlas:map-route:v1'
+
+const ALL_NAV_MODES: NavMode[] = [
+  'roads',
+  'shortest',
+  'fastest',
+  'cheapest',
+  'walk-only',
+  'walk-gk',
+  'walk-gk-soe',
+]
 
 function loadIdList(key: string): string[] {
   try {
@@ -28,10 +68,28 @@ function loadIdList(key: string): string[] {
   }
 }
 
+function markerToWaypoint(m: MapMarker, kind: NavWaypoint['kind'] = 'stop'): NavWaypoint {
+  return {
+    id: `wp-${m.id}`,
+    label: m.name,
+    worldX: m.worldX ?? 0,
+    worldY: m.worldY ?? 0,
+    worldZ: m.worldZ ?? -3400,
+    kind,
+    entitySlug: m.entitySlug,
+    npcId: m.canonicalNpcId,
+    precision: m.precision,
+  }
+}
+
 export interface KaosInteractiveMapProps {
   session?: AuthSession
   initialEntitySlug?: string
   initialLayers?: MapLayerId[]
+  initialWaypoints?: NavWaypoint[]
+  initialNavMode?: NavMode
+  initialViewMode?: MapViewMode
+  autoStartPlayback?: boolean
   compact?: boolean
   onNavigate?: (to: string) => void
 }
@@ -40,12 +98,18 @@ export function KaosInteractiveMap({
   session,
   initialEntitySlug,
   initialLayers,
+  initialWaypoints,
+  initialNavMode = 'roads',
+  initialViewMode = '2d',
+  autoStartPlayback = true,
   compact = false,
   onNavigate,
 }: KaosInteractiveMapProps) {
   const { locale } = useI18n()
+  const navT = getNavUiCopy(locale)
   const { pushToast } = useToast()
   const stageContainerRef = useRef<HTMLDivElement>(null)
+  const viewportRef = useRef<HTMLDivElement>(null)
 
   const managerState = useMemo(() => loadMapManagerState(), [])
   const activeConfig = managerState.published
@@ -65,17 +129,38 @@ export function KaosInteractiveMap({
   const [selectedDungeonId, setSelectedDungeonId] = useState<string>('')
   const [selectedFloorOrder, setSelectedFloorOrder] = useState<number>(1)
 
+  // View Mode: 2D | Terrain (156-tile C6 heightmap) | 3D (WebGL)
+  const [viewMode, setViewMode] = useState<MapViewMode>(initialViewMode)
+  const [terrainData, setTerrainData] = useState<DecodedTerrainOverview | null>(null)
+  const [terrainLoading, setTerrainLoading] = useState(false)
+
   const [zoom, setZoom] = useState(1)
   const [pan, setPan] = useState({ x: 0, y: 0 })
   const [dragging, setDragging] = useState(false)
-  const dragOriginRef = useRef<{ x: number; y: number; panX: number; panY: number } | null>(null)
+  const dragOriginRef = useRef<{ x: number; y: number; panX: number; panY: number; moved: boolean } | null>(null)
   const [isFullscreen, setIsFullscreen] = useState(false)
-  const [layersCollapsed, setLayersCollapsed] = useState(false)
+  const [layersCollapsed, setLayersCollapsed] = useState(true)
+  const [cursorWorld, setCursorWorld] = useState<{ x: number; y: number; z: number } | null>(null)
 
   const [favorites, setFavorites] = useState<string[]>(() => loadIdList(MAP_FAVS_KEY))
   const [routeIds, setRouteIds] = useState<string[]>(() => loadIdList(MAP_ROUTE_KEY))
   const [hoveredId, setHoveredId] = useState<string | null>(null)
   const [selectedMarkerId, setSelectedMarkerId] = useState<string | null>(null)
+
+  // KAOS GPS Navigation State
+  const [gpsOpen, setGpsOpen] = useState(!compact || Boolean(initialWaypoints?.length))
+  const [gpsWaypoints, setGpsWaypoints] = useState<NavWaypoint[]>(() => initialWaypoints ?? [])
+  const [clickPickTarget, setClickPickTarget] = useState<'origin' | 'destination' | null>(null)
+  const [navOptions, setNavOptions] = useState<NavOptions>(() => ({
+    ...DEFAULT_NAV_OPTIONS,
+    mode: initialNavMode,
+  }))
+  const [activeRoute, setActiveRoute] = useState<NavRouteResult | null>(null)
+  const [modeComparisons, setModeComparisons] = useState<NavModeComparison[] | null>(null)
+  const [showCompare, setShowCompare] = useState(false)
+  const [routingBusy, setRoutingBusy] = useState(false)
+  const [routingError, setRoutingError] = useState<string | null>(null)
+  const [recalcTick, setRecalcTick] = useState(0)
 
   const allMarkers = useMemo(
     () =>
@@ -86,6 +171,55 @@ export function KaosInteractiveMap({
       }),
     [session, activeConfig.calibration, activeConfig.customMarkers],
   )
+
+  // Quick presets list (18 C6 towns/dungeons from INTERLUDE_TELEPORT_NODES + positioned markers)
+  const presetHubs = useMemo(() => {
+    return INTERLUDE_TELEPORT_NODES.map((n) => ({
+      id: `hub-${n.id}`,
+      label: n.name,
+      worldX: n.worldX,
+      worldY: n.worldY,
+      worldZ: -3400,
+      kind: n.kind === 'dungeon' ? ('dungeon' as const) : ('town' as const),
+    }))
+  }, [])
+
+  // Detect active theme for Terrain canvas palette
+  const currentTheme: 'dark' | 'light' =
+    typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light'
+      ? 'light'
+      : 'dark'
+
+  // Sync external initialWaypoints when prop changes
+  useEffect(() => {
+    if (initialWaypoints && initialWaypoints.length > 0) {
+      setGpsWaypoints(initialWaypoints)
+      setGpsOpen(true)
+    }
+  }, [initialWaypoints])
+
+  // Lazy-load 156-tile C6 Terrain heightmap ONLY when Terrain or 3D mode is activated
+  useEffect(() => {
+    if (viewMode === '2d' || terrainData) return
+    let cancelled = false
+    setTerrainLoading(true)
+    loadTerrainOverview()
+      .then((data) => {
+        if (!cancelled) setTerrainData(data)
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          pushToast(err instanceof Error ? err.message : 'Falha ao carregar terreno C6', { tone: 'error' })
+          setViewMode('2d')
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setTerrainLoading(false)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [viewMode, terrainData, pushToast])
 
   // Deep-link initial entity focus (monster, quest, zone, city, raid)
   useEffect(() => {
@@ -98,7 +232,6 @@ export function KaosInteractiveMap({
     )
     if (found) {
       setSelectedMarkerId(found.id)
-      // Ensure at least one of its layers is enabled
       const neededLayer = found.layers[0]
       if (neededLayer) {
         setActiveLayers((prev) => (prev.includes(neededLayer) ? prev : [...prev, neededLayer]))
@@ -136,7 +269,10 @@ export function KaosInteractiveMap({
     [filteredMarkers],
   )
 
-  const clusters = useMemo(() => clusterMarkers(positionedMarkers, zoom, compact ? 0.05 : 0.036), [positionedMarkers, zoom, compact])
+  const clusters = useMemo(
+    () => clusterMarkers(positionedMarkers, zoom, compact ? 0.05 : 0.036),
+    [positionedMarkers, zoom, compact],
+  )
 
   const selectedMarker: MapMarker | null = useMemo(() => {
     if (selectedMarkerId) {
@@ -164,16 +300,198 @@ export function KaosInteractiveMap({
     [routeIds, allMarkers],
   )
 
-  const toggleLayer = (id: MapLayerId) => {
-    setActiveLayers((prev) => (prev.includes(id) ? prev.filter((l) => l !== id) : [...prev, id]))
-  }
+  // Effective waypoints fed into the A*/Dijkstra Web Worker (explicit GPS planner OR legacy custom routeIds)
+  const effectiveWaypoints: NavWaypoint[] = useMemo(() => {
+    if (gpsWaypoints.length >= 2) return gpsWaypoints
+    if (routeMarkers.length >= 2) {
+      return routeMarkers.map((rm, idx) =>
+        markerToWaypoint(rm, idx === 0 ? 'origin' : idx === routeMarkers.length - 1 ? 'destination' : 'stop'),
+      )
+    }
+    return gpsWaypoints
+  }, [gpsWaypoints, routeMarkers])
 
-  const focusPoint = (mapX: number, mapY: number, nextZoom = 2.4) => {
+  // Compute route asynchronously inside Web Worker whenever waypoints or options change
+  useEffect(() => {
+    if (effectiveWaypoints.length < 2) {
+      setActiveRoute(null)
+      setModeComparisons(null)
+      setRoutingError(null)
+      return
+    }
+
+    const controller = new AbortController()
+    setRoutingBusy(true)
+    setRoutingError(null)
+
+    computeNavigationRouteAsync(effectiveWaypoints, navOptions, {
+      compare: showCompare,
+      signal: controller.signal,
+    })
+      .then(({ route, comparisons }) => {
+        setActiveRoute(route)
+        if (comparisons) setModeComparisons(comparisons)
+      })
+      .catch((err) => {
+        if ((err as DOMException)?.name === 'AbortError') return
+        setRoutingError(err instanceof Error ? err.message : 'Erro ao calcular rota')
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setRoutingBusy(false)
+      })
+
+    return () => controller.abort()
+  }, [effectiveWaypoints, navOptions, showCompare, recalcTick])
+
+  const focusPoint = useCallback((mapX: number, mapY: number, nextZoom = 2.4) => {
+    const canvasEl = viewportRef.current?.querySelector('.map-canvas-transform') as HTMLElement | null
+    const w = canvasEl?.offsetWidth || 428
+    const h = canvasEl?.offsetHeight || 620
     setZoom(nextZoom)
     setPan({
-      x: Math.round((0.5 - mapX) * 280 * (nextZoom / 2)),
-      y: Math.round((0.5 - mapY) * 280 * (nextZoom / 2)),
+      x: Math.round((0.5 - mapX) * w * nextZoom),
+      y: Math.round((0.5 - mapY) * h * nextZoom),
     })
+  }, [])
+
+  const fitActiveRoute = useCallback(() => {
+    if (!activeRoute || activeRoute.waypoints.length === 0) return
+    const pts = activeRoute.segments.flatMap((s) => s.points)
+    const source = pts.length > 0
+      ? pts
+      : activeRoute.waypoints.map((w) => ({ x: w.worldX, y: w.worldY, z: w.worldZ ?? -3400 }))
+
+    let minMx = 1
+    let maxMx = 0
+    let minMy = 1
+    let maxMy = 0
+    for (const p of source) {
+      const mp = worldToMapPercent(p.x, p.y, activeConfig.calibration)
+      if (mp.mapX < minMx) minMx = mp.mapX
+      if (mp.mapX > maxMx) maxMx = mp.mapX
+      if (mp.mapY < minMy) minMy = mp.mapY
+      if (mp.mapY > maxMy) maxMy = mp.mapY
+    }
+    const span = Math.max(0.05, maxMx - minMx, maxMy - minMy)
+    const nextZoom = Math.max(1.2, Math.min(5, Number((0.68 / span).toFixed(2))))
+    const cx = (minMx + maxMx) / 2
+    const cy = (minMy + maxMy) / 2
+    focusPoint(cx, cy, nextZoom)
+  }, [activeRoute, activeConfig.calibration, focusPoint])
+
+  // Auto-follow camera callback synced with animated GPS beacon
+  const handleCameraFollow = useCallback(
+    (mapX: number, mapY: number) => {
+      const canvasEl = viewportRef.current?.querySelector('.map-canvas-transform') as HTMLElement | null
+      const w = canvasEl?.offsetWidth || 428
+      const h = canvasEl?.offsetHeight || 620
+      const targetZoom = Math.max(zoom, 2.2)
+      setPan({
+        x: Math.round((0.5 - mapX) * w * targetZoom),
+        y: Math.round((0.5 - mapY) * h * targetZoom),
+      })
+    },
+    [zoom],
+  )
+
+  const playback = useGpsPlayback({
+    route: activeRoute,
+    calibration: activeConfig.calibration,
+    autoStart: autoStartPlayback,
+    initialSpeedMultiplier: 2,
+    onCameraFollow: handleCameraFollow,
+  })
+
+  // Helpers to set Origin / Destination / Stops cleanly
+  const setOriginWaypoint = useCallback((wp: NavWaypoint) => {
+    setGpsOpen(true)
+    setGpsWaypoints((prev) => {
+      if (prev.length === 0) return [{ ...wp, kind: 'origin' }]
+      if (prev.length === 1) return [{ ...wp, kind: 'origin' }, { ...prev[0], kind: 'destination' }]
+      return [{ ...wp, kind: 'origin' }, ...prev.slice(1)]
+    })
+  }, [])
+
+  const setDestinationWaypoint = useCallback((wp: NavWaypoint) => {
+    setGpsOpen(true)
+    setGpsWaypoints((prev) => {
+      if (prev.length === 0) {
+        // Default origin to Giran Castle Town so user immediately gets a real calculated route
+        const giran = INTERLUDE_TELEPORT_NODES.find((n) => n.id === 'giran') ?? INTERLUDE_TELEPORT_NODES[0]
+        return [
+          {
+            id: `hub-${giran.id}`,
+            label: giran.name,
+            worldX: giran.worldX,
+            worldY: giran.worldY,
+            worldZ: -3400,
+            kind: 'origin',
+          },
+          { ...wp, kind: 'destination' },
+        ]
+      }
+      if (prev.length === 1) return [prev[0], { ...wp, kind: 'destination' }]
+      return [...prev.slice(0, prev.length - 1), { ...wp, kind: 'destination' }]
+    })
+  }, [])
+
+  const addIntermediateStop = useCallback((wp: NavWaypoint) => {
+    setGpsOpen(true)
+    setGpsWaypoints((prev) => {
+      if (prev.length < 2) return [...prev, { ...wp, kind: 'stop' }]
+      return [...prev.slice(0, prev.length - 1), { ...wp, kind: 'stop' }, prev[prev.length - 1]]
+    })
+  }, [])
+
+  const swapOriginDestination = () => {
+    setGpsWaypoints((prev) => (prev.length >= 2 ? [...prev].reverse() : prev))
+  }
+
+  const clearGpsRoute = () => {
+    setGpsWaypoints([])
+    setActiveRoute(null)
+    setModeComparisons(null)
+    setClickPickTarget(null)
+  }
+
+  const handleExportVideoJson = () => {
+    if (!activeRoute) return
+    const title =
+      activeRoute.waypoints.length >= 2
+        ? `${activeRoute.waypoints[0].label} -> ${activeRoute.waypoints[activeRoute.waypoints.length - 1].label}`
+        : 'KAOS Route'
+    const contract = exportRouteForVideoEngine(activeRoute, title)
+    const json = JSON.stringify(contract, null, 2)
+    try {
+      const blob = new Blob([json], { type: 'application/json' })
+      const url = URL.createObjectURL(blob)
+      const a = document.createElement('a')
+      a.href = url
+      a.download = `kaos-video-route-${activeRoute.id}.json`
+      a.click()
+      URL.revokeObjectURL(url)
+    } catch {
+      // ignore in headless/jsdom
+    }
+    try {
+      navigator.clipboard?.writeText(json)
+    } catch {
+      // ignore
+    }
+    pushToast(
+      `Contrato KAOS Video Engine exportado (${contract.segments.length} segmentos · ${contract.cameraKeyframes.length} keyframes).`,
+      { tone: 'success' },
+    )
+  }
+
+  const copyCoords = (x: number, y: number, z = -3400) => {
+    const text = `/loc ${Math.round(x)} ${Math.round(y)} ${Math.round(z)}`
+    navigator.clipboard?.writeText(text).catch(() => {})
+    pushToast(`${navT.coordsCopied} (${text})`, { tone: 'info' })
+  }
+
+  const toggleLayer = (id: MapLayerId) => {
+    setActiveLayers((prev) => (prev.includes(id) ? prev.filter((l) => l !== id) : [...prev, id]))
   }
 
   const handleSelectRegion = (slug: string) => {
@@ -255,41 +573,102 @@ export function KaosInteractiveMap({
     }
   }
 
+  const computeWorldFromPointerEvent = (e: React.MouseEvent): { x: number; y: number; z: number } | null => {
+    const stageEl = viewportRef.current?.querySelector('.map-canvas-transform') as HTMLElement | null
+    if (!stageEl) return null
+    const rect = stageEl.getBoundingClientRect()
+    if (rect.width <= 0 || rect.height <= 0) return null
+    const mx = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width))
+    const my = Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height))
+    const w = mapPercentToWorld(mx, my, activeConfig.calibration)
+    return { x: w.worldX, y: w.worldY, z: -3400 }
+  }
+
   const onMouseDown = (e: React.MouseEvent) => {
-    if (e.button !== 0) return
+    if (e.button !== 0 || viewMode === '3d') return
     setDragging(true)
-    dragOriginRef.current = { x: e.clientX, y: e.clientY, panX: pan.x, panY: pan.y }
+    dragOriginRef.current = { x: e.clientX, y: e.clientY, panX: pan.x, panY: pan.y, moved: false }
   }
 
   const onMouseMove = (e: React.MouseEvent) => {
+    if (viewMode !== '3d') {
+      const wc = computeWorldFromPointerEvent(e)
+      if (wc) setCursorWorld(wc)
+    }
     if (!dragging || !dragOriginRef.current) return
     const dx = e.clientX - dragOriginRef.current.x
     const dy = e.clientY - dragOriginRef.current.y
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) dragOriginRef.current.moved = true
     setPan({ x: dragOriginRef.current.panX + dx, y: dragOriginRef.current.panY + dy })
   }
 
-  const onMouseUp = () => {
+  const onMouseUp = (e: React.MouseEvent) => {
+    const wasClick = dragOriginRef.current && !dragOriginRef.current.moved
     setDragging(false)
     dragOriginRef.current = null
+    if (wasClick && clickPickTarget && viewMode !== '3d') {
+      const wc = computeWorldFromPointerEvent(e)
+      if (wc) {
+        const customWp: NavWaypoint = {
+          id: `custom-${Date.now()}`,
+          label: `Ponto (${wc.x}, ${wc.y})`,
+          worldX: wc.x,
+          worldY: wc.y,
+          worldZ: wc.z,
+          kind: clickPickTarget,
+        }
+        if (clickPickTarget === 'origin') setOriginWaypoint(customWp)
+        else setDestinationWaypoint(customWp)
+        setClickPickTarget(null)
+      }
+    }
   }
 
   const onWheel = (e: React.WheelEvent) => {
+    if (viewMode === '3d') return
     if (!e.ctrlKey && !e.shiftKey) return
     e.preventDefault()
     const delta = e.deltaY < 0 ? 0.35 : -0.35
-    setZoom((z) => Math.max(1, Math.min(4, Number((z + delta).toFixed(2)))))
+    setZoom((z) => Math.max(1, Math.min(5, Number((z + delta).toFixed(2)))))
   }
+
+  const focusWorldFor3D = useMemo(() => {
+    if (selectedMarker?.worldX != null && selectedMarker?.worldY != null) {
+      return { x: selectedMarker.worldX, y: selectedMarker.worldY, z: selectedMarker.worldZ ?? -3400 }
+    }
+    if (gpsWaypoints[0]) {
+      return { x: gpsWaypoints[0].worldX, y: gpsWaypoints[0].worldY, z: gpsWaypoints[0].worldZ ?? -3400 }
+    }
+    return { x: 83400, y: 148000, z: -3400 } // Giran Castle Town default
+  }, [selectedMarker, gpsWaypoints])
 
   return (
     <div
       ref={stageContainerRef}
       className={`kaos-map-engine ${compact ? 'is-compact' : ''} ${isFullscreen ? 'is-fullscreen' : ''}`}
       role="region"
-      aria-label="KAOS Interactive Map Engine"
+      aria-label="KAOS World & GPS Navigation Engine"
+      data-testid="kaos-interactive-map"
     >
       {/* TOP CONTROL BAR */}
       <div className="map-engine-bar">
         <div className="map-engine-selectors">
+          {/* 2D / TERRAIN / 3D VIEW MODE SWITCHER */}
+          <div className="kaos-map-view-modes" role="group" aria-label="Modo de visualização do mapa">
+            {(['2d', 'terrain', '3d'] as MapViewMode[]).map((vm) => (
+              <button
+                key={vm}
+                type="button"
+                className={`pill ${viewMode === vm ? 'is-active' : ''}`}
+                aria-pressed={viewMode === vm}
+                data-testid={`map-view-mode-${vm}`}
+                onClick={() => setViewMode(vm)}
+              >
+                {navT.viewModes[vm]}
+              </button>
+            ))}
+          </div>
+
           <label className="map-select-field">
             <span>Região / Cidade</span>
             <select
@@ -363,13 +742,26 @@ export function KaosInteractiveMap({
         </div>
 
         <div className="map-engine-actions" role="group" aria-label="Controles de navegação do mapa">
-          <button type="button" className="pill" onClick={() => setZoom((z) => Math.max(1, Number((z - 0.5).toFixed(2))))}>
-            − Zoom
+          <button
+            type="button"
+            className={`pill ${gpsOpen ? 'is-active' : ''}`}
+            aria-pressed={gpsOpen}
+            onClick={() => setGpsOpen((v) => !v)}
+            data-testid="map-toggle-gps-planner"
+          >
+            🧭 GPS {activeRoute ? `(${activeRoute.segments.length})` : ''}
           </button>
-          <span className="map-zoom-readout">{Math.round(zoom * 100)}%</span>
-          <button type="button" className="pill" onClick={() => setZoom((z) => Math.min(4, Number((z + 0.5).toFixed(2))))}>
-            + Zoom
-          </button>
+          {viewMode !== '3d' && (
+            <>
+              <button type="button" className="pill" onClick={() => setZoom((z) => Math.max(1, Number((z - 0.5).toFixed(2))))}>
+                − Zoom
+              </button>
+              <span className="map-zoom-readout">{Math.round(zoom * 100)}%</span>
+              <button type="button" className="pill" onClick={() => setZoom((z) => Math.min(5, Number((z + 0.5).toFixed(2))))}>
+                + Zoom
+              </button>
+            </>
+          )}
           <button
             type="button"
             className={`pill ${showLabelsOverlay ? 'is-active' : ''}`}
@@ -390,26 +782,252 @@ export function KaosInteractiveMap({
         </div>
       </div>
 
-      {/* 18 INDEPENDENT LAYERS STRIP (RECOLHÍVEL PARA O MAPA DOMINAR A TELA) */}
+      {/* KAOS GPS ROUTE PLANNER BAR */}
+      {gpsOpen && (
+        <div className="kaos-gps-planner-card" role="region" aria-label={navT.engineTitle} data-testid="kaos-gps-planner">
+          <div className="kaos-gps-planner-row">
+            <label className="map-select-field">
+              <span>A · {navT.origin}</span>
+              <select
+                aria-label={navT.origin}
+                data-testid="gps-origin-select"
+                value={gpsWaypoints[0]?.id ?? ''}
+                onChange={(e) => {
+                  const hub = presetHubs.find((h) => h.id === e.target.value)
+                  if (hub) setOriginWaypoint(hub)
+                }}
+              >
+                <option value="">{gpsWaypoints[0] ? gpsWaypoints[0].label : `— ${navT.origin} —`}</option>
+                {presetHubs.map((h) => (
+                  <option key={h.id} value={h.id}>
+                    {h.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <label className="map-select-field">
+              <span>B · {navT.destination}</span>
+              <select
+                aria-label={navT.destination}
+                data-testid="gps-destination-select"
+                value={gpsWaypoints.length >= 2 ? gpsWaypoints[gpsWaypoints.length - 1].id : ''}
+                onChange={(e) => {
+                  const hub = presetHubs.find((h) => h.id === e.target.value)
+                  if (hub) setDestinationWaypoint(hub)
+                }}
+              >
+                <option value="">
+                  {gpsWaypoints.length >= 2
+                    ? gpsWaypoints[gpsWaypoints.length - 1].label
+                    : `— ${navT.destination} —`}
+                </option>
+                {presetHubs.map((h) => (
+                  <option key={h.id} value={h.id}>
+                    {h.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <div className="filter-pills">
+              <button
+                type="button"
+                className={`pill ${clickPickTarget === 'origin' ? 'is-active' : ''}`}
+                onClick={() => setClickPickTarget((t) => (t === 'origin' ? null : 'origin'))}
+                title="Clique no mapa para definir Origem"
+              >
+                📍 A
+              </button>
+              <button
+                type="button"
+                className={`pill ${clickPickTarget === 'destination' ? 'is-active' : ''}`}
+                onClick={() => setClickPickTarget((t) => (t === 'destination' ? null : 'destination'))}
+                title="Clique no mapa para definir Destino"
+              >
+                🎯 B
+              </button>
+              <button type="button" className="pill" onClick={swapOriginDestination} title={navT.swapPoints}>
+                ⇅ {navT.swapPoints}
+              </button>
+              <button
+                type="button"
+                className={`pill ${showCompare ? 'is-active' : ''}`}
+                onClick={() => setShowCompare((v) => !v)}
+                data-testid="gps-compare-toggle"
+              >
+                ⚖ {navT.compareModes}
+              </button>
+              {gpsWaypoints.length > 0 && (
+                <button type="button" className="pill" onClick={clearGpsRoute} data-testid="gps-clear-btn">
+                  ✕ {navT.clearRoute}
+                </button>
+              )}
+            </div>
+          </div>
+
+          {/* Routing Modes & Character Params */}
+          <div className="kaos-gps-mode-pills" role="group" aria-label="Modo de roteamento GPS">
+            {ALL_NAV_MODES.map((m) => (
+              <button
+                key={m}
+                type="button"
+                className={`pill ${navOptions.mode === m ? 'is-active' : ''}`}
+                aria-pressed={navOptions.mode === m}
+                data-testid={`gps-mode-${m}`}
+                onClick={() => setNavOptions((prev) => ({ ...prev, mode: m }))}
+              >
+                {navT.modes[m]}
+              </button>
+            ))}
+          </div>
+
+          {!compact && (
+            <div className="kaos-gps-settings-grid">
+              <label className="map-select-field">
+                <span>
+                  {navT.playerLevel} {navOptions.playerLevel <= 40 ? `(${navT.freeUnder40})` : ''}
+                </span>
+                <input
+                  type="number"
+                  min={1}
+                  max={80}
+                  value={navOptions.playerLevel}
+                  onChange={(e) =>
+                    setNavOptions((prev) => ({
+                      ...prev,
+                      playerLevel: Math.max(1, Math.min(80, Number(e.target.value) || 40)),
+                    }))
+                  }
+                />
+              </label>
+
+              <label className="map-select-field">
+                <span>{navT.runSpeed} (u/s)</span>
+                <input
+                  type="number"
+                  min={60}
+                  max={300}
+                  value={navOptions.speedUnitsPerSec}
+                  onChange={(e) =>
+                    setNavOptions((prev) => ({
+                      ...prev,
+                      speedUnitsPerSec: Math.max(60, Math.min(300, Number(e.target.value) || 155)),
+                    }))
+                  }
+                />
+              </label>
+
+              <label className="map-select-field">
+                <span>{navT.costMultiplier}</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={10}
+                  step={0.5}
+                  value={navOptions.costMultiplier}
+                  onChange={(e) =>
+                    setNavOptions((prev) => ({
+                      ...prev,
+                      costMultiplier: Math.max(0, Number(e.target.value) || 1),
+                    }))
+                  }
+                />
+              </label>
+
+              <label className="pill" style={{ cursor: 'pointer' }}>
+                <input
+                  type="checkbox"
+                  checked={navOptions.allowTeleport}
+                  onChange={(e) =>
+                    setNavOptions((prev) => ({ ...prev, allowTeleport: e.target.checked }))
+                  }
+                />{' '}
+                {navT.allowTeleport}
+              </label>
+
+              <label className="pill" style={{ cursor: 'pointer' }}>
+                <input
+                  type="checkbox"
+                  checked={navOptions.allowSoe}
+                  onChange={(e) => setNavOptions((prev) => ({ ...prev, allowSoe: e.target.checked }))}
+                />{' '}
+                {navT.allowSoe}
+              </label>
+            </div>
+          )}
+
+          {/* Side-by-side Mode Comparison */}
+          {showCompare && modeComparisons && (
+            <div style={{ overflowX: 'auto' }} data-testid="gps-mode-comparison">
+              <table className="kaos-gps-compare-table">
+                <thead>
+                  <tr>
+                    <th>Modo</th>
+                    <th>{navT.distance}</th>
+                    <th>{navT.eta}</th>
+                    <th>{navT.adenaCost}</th>
+                    <th>GK / SOE</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {modeComparisons.map((c) => (
+                    <tr
+                      key={c.mode}
+                      className={navOptions.mode === c.mode ? 'is-active' : ''}
+                      style={{ cursor: 'pointer' }}
+                      onClick={() => setNavOptions((prev) => ({ ...prev, mode: c.mode }))}
+                    >
+                      <td>
+                        <strong>{navT.modes[c.mode]}</strong>
+                      </td>
+                      <td>{(c.totalDistanceUnits / 1000).toFixed(1)}k u</td>
+                      <td>{formatEtaDuration(c.totalDurationSeconds)}</td>
+                      <td>{c.totalCostAdena.toLocaleString()} a</td>
+                      <td>
+                        GK:{c.gatekeeperHops} · SOE:{c.soeUses}
+                      </td>
+                      <td>{c.reachable ? '✓ Verificada' : '⚠ Restrita'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+
+          {routingBusy && <small className="window-note">Calculando rota na malha C6 (Web Worker)…</small>}
+          {routingError && (
+            <small className="window-note" style={{ color: '#fb923c' }}>
+              ⚠ {routingError}
+            </small>
+          )}
+          {!activeRoute && !routingBusy && (
+            <small className="window-note">{navT.clickMapHint}</small>
+          )}
+        </div>
+      )}
+
+      {/* 18 INDEPENDENT LAYERS STRIP */}
       {!layersCollapsed && (
-      <div className="map-layers-bar" role="group" aria-label="Camadas independentes do mapa">
-        {accessibleLayers.map((layer) => {
-          const on = activeLayers.includes(layer.id)
-          return (
-            <button
-              key={layer.id}
-              type="button"
-              className={`map-layer-chip ${on ? 'is-active' : ''}`}
-              aria-pressed={on}
-              style={{ '--layer-accent': layer.color } as React.CSSProperties}
-              onClick={() => toggleLayer(layer.id)}
-            >
-              <span className="map-layer-dot" aria-hidden="true" />
-              {layer.labels[locale] ?? layer.labels['pt-BR']}
-            </button>
-          )
-        })}
-      </div>
+        <div className="map-layers-bar" role="group" aria-label="Camadas independentes do mapa">
+          {accessibleLayers.map((layer) => {
+            const on = activeLayers.includes(layer.id)
+            return (
+              <button
+                key={layer.id}
+                type="button"
+                className={`map-layer-chip ${on ? 'is-active' : ''}`}
+                aria-pressed={on}
+                style={{ '--layer-accent': layer.color } as React.CSSProperties}
+                onClick={() => toggleLayer(layer.id)}
+              >
+                <span className="map-layer-dot" aria-hidden="true" />
+                {layer.labels[locale] ?? layer.labels['pt-BR']}
+              </button>
+            )
+          })}
+        </div>
       )}
 
       {/* MULTI-FLOOR DUNGEON INSPECTOR BAR */}
@@ -445,149 +1063,264 @@ export function KaosInteractiveMap({
 
       {/* MAIN BODY: VIEWPORT + CONTEXTUAL PANEL */}
       <div className={`map-engine-body ${compact ? 'is-compact' : ''}`}>
-        <div
-          className={`map-viewport ${dragging ? 'is-dragging' : ''}`}
-          role="region"
-          aria-label="Mapa interativo de Aden com marcadores e agrupamentos"
-          tabIndex={0}
-          onMouseDown={onMouseDown}
-          onMouseMove={onMouseMove}
-          onMouseUp={onMouseUp}
-          onMouseLeave={onMouseUp}
-          onWheel={onWheel}
-          onKeyDown={(e) => {
-            if (e.key === '+' || e.key === '=') setZoom((z) => Math.min(4, Number((z + 0.4).toFixed(2))))
-            if (e.key === '-') setZoom((z) => Math.max(1, Number((z - 0.4).toFixed(2))))
-            if (e.key === 'ArrowLeft') setPan((p) => ({ ...p, x: p.x + 40 }))
-            if (e.key === 'ArrowRight') setPan((p) => ({ ...p, x: p.x - 40 }))
-            if (e.key === 'ArrowUp') setPan((p) => ({ ...p, y: p.y + 40 }))
-            if (e.key === 'ArrowDown') setPan((p) => ({ ...p, y: p.y - 40 }))
-          }}
-        >
+        <div style={{ display: 'flex', flexDirection: 'column', minWidth: 0, flex: 1 }}>
           <div
-            className="map-canvas-transform"
-            style={{
-              transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})`,
-              '--map-zoom': zoom,
-            } as React.CSSProperties}
+            ref={viewportRef}
+            className={`map-viewport ${dragging ? 'is-dragging' : ''}`}
+            style={{ cursor: clickPickTarget ? 'crosshair' : undefined }}
+            role="region"
+            aria-label="Mapa interativo de Aden com marcadores e GPS animado"
+            tabIndex={0}
+            onMouseDown={onMouseDown}
+            onMouseMove={onMouseMove}
+            onMouseUp={onMouseUp}
+            onMouseLeave={() => {
+              setDragging(false)
+              dragOriginRef.current = null
+            }}
+            onWheel={onWheel}
+            onKeyDown={(e) => {
+              if (viewMode === '3d') return
+              if (e.key === '+' || e.key === '=') setZoom((z) => Math.min(5, Number((z + 0.4).toFixed(2))))
+              if (e.key === '-') setZoom((z) => Math.max(1, Number((z - 0.4).toFixed(2))))
+              if (e.key === 'ArrowLeft') setPan((p) => ({ ...p, x: p.x + 40 }))
+              if (e.key === 'ArrowRight') setPan((p) => ({ ...p, x: p.x - 40 }))
+              if (e.key === 'ArrowUp') setPan((p) => ({ ...p, y: p.y + 40 }))
+              if (e.key === 'ArrowDown') setPan((p) => ({ ...p, y: p.y - 40 }))
+            }}
           >
-            <img
-              className="map-base-img"
-              src={activeConfig.calibration.localAsset}
-              alt="Mapa de Aden — Lineage II Interlude C6"
-              draggable={false}
-            />
-
-            {/* CUSTOM ROUTE POLYLINE OVERLAY */}
-            {routeMarkers.length > 1 && (
-              <svg className="map-route-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-                <polyline
-                  points={routeMarkers.map((m) => `${((m.mapX ?? 0) * 100).toFixed(2)},${((m.mapY ?? 0) * 100).toFixed(2)}`).join(' ')}
-                  fill="none"
-                  stroke="#f4c95d"
-                  strokeWidth="0.45"
-                  strokeDasharray="1.2 0.8"
+            {viewMode === '3d' ? (
+              <Suspense
+                fallback={
+                  <div className="kaos-3d-fallback">
+                    <p>Carregando motor WebGL 3D & malha de terreno Interlude C6…</p>
+                  </div>
+                }
+              >
+                <World3DExplorer
+                  locale={locale}
+                  terrain={terrainData}
+                  route={activeRoute}
+                  cursor={playback.cursor}
+                  focusWorld={focusWorldFor3D}
+                  autoFollow={playback.autoFollow}
+                  onSwitchToFallback={() => setViewMode('terrain')}
                 />
-              </svg>
-            )}
-
-            {/* INDEPENDENT 4-LANGUAGE TRANSLATED LABELS LAYER */}
-            {showLabelsOverlay && (
-              <div className="map-i18n-labels" aria-hidden="true">
-                {mapCatalog.regions.map((reg) => {
-                  if (reg.mapX === null || reg.mapY === null) return null
-                  return (
-                    <span
-                      key={reg.id}
-                      className="map-region-label"
-                      style={{ left: `${reg.mapX * 100}%`, top: `${reg.mapY * 100}%` }}
-                    >
-                      {reg.labels[locale] ?? reg.name}
-                    </span>
+              </Suspense>
+            ) : (
+              <div
+                className="map-canvas-transform"
+                style={{
+                  transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})`,
+                  '--map-zoom': zoom,
+                } as React.CSSProperties}
+              >
+                {viewMode === 'terrain' ? (
+                  terrainLoading || !terrainData ? (
+                    <div className="kaos-3d-fallback">
+                      <p>Decodificando 156 tiles de heightmap Interlude C6…</p>
+                    </div>
+                  ) : (
+                    <TerrainCanvasRenderer
+                      terrain={terrainData}
+                      calibration={activeConfig.calibration}
+                      theme={currentTheme}
+                    />
                   )
-                })}
+                ) : (
+                  <img
+                    className="map-base-img"
+                    src={activeConfig.calibration.localAsset}
+                    alt="Mapa de Aden — Lineage II Interlude C6"
+                    draggable={false}
+                  />
+                )}
+
+                {/* REAL ANIMATED GPS POLYLINE OVERLAY (MAX PRIORITY) */}
+                {activeRoute && playback.track && playback.cursor && (
+                  <GpsRouteOverlay
+                    route={activeRoute}
+                    track={playback.track}
+                    cursor={playback.cursor}
+                    zoom={zoom}
+                    calibration={activeConfig.calibration}
+                    reducedMotion={playback.reducedMotion}
+                    onSelectWaypoint={(idx) => {
+                      const wp = activeRoute.waypoints[idx]
+                      if (!wp) return
+                      const mp = worldToMapPercent(wp.worldX, wp.worldY, activeConfig.calibration)
+                      focusPoint(mp.mapX, mp.mapY, Math.max(zoom, 2.6))
+                    }}
+                  />
+                )}
+
+                {/* INDEPENDENT 4-LANGUAGE TRANSLATED LABELS LAYER */}
+                {showLabelsOverlay && (
+                  <div className="map-i18n-labels" aria-hidden="true">
+                    {mapCatalog.regions.map((reg) => {
+                      if (reg.mapX === null || reg.mapY === null) return null
+                      return (
+                        <span
+                          key={reg.id}
+                          className="map-region-label"
+                          style={{ left: `${reg.mapX * 100}%`, top: `${reg.mapY * 100}%` }}
+                        >
+                          {reg.labels[locale] ?? reg.name}
+                        </span>
+                      )
+                    })}
+                  </div>
+                )}
+
+                {/* CLUSTERED & SINGLE INTERACTIVE MARKERS */}
+                <div className="map-markers-layer">
+                  {clusters.map((cluster) => {
+                    const isSelected = !cluster.isCluster && cluster.markers[0]?.id === selectedMarker?.id
+                    const isFav = !cluster.isCluster && favorites.includes(cluster.markers[0]?.id ?? '')
+                    const primary = cluster.markers[0]
+                    const layerDef = LAYER_BY_ID[cluster.primaryLayer]
+                    const labelText = cluster.isCluster
+                      ? `Agrupamento com ${cluster.count} marcadores (${layerDef?.labels[locale] ?? cluster.primaryLayer})`
+                      : `${primary.name} (${PRECISION_LABELS[primary.precision][locale]})`
+
+                    return (
+                      <button
+                        key={cluster.id}
+                        type="button"
+                        className={`map-pin ${cluster.isCluster ? 'is-cluster' : ''} ${isSelected ? 'is-selected' : ''} ${isFav ? 'is-fav' : ''}`}
+                        style={{
+                          left: `${cluster.mapX * 100}%`,
+                          top: `${cluster.mapY * 100}%`,
+                          '--pin-color': cluster.color,
+                        } as React.CSSProperties}
+                        title={labelText}
+                        aria-label={labelText}
+                        onMouseEnter={() => setHoveredId(cluster.id)}
+                        onMouseLeave={() => setHoveredId((h) => (h === cluster.id ? null : h))}
+                        onFocus={() => setHoveredId(cluster.id)}
+                        onBlur={() => setHoveredId((h) => (h === cluster.id ? null : h))}
+                        onClick={(e) => {
+                          e.stopPropagation()
+                          if (cluster.isCluster) {
+                            focusPoint(cluster.mapX, cluster.mapY, Math.min(5, Number((zoom + 1.1).toFixed(2))))
+                          } else {
+                            setSelectedMarkerId(primary.id)
+                            if (clickPickTarget && primary.worldX !== null && primary.worldY !== null) {
+                              const wp = markerToWaypoint(primary, clickPickTarget)
+                              if (clickPickTarget === 'origin') setOriginWaypoint(wp)
+                              else setDestinationWaypoint(wp)
+                              setClickPickTarget(null)
+                            }
+                          }
+                        }}
+                      >
+                        <span aria-hidden="true">{cluster.isCluster ? cluster.count : layerDef?.symbol ?? '●'}</span>
+                      </button>
+                    )
+                  })}
+                </div>
               </div>
             )}
 
-            {/* CLUSTERED & SINGLE INTERACTIVE MARKERS */}
-            <div className="map-markers-layer">
-              {clusters.map((cluster) => {
-                const isSelected = !cluster.isCluster && cluster.markers[0]?.id === selectedMarker?.id
-                const isFav = !cluster.isCluster && favorites.includes(cluster.markers[0]?.id ?? '')
-                const primary = cluster.markers[0]
-                const layerDef = LAYER_BY_ID[cluster.primaryLayer]
-                const labelText = cluster.isCluster
-                  ? `Agrupamento com ${cluster.count} marcadores (${layerDef?.labels[locale] ?? cluster.primaryLayer})`
-                  : `${primary.name} (${PRECISION_LABELS[primary.precision][locale]})`
+            {/* HOVER TOOLTIP BAR */}
+            {hoveredId && viewMode !== '3d' && (() => {
+              const c = clusters.find((x) => x.id === hoveredId)
+              if (!c) return null
+              const first = c.markers[0]
+              return (
+                <div className="map-floating-tooltip" role="status">
+                  {c.isCluster ? (
+                    <>
+                      <strong>{c.count} locais agrupados</strong> — Clique para ampliar ({c.markers.slice(0, 3).map((m) => m.name).join(', ')}…)
+                    </>
+                  ) : (
+                    <>
+                      <strong>{first.name}</strong> · {first.subtitle} · <em>{PRECISION_LABELS[first.precision][locale]}</em>
+                      {first.worldX !== null && ` · X ${first.worldX}, Y ${first.worldY}`}
+                    </>
+                  )}
+                </div>
+              )
+            })()}
 
-                return (
+            <div className="map-status-footer">
+              <span>
+                <strong>{positionedMarkers.length}</strong> marcadores ({clusters.length} pins/clusters) · Modo{' '}
+                <strong>{navT.viewModes[viewMode]}</strong>
+              </span>
+              {cursorWorld && (
+                <span className="kaos-map-cursor-readout" data-testid="map-cursor-coords">
+                  X {cursorWorld.x} · Y {cursorWorld.y}
                   <button
-                    key={cluster.id}
                     type="button"
-                    className={`map-pin ${cluster.isCluster ? 'is-cluster' : ''} ${isSelected ? 'is-selected' : ''} ${isFav ? 'is-fav' : ''}`}
-                    style={{
-                      left: `${cluster.mapX * 100}%`,
-                      top: `${cluster.mapY * 100}%`,
-                      '--pin-color': cluster.color,
-                    } as React.CSSProperties}
-                    title={labelText}
-                    aria-label={labelText}
-                    onMouseEnter={() => setHoveredId(cluster.id)}
-                    onMouseLeave={() => setHoveredId((h) => (h === cluster.id ? null : h))}
-                    onFocus={() => setHoveredId(cluster.id)}
-                    onBlur={() => setHoveredId((h) => (h === cluster.id ? null : h))}
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      if (cluster.isCluster) {
-                        focusPoint(cluster.mapX, cluster.mapY, Math.min(4, Number((zoom + 1.1).toFixed(2))))
-                      } else {
-                        setSelectedMarkerId(primary.id)
-                      }
-                    }}
+                    className="link-chip"
+                    onClick={() => copyCoords(cursorWorld.x, cursorWorld.y, cursorWorld.z)}
                   >
-                    <span aria-hidden="true">{cluster.isCluster ? cluster.count : layerDef?.symbol ?? '●'}</span>
+                    {navT.copyCoords}
                   </button>
-                )
-              })}
+                </span>
+              )}
+              {unknownCoordMarkers.length > 0 && (
+                <span>{unknownCoordMarkers.length} sem coordenada exata</span>
+              )}
             </div>
           </div>
 
-          {/* HOVER TOOLTIP BAR */}
-          {hoveredId && (() => {
-            const c = clusters.find((x) => x.id === hoveredId)
-            if (!c) return null
-            const first = c.markers[0]
-            return (
-              <div className="map-floating-tooltip" role="status">
-                {c.isCluster ? (
-                  <>
-                    <strong>{c.count} locais agrupados</strong> — Clique para ampliar ({c.markers.slice(0, 3).map((m) => m.name).join(', ')}…)
-                  </>
-                ) : (
-                  <>
-                    <strong>{first.name}</strong> · {first.subtitle} · <em>{PRECISION_LABELS[first.precision][locale]}</em>
-                    {first.worldX !== null && ` · X ${first.worldX}, Y ${first.worldY}`}
-                  </>
-                )}
-              </div>
-            )
-          })()}
+          {/* PLAYBACK CONTROLS BAR (WHEN ROUTE IS ACTIVE) */}
+          {activeRoute && playback.cursor && (
+            <GpsPlaybackBar
+              locale={locale}
+              route={activeRoute}
+              cursor={playback.cursor}
+              isPlaying={playback.isPlaying}
+              speedMultiplier={playback.speedMultiplier}
+              autoFollow={playback.autoFollow}
+              compact={compact}
+              onTogglePlay={playback.togglePlay}
+              onReset={playback.reset}
+              onNextObjective={playback.nextObjective}
+              onChangeSpeed={playback.setSpeedMultiplier}
+              onToggleAutoFollow={playback.toggleAutoFollow}
+              onSeekProgress={playback.seekProgress}
+              onFitRoute={fitActiveRoute}
+              onRecalculate={() => setRecalcTick((n) => n + 1)}
+              onExportVideoJson={handleExportVideoJson}
+            />
+          )}
 
-          <div className="map-status-footer">
-            <span>
-              <strong>{positionedMarkers.length}</strong> marcadores posicionados ({clusters.length} pins/clusters) · Calibração Aden C6 (RMSE &lt; 10⁻⁶)
+          {/* GPS LEGEND */}
+          <div className="kaos-gps-legend" aria-label={navT.legendTitle} style={{ marginTop: 8 }}>
+            <strong>{navT.legendTitle}:</strong>
+            <span className="kaos-gps-legend-item">
+              <span className="kaos-gps-swatch is-walk" /> {navT.segmentTypes.walk}
             </span>
-            {unknownCoordMarkers.length > 0 && (
-              <span>{unknownCoordMarkers.length} sem coordenada exata (não inventadas)</span>
-            )}
+            <span className="kaos-gps-legend-item">
+              <span className="kaos-gps-swatch is-teleport" /> {navT.segmentTypes.teleport}
+            </span>
+            <span className="kaos-gps-legend-item">
+              <span className="kaos-gps-swatch is-soe" /> {navT.segmentTypes.soe}
+            </span>
+            <span className="kaos-gps-legend-item">
+              <span className="kaos-gps-swatch is-unverified" /> {navT.segmentTypes.unverified}
+            </span>
           </div>
         </div>
 
-        {/* CONTEXTUAL SIDEBAR (HIDDEN ONLY IN ULTRA-COMPACT MODE IF DESIRED, SHOWN BY DEFAULT) */}
+        {/* CONTEXTUAL SIDEBAR */}
         {!compact && (
           <aside className="map-context-pane" aria-label="Detalhes do marcador e rota personalizada">
             {selectedMarker ? (
-              <div className="map-marker-detail">
+              <div className="map-marker-detail kaos-loc-host">
+                <LocationBackdrop
+                  locationName={selectedMarker.name}
+                  coords={
+                    selectedMarker.worldX !== null && selectedMarker.worldY !== null
+                      ? { x: selectedMarker.worldX, y: selectedMarker.worldY }
+                      : null
+                  }
+                  allowCoordFallback
+                  variant="entity-card"
+                />
                 <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                   {selectedMarker.canonicalNpcId && (
                     <ItemIcon
@@ -656,6 +1389,32 @@ export function KaosInteractiveMap({
                 )}
 
                 <div className="map-detail-actions">
+                  {selectedMarker.worldX !== null && selectedMarker.worldY !== null && (
+                    <>
+                      <button
+                        type="button"
+                        className="pill is-active"
+                        onClick={() => setDestinationWaypoint(markerToWaypoint(selectedMarker, 'destination'))}
+                        data-testid="marker-navigate-here"
+                      >
+                        🧭 {navT.navigateHere}
+                      </button>
+                      <button
+                        type="button"
+                        className="pill"
+                        onClick={() => setOriginWaypoint(markerToWaypoint(selectedMarker, 'origin'))}
+                      >
+                        📍 {navT.setAsOrigin}
+                      </button>
+                      <button
+                        type="button"
+                        className="pill"
+                        onClick={() => addIntermediateStop(markerToWaypoint(selectedMarker, 'stop'))}
+                      >
+                        {navT.addStop}
+                      </button>
+                    </>
+                  )}
                   <button
                     type="button"
                     className={`pill ${favorites.includes(selectedMarker.id) ? 'is-active' : ''}`}
@@ -679,6 +1438,15 @@ export function KaosInteractiveMap({
                       Centralizar
                     </button>
                   )}
+                  {selectedMarker.worldX !== null && selectedMarker.worldY !== null && (
+                    <button
+                      type="button"
+                      className="pill"
+                      onClick={() => copyCoords(selectedMarker.worldX!, selectedMarker.worldY!, selectedMarker.worldZ ?? -3400)}
+                    >
+                      {navT.copyCoords}
+                    </button>
+                  )}
                   {selectedMarker.routeTo && onNavigate && (
                     <button type="button" className="detail-action" onClick={() => onNavigate(selectedMarker.routeTo!)}>
                       Abrir Módulo
@@ -687,7 +1455,45 @@ export function KaosInteractiveMap({
                 </div>
               </div>
             ) : (
-              <p className="window-note">Selecione um marcador no mapa para inspecionar coordenadas, drops e links contextuais.</p>
+              <p className="window-note">Selecione um marcador no mapa para inspecionar coordenadas, drops e traçar rotas GPS.</p>
+            )}
+
+            {/* COMPUTED ROUTE SEGMENTS BREAKDOWN */}
+            {activeRoute && activeRoute.segments.length > 0 && (
+              <div className="map-route-panel" data-testid="gps-segments-breakdown">
+                <div className="window-head-row">
+                  <strong>
+                    Etapas da Rota ({activeRoute.segments.length}) · {activeRoute.computeTimeMs}ms
+                  </strong>
+                  <small>{activeRoute.graphStats.vertices.toLocaleString()} nós</small>
+                </div>
+                <ol className="map-route-list">
+                  {activeRoute.segments.map((seg, idx) => (
+                    <li
+                      key={seg.id}
+                      style={{
+                        fontWeight: playback.cursor?.activeSegmentIndex === idx ? 700 : 400,
+                        opacity: seg.completed ? 0.65 : 1,
+                      }}
+                    >
+                      <button
+                        type="button"
+                        className="link-chip"
+                        onClick={() => {
+                          const range = playback.track?.segmentRanges[idx]
+                          if (range) playback.seekDistance(range.startDist)
+                          const mp = worldToMapPercent(seg.from.x, seg.from.y, activeConfig.calibration)
+                          focusPoint(mp.mapX, mp.mapY, Math.max(zoom, 2.5))
+                        }}
+                      >
+                        {seg.type === 'teleport' ? '✦ GK: ' : seg.type === 'soe' ? '📜 SOE: ' : seg.type === 'unverified' ? '⚠ ' : '👣 '}
+                        {seg.label} ({(seg.distanceUnits / 1000).toFixed(1)}k u
+                        {seg.costAdena > 0 ? ` · ${seg.costAdena.toLocaleString()}a` : ''})
+                      </button>
+                    </li>
+                  ))}
+                </ol>
+              </div>
             )}
 
             {/* CUSTOM ROUTE LIST */}

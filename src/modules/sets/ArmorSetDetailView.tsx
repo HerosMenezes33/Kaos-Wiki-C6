@@ -4,7 +4,9 @@ import { KaosItemCell, KaosItemTable } from '../../components/tables/KaosItemTab
 import {
   EquipmentSlot,
   GradeBadge,
+  EnhancedArmorIcon,
   ItemIcon,
+  RichAttributeText,
   StatComparison,
   type PieceOwnershipState,
   type StatComparisonRow,
@@ -335,8 +337,7 @@ export function ArmorSetDetailView({
 
       <header className="kaos-set-detail-hero">
         <div className="kaos-set-detail-cover">
-          <ItemIcon
-            entityKind="armor-piece"
+          <EnhancedArmorIcon
             canonicalId={repPiece?.itemId ?? set.slug}
             iconKey={repPiece?.iconFile}
             name={set.nameEn}
@@ -435,12 +436,14 @@ export function ArmorSetDetailView({
                 <ul className="kaos-bonus-list">
                   {set.setBonuses.map((b) => (
                     <li key={b} className={isPenaltyBonus(b) ? 'is-penalty' : 'is-gain'}>
-                      {b}
+                      <RichAttributeText text={b} iconSize={18} />
                     </li>
                   ))}
                 </ul>
               ) : (
-                <p className="kaos-muted-note">{set.acisBonusSummary || 'Sem bônus adicionais registrados.'}</p>
+                <p className="kaos-muted-note">
+                  <RichAttributeText text={set.acisBonusSummary || 'Sem bônus adicionais registrados.'} iconSize={17} />
+                </p>
               )}
 
               {set.shieldBonuses.length > 0 && (
@@ -448,7 +451,9 @@ export function ArmorSetDetailView({
                   <h4>{copy.shieldBonus}</h4>
                   <ul className="kaos-bonus-list">
                     {set.shieldBonuses.map((b) => (
-                      <li key={b}>{b}</li>
+                      <li key={b}>
+                        <RichAttributeText text={b} iconSize={18} />
+                      </li>
                     ))}
                   </ul>
                 </>
@@ -459,7 +464,9 @@ export function ArmorSetDetailView({
                   <h4>{copy.enchant6Bonus}</h4>
                   <ul className="kaos-bonus-list">
                     {set.enchantBonuses.map((b) => (
-                      <li key={b}>{b}</li>
+                      <li key={b}>
+                        <RichAttributeText text={b} iconSize={18} />
+                      </li>
                     ))}
                   </ul>
                 </>
@@ -780,7 +787,9 @@ export function ArmorSetDetailView({
               </p>
               <ul className="kaos-bonus-list">
                 {set.enchantBonuses.map((b) => (
-                  <li key={b}>{b}</li>
+                  <li key={b}>
+                    <RichAttributeText text={b} iconSize={18} />
+                  </li>
                 ))}
               </ul>
             </div>
@@ -816,7 +825,7 @@ export function ArmorSetDetailView({
                 {comparison.onlyLeftBonuses.length > 0 ? (
                   comparison.onlyLeftBonuses.map((b) => (
                     <li key={b} className="is-gain">
-                      {b}
+                      <RichAttributeText text={b} iconSize={17} />
                     </li>
                   ))
                 ) : (
@@ -830,7 +839,7 @@ export function ArmorSetDetailView({
                 {comparison.onlyRightBonuses.length > 0 ? (
                   comparison.onlyRightBonuses.map((b) => (
                     <li key={b} className="is-loss">
-                      {b}
+                      <RichAttributeText text={b} iconSize={17} />
                     </li>
                   ))
                 ) : (

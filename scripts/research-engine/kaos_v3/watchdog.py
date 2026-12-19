@@ -702,8 +702,42 @@ class KaosWatchdog:
         )
         return {"mission_id": mid, "action": "spawn_failed_backoff", "state": MissionState.RETRYING.value, "backoff_s": backoff_s}
 
+    def _check_gamer_mode_guard(self) -> tuple[bool, str]:
+        """Respect KAOS Gamer Mode state file and active dota2.exe process (never spawn workers during gaming)."""
+        state_file = Path(r"D:\KAOS-Research\KaosControl\state.json")
+        if state_file.exists():
+            try:
+                st = json.loads(state_file.read_text(encoding="utf-8-sig"))
+                if str(st.get("mode", "")).lower() == "gamer":
+                    return True, f"kaos_gamer_mode:{st.get('reason', 'manual')}"
+            except Exception:
+                pass
+        try:
+            import psutil  # type: ignore
+            for p in psutil.process_iter(["name"]):
+                nm = (p.info.get("name") or "").lower()
+                if nm == "dota2.exe":
+                    return True, "dota2_exe_detected"
+        except Exception:
+            pass
+        return False, ""
+
     def run_once(self, *, now_ts: float | None = None) -> dict[str, Any]:
         """Run one supervision sweep across all registered missions and write live reports."""
+        gamer_active, gamer_reason = self._check_gamer_mode_guard()
+        if gamer_active:
+            summary = {
+                "checked_at_utc": utc_now_iso(),
+                "watchdog_pid": os.getpid(),
+                "paused_for_gamer_mode": True,
+                "pause_reason": gamer_reason,
+                "missions_checked": 0,
+                "results": [],
+            }
+            atomic_write_text(self.status_json, json.dumps(summary, ensure_ascii=False, indent=2))
+            self.logger.info("KAOS Watchdog standby (%s) — zero workers spawned.", gamer_reason)
+            return summary
+
         missions = self.registry.list_missions()
         res_snap = ResourceManager(self.watchdog_dir).snapshot().to_dict()
         results: list[dict[str, Any]] = []

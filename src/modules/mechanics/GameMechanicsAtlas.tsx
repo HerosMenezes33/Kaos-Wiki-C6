@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import { ItemRecipeIcons } from '../../components/tables/KaosItemTableKit'
-import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
+import { GradeBadge, ItemIcon, RichAttributeText } from '../../components/visual/KaosVisualKit'
 import mechanicsJson from '../../data/mechanics.json'
 import mechanicsEditorialCatalogJson from '../../data/mechanics-editorial-catalog.json'
 import mechanicsArticleIconsJson from '../../data/mechanics-article-icons.json'
@@ -809,7 +809,9 @@ export function GameMechanicsAtlas({ selectedSlug, onNavigate }: GameMechanicsAt
               {(() => {
                 const rich = richBySlug[activeArticle.slug] ?? richEditorialBySlugDefault[activeArticle.slug]
                 const renderRichCell = (cell: RichTableCell) => {
-                  if (!cell.entities || cell.entities.length === 0) return cell.text || '—'
+                  if (!cell.entities || cell.entities.length === 0) {
+                    return cell.text ? <RichAttributeText text={cell.text} iconSize={16} locale={locale} /> : '—'
+                  }
                   return (
                     <div className="kaos-ed-cell-entities">
                       {cell.entities.map((ent, ei) =>
@@ -862,10 +864,14 @@ export function GameMechanicsAtlas({ selectedSlug, onNavigate }: GameMechanicsAt
                       )}
                       {rich && rich.introBlocks.length > 0 ? (
                         rich.introBlocks.map((para, i) => (
-                          <p key={i} className="kaos-ed-text">{para}</p>
+                          <p key={i} className="kaos-ed-text">
+                            <RichAttributeText text={para} iconSize={16} locale={locale} />
+                          </p>
                         ))
                       ) : (
-                        <p className="kaos-ed-text">{activeArticle.summaryPt}</p>
+                        <p className="kaos-ed-text">
+                          <RichAttributeText text={activeArticle.summaryPt} iconSize={16} locale={locale} />
+                        </p>
                       )}
                       <div className="kaos-ed-note">
                         <strong>Status Interlude C6:</strong> {activeArticle.compatibilityReason}
@@ -878,12 +884,16 @@ export function GameMechanicsAtlas({ selectedSlug, onNavigate }: GameMechanicsAt
                           <section key={sec.id} className="kaos-ed-panel" id={`ed-${sec.id}`}>
                             <h3 className="kaos-ed-h2">{sec.title}</h3>
                             {sec.paragraphs.map((p, pi) => (
-                              <p key={pi} className="kaos-ed-text">{p}</p>
+                              <p key={pi} className="kaos-ed-text">
+                                <RichAttributeText text={p} iconSize={16} locale={locale} />
+                              </p>
                             ))}
                             {sec.lists.map((lst, li) => (
                               <ul key={li} className="kaos-ed-req-list">
                                 {lst.map((item, ii) => (
-                                  <li key={ii}>{item}</li>
+                                  <li key={ii}>
+                                    <RichAttributeText text={item} iconSize={16} locale={locale} />
+                                  </li>
                                 ))}
                               </ul>
                             ))}

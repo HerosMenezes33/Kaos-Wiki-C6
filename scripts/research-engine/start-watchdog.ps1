@@ -11,6 +11,17 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+
+# KAOS Gamer Mode & Dota 2 Guard (never launch or flash terminals while gaming)
+$KaosStateFile = "D:\KAOS-Research\KaosControl\state.json"
+if (Get-Process -Name "dota2" -ErrorAction SilentlyContinue) { exit 0 }
+if (Test-Path $KaosStateFile) {
+    try {
+        $st = Get-Content -LiteralPath $KaosStateFile -Raw -Encoding UTF8 | ConvertFrom-Json
+        if ($st.mode -eq "gamer") { exit 0 }
+    } catch {}
+}
+
 $EngineDir = $PSScriptRoot
 $PythonExe = "D:\KAOS-Research\.venv\Scripts\python.exe"
 $KaosPy = Join-Path $EngineDir "kaos.py"
@@ -50,26 +61,13 @@ $psi.Arguments = "`"$KaosPy`" watchdog --daemon --interval $Interval --missions-
 $psi.WorkingDirectory = $EngineDir
 $psi.UseShellExecute = $false
 $psi.CreateNoWindow = $true
+$psi.WindowStyle = [System.Diagnostics.ProcessWindowStyle]::Hidden
 
-# Launch detached via Win32_Process so it survives parent shell / AI session exit cleanly
-$RunnerPs1 = Join-Path $WatchdogDir "run-watchdog-detached.ps1"
-$RunnerBody = @"
-`$env:PYTHONUTF8 = '1'
-`$env:PYTHONIOENCODING = 'utf-8'
-Set-Location '$EngineDir'
-& '$PythonExe' '$KaosPy' watchdog --daemon --interval $Interval --missions-db '$MissionsDb' --watchdog-dir '$WatchdogDir'
-"@
-Set-Content -Path $RunnerPs1 -Value $RunnerBody -Encoding UTF8 -Force
-
-$CmdLine = "powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$RunnerPs1`""
-$Spawn = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{
-    CommandLine = $CmdLine
-    CurrentDirectory = $EngineDir
-}
-if ($Spawn.ReturnValue -ne 0) {
-    Write-Error "Win32_Process.Create falhou com codigo $($Spawn.ReturnValue)"
+$procObj = [System.Diagnostics.Process]::Start($psi)
+if (-not $procObj) {
+    Write-Error "Falha ao iniciar KAOS Watchdog oculto."
     exit 1
 }
 Start-Sleep -Seconds 2
-Write-Output ("WATCHDOG_LAUNCHED: LauncherPID={0} | Dir={1} | Interval={2}s" -f $Spawn.ProcessId, $WatchdogDir, $Interval)
+Write-Output ("WATCHDOG_LAUNCHED: PID={0} | Dir={1} | Interval={2}s | Hidden=True" -f $procObj.Id, $WatchdogDir, $Interval)
 exit 0

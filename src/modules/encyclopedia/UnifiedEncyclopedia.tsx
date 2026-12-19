@@ -4,7 +4,8 @@ import { ContextualMapModal } from '../../components/ContextualMapModal'
 const L2ModelViewer3D = lazy(() =>
   import('../../components/visual/L2ModelViewer3D').then((m) => ({ default: m.L2ModelViewer3D })),
 )
-import { GlobalContextualHeroHeader } from '../../components/GlobalContextualHeroHeader'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import { KaosStickyFilterBar } from '../../components/tables/KaosStickyFilterBar'
 import {
   ContextualToolsCell,
   CrystallizationCell,
@@ -14,6 +15,10 @@ import {
   RecipePercentIcon,
   ShotConsumptionCell,
 } from '../../components/tables/KaosItemTableKit'
+import {
+  ItemDropLocationsModal,
+  type DropLocationTarget,
+} from '../../components/tables/ItemDropLocationsModal'
 import { useRecipeModal } from '../../components/tables/RecipeDetailModal'
 import { CurrencyValue } from '../../components/visual/CurrencyValue'
 import {
@@ -21,9 +26,11 @@ import {
   GradeBadge,
   GradeFilterPanel,
   ItemIcon,
+  LocationBackdrop,
   SkillPointsAmount,
   type GradeKey,
 } from '../../components/visual/KaosVisualKit'
+import { resolveLocationBackdrop } from '../../lib/locationCatalog'
 import bossJewelryData from '../../data/boss-jewelry-c6.json'
 import { useI18n } from '../../lib/i18nContext'
 import {
@@ -135,9 +142,10 @@ export function UnifiedEncyclopedia({
   } | null>(null)
   const [inspect3d, setInspect3d] = useState<{ id: number; name: string } | null>(null)
 
-  // Modais reutilizados da aba Sets (Armor Sets C6)
+  // Modais reutilizados da aba Sets (Armor Sets C6) + Localização de Drops & Spoil (PMFun-style)
   const [recipeModalState, setRecipeModalState] = useState<{ set: ArmorSetRecord; piece: ArmorSetPiece } | null>(null)
   const [zoomSet, setZoomSet] = useState<ArmorSetRecord | null>(null)
+  const [dropLocTarget, setDropLocTarget] = useState<DropLocationTarget | null>(null)
 
   // Sincroniza mudanças de rota externa (/items, /monsters, /raids, /search, deep-links)
   useEffect(() => {
@@ -337,6 +345,10 @@ export function UnifiedEncyclopedia({
   }, [page, totalPages])
 
   const activeNavMeta = useMemo(() => {
+    if (tab === 'trades') return {
+      row: ENCYCLOPEDIA_NAV_ROWS[1],
+      sel: { id: tab, label: { pt: 'Trocas', en: 'Trades', ru: 'Обмен', es: 'Intercambios' } },
+    }
     for (const row of ENCYCLOPEDIA_NAV_ROWS) {
       const sel = row.selectors.find((s) => s.id === tab)
       if (sel) return { row, sel }
@@ -574,28 +586,24 @@ export function UnifiedEncyclopedia({
               </td>
               <td>{renderVerifiedAcquisition(row)}</td>
               <td>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-                  <ContextualToolsCell
-                    canWorkshop={Boolean(row.canWorkshop)}
-                    canSmartFarm={Boolean(row.canSmartFarm)}
-                    workshopHref={workshopHref}
-                    smartFarmHref={smartFarmHref}
-                    workshopLabel={copy.workshopLabel}
-                    smartFarmLabel={copy.smartFarmLabel}
-                    onNavigate={onNavigate}
-                  />
-                  <button
-                    type="button"
-                    className="mini-tag gold is-clickable"
-                    title={`Inspecionar modelo 3D canônico (#${row.id})`}
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      setInspect3d({ id: row.id, name: row.name })
-                    }}
-                  >
-                    3D
-                  </button>
-                </div>
+                <ContextualToolsCell
+                  canWorkshop={Boolean(row.canWorkshop)}
+                  canSmartFarm={Boolean(row.canSmartFarm)}
+                  workshopHref={workshopHref}
+                  smartFarmHref={smartFarmHref}
+                  workshopLabel={copy.workshopLabel}
+                  smartFarmLabel={copy.smartFarmLabel}
+                  onOpenMap={() =>
+                    setDropLocTarget({
+                      itemId: row.id,
+                      itemName: row.name,
+                      iconName: row.icon_name,
+                      grade: row.grade,
+                    })
+                  }
+                  onOpen3d={() => setInspect3d({ id: row.id, name: row.name })}
+                  onNavigate={onNavigate}
+                />
               </td>
             </tr>
           )
@@ -677,28 +685,24 @@ export function UnifiedEncyclopedia({
               </td>
               <td>{renderVerifiedAcquisition(row)}</td>
               <td>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-                  <ContextualToolsCell
-                    canWorkshop={Boolean(row.canWorkshop)}
-                    canSmartFarm={Boolean(row.canSmartFarm)}
-                    workshopHref={workshopHref}
-                    smartFarmHref={smartFarmHref}
-                    workshopLabel={copy.workshopLabel}
-                    smartFarmLabel={copy.smartFarmLabel}
-                    onNavigate={onNavigate}
-                  />
-                  <button
-                    type="button"
-                    className="mini-tag gold is-clickable"
-                    title={`Inspecionar modelo 3D canônico (#${row.id})`}
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      setInspect3d({ id: row.id, name: row.name })
-                    }}
-                  >
-                    3D
-                  </button>
-                </div>
+                <ContextualToolsCell
+                  canWorkshop={Boolean(row.canWorkshop)}
+                  canSmartFarm={Boolean(row.canSmartFarm)}
+                  workshopHref={workshopHref}
+                  smartFarmHref={smartFarmHref}
+                  workshopLabel={copy.workshopLabel}
+                  smartFarmLabel={copy.smartFarmLabel}
+                  onOpenMap={() =>
+                    setDropLocTarget({
+                      itemId: row.id,
+                      itemName: row.name,
+                      iconName: row.icon_name,
+                      grade: row.grade,
+                    })
+                  }
+                  onOpen3d={() => setInspect3d({ id: row.id, name: row.name })}
+                  onNavigate={onNavigate}
+                />
               </td>
             </tr>
           )
@@ -778,28 +782,24 @@ export function UnifiedEncyclopedia({
               </td>
               <td>{renderVerifiedAcquisition(row)}</td>
               <td>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-                  <ContextualToolsCell
-                    canWorkshop={Boolean(row.canWorkshop)}
-                    canSmartFarm={Boolean(row.canSmartFarm)}
-                    workshopHref={workshopHref}
-                    smartFarmHref={smartFarmHref}
-                    workshopLabel={copy.workshopLabel}
-                    smartFarmLabel={copy.smartFarmLabel}
-                    onNavigate={onNavigate}
-                  />
-                  <button
-                    type="button"
-                    className="mini-tag gold is-clickable"
-                    title={`Inspecionar modelo 3D canônico (#${row.id})`}
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      setInspect3d({ id: row.id, name: row.name })
-                    }}
-                  >
-                    3D
-                  </button>
-                </div>
+                <ContextualToolsCell
+                  canWorkshop={Boolean(row.canWorkshop)}
+                  canSmartFarm={Boolean(row.canSmartFarm)}
+                  workshopHref={workshopHref}
+                  smartFarmHref={smartFarmHref}
+                  workshopLabel={copy.workshopLabel}
+                  smartFarmLabel={copy.smartFarmLabel}
+                  onOpenMap={() =>
+                    setDropLocTarget({
+                      itemId: row.id,
+                      itemName: row.name,
+                      iconName: row.icon_name,
+                      grade: row.grade,
+                    })
+                  }
+                  onOpen3d={() => setInspect3d({ id: row.id, name: row.name })}
+                  onNavigate={onNavigate}
+                />
               </td>
             </tr>
           )
@@ -958,6 +958,14 @@ export function UnifiedEncyclopedia({
                 smartFarmHref={`/farm?item=${encodeURIComponent(r.recipeName)}`}
                 workshopLabel={copy.workshopLabel}
                 smartFarmLabel={copy.smartFarmLabel}
+                onOpenMap={() =>
+                  setDropLocTarget({
+                    itemId: r.recipeItemId,
+                    itemName: r.recipeName,
+                    iconName: null,
+                    grade: r.productGrade ?? null,
+                  })
+                }
                 onNavigate={onNavigate}
               />
             </td>
@@ -1018,6 +1026,14 @@ export function UnifiedEncyclopedia({
                 smartFarmHref={`/farm?item=${encodeURIComponent(row.name)}`}
                 workshopLabel={copy.workshopLabel}
                 smartFarmLabel={copy.smartFarmLabel}
+                onOpenMap={() =>
+                  setDropLocTarget({
+                    itemId: row.id,
+                    itemName: row.name,
+                    iconName: row.icon_name,
+                    grade: row.grade,
+                  })
+                }
                 onNavigate={onNavigate}
               />
             </td>
@@ -1225,9 +1241,19 @@ export function UnifiedEncyclopedia({
         {rows.map((b) => {
           const logged = manualLog[b.id]
           const visibleGear = (b.wholeEquipment ?? []).filter((g) => grade === 'ALL' || g.grade === grade)
+          const bossBackdrop = resolveLocationBackdrop({
+            name: b.bossMeta?.locationName ?? null,
+            allowCoordFallback: false,
+          })
           return (
-            <tr key={b.id} onClick={() => openEntity({ kind: 'npc', id: b.id, label: b.name })}>
+            <tr
+              key={b.id}
+              className={bossBackdrop ? 'kaos-enc-loc-row' : undefined}
+              data-location-id={bossBackdrop?.id ?? ''}
+              onClick={() => openEntity({ kind: 'npc', id: b.id, label: b.name })}
+            >
               <td>
+                {bossBackdrop && <LocationBackdrop locationId={bossBackdrop.id} variant="table-row" />}
                 <button
                   type="button"
                   className="kaos-enc-row-link"
@@ -1416,152 +1442,132 @@ export function UnifiedEncyclopedia({
   )
 
   return (
-    <div className="kaos-enc-page" id="catalogo" data-standard="KAOS-Unified-Encyclopedia-Standard">
-      <GlobalContextualHeroHeader
-        ariaLabel={copy.title}
-        eyebrow={copy.eyebrow}
-        title={copy.title}
-        description={copy.subtitle}
-        searchPlaceholder={copy.searchPlaceholder}
-        searchInputId="kaos-enc-hero-search"
-        searchLabel={copy.searchLabel}
-        enableGlobalWikiSearch
-        onSearchSubmit={(val) => {
-          onNavigate(`/search/${encodeURIComponent(val)}`)
-        }}
-        clearLabel={copy.clear}
-        quickLinks={[
-          { label: copy.quickWorkshop, href: '/workshop', primary: true },
-          { label: copy.quickFarm, href: '/farm' },
-          { label: copy.quickSa, href: '/special-abilities' },
-          { label: copy.quickQuests, href: '/quests' },
-        ]}
-        quickLinksAriaLabel="Atalhos integrados à Enciclopédia C6"
-        onNavigate={onNavigate}
-        backgroundSrc={
-          tab === 'monsters' || tab === 'raid-bosses' || tab === 'grand-bosses'
-            ? '/assets/hero-banners/hero-encyclopedia-bestiary.webp'
-            : tab === 'npcs-all' || tab === 'npcs-trade' || tab === 'npcs-service'
-              ? '/assets/hero-banners/hero-encyclopedia-npcs.webp'
-              : tab === 'materials' || tab === 'recipes' || tab === 'others' || tab === 'trades'
-                ? '/assets/hero-banners/hero-encyclopedia-items.webp'
-                : '/assets/hero-banners/hero-encyclopedia-equip.webp'
-        }
-        backgroundPosition={
-          tab === 'monsters' || tab === 'raid-bosses' || tab === 'grand-bosses'
-            ? 'center 25%'
-            : tab === 'npcs-all' || tab === 'npcs-trade' || tab === 'npcs-service'
-              ? 'center 22%'
-              : 'center 38%'
-        }
-        scrimOpacity={0.72}
-        metaIndicatorsSlot={
-          <div className="kaos-hero-indicators" aria-label="Resumo verificado da Enciclopédia Interlude C6">
-            <span><strong>{totalEncyclopediaEntities.toLocaleString('pt-BR')}</strong> {copy.recordsLabel}</span>
-            <span aria-hidden="true">·</span>
-            <span><strong>{counts?.tabs['raid-bosses'] ?? 208}</strong> Raid Bosses</span>
-            <span aria-hidden="true">·</span>
-            <span><strong>{counts?.tabs['grand-bosses'] ?? 15}</strong> Grand Bosses</span>
-            <span aria-hidden="true">·</span>
-            <span><strong>{counts?.tabs.trades ?? 210}</strong> Trocas C6</span>
-          </div>
-        }
-        rightPanelSlot={
-          <div className="kaos-hero-dual-panels kaos-enc-hero-panels">
-            {/* Painel Contextual de Navegação — 4 linhas compactas (padrão visual Armor Sets) */}
-            <div className="kaos-sets-cat-panel kaos-enc-nav-panel" role="navigation" aria-label={copy.navPanelTitle}>
-              <div className="kaos-sets-cat-head">{copy.navPanelTitle}</div>
-              <div className="kaos-enc-nav-rows">
-                {ENCYCLOPEDIA_NAV_ROWS.map((row) => {
-                  const rowHasActive = row.selectors.some((s) => s.id === tab)
-                  return (
-                    <div key={row.id} className={`kaos-enc-nav-row ${rowHasActive ? 'is-row-active' : ''}`}>
-                      <span className={`kaos-sets-cat-icon is-${row.accent} is-enc-lg`}>
-                        {row.portraitUrl ? (
-                          <img
-                            src={row.portraitUrl}
-                            alt=""
-                            aria-hidden="true"
-                            width={48}
-                            height={48}
-                            className="kaos-enc-cat-portrait"
-                            decoding="async"
-                          />
-                        ) : (
-                          <ItemIcon
-                            entityKind="item"
-                            canonicalId={row.iconItemId ?? 6373}
-                            iconKey={row.iconKey}
-                            name={row.iconName}
-                            size={48}
-                            decorative
-                          />
-                        )}
-                      </span>
-                      <div className="kaos-enc-nav-body">
-                        <div className="kaos-enc-nav-top">
-                          <strong>{row.title[lang]}</strong>
-                          <div className="kaos-enc-nav-selectors" role="group" aria-label={row.title[lang]}>
-                            {row.selectors.map((sel) => {
-                              const isActive = tab === sel.id
-                              return (
-                                <button
-                                  key={sel.id}
-                                  type="button"
-                                  className={`kaos-enc-sel-btn ${isActive ? 'is-active' : ''}`}
-                                  aria-pressed={isActive}
-                                  onClick={() => handleSelectTab(sel.id)}
-                                >
-                                  {sel.label[lang]}
-                                </button>
-                              )
-                            })}
+    <div className="kaos-enc-page is-scenic-hero" id="catalogo" data-standard="KAOS-Unified-Encyclopedia-Standard">
+      <header
+        className="kaos-scenic-hero is-encyclopedia-c6"
+        aria-label={copy.title}
+        data-testid="encyclopedia-scenic-hero"
+      >
+        <h1 className="sr-only">{copy.title}</h1>
+        <div
+          className="kaos-scenic-hero-bg is-encyclopedia-c6"
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-encyclopedia-c6-v2-4k.webp')" }}
+          role="img"
+          aria-label="Encyclopedia — Interlude C6 Panorama"
+        />
+        <div className="kaos-scenic-hero-fade is-encyclopedia-c6" aria-hidden="true" />
+      </header>
+
+      {/* KAOS Global Content Container — Enciclopédia C6 (Armas, Armaduras, Joias, Materiais, Recipes, Monstros, NPCs, Bosses) */}
+      <KaosContentContainer data-testid="encyclopedia-global-container">
+        <KaosContentSection>
+          <div className="kaos-enc-scenic-controls">
+            <div className="kaos-hero-dual-panels kaos-enc-hero-panels">
+              {/* Painel Contextual de Navegação — 4 linhas compactas (padrão visual Armor Sets) */}
+              <div className="kaos-sets-cat-panel kaos-enc-nav-panel" role="navigation" aria-label={copy.navPanelTitle}>
+                <div className="kaos-sets-cat-head">{copy.navPanelTitle}</div>
+                <div className="kaos-enc-nav-rows">
+                  {ENCYCLOPEDIA_NAV_ROWS.map((row) => {
+                    const rowHasActive = row.selectors.some((s) => s.id === tab)
+                    return (
+                      <div key={row.id} className={`kaos-enc-nav-row ${rowHasActive ? 'is-row-active' : ''}`}>
+                        <span className={`kaos-sets-cat-icon is-${row.accent} is-enc-lg`}>
+                          {row.portraitUrl ? (
+                            <img
+                              src={row.portraitUrl}
+                              alt=""
+                              aria-hidden="true"
+                              width={48}
+                              height={48}
+                              className="kaos-enc-cat-portrait"
+                              decoding="async"
+                            />
+                          ) : (
+                            <ItemIcon
+                              entityKind="item"
+                              canonicalId={row.iconItemId ?? 6373}
+                              iconKey={row.iconKey}
+                              name={row.iconName}
+                              size={48}
+                              decorative
+                            />
+                          )}
+                        </span>
+                        <div className="kaos-enc-nav-body">
+                          <div className="kaos-enc-nav-top">
+                            <strong>{row.title[lang]}</strong>
+                            <div className="kaos-enc-nav-selectors" role="group" aria-label={row.title[lang]}>
+                              {row.selectors.map((sel) => {
+                                const isActive = tab === sel.id
+                                return (
+                                  <button
+                                    key={sel.id}
+                                    type="button"
+                                    className={`kaos-enc-sel-btn ${isActive ? 'is-active' : ''}`}
+                                    aria-pressed={isActive}
+                                    onClick={() => handleSelectTab(sel.id)}
+                                  >
+                                    {sel.label[lang]}
+                                  </button>
+                                )
+                              })}
+                            </div>
                           </div>
+                          <small className="kaos-enc-nav-desc">{row.desc[lang]}</small>
                         </div>
-                        <small className="kaos-enc-nav-desc">{row.desc[lang]}</small>
                       </div>
-                    </div>
-                  )
-                })}
+                    )
+                  })}
+                </div>
               </div>
+
+              {/* Painel de Grades C6 — GradeFilterPanel unificado (2x3, ADR-031) */}
+              <GradeFilterPanel
+                title={copy.gradePanelTitle}
+                items={ENCYCLOPEDIA_GRADE_ITEMS.filter((g): g is typeof g & { id: GradeKey } => g.id !== 'ALL').map((g) => ({
+                  id: g.id,
+                  label: g.label[lang],
+                  count: typeof activeGradeCounts?.[g.id] === 'number' ? activeGradeCounts[g.id] : null,
+                }))}
+                activeGrade={isGradeApplicable ? grade : 'ALL'}
+                onToggle={(nextG) => {
+                  setGrade((prev) => (prev === nextG ? 'ALL' : nextG))
+                  setPage(1)
+                }}
+                onClear={() => {
+                  setGrade('ALL')
+                  setPage(1)
+                }}
+                clearLabel={copy.clear}
+                allOptionLabel={ENCYCLOPEDIA_GRADE_ITEMS.find((g) => g.id === 'ALL')?.label[lang] || 'Todas'}
+                allOptionCount={typeof activeGradeCounts?.ALL === 'number' ? activeGradeCounts.ALL : null}
+                disabled={!isGradeApplicable}
+                disabledHint={copy.gradeNotApplicable}
+                iconSize={40}
+                className="kaos-sets-grade-panel kaos-enc-grade-panel"
+                gridClassName="kaos-enc-grade-grid"
+              />
             </div>
 
-            {/* Painel de Grades C6 — GradeFilterPanel unificado (2x3, ADR-031) */}
-            <GradeFilterPanel
-              title={copy.gradePanelTitle}
-              items={ENCYCLOPEDIA_GRADE_ITEMS.filter((g): g is typeof g & { id: GradeKey } => g.id !== 'ALL').map((g) => ({
-                id: g.id,
-                label: g.label[lang],
-                count: typeof activeGradeCounts?.[g.id] === 'number' ? activeGradeCounts[g.id] : null,
-              }))}
-              activeGrade={isGradeApplicable ? grade : 'ALL'}
-              onToggle={(nextG) => {
-                setGrade((prev) => (prev === nextG ? 'ALL' : nextG))
-                setPage(1)
-              }}
-              onClear={() => {
-                setGrade('ALL')
-                setPage(1)
-              }}
-              clearLabel={copy.clear}
-              allOptionLabel={ENCYCLOPEDIA_GRADE_ITEMS.find((g) => g.id === 'ALL')?.label[lang] || 'Todas'}
-              allOptionCount={typeof activeGradeCounts?.ALL === 'number' ? activeGradeCounts.ALL : null}
-              disabled={!isGradeApplicable}
-              disabledHint={copy.gradeNotApplicable}
-              iconSize={40}
-              className="kaos-sets-grade-panel kaos-enc-grade-panel"
-              gridClassName="kaos-enc-grade-grid"
-            />
+            <div className="kaos-hero-indicators kaos-enc-scenic-meta" aria-label="Resumo verificado da Enciclopédia Interlude C6">
+              <span><strong>{totalEncyclopediaEntities.toLocaleString('pt-BR')}</strong> {copy.recordsLabel}</span>
+              <span aria-hidden="true">·</span>
+              <span><strong>{counts?.tabs['raid-bosses'] ?? 208}</strong> Raid Bosses</span>
+              <span aria-hidden="true">·</span>
+              <span><strong>{counts?.tabs['grand-bosses'] ?? 15}</strong> Grand Bosses</span>
+              <span aria-hidden="true">·</span>
+              <span><strong>{counts?.tabs.trades ?? 210}</strong> Trocas C6</span>
+            </div>
           </div>
-        }
-      />
+        </KaosContentSection>
 
-      {/* Estrutura Global Padronizada (Seções 3, 7 e 8):
-          1) Barra horizontal unificada de filtros (12 filtros de armas em linha única no desktop, sem bloco separado C6 Special)
-          2) Barra de controle da tabela (Esquerda: Título + Contagem | Direita: Paginação + Seletor) */}
-      <section className="kaos-enc-workspace kaos-catalog-panel" aria-label={`${activeNavMeta.row.title[lang]} — ${activeNavMeta.sel.label[lang]}`}>
+        <KaosContentSection flush>
+          <section className="kaos-enc-workspace kaos-catalog-panel" aria-label={`${activeNavMeta.row.title[lang]} — ${activeNavMeta.sel.label[lang]}`}>
         {subtypeOptions && (
-          <div className="kaos-filter-bar-unified" role="region" aria-label="Filtros visuais de categoria">
+          <KaosStickyFilterBar
+            ariaLabel="Filtros visuais de categoria"
+            testId="encyclopedia-sticky-filter-bar"
+          >
             <div
               className={`kaos-subtype-strip is-enc-lg is-unified-row ${tab === 'weapons' ? 'is-weapons-12' : ''}`}
               role="group"
@@ -1707,7 +1713,7 @@ export function UnifiedEncyclopedia({
                 </>
               )}
             </div>
-          </div>
+          </KaosStickyFilterBar>
         )}
 
         <FilterPaginationBar
@@ -1834,7 +1840,9 @@ export function UnifiedEncyclopedia({
             />
           </div>
         )}
-      </section>
+          </section>
+        </KaosContentSection>
+      </KaosContentContainer>
 
       {/* Pop-up contextual de Special Ability (Soul Crystal, Stage, Gemstones, NPC e variante aprimorada) */}
       {saInspect && (() => {
@@ -1963,6 +1971,13 @@ export function UnifiedEncyclopedia({
       )}
 
       {/* Mapa contextual em pop-up sem sair da Enciclopédia */}
+      {dropLocTarget && (
+        <ItemDropLocationsModal
+          target={dropLocTarget}
+          onClose={() => setDropLocTarget(null)}
+        />
+      )}
+
       {mapPopup && (
         <ContextualMapModal
           open={Boolean(mapPopup)}

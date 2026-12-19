@@ -23,6 +23,7 @@ const L2API_CACHE_DIR = fs.existsSync(LOCAL_L2API_CACHE_DIR) ? LOCAL_L2API_CACHE
 
 let cachedDb = null
 let cachedReconciledQuests = null
+let cachedReconciledQuestsMtime = 0
 let cachedStaticSummaries = null
 let cachedSkillNpcIndex = null
 let cachedClassesTree = null
@@ -333,15 +334,19 @@ function getStaticSummaries() {
 }
 
 function getReconciledQuests() {
-  if (!cachedReconciledQuests && fs.existsSync(RECONCILED_QUESTS_PATH)) {
-    const parsed = JSON.parse(fs.readFileSync(RECONCILED_QUESTS_PATH, 'utf8'))
-    const byId = new Map()
-    const bySlug = new Map()
-    for (const q of parsed.quests || []) {
-      byId.set(Number(q.gameQuestId), q)
-      bySlug.set(String(q.slug).toLowerCase(), q)
+  if (fs.existsSync(RECONCILED_QUESTS_PATH)) {
+    const stat = fs.statSync(RECONCILED_QUESTS_PATH)
+    if (!cachedReconciledQuests || stat.mtimeMs !== cachedReconciledQuestsMtime) {
+      const parsed = JSON.parse(fs.readFileSync(RECONCILED_QUESTS_PATH, 'utf8'))
+      const byId = new Map()
+      const bySlug = new Map()
+      for (const q of parsed.quests || []) {
+        byId.set(Number(q.gameQuestId), q)
+        bySlug.set(String(q.slug).toLowerCase(), q)
+      }
+      cachedReconciledQuests = { summary: parsed.summary || null, quests: parsed.quests || [], byId, bySlug }
+      cachedReconciledQuestsMtime = stat.mtimeMs
     }
-    cachedReconciledQuests = { summary: parsed.summary || null, quests: parsed.quests || [], byId, bySlug }
   }
   return cachedReconciledQuests
 }
@@ -1449,6 +1454,8 @@ export function handleKaosApiV1(req, res, urlObj, sendJson) {
     const rec = getReconciledQuests()
     if (rec) {
       const family = (urlObj.searchParams.get('family') ?? '').trim().toLowerCase()
+      const questTypeParam = (urlObj.searchParams.get('questType') ?? '').trim().toLowerCase()
+      const raceParam = (urlObj.searchParams.get('race') ?? '').trim().toLowerCase()
       const guideStatus = (urlObj.searchParams.get('guideStatus') ?? '').trim().toLowerCase()
       const editorialStatus = (urlObj.searchParams.get('editorialStatus') ?? '').trim().toLowerCase()
       const rewardQuery = (urlObj.searchParams.get('reward') ?? '').trim().toLowerCase()
@@ -1461,6 +1468,12 @@ export function handleKaosApiV1(req, res, urlObj, sendJson) {
 
       const filtered = rec.quests.filter((quest) => {
         if (family && quest.family !== family) return false
+        if (questTypeParam && String(quest.questType || 'normal').toLowerCase() !== questTypeParam) return false
+        if (raceParam) {
+          const status = quest.raceEligibilityStatus || 'unknown'
+          const eligible = Array.isArray(quest.eligibleRaces) ? quest.eligibleRaces : []
+          if (status !== 'specific' || !eligible.includes(raceParam)) return false
+        }
         if (guideStatus && quest.guideStatus !== guideStatus) return false
         if (editorialStatus && quest.editorialStatus !== editorialStatus) return false
         if (repeatableParam === 'true' && !quest.repeatable) return false
@@ -1488,10 +1501,18 @@ export function handleKaosApiV1(req, res, urlObj, sendJson) {
         family: quest.family,
         familyLabelPt: quest.familyLabelPt,
         category: quest.category,
+        questType: quest.questType ?? 'normal',
+        classTransferStage: quest.classTransferStage ?? null,
         minLevel: quest.minLevel,
         maxLevel: quest.maxLevel,
         repeatable: quest.repeatable,
         raceRestriction: quest.raceRestriction,
+        eligibleRaces: Array.isArray(quest.eligibleRaces) ? quest.eligibleRaces : [],
+        eligibleClasses: Array.isArray(quest.eligibleClasses) ? quest.eligibleClasses : [],
+        raceEligibilityStatus: quest.raceEligibilityStatus ?? 'unknown',
+        classEligibilityStatus: quest.classEligibilityStatus ?? 'unknown',
+        classificationSource: quest.classificationSource ?? null,
+        classificationVerified: Boolean(quest.classificationVerified),
         classRestrictions: quest.classRestrictions || [],
         classRestrictionLabel: quest.classRestrictionLabel || 'Todas',
         startingNpc: quest.startingNpc,
@@ -1530,7 +1551,16 @@ export function handleKaosApiV1(req, res, urlObj, sendJson) {
     const params = q ? [`%${q}%`, q] : []
     const total = db.prepare(`SELECT COUNT(*) AS c FROM l2_quests ${clause}`).get(...params).c
     const rows = db.prepare(`SELECT * FROM l2_quests ${clause} ORDER BY id ASC LIMIT ? OFFSET ?`).all(...params, limit, offset)
-    sendJson(res, 200, { ok: true, total, items: rows })
+    const mapped = rows.map((row) => ({
+      ...row,
+      questType: row.quest_type ?? 'normal',
+      eligibleRaces: (() => { try { return JSON.parse(row.eligible_races || '[]') } catch { return [] } })(),
+      eligibleClasses: (() => { try { return JSON.parse(row.eligible_classes || '[]') } catch { return [] } })(),
+      raceEligibilityStatus: row.race_eligibility_status ?? 'unknown',
+      classEligibilityStatus: row.class_eligibility_status ?? 'unknown',
+      classTransferStage: row.class_transfer_stage ?? null,
+    }))
+    sendJson(res, 200, { ok: true, total, items: mapped })
     return true
   }
 

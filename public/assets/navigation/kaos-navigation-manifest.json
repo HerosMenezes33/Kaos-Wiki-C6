@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "KAOS World & GPS Navigation Engine",
+  "chronicle": "Interlude C6",
+  "generatedAt": "2026-12-17T16:35:46.053183+00:00",
+  "assets": {
+    "roads": {
+      "mode": "roads",
+      "sourceFile": "d9ddd3ddf2ee85dac8a9c1aa.gz",
+      "sourceSha256": "d9ddd3ddf2ee85dac8a9c1aa21a4455b22a467d75d44db58d292ec798898df12",
+      "outputFile": "kaos-nav-roads.bin.gz",
+      "outputSha256": "09611b5179b30c4e51f3bdb6c720211882f77d7307fb96b3110c42fc6c43ba39",
+      "rawBytes": 638588,
+      "gzBytes": 274232,
+      "vertices": 24843,
+      "edges": 28198,
+      "connectorEdgesAdded": 12,
+      "rejectedJumpEdges": 0,
+      "maxVerifiedEdgeLength": 36352.0,
+      "components": [
+        {
+          "vertices": 23663,
+          "minX": -91101,
+          "maxX": 194568,
+          "minY": -215032,
+          "maxY": 231432
+        },
+        {
+          "vertices": 939,
+          "minX": -113400,
+          "maxX": -65528,
+          "minY": 196594,
+          "maxY": 260168
+        },
+        {
+          "vertices": 184,
+          "minX": 102600,
+          "maxX": 116104,
+          "minY": 174329,
+          "maxY": 192200
+        },
+        {
+          "vertices": 20,
+          "minX": 6664,
+          "maxX": 10448,
+          "minY": -24960,
+          "maxY": -14624
+        }
+      ],
+      "townsCount": 18
+    },
+    "shortest": {
+      "mode": "shortest",
+      "sourceFile": "04164970a4d3992d7e893d7d.gz",
+      "sourceSha256": "04164970a4d3992d7e893d7d5ca70c27450be789e40005488679fbe27ddc9f78",
+      "outputFile": "kaos-nav-shortest.bin.gz",
+      "outputSha256": "189361b510f6b334e894dd91562d3cf4c4a63f43f73457cd4928f08c11e1ec7f",
+      "rawBytes": 838232,
+      "gzBytes": 367667,
+      "vertices": 31233,
+      "edges": 38445,
+      "connectorEdgesAdded": 14,
+      "rejectedJumpEdges": 0,
+      "maxVerifiedEdgeLength": 47616.0,
+      "components": [
+        {
+          "vertices": 30240,
+          "minX": -91128,
+          "maxX": 194568,
+          "minY": -215032,
+          "maxY": 231000
+        },
+        {
+          "vertices": 892,
+          "minX": -113400,
+          "maxX": -65528,
+          "minY": 196594,
+          "maxY": 259153
+        },
+        {
+          "vertices": 43,
+          "minX": 107464,
+          "maxX": 115720,
+          "minY": 174329,
+          "maxY": 192200
+        },
+        {
+          "vertices": 21,
+          "minX": 6664,
+          "maxX": 10448,
+          "minY": -24960,
+          "maxY": -14624
+        }
+      ],
+      "townsCount": 18
+    },
+    "terrain": {
+      "sourceFile": "fab18efaecd358fc5bc1d6d3.gz",
+      "sourceSha256": "fab18efaecd358fc5bc1d6d30c46aaa7db0d069f4b81a1f859acc5d0d4b9267d",
+      "outputFile": "kaos-terrain-overview.json.gz",
+      "outputSha256": "fab18efaecd358fc5bc1d6d30c46aaa7db0d069f4b81a1f859acc5d0d4b9267d",
+      "gzBytes": 249423,
+      "tileCount": 156,
+      "tileSizeWorld": 32768,
+      "heightmapResolution": "33x33 int16 LE per tile",
+      "textureAtlasNote": "External terrain atlas WebP was not present in recovered-manifest; KAOS renders terrain relief & 3D meshes from authentic 156-tile C6 int16 heightmaps + local calibrated Aden map."
+    },
+    "townConnectors": {
+      "sourceFile": "c5ac167b7a572f20f4c38ea5.json",
+      "sourceSha256": "c5ac167b7a572f20f4c38ea5d4e8ba23438213c5b8fb7c9a5bd82a646c7d740f",
+      "outputFile": "kaos-town-connectors.json",
+      "outputSha256": "c5ac167b7a572f20f4c38ea5d4e8ba23438213c5b8fb7c9a5bd82a646c7d740f",
+      "bytes": 3202,
+      "connectorCount": 24
+    }
+  },
+  "provenance": {
+    "geodataSource": "interlude-l2j-8157eb4420fc",
+    "offlineReady": true,
+    "externalHotlinks": 0,
+    "notes": [
+      "Original L2WALK02 source archives preserved untouched in D:\\KAOS-Research\\L2Tools-Local\\recovered-assets.",
+      "Compact KAOSNV01 graphs contain strictly geodata-verified walkable vertices and edges.",
+      "Islands (Talking Island, Alligator Island, Primeval Isle) remain topologically separated from mainland Aden/Elmore, requiring Gatekeeper or SOE transitions."
+    ]
+  }
+}

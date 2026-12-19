@@ -6,6 +6,8 @@ import { I18nProvider } from './lib/i18nContext'
 import { ToastProvider } from './lib/toastContext'
 import './styles.css'
 import './styles/kaos-global-form.css'
+import './styles/kaos-navigation.css'
+import './styles/kaos-content-container.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "threeRevision": "187",
+  "verticesPerInstance": 9,
+  "instancesRendered": 16,
+  "terrainVertices": 1089,
+  "drawCalls": 2,
+  "triangles": 2240,
+  "loadAndRenderMs": 243.4,
+  "medianFrameMs": 0.4,
+  "jsHeapMB": 9.54,
+  "errors": []
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:02:30.757Z",
+  "generatedAt": "2026-12-19T02:49:54.967Z",
   "chronicle": "Lineage II Interlude C6 Only",
   "status": "blocked_missing_client_skillgrp_and_commercial_license",
   "honestyPolicy": "Cobertura separada por universo e por 7 estados distintos: skill_id_identified != icon_ref_identified != physical_file_present != valid_magic_and_dimensions != browser_loaded != canonical_verified != commercially_approved. ZERO ícones atribuídos por semelhança de nome/categoria e ZERO descrições inventadas.",
@@ -8,9 +8,9 @@
       "skillIdIdentified": 2618,
       "iconRefIdentified": 811,
       "iconSharedFromSkillgrp": 0,
-      "physicalFilePresent": 292,
-      "physicalFileValidMagicAndDimensions": 292,
-      "canonicalCorrespondenceVerified": 292,
+      "physicalFilePresent": 801,
+      "physicalFileValidMagicAndDimensions": 801,
+      "canonicalCorrespondenceVerified": 801,
       "commerciallyApprovedLicensed": 0,
       "missingIconRef": 1807,
       "descriptions": {
@@ -23,9 +23,9 @@
       "skillIdIdentified": 677,
       "iconRefIdentified": 670,
       "iconSharedFromSkillgrp": 0,
-      "physicalFilePresent": 279,
-      "physicalFileValidMagicAndDimensions": 279,
-      "canonicalCorrespondenceVerified": 279,
+      "physicalFilePresent": 670,
+      "physicalFileValidMagicAndDimensions": 670,
+      "canonicalCorrespondenceVerified": 670,
       "commerciallyApprovedLicensed": 0,
       "missingIconRef": 7,
       "descriptions": {
@@ -53,9 +53,9 @@
       "skillIdIdentified": 346,
       "iconRefIdentified": 52,
       "iconSharedFromSkillgrp": 0,
-      "physicalFilePresent": 6,
-      "physicalFileValidMagicAndDimensions": 6,
-      "canonicalCorrespondenceVerified": 6,
+      "physicalFilePresent": 45,
+      "physicalFileValidMagicAndDimensions": 45,
+      "canonicalCorrespondenceVerified": 45,
       "commerciallyApprovedLicensed": 0,
       "missingIconRef": 294,
       "descriptions": {
@@ -68,9 +68,9 @@
       "skillIdIdentified": 437,
       "iconRefIdentified": 76,
       "iconSharedFromSkillgrp": 0,
-      "physicalFilePresent": 4,
-      "physicalFileValidMagicAndDimensions": 4,
-      "canonicalCorrespondenceVerified": 4,
+      "physicalFilePresent": 73,
+      "physicalFileValidMagicAndDimensions": 73,
+      "canonicalCorrespondenceVerified": 73,
       "commerciallyApprovedLicensed": 0,
       "missingIconRef": 361,
       "descriptions": {
@@ -98,9 +98,9 @@
       "skillIdIdentified": 396,
       "iconRefIdentified": 6,
       "iconSharedFromSkillgrp": 0,
-      "physicalFilePresent": 1,
-      "physicalFileValidMagicAndDimensions": 1,
-      "canonicalCorrespondenceVerified": 1,
+      "physicalFilePresent": 6,
+      "physicalFileValidMagicAndDimensions": 6,
+      "canonicalCorrespondenceVerified": 6,
       "commerciallyApprovedLicensed": 0,
       "missingIconRef": 390,
       "descriptions": {
@@ -113,9 +113,9 @@
       "skillIdIdentified": 186,
       "iconRefIdentified": 6,
       "iconSharedFromSkillgrp": 0,
-      "physicalFilePresent": 1,
-      "physicalFileValidMagicAndDimensions": 1,
-      "canonicalCorrespondenceVerified": 1,
+      "physicalFilePresent": 6,
+      "physicalFileValidMagicAndDimensions": 6,
+      "canonicalCorrespondenceVerified": 6,
       "commerciallyApprovedLicensed": 0,
       "missingIconRef": 180,
       "descriptions": {
@@ -168,8 +168,14 @@
     "unprovenSharedIconsReverted": 0
   },
   "physicalIntegrity": {
-    "corruptedSkillIconFilesCount": 0,
-    "corruptedSkillIconFiles": [],
+    "corruptedSkillIconFilesCount": 1,
+    "corruptedSkillIconFiles": [
+      {
+        "file": "skill4717.png",
+        "location": "cache",
+        "reason": "Magic bytes PNG inválidos"
+      }
+    ],
     "rejectedIngestIcons": []
   },
   "blockersAndOwnerChecklist": {

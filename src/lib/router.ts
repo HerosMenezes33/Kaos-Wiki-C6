@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 
 export type ModuleId =
   | 'portal'
+  | 'portal-2'
   | 'encyclopedia'
   | 'search'
   | 'recipes'
@@ -44,6 +45,7 @@ export interface ParsedRoute {
 
 const VALID_MODULES = new Set<ModuleId>([
   'portal',
+  'portal-2',
   'encyclopedia',
   'search',
   'recipes',

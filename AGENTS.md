@@ -229,3 +229,29 @@ Antes de iniciar tarefas, consultar `D:/Obsidian/Kaos/Biblioteca KAOS/04 - Aplic
 - **Skill canônica (`KAOS-Design-Intelligence V2`):** registrada em `D:\Projetos\Skills\KAOS-Design-Intelligence` e espelhada em `.agents/skills/kaos-design-intelligence/SKILL.md` (`12` repositórios adquiridos isoladamente em `D:\Projetos\Skills\_acquired\` com `LICENSE` + SHA + `15` referências catalogadas).
 - **Asset Registry (`14` buckets) & KAOS 3D Engine Batch Renderer:** `data-engine/visual-engine/ASSET-REGISTRY.json`, `data-engine/reports/kaos-3d-engine-inventory.json`, `scripts/kaos-3d-batch-renderer.mjs` (`public/assets/renders-3d/`).
 - **Motion Intelligence V2 & WCAG AA:** microinterações CSS-first com `prefers-reduced-motion` + auditoria global (`scripts/audit_visual_renaissance_global.mjs`, `20/20` rotas + `axe-core` `0 critical / 0 serious`). Certificação consolidada: `data-engine/reports/kaos-visual-renaissance-certification.md`.
+
+
+### KAOS Modo Gamer, Execução Silenciosa & Dota 2 Auto-Guard (ADR-044 · Regra Permanente)
+- **Execução 100% oculta:** toda tarefa agendada e automação em segundo plano dos projetos KAOS deve ser disparada via `wscript.exe //B //Nologo "D:\KAOS-Research\KaosControl\kaos-silent-runner.vbs"` e subprocessos com `CreateNoWindow = true` (`0x08000000`) — proibido `powershell.exe` direto no Agendador.
+- **Guarda de Modo Gamer & `dota2.exe`:** `D:\KAOS-Research\KaosControl\kaos-mode-controller.ps1` (`state.json`) + tarefa `KAOS-Dota2-AutoGuard` + checagem nativa em `scripts/research-engine/kaos_v3/watchdog.py`, `start-watchdog.ps1`, `start-research-engine.ps1` e `start-preview.ps1`.
+- **Atalhos oficiais na Área de Trabalho:** `KAOS — Modo Gamer.lnk` e `KAOS — Modo Trabalho.lnk`, sempre preservando checkpoints, evitando processos duplicados e sem jamais tocar em Steam, Dota 2, Discord ou serviços essenciais do Windows.
+
+
+### KAOS Quest System V2 — Classificação Visual em 4 Níveis e Elegibilidade Tipada (ADR-045 · Regra Permanente)
+- **Classificação determinística em 4 níveis (`QuestTypeIcon` em `src/components/visual/QuestIcon.tsx`):** prioridade estrita `1. class_transfer` (`/assets/quests/quest-scroll.png?v=ref3`, 72 quests: `#401–418`, `#211–233`, `#70–100`; `#419 Get a Pet` é `normal`) `> 2. special` (`/assets/l2-icons/etc_royal_membership_i00.png` + borda dourada discreta `.is-special`, 32 quests: Subclass, Noblesse, acesso a Grand/Raid Bosses, `#350` Soul Crystal, von Hellmann) `> 3. material` (`/assets/items/etc_lump_white_i00.png`, 30 quests de craft/recipes/materiais) `> 4. normal` (`/assets/quests/contract-scroll.png?v=ref3`, 207 quests). Proibido classificar por recompensa secundária ou busca genérica por palavra no nome.
+- **Legenda interativa & 4 idiomas:** a barra superior substitui os rótulos antigos de pergaminho por 4 filtros clicáveis traduzidos (`Quests de Transferência de Classe | Quests Normais | Quests Especiais | Quests de Materiais` em PT/EN/ES/RU), preservando independentes os 10 cards de categorias detalhadas e o sistema `LocationBackdrop` (ADR-043).
+- **Elegibilidade tipada de Raça e Classe (`RaceIcon.tsx` + `l2_quests` 341/341):** separar explicitamente `universal`, `specific` e `unknown` (`raceEligibilityStatus` + `classEligibilityStatus`). Quests universais aparecem em todos os 5 filtros de raça (`Human: 258`, `Elf: 258`, `Dark Elf: 257`, `Orc: 245`, `Dwarf: 237`); `unknown` nunca é promovido silenciosamente a universal. Documentação completa em `docs/QUEST-CLASSIFICATION-AND-FILTERS.md`.
+
+## Regras Permanentes de Operação — Agentes KAOS (OpenCode, Codex, Gemini, Orca e demais) (ADR-046 · Regra Permanente)
+
+Estas regras se aplicam a todo agente operando no ecossistema KAOS, preservando integralmente todas as regras anteriores deste AGENTS.md:
+
+1. **Modo autônomo e colaborativo:** o agente trabalha de forma autônoma nas tarefas delegadas, colaborando com Codex, Gemini, Orca e demais agentes pelo KAOS Orchestration Engine (ORC), sem apresentar menus de opções desnecessários ao usuário.
+2. **Execução, não planejamento vazio:** execute as tarefas solicitadas, entregando resultados reais com evidências, em vez de apresentar apenas planos ou propostas.
+3. **Sem aprovação para tarefas rotineiras e reversíveis:** não solicite aprovação para tarefas rotineiras e reversíveis. Solicite intervenção humana somente diante de bloqueios reais, decisões críticas ou operações irreversíveis (ex.: merge na branch principal, deploy em produção, alteração de políticas de segurança).
+4. **Consulta ao Obsidian:** recupere o contexto dos projetos no Obsidian KAOS (`D:\Obsidian\Kaos`) antes de iniciar qualquer tarefa, respeitando `HANDOFF.md`, `Brain.md`, `DECISIONS.md` e a Biblioteca Central de Skills.
+5. **Comunicação pelo ORC:** comunique-se diretamente com Codex e Gemini pelo ORC, utilizando handoffs estruturados (`core/handoff.py`) e o Agent/Skill Registry (`agents/registry.py`, `skills/registry.py`).
+6. **Uso de skills e ferramentas disponíveis:** utilize as skills registradas na KAOS Central Skills Library e as ferramentas dos engines (Visual, Brand, Video, Research, Orchestration) antes de criar novas soluções; não duplique skills nem altere versões originais sem necessidade.
+7. **Validação antes de declarar conclusão:** valide os resultados com testes reais (`validate:data`, Vitest, Playwright E2E, `tsc -b`, `vite build`) e auditoria de regressões antes de declarar qualquer tarefa concluída; nunca declare funcionalidade concluída sem evidências de funcionamento.
+8. **Registro no Obsidian:** registre atividades, decisões técnicas, evidências e pendências no Obsidian KAOS (`KAOS-Master-Mission-Ledger.md`, notas do projeto e Canvas), preservando registros anteriores e nunca criando notas soltas sem wikilinks e tags.
+9. **Não interferência:** não interfira em arquivos que outro agente esteja modificando; utilize worktree isolado quando necessário e não publique alterações sem validação final.

@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>KAOS World Engine Gate A — Synthetic Fixture PoC</title>
+<style>html,body,#app{margin:0;width:100%;height:100%;background:#0b1220;overflow:hidden;font-family:system-ui,sans-serif;color:#e2e8f0}</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/three/build/three.module.js",
+    "three/addons/": "/three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const t0 = performance.now();
+const container = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(960, 540);
+renderer.setClearColor(0x0f172a, 1);
+container.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(48, 960 / 540, 0.1, 200);
+camera.position.set(16, 12, 18);
+camera.lookAt(0, 1.2, 0);
+
+scene.add(new THREE.HemisphereLight(0xf1f5f9, 0x1e293b, 1.0));
+const sun = new THREE.DirectionalLight(0xfff4d6, 1.4);
+sun.position.set(15, 25, 10);
+scene.add(sun);
+
+// Synthetic 24x24 topographic relief mesh (pure math, zero game assets)
+const terrGeom = new THREE.PlaneGeometry(28, 28, 32, 32);
+terrGeom.rotateX(-Math.PI / 2);
+const pos = terrGeom.attributes.position;
+const colors = new Float32Array(pos.count * 3);
+for (let i = 0; i < pos.count; i++) {
+  const x = pos.getX(i), z = pos.getZ(i);
+  const h = Math.sin(x * 0.25) * Math.cos(z * 0.25) * 1.4 + Math.exp(-(x*x + z*z) / 36) * 2.1;
+  pos.setY(i, h);
+  const t = Math.max(0, Math.min(1, (h + 1.5) / 4.5));
+  colors[i*3] = 0.14 + t * 0.38;
+  colors[i*3+1] = 0.34 + t * 0.34;
+  colors[i*3+2] = 0.24 + t * 0.18;
+}
+terrGeom.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+terrGeom.computeVertexNormals();
+const terrMesh = new THREE.Mesh(terrGeom, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85 }));
+scene.add(terrMesh);
+
+// Load synthetic glTF fixture and render 16 rotated instances via InstancedMesh
+const loader = new GLTFLoader();
+const loaded = await loader.loadAsync('/poc/synthetic-beacon-tower.gltf');
+let srcGeo = null, srcMat = null;
+loaded.scene.traverse((o) => { if (o.isMesh && !srcGeo) { srcGeo = o.geometry; srcMat = o.material; } });
+
+const count = 16;
+const inst = new THREE.InstancedMesh(srcGeo, srcMat, count);
+const dummy = new THREE.Object3D();
+for (let i = 0; i < count; i++) {
+  const angle = (i / count) * Math.PI * 2;
+  const radius = 4.5 + (i % 3) * 2.8;
+  const x = Math.cos(angle) * radius;
+  const z = Math.sin(angle) * radius;
+  const y = Math.sin(x * 0.25) * Math.cos(z * 0.25) * 1.4 + Math.exp(-(x*x + z*z) / 36) * 2.1;
+  dummy.position.set(x, y, z);
+  dummy.rotation.set(0, angle + Math.PI / 4, 0);
+  dummy.scale.setScalar(0.85 + (i % 4) * 0.18);
+  dummy.updateMatrix();
+  inst.setMatrixAt(i, dummy.matrix);
+}
+inst.instanceMatrix.needsUpdate = true;
+scene.add(inst);
+
+const frameTimes = [];
+for (let f = 0; f < 10; f++) {
+  const f0 = performance.now();
+  renderer.render(scene, camera);
+  frameTimes.push(performance.now() - f0);
+}
+const elapsed = performance.now() - t0;
+window.__POC_RESULT__ = {
+  ok: true,
+  threeRevision: THREE.REVISION,
+  verticesPerInstance: srcGeo.attributes.position.count,
+  instancesRendered: count,
+  terrainVertices: pos.count,
+  drawCalls: renderer.info.render.calls,
+  triangles: renderer.info.render.triangles,
+  loadAndRenderMs: Number(elapsed.toFixed(2)),
+  medianFrameMs: Number(frameTimes.sort((a,b)=>a-b)[5].toFixed(2)),
+  jsHeapMB: performance.memory ? Number((performance.memory.usedJSHeapSize / 1048576).toFixed(2)) : null,
+};
+</script>
+</body>
+</html>

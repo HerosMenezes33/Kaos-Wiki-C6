@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
+import { LocationBackdrop } from '../../components/visual/KaosVisualKit'
 import { GradeBadge } from '../../components/visual/KaosVisualKit'
 import {
   calculateCrystallization,
@@ -136,12 +137,26 @@ export function PlannersHub({ mode, onNavigate }: PlannersHubProps) {
   )
 
   if (mode === 'teleport') {
+    const originNode = INTERLUDE_TELEPORT_NODES.find((n) => n.id === tpFrom)
     const destNode = INTERLUDE_TELEPORT_NODES.find((n) => n.id === tpTo)
     return (
       <div className="companion-grid">
         <section className="l2-window-box">
           <span className="eyebrow">KAOS TELEPORT PLANNER · REDE DE GATEKEEPERS INTERLUDE C6</span>
           <h2>Comparador de Rotas (Menor Custo vs Menor Número de Teleportes)</h2>
+
+          <div className="form-grid-2" style={{ marginBottom: 10 }}>
+            <div className="opportunity-card kaos-loc-host" style={{ minHeight: 74, justifyContent: 'center' }}>
+              <LocationBackdrop locationName={originNode?.name} variant="teleport-stop" />
+              <span className="eyebrow">ORIGEM</span>
+              <strong>{originNode?.name ?? tpFrom}</strong>
+            </div>
+            <div className="opportunity-card kaos-loc-host" style={{ minHeight: 74, justifyContent: 'center' }}>
+              <LocationBackdrop locationName={destNode?.name} variant="teleport-stop" />
+              <span className="eyebrow">DESTINO</span>
+              <strong>{destNode?.name ?? tpTo}</strong>
+            </div>
+          </div>
 
           <div className="form-grid-2">
             <label className="kaos-field">
@@ -215,8 +230,11 @@ export function PlannersHub({ mode, onNavigate }: PlannersHubProps) {
                 {data.found && data.steps.length > 0 ? (
                   <ol className="map-route-list">
                     {data.steps.map((st) => (
-                      <li key={`${st.edgeId}-${st.to.id}`}>
-                        {st.from.name} → <strong>{st.to.name}</strong> ({st.costAdena.toLocaleString('pt-BR')} Adena)
+                      <li key={`${st.edgeId}-${st.to.id}`} className="kaos-loc-host" style={{ padding: '7px 10px', borderRadius: 8 }}>
+                        <LocationBackdrop locationName={st.to.name} variant="teleport-stop" />
+                        <span>
+                          {st.from.name} → <strong>{st.to.name}</strong> ({st.costAdena.toLocaleString('pt-BR')} Adena)
+                        </span>
                       </li>
                     ))}
                   </ol>
@@ -233,6 +251,29 @@ export function PlannersHub({ mode, onNavigate }: PlannersHubProps) {
           subtitle={mapPopup?.subtitle}
           entitySlug={destNode?.regionSlug}
           layers={mapPopup?.layers ?? ['gatekeepers', 'cities']}
+          initialNavMode="walk-gk"
+          initialWaypoints={
+            originNode && destNode
+              ? [
+                  {
+                    id: `tp-orig-${originNode.id}`,
+                    label: originNode.name,
+                    worldX: originNode.worldX,
+                    worldY: originNode.worldY,
+                    worldZ: -3400,
+                    kind: 'origin',
+                  },
+                  {
+                    id: `tp-dest-${destNode.id}`,
+                    label: destNode.name,
+                    worldX: destNode.worldX,
+                    worldY: destNode.worldY,
+                    worldZ: -3400,
+                    kind: 'destination',
+                  },
+                ]
+              : undefined
+          }
           fullMapHref={buildRoute('map', destNode?.regionSlug)}
           onClose={() => setMapPopup(null)}
           onNavigate={onNavigate}

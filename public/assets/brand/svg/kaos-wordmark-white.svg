@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 340" width="1600" height="340">
+  <rect width="1600" height="340" fill="transparent"/>
+  <!-- K -->
+  <rect x="34" y="61.199999999999996" width="47.6" height="217.6" fill="#FFFFFF"/>
+  <path d="M 34 142.79999999999998 L 129.2 102 M 34 142.79999999999998 L 129.2 183.60000000000002" stroke="#FFFFFF" stroke-width="47.6" stroke-linecap="round" fill="none"/>
+  <circle cx="34" cy="142.79999999999998" r="23.8" fill="#FFFFFF"/>
+  <!-- A -->
+  <g transform="translate(176.79999999999998,0)">
+    <path d="M 0 278.8 L 47.6 61.199999999999996 L 95.2 278.8 Z" fill="#FFFFFF"/>
+    <rect x="17" y="149.6" width="61.199999999999996" height="47.6" fill="#FFFFFF"/>
+  </g>
+  <!-- O -->
+  <g transform="translate(272,0)">
+    <path d="M 0 278.8 L 47.6 61.199999999999996 L 95.2 278.8 L 47.6 278.8 Z" fill="none" stroke="#FFFFFF" stroke-width="47.6" stroke-linejoin="round"/>
+  </g>
+  <!-- S -->
+  <g transform="translate(367.2,0)">
+    <path d="M 95.2 74.8 L 0 74.8 L 0 142.79999999999998 L 95.2 142.79999999999998 L 95.2 210.8 L 0 210.8 L 0 278.8 L 95.2 278.8" fill="#FFFFFF"/>
+  </g>
+  <!-- Atlas dots -->
+  <circle cx="108.8" cy="312.8" r="23.8" fill="#FFFFFF"/>
+  <circle cx="204" cy="312.8" r="23.8" fill="#FFFFFF"/>
+  <circle cx="299.2" cy="312.8" r="23.8" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,1812 @@
+/* ============================================================================
+ * KAOS World & GPS Navigation Engine Styles
+ * Supports Dark & Light themes, responsive desktop/mobile, and prefers-reduced-motion
+ * ============================================================================ */
+
+.kaos-gps-overlay-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 6;
+  overflow: visible;
+}
+
+.kaos-gps-beacon-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kaosGpsPulse 1.5s ease-out infinite;
+}
+
+@keyframes kaosGpsPulse {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kaos-gps-beacon-pulse {
+    animation: none;
+  }
+}
+
+/* View mode switcher (2D | Terrain | 3D) */
+.kaos-map-view-modes {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(244, 201, 93, 0.24);
+}
+
+:root[data-theme='light'] .kaos-map-view-modes,
+[data-theme='light'] .kaos-map-view-modes {
+  background: rgba(241, 245, 249, 0.92);
+  border-color: rgba(15, 23, 42, 0.16);
+}
+
+/* Terrain Canvas aligned 1:1 with base map image */
+.kaos-terrain-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  user-select: none;
+}
+
+/* 3D WebGL Explorer */
+.kaos-3d-explorer-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 460px;
+  background: #070d18;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.kaos-3d-mount {
+  width: 100%;
+  height: 100%;
+  min-height: 460px;
+  cursor: grab;
+}
+
+.kaos-3d-mount:active {
+  cursor: grabbing;
+}
+
+.kaos-3d-hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  z-index: 8;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.kaos-3d-badge {
+  pointer-events: auto;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #f8fafc;
+  background: rgba(7, 13, 24, 0.86);
+  border: 1px solid rgba(244, 201, 93, 0.35);
+  border-radius: 8px;
+  padding: 5px 10px;
+  backdrop-filter: blur(6px);
+}
+
+.kaos-3d-quality {
+  pointer-events: auto;
+  display: inline-flex;
+  gap: 4px;
+}
+
+.kaos-3d-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 420px;
+  padding: 28px;
+  text-align: center;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px dashed rgba(244, 201, 93, 0.4);
+  border-radius: 12px;
+}
+
+:root[data-theme='light'] .kaos-3d-fallback,
+[data-theme='light'] .kaos-3d-fallback {
+  background: rgba(248, 250, 252, 0.96);
+  color: #0f172a;
+}
+
+/* GPS Playback Bar */
+.kaos-gps-playback-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(10, 17, 32, 0.88);
+  border: 1px solid rgba(244, 201, 93, 0.28);
+  margin-top: 8px;
+}
+
+:root[data-theme='light'] .kaos-gps-playback-bar,
+[data-theme='light'] .kaos-gps-playback-bar {
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #0f172a;
+}
+
+.kaos-gps-playback-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.kaos-gps-speed-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.kaos-gps-speed-select select {
+  background: transparent;
+  color: inherit;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kaos-gps-scrubber-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.kaos-gps-scrubber {
+  flex: 1;
+  accent-color: #f4c95d;
+  cursor: pointer;
+}
+
+.kaos-gps-pct {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8rem;
+  font-weight: 700;
+  min-width: 40px;
+  text-align: right;
+  color: #f4c95d;
+}
+
+:root[data-theme='light'] .kaos-gps-pct,
+[data-theme='light'] .kaos-gps-pct {
+  color: #92400e;
+}
+
+.kaos-gps-telemetry-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.78rem;
+}
+
+.kaos-gps-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.kaos-gps-stat.is-gk {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.2);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+  font-weight: 700;
+}
+
+.kaos-gps-stat.is-soe {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #6ee7b7;
+  font-weight: 700;
+}
+
+:root[data-theme='light'] .kaos-gps-stat.is-gk,
+[data-theme='light'] .kaos-gps-stat.is-gk {
+  color: #0369a1;
+}
+
+:root[data-theme='light'] .kaos-gps-stat.is-soe,
+[data-theme='light'] .kaos-gps-stat.is-soe {
+  color: #047857;
+}
+
+.kaos-gps-precision-badge {
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+}
+
+.kaos-gps-precision-badge.is-verified {
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  color: #6ee7b7;
+}
+
+.kaos-gps-precision-badge.is-partial-unverified,
+.kaos-gps-precision-badge.is-unreachable {
+  background: rgba(249, 115, 22, 0.18);
+  border: 1px solid rgba(251, 146, 60, 0.5);
+  color: #fdba74;
+}
+
+:root[data-theme='light'] .kaos-gps-precision-badge.is-verified,
+[data-theme='light'] .kaos-gps-precision-badge.is-verified {
+  color: #065f46;
+}
+
+:root[data-theme='light'] .kaos-gps-precision-badge.is-partial-unverified,
+:root[data-theme='light'] .kaos-gps-precision-badge.is-unreachable,
+[data-theme='light'] .kaos-gps-precision-badge.is-partial-unverified,
+[data-theme='light'] .kaos-gps-precision-badge.is-unreachable {
+  color: #9a3412;
+}
+
+.kaos-gps-active-seg {
+  margin-left: auto;
+  font-size: 0.76rem;
+  opacity: 0.92;
+}
+
+.kaos-gps-warnings {
+  border-top: 1px solid rgba(251, 146, 60, 0.35);
+  padding-top: 6px;
+  font-size: 0.76rem;
+  color: #fdba74;
+}
+
+:root[data-theme='light'] .kaos-gps-warnings,
+[data-theme='light'] .kaos-gps-warnings {
+  color: #9a3412;
+}
+
+.kaos-gps-warnings p {
+  margin: 2px 0;
+}
+
+/* GPS Route Planner Panel inside Map Engine */
+.kaos-gps-planner-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(12, 20, 36, 0.85);
+  border: 1px solid rgba(244, 201, 93, 0.25);
+  margin-bottom: 10px;
+}
+
+:root[data-theme='light'] .kaos-gps-planner-card,
+[data-theme='light'] .kaos-gps-planner-card {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #0f172a;
+}
+
+.kaos-gps-planner-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  align-items: end;
+}
+
+.kaos-gps-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 8px;
+  align-items: end;
+}
+
+.kaos-gps-mode-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.kaos-gps-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.74rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(7, 11, 20, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+:root[data-theme='light'] .kaos-gps-legend,
+[data-theme='light'] .kaos-gps-legend {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.kaos-gps-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kaos-gps-swatch {
+  display: inline-block;
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.kaos-gps-swatch.is-walk {
+  background: #f4c95d;
+}
+
+.kaos-gps-swatch.is-teleport {
+  background: repeating-linear-gradient(90deg, #38bdf8 0 6px, transparent 6px 10px);
+}
+
+.kaos-gps-swatch.is-soe {
+  background: repeating-linear-gradient(90deg, #34d399 0 4px, transparent 4px 8px);
+}
+
+.kaos-gps-swatch.is-unverified {
+  background: repeating-linear-gradient(90deg, #fb923c 0 2px, transparent 2px 6px);
+}
+
+/* Comparison Table */
+.kaos-gps-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.76rem;
+}
+
+.kaos-gps-compare-table th,
+.kaos-gps-compare-table td {
+  padding: 5px 8px;
+  text-align: left;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.kaos-gps-compare-table tr.is-active {
+  background: rgba(244, 201, 93, 0.14);
+}
+
+/* Live Cursor Coords Pill */
+.kaos-map-cursor-readout {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.76rem;
+}
+
+/* Quest Journey Navigator */
+.kaos-quest-gps-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kaos-quest-gps-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.95fr);
+  gap: 12px;
+  align-items: stretch;
+}
+
+.kaos-quest-gps-stage {
+  position: relative;
+  min-height: 380px;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(244, 201, 93, 0.25);
+  background: #070d18;
+}
+
+.kaos-quest-gps-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(12, 20, 36, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+:root[data-theme='light'] .kaos-quest-gps-sidebar,
+[data-theme='light'] .kaos-quest-gps-sidebar {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.kaos-quest-wp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kaos-quest-wp-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 9px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.55);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  color: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+:root[data-theme='light'] .kaos-quest-wp-item,
+[data-theme='light'] .kaos-quest-wp-item {
+  background: #ffffff;
+}
+
+.kaos-quest-wp-item:hover,
+.kaos-quest-wp-item.is-active {
+  border-color: rgba(244, 201, 93, 0.75);
+  background: rgba(244, 201, 93, 0.12);
+}
+
+.kaos-quest-wp-item.is-done {
+  opacity: 0.72;
+  border-color: rgba(52, 211, 153, 0.45);
+}
+
+@media (max-width: 960px) {
+  .kaos-gps-planner-row {
+    grid-template-columns: 1fr;
+  }
+  .kaos-quest-gps-grid {
+    grid-template-columns: 1fr;
+  }
+  .kaos-quest-gps-stage {
+    min-height: 300px;
+  }
+}
+
+/* Quest Detail Hero Wireframe: Compact Meta Strip + Integrated Rewards + Complementary Divider */
+.kaos-qe-hero-meta-strip {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(8, 14, 26, 0.72);
+  border: 1px solid rgba(244, 201, 93, 0.22);
+  backdrop-filter: blur(8px);
+  font-size: 0.86rem;
+  color: #e2e8f0;
+}
+
+.kaos-qe-hero-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kaos-qe-hero-meta-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+.kaos-qe-hero-meta-sep {
+  color: rgba(244, 201, 93, 0.45);
+  user-select: none;
+}
+
+.kaos-qe-hero-rewards-box {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(11, 18, 34, 0.8);
+  border: 1px solid rgba(244, 201, 93, 0.34);
+  backdrop-filter: blur(8px);
+}
+
+.kaos-qe-hero-rewards-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kaos-qe-hero-rewards-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f4c95d;
+}
+
+.kaos-qe-hero-rewards-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.kaos-qe-hero-reward-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #f8fafc;
+  font-size: 0.84rem;
+}
+
+.kaos-qe-complementary-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 2px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.kaos-qe-complementary-divider::before,
+.kaos-qe-complementary-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(148, 163, 184, 0.24);
+}
+
+.kaos-qe-step-filter-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.kaos-qe-step-filter-inline input {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* ============================================================================
+ * PANORAMIC GPS OVERVIEW (100% WIDTH) + 72/28 TUTORIAL & STICKY CONTEXTUAL MAP
+ * ============================================================================ */
+
+.kaos-gps-pano-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(10, 17, 32, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+:root[data-theme='light'] .kaos-gps-pano-topbar,
+[data-theme='light'] .kaos-gps-pano-topbar {
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.14);
+}
+
+.kaos-gps-pano-summary,
+.kaos-gps-pano-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.kaos-quest-gps-stage.is-panoramic {
+  width: 100%;
+  height: 440px;
+  aspect-ratio: auto;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kaos-quest-gps-stage.is-panoramic .map-canvas-transform,
+.kaos-ctx-map-stage .map-canvas-transform {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1812 / 2620;
+  flex-shrink: 0;
+}
+
+.kaos-quest-gps-stage.is-panoramic .kaos-3d-hud {
+  top: auto;
+  bottom: 10px;
+  left: 10px;
+}
+
+.kaos-quest-gps-stage.is-panoramic.is-dragging,
+.kaos-ctx-map-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.kaos-gps-floating-controls {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  border-radius: 10px;
+  background: rgba(7, 13, 24, 0.84);
+  border: 1px solid rgba(244, 201, 93, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.kaos-gps-wp-drawer {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  bottom: 10px;
+  width: min(290px, calc(100% - 20px));
+  z-index: 12;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(9, 15, 28, 0.94);
+  border: 1px solid rgba(244, 201, 93, 0.36);
+  backdrop-filter: blur(10px);
+  overflow-y: auto;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
+}
+
+:root[data-theme='light'] .kaos-gps-wp-drawer,
+[data-theme='light'] .kaos-gps-wp-drawer {
+  background: rgba(255, 255, 255, 0.96);
+  color: #0f172a;
+}
+
+.kaos-quest-wp-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 9px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.62);
+}
+
+:root[data-theme='light'] .kaos-quest-wp-row,
+[data-theme='light'] .kaos-quest-wp-row {
+  background: #f8fafc;
+}
+
+.kaos-quest-wp-row.is-active {
+  border-color: rgba(244, 201, 93, 0.85);
+  background: rgba(244, 201, 93, 0.14);
+}
+
+.kaos-quest-wp-row.is-done {
+  border-color: rgba(52, 211, 153, 0.45);
+}
+
+.kaos-quest-wp-select-btn {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kaos-quest-wp-select-btn strong {
+  font-size: 0.82rem;
+}
+
+.kaos-quest-wp-select-btn small {
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
+/* 72% Tutorial + 28% Sticky Contextual Map Layout */
+.kaos-quest-tutorial-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 72fr) minmax(290px, 28fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.kaos-quest-tutorial-col {
+  min-width: 0;
+}
+
+.kaos-quest-sticky-col {
+  min-width: 0;
+  position: sticky;
+  top: 140px;
+  overflow: visible;
+}
+
+.kaos-quest-sticky-map-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(244, 201, 93, 0.28);
+  background: rgba(10, 17, 32, 0.92);
+  box-shadow: 0 12px 28px rgba(4, 9, 20, 0.3);
+}
+
+:root[data-theme='light'] .kaos-quest-sticky-map-panel,
+[data-theme='light'] .kaos-quest-sticky-map-panel {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #0f172a;
+}
+
+.kaos-ctx-map-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kaos-ctx-map-head h3 {
+  margin: 3px 0 0;
+  font-size: 0.96rem;
+  line-height: 1.2;
+}
+
+.kaos-ctx-map-sub {
+  font-size: 0.74rem;
+  opacity: 0.82;
+}
+
+.kaos-map-mode-switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: rgba(7, 13, 24, 0.75);
+  border: 1px solid rgba(114, 168, 228, 0.22);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.kaos-map-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.kaos-map-mode-btn:hover {
+  color: #e2e8f0;
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.kaos-map-mode-btn.is-active {
+  background: rgba(244, 201, 93, 0.16);
+  border-color: rgba(244, 201, 93, 0.55);
+  color: #fde68a;
+}
+
+.kaos-ctx-coords-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  font-size: 0.74rem;
+}
+
+:root[data-theme='light'] .kaos-ctx-coords-bar,
+[data-theme='light'] .kaos-ctx-coords-bar {
+  background: #f1f5f9;
+}
+
+.kaos-ctx-map-stage {
+  position: relative;
+  width: 100%;
+  height: 270px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(244, 201, 93, 0.24);
+  background: #070d18;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kaos-ctx-zoom-pills {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 9;
+  display: flex;
+  gap: 4px;
+}
+
+.kaos-ctx-wp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.kaos-ctx-wp-chip {
+  padding: 3px 7px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(15, 23, 42, 0.65);
+  color: inherit;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+:root[data-theme='light'] .kaos-ctx-wp-chip,
+[data-theme='light'] .kaos-ctx-wp-chip {
+  background: #f8fafc;
+}
+
+.kaos-ctx-wp-chip.is-active {
+  border-color: #f4c95d;
+  background: rgba(244, 201, 93, 0.18);
+  color: #fde047;
+}
+
+:root[data-theme='light'] .kaos-ctx-wp-chip.is-active,
+[data-theme='light'] .kaos-ctx-wp-chip.is-active {
+  color: #92400e;
+}
+
+.kaos-ctx-wp-chip.is-done {
+  border-color: rgba(52, 211, 153, 0.5);
+}
+
+.kaos-ctx-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.kaos-step-travel-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  background: rgba(244, 201, 93, 0.12);
+  border: 1px solid rgba(244, 201, 93, 0.3);
+  font-size: 0.76rem;
+  color: #fde68a;
+  margin-bottom: 8px;
+}
+
+:root[data-theme='light'] .kaos-step-travel-chip,
+[data-theme='light'] .kaos-step-travel-chip {
+  background: #fefce8;
+  color: #854d0e;
+  border-color: #fde047;
+}
+
+/* ============================================================================
+ * QUEST IMAGE GALLERY (SECTION 18) — ZERO CROPPING, FIXED 4-COL GRID
+ * ============================================================================ */
+
+.kaos-quest-image-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+  align-items: start;
+  justify-items: stretch;
+}
+
+.kaos-qig-card {
+  margin: 0;
+  border-radius: 9px;
+  border: 1px solid rgba(112, 168, 224, 0.28);
+  background: rgba(8, 13, 22, 0.82);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+:root[data-theme='light'] .kaos-qig-card,
+[data-theme='light'] .kaos-qig-card {
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.16);
+}
+
+.kaos-qig-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 4px;
+  border: 0;
+  background: rgba(4, 8, 16, 0.7);
+  cursor: zoom-in;
+}
+
+:root[data-theme='light'] .kaos-qig-btn,
+[data-theme='light'] .kaos-qig-btn {
+  background: #eef2f7;
+}
+
+.kaos-qig-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.kaos-qig-caption {
+  padding: 6px 8px;
+  font-size: 0.74rem;
+  color: var(--text-secondary, #cbd5e1);
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+/* ============================================================================
+ * GLOBAL IMAGE LIGHTBOX VIEWER (SECTION 19)
+ * ============================================================================ */
+
+.kaos-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(4, 8, 18, 0.88);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.kaos-lightbox-shell {
+  width: min(1100px, 96vw);
+  height: min(86vh, 820px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  border: 1px solid rgba(244, 201, 93, 0.35);
+  background: #0a1222;
+  color: #f8fafc;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+.kaos-lightbox-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.kaos-lightbox-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.kaos-lightbox-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kaos-lightbox-zoom-pct {
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 44px;
+  text-align: center;
+}
+
+.kaos-lightbox-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #050912;
+  user-select: none;
+}
+
+.kaos-lightbox-stage.is-zoomed {
+  cursor: grab;
+}
+
+.kaos-lightbox-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.kaos-lightbox-img {
+  max-width: 94%;
+  max-height: 94%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.08s ease-out;
+}
+
+.kaos-lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 201, 93, 0.45);
+  background: rgba(9, 15, 28, 0.85);
+  color: #fde047;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.kaos-lightbox-nav.is-prev {
+  left: 14px;
+}
+
+.kaos-lightbox-nav.is-next {
+  right: 14px;
+}
+
+@media (max-width: 1120px) {
+  .kaos-quest-tutorial-layout {
+    grid-template-columns: 1fr;
+  }
+  .kaos-quest-sticky-col {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+  .kaos-quest-image-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .kaos-quest-gps-stage.is-panoramic {
+    height: 320px;
+  }
+  .kaos-quest-image-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ============================================================================
+ * SIMPLIFIED CONTEXTUAL SIDE MAP, STEP SELECTION & EXPANDABLE TRAVEL (ADR-034)
+ * ============================================================================ */
+
+.kaos-ctx-map-stage.is-primary {
+  height: 350px;
+}
+
+.kaos-ctx-map-stage .kaos-3d-hud {
+  top: auto;
+  bottom: 6px;
+  left: 6px;
+  right: 6px;
+}
+
+.kaos-ctx-floating-bar {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 9px;
+  background: rgba(7, 13, 24, 0.84);
+  border: 1px solid rgba(244, 201, 93, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.kaos-ctx-floating-bar .pill {
+  padding: 2px 7px;
+  font-size: 0.74rem;
+  min-width: 26px;
+}
+
+.kaos-ctx-gps-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.62);
+  border: 1px solid rgba(244, 201, 93, 0.24);
+}
+
+:root[data-theme='light'] .kaos-ctx-gps-box,
+[data-theme='light'] .kaos-ctx-gps-box {
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.14);
+}
+
+.kaos-ctx-gps-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kaos-ctx-gps-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.kaos-ctx-gps-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.kaos-ctx-gps-row .kaos-gps-select {
+  flex: 1;
+  min-width: 96px;
+  font-size: 0.74rem;
+  padding: 3px 6px;
+}
+
+.kaos-ctx-route-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.69rem;
+  opacity: 0.84;
+}
+
+.kaos-ctx-route-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.kaos-ctx-route-legend i {
+  display: inline-block;
+  width: 16px;
+  height: 0;
+}
+
+.kaos-ctx-route-legend .leg-walk {
+  border-top: 2px solid #fde047;
+}
+
+.kaos-ctx-route-legend .leg-tp {
+  border-top: 2px dashed #38bdf8;
+}
+
+.kaos-ctx-route-legend .leg-soe {
+  border-top: 2px dashed #34d399;
+}
+
+.kaos-ctx-route-legend .leg-unk {
+  border-top: 2px dotted #fb923c;
+}
+
+/* Selected step highlight in tutorial */
+.quest-step-card {
+  cursor: pointer;
+}
+
+.quest-step-card.is-selected-step {
+  border-color: rgba(244, 201, 93, 0.82) !important;
+  box-shadow: 0 0 0 1px rgba(244, 201, 93, 0.35), 0 10px 26px rgba(4, 9, 20, 0.28);
+}
+
+/* Section 09: Expandable Step Travel Details */
+.kaos-step-travel-details {
+  margin-bottom: 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(244, 201, 93, 0.28);
+  background: rgba(15, 23, 42, 0.68);
+  overflow: hidden;
+}
+
+:root[data-theme='light'] .kaos-step-travel-details,
+[data-theme='light'] .kaos-step-travel-details {
+  background: #fefce8;
+  border-color: rgba(202, 138, 4, 0.35);
+}
+
+.kaos-step-travel-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 7px 11px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  list-style: none;
+  color: #fde68a;
+}
+
+.kaos-step-travel-summary::-webkit-details-marker {
+  display: none;
+}
+
+:root[data-theme='light'] .kaos-step-travel-summary,
+[data-theme='light'] .kaos-step-travel-summary {
+  color: #854d0e;
+}
+
+.kaos-step-travel-route {
+  font-weight: 700;
+}
+
+.kaos-step-travel-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  font-size: 0.75rem;
+}
+
+.kaos-step-travel-expand-label {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.kaos-step-travel-body {
+  padding: 8px 11px 10px;
+  border-top: 1px solid rgba(244, 201, 93, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.76rem;
+}
+
+.kaos-step-travel-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kaos-step-travel-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.kaos-step-travel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 6px;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+/* Section 14: Mobile Quick Contextual Map Bar & Expandable Sheet */
+.kaos-mobile-map-bar {
+  display: none;
+}
+
+@media (max-width: 1120px) {
+  .kaos-mobile-map-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(244, 201, 93, 0.35);
+    background: rgba(10, 17, 32, 0.92);
+    position: sticky;
+    top: 72px;
+    z-index: 20;
+    backdrop-filter: blur(10px);
+  }
+
+  :root[data-theme='light'] .kaos-mobile-map-bar,
+  [data-theme='light'] .kaos-mobile-map-bar {
+    background: rgba(255, 255, 255, 0.96);
+    color: #0f172a;
+  }
+
+  .kaos-quest-sticky-col {
+    display: none;
+  }
+
+  .kaos-quest-sticky-col.is-mobile-open {
+    display: block;
+    position: static;
+    order: -1;
+    margin-bottom: 12px;
+  }
+}
+
+:root[data-theme='light'] .kaos-map-mode-switch,
+[data-theme='light'] .kaos-map-mode-switch {
+  background: #e2e8f0;
+  border-color: rgba(15, 23, 42, 0.14);
+}
+
+:root[data-theme='light'] .kaos-map-mode-btn,
+[data-theme='light'] .kaos-map-mode-btn {
+  background: transparent;
+  color: #1e293b;
+}
+
+:root[data-theme='light'] .kaos-map-mode-btn.is-active,
+[data-theme='light'] .kaos-map-mode-btn.is-active {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: rgba(202, 138, 4, 0.65);
+}
+
+/* Fullscreen Portal Backdrop & Expansion (always above navbar & sticky subheaders!) */
+.kaos-ctx-map-fullscreen-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(4, 9, 20, 0.84);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.kaos-quest-sticky-map-panel.is-expanded {
+  position: relative;
+  width: min(1180px, 100%);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.78);
+  border-color: rgba(244, 201, 93, 0.45);
+}
+
+.kaos-quest-sticky-map-panel.is-expanded .kaos-ctx-map-stage.is-primary {
+  height: min(62vh, 580px);
+}
+
+/* Route & Teleport Planner Tool Box */
+.kaos-ctx-gps-box.is-active {
+  border-color: rgba(244, 201, 93, 0.45);
+}
+
+.kaos-ctx-gps-planner-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kaos-ctx-gps-launch-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.kaos-ctx-gps-launch-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: rgba(244, 201, 93, 0.14);
+  border: 1px solid rgba(244, 201, 93, 0.34);
+  color: #f4c95d;
+  margin-top: 1px;
+}
+
+.kaos-ctx-gps-launch-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.kaos-ctx-gps-launch-text strong {
+  font-size: 0.8rem;
+  line-height: 1.2;
+  color: #f1f5f9;
+}
+
+.kaos-ctx-gps-launch-text small {
+  font-size: 0.69rem;
+  line-height: 1.3;
+  color: #94a3b8;
+}
+
+.kaos-ctx-gps-cta-btn {
+  width: 100%;
+  margin-top: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(244, 201, 93, 0.48);
+  background: linear-gradient(135deg, rgba(244, 201, 93, 0.18), rgba(244, 201, 93, 0.08));
+  color: #fde68a;
+  font-size: 0.77rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 140ms ease, border-color 140ms ease, transform 120ms ease;
+}
+
+.kaos-ctx-gps-cta-btn:hover {
+  background: linear-gradient(135deg, rgba(244, 201, 93, 0.28), rgba(244, 201, 93, 0.14));
+  border-color: rgba(244, 201, 93, 0.75);
+}
+
+.kaos-ctx-gps-cta-btn.is-active {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(52, 211, 153, 0.55);
+  color: #a7f3d0;
+}
+
+.kaos-ctx-gps-launch-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(244, 201, 93, 0.2);
+  color: #fde68a;
+}
+
+.kaos-ctx-gps-launch-badge.is-active {
+  background: rgba(52, 211, 153, 0.24);
+  color: #6ee7b7;
+}
+
+.kaos-ctx-gps-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 7px;
+  border: 1px solid rgba(244, 201, 93, 0.55);
+  background: rgba(244, 201, 93, 0.16);
+  color: #fde68a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.kaos-ctx-gps-play-btn:hover {
+  background: rgba(244, 201, 93, 0.28);
+  border-color: #f4c95d;
+}
+
+.kaos-ctx-gps-play-btn.is-playing {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.6);
+  color: #bae6fd;
+}
+
+:root[data-theme='light'] .kaos-ctx-gps-launch-text strong,
+[data-theme='light'] .kaos-ctx-gps-launch-text strong {
+  color: #0f172a;
+}
+
+:root[data-theme='light'] .kaos-ctx-gps-launch-text small,
+[data-theme='light'] .kaos-ctx-gps-launch-text small {
+  color: #475569;
+}
+
+:root[data-theme='light'] .kaos-ctx-gps-cta-btn,
+[data-theme='light'] .kaos-ctx-gps-cta-btn {
+  background: #fef9c3;
+  border-color: #ca8a04;
+  color: #713f12;
+}
+
+:root[data-theme='light'] .kaos-ctx-gps-cta-btn.is-active,
+[data-theme='light'] .kaos-ctx-gps-cta-btn.is-active {
+  background: #dcfce7;
+  border-color: #16a34a;
+  color: #14532d;
+}
+
+/* L2Tools-style Compact Edge-to-Edge Contextual Map (fits inside sticky panel without scroll) */
+.kaos-ctx-map-stage.is-primary {
+  height: clamp(235px, 34vh, 300px);
+}
+
+.kaos-ctx-floating-bar.is-vertical-right {
+  top: 10px;
+  left: auto;
+  right: 10px;
+  flex-direction: column;
+  gap: 5px;
+  padding: 5px;
+  background: rgba(7, 13, 24, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(6px);
+}
+
+.kaos-ctx-map-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(10, 17, 32, 0.65);
+  color: #f8fafc;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.kaos-ctx-map-icon-btn:hover,
+.kaos-ctx-map-icon-btn.is-active {
+  background: rgba(244, 201, 93, 0.25);
+  border-color: rgba(244, 201, 93, 0.85);
+  color: #fde047;
+}
+
+
+/* ==================== KAOS 2D MAP PINS & FLOATING NAMEPLATES (ASPECT-TRUE HTML OVERLAY) ==================== */
+.kaos-gps-pins-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+}
+
+.kaos-map-pin-wrap {
+  position: absolute;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  /* Exact inverse map zoom so pins & text stay razor-sharp and aspect-true at 1x..10x */
+  transform: translate(-50%, -50%) scale(calc(1 / var(--map-zoom, 1)));
+  transform-origin: center center;
+  z-index: 12;
+  transition: filter 0.14s ease;
+}
+
+.kaos-map-pin-wrap.is-focused {
+  z-index: 28;
+  transform: translate(-50%, calc(-100% + 14px)) scale(calc(1 / var(--map-zoom, 1)));
+  transform-origin: center calc(100% - 14px);
+}
+
+.kaos-map-pin-wrap:hover {
+  z-index: 35;
+  filter: brightness(1.1);
+}
+
+.kaos-map-pin-nameplate {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(8, 13, 24, 0.94);
+  border: 1.5px solid rgba(244, 201, 93, 0.92);
+  color: #fef3c7;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.15;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+.kaos-map-pin-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f4c95d;
+  box-shadow: 0 0 6px rgba(244, 201, 93, 0.9);
+  flex-shrink: 0;
+}
+
+.kaos-map-pin-medallion {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+}
+
+.kaos-map-pin-wrap.is-focused .kaos-map-pin-medallion {
+  width: 28px;
+  height: 28px;
+}
+
+.kaos-map-pin-core {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #1e293b 0%, #090e1a 82%);
+  border: 2.5px solid #c084fc;
+  color: #f8fafc;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.65), inset 0 1px 2px rgba(255, 255, 255, 0.16);
+}
+
+.kaos-map-pin-wrap.is-active .kaos-map-pin-core {
+  width: 28px;
+  height: 28px;
+  background: radial-gradient(circle at 35% 30%, #f59e0b 0%, #b45309 85%);
+  border: 2.5px solid #fef08a;
+  color: #0b1120;
+  font-size: 12px;
+  box-shadow: 0 0 0 2px rgba(8, 13, 24, 0.9), 0 4px 14px rgba(244, 201, 93, 0.55);
+}
+
+.kaos-map-pin-wrap.is-origin .kaos-map-pin-core {
+  border-color: #38bdf8;
+  color: #7dd3fc;
+}
+
+.kaos-map-pin-wrap.is-finish .kaos-map-pin-core {
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+.kaos-map-pin-wrap.is-done .kaos-map-pin-core {
+  border-color: #34d399;
+  color: #6ee7b7;
+}
+
+.kaos-map-pin-halo {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid rgba(253, 224, 71, 0.85);
+  box-shadow: 0 0 12px rgba(244, 201, 93, 0.6);
+  animation: kaos-pin-pulse 2s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes kaos-pin-pulse {
+  0% {
+    transform: scale(0.88);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+}

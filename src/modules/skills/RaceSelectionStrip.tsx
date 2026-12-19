@@ -116,15 +116,15 @@ export function RaceSelectionStrip({ activeRace, raceCounts, lang, onSelect }: R
             <span className="kaos-race-card-copy">
               <span className="kaos-race-card-name">
                 {card.title[lang]}
+              </span>
+              <span className="kaos-race-card-sub">{card.subtitle[lang]}</span>
+              <span className="kaos-race-card-count">
+                <strong>{count}</strong> {CLASSES_WORD[lang]}
                 {selected && (
                   <span className="kaos-race-selected-pip" aria-hidden="true">
                     ✓
                   </span>
                 )}
-              </span>
-              <span className="kaos-race-card-sub">{card.subtitle[lang]}</span>
-              <span className="kaos-race-card-count">
-                <strong>{count}</strong> {CLASSES_WORD[lang]}
               </span>
             </span>
           </button>

@@ -1,4 +1,5 @@
 import localManifestJson from '../data/local-asset-manifest.json'
+import localNpcPortraitsJson from '../data/local-npc-portraits.json'
 
 /**
  * KAOS Asset Engine (Visual First & Game Native UX — Seções 5, 6, 12 e 13).
@@ -110,6 +111,7 @@ interface LocalAssetManifest {
 const MANIFEST = localManifestJson as LocalAssetManifest
 const LOCAL_ITEM_ICONS = new Set(MANIFEST.items.map((x) => x.toLowerCase()))
 const LOCAL_MONSTER_PORTRAITS = new Set(MANIFEST.monsters)
+const LOCAL_NPC_PORTRAITS = new Set<string>((localNpcPortraitsJson as { ids?: string[] }).ids ?? [])
 
 export const DEFAULT_ASSET_ENGINE_CONFIG: AssetEngineConfig = {
   schemaVersion: 1,
@@ -399,6 +401,26 @@ export function resolveEntityAsset(params: ResolveAssetParams): ResolvedAsset {
 
   // 2. Monstros & NPCs -> retratos locais WebP por NPC ID exato, modelo visual compartilhado ou cache Visual Engine
   if (params.entityKind === 'monster' || params.entityKind === 'npc') {
+    if (canonicalId && LOCAL_NPC_PORTRAITS.has(canonicalId)) {
+      const resolved: ResolvedAsset = {
+        entityKind: params.entityKind,
+        canonicalId,
+        variant,
+        chronicle: 'interlude-c6',
+        assetKind: 'portrait',
+        available: true,
+        url: `/assets/npcs/${canonicalId}.webp`,
+        status: 'authorized-local',
+        provider: 'kaos-local-authorized',
+        licenseNote: 'Retrato local de NPC Interlude C6 (96×96 WebP limpo)',
+        dimensions: { width: 96, height: 96 },
+        validated: true,
+        reason: `Retrato local de NPC #${canonicalId} verificado em /public/assets/npcs/.`,
+      }
+      if (!params.config) resolutionCache.set(cacheKey, resolved)
+      return resolved
+    }
+
     const rawIconKey = String(params.iconKey ?? '').trim()
     const sharedPortraitMatch = rawIconKey.match(/^\/assets\/monsters\/(\d+)\.webp$/i)
     const sharedPortraitId = sharedPortraitMatch && LOCAL_MONSTER_PORTRAITS.has(sharedPortraitMatch[1]) ? sharedPortraitMatch[1] : null
@@ -448,6 +470,25 @@ export function resolveEntityAsset(params: ResolveAssetParams): ResolvedAsset {
       if (!params.config) resolutionCache.set(cacheKey, resolved)
       return resolved
     }
+    if (params.entityKind === 'npc') {
+      const resolved: ResolvedAsset = {
+        entityKind: 'npc',
+        canonicalId,
+        variant,
+        chronicle: 'interlude-c6',
+        assetKind: 'portrait',
+        available: true,
+        url: '/assets/npcs/npc-category-merchant.webp',
+        status: 'authorized-local',
+        provider: 'kaos-local-authorized',
+        licenseNote: 'Retrato padrão local de NPC Interlude C6',
+        dimensions: { width: 96, height: 96 },
+        validated: true,
+        reason: 'Retrato padrão local aplicado quando o NPC específico não possui retrato individual.',
+      }
+      if (!params.config) resolutionCache.set(cacheKey, resolved)
+      return resolved
+    }
   }
 
   // 3. Mapa principal calibrado de Aden Interlude
@@ -471,12 +512,11 @@ export function resolveEntityAsset(params: ResolveAssetParams): ResolvedAsset {
     return resolved
   }
 
-  // 4. Skills, Armor Set renders completos, NPCs e Mapas secundários sem licença comercial
+  // 4. Skills, Armor Set renders completos e Mapas secundários sem licença comercial
   const isCommercialPending =
     params.entityKind === 'skill' ||
     params.entityKind === 'armor-set' ||
-    params.entityKind === 'map' ||
-    params.entityKind === 'npc'
+    params.entityKind === 'map'
 
   const fallback: ResolvedAsset = {
     entityKind: params.entityKind,

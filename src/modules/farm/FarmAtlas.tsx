@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import { ItemIcon } from '../../components/visual/KaosVisualKit'
 import { SmartFarmVisual } from './SmartFarmVisual'
 import { buildRoute } from '../../lib/router'
@@ -39,29 +40,33 @@ export function FarmAtlas({ collected, onNavigate }: FarmAtlasProps) {
 
   return (
     <div className="companion-page" id="catalogo">
-      <div className="window-head-row" style={{ marginBottom: 4 }}>
-        <div className="filter-pills" role="tablist" aria-label="Modo do Farm Atlas">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mode === 'smart'}
-            className={`pill ${mode === 'smart' ? 'is-active' : ''}`}
-            onClick={() => setMode('smart')}
-          >
-            Smart Farm Visual (3 Áreas)
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mode === 'recipes'}
-            className={`pill ${mode === 'recipes' ? 'is-active' : ''}`}
-            onClick={() => setMode('recipes')}
-          >
-            Farm de Recipes & Quests por Nível
-          </button>
-        </div>
-      </div>
+      <KaosContentContainer data-testid="farm-global-container">
+        <KaosContentSection>
+          <div className="window-head-row" style={{ marginBottom: 0 }}>
+            <div className="filter-pills" role="tablist" aria-label="Modo do Farm Atlas">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={mode === 'smart'}
+                className={`pill ${mode === 'smart' ? 'is-active' : ''}`}
+                onClick={() => setMode('smart')}
+              >
+                Smart Farm Visual (3 Áreas)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={mode === 'recipes'}
+                className={`pill ${mode === 'recipes' ? 'is-active' : ''}`}
+                onClick={() => setMode('recipes')}
+              >
+                Farm de Recipes & Quests por Nível
+              </button>
+            </div>
+          </div>
+        </KaosContentSection>
 
+        <KaosContentSection>
       {mode === 'smart' ? (
         <SmartFarmVisual onNavigate={onNavigate} />
       ) : (
@@ -154,6 +159,8 @@ export function FarmAtlas({ collected, onNavigate }: FarmAtlasProps) {
           </div>
         </div>
       )}
+        </KaosContentSection>
+      </KaosContentContainer>
     </div>
   )
 }

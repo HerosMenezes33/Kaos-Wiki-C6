@@ -1,0 +1,16 @@
+﻿const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({headless:true});const page=await b.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1});
+const errs=[];page.on('console',m=>{if(m.type()==='error')errs.push(m.text())});page.on('pageerror',e=>errs.push(e.message));
+const r=await page.goto('http://localhost:4173/quests',{waitUntil:'domcontentloaded',timeout:30000});
+await page.waitForSelector('[data-testid="quests-race-filter-strip"]',{timeout:30000});
+await page.waitForFunction(()=>document.querySelector('[data-race-filter="all"] .kaos-qe-filter-count')?.textContent.trim()==='341',{timeout:30000});
+console.log('status',r.status(),'title',await page.title(),'url',page.url());
+console.log('raceButtons',await page.locator('[data-testid="quests-race-filter-strip"] button').evaluateAll(bs=>bs.map(x=>({id:x.getAttribute('data-race-filter'),count:x.querySelector('.kaos-qe-filter-count')?.textContent.trim(),label:x.innerText.replace(/\\s+/g,' ').trim()}))));
+console.log('questTypes',await page.locator('[data-quest-icon-kind]').evaluateAll(xs=>[...new Set(xs.map(x=>x.getAttribute('data-quest-icon-kind')))]));
+console.log('materialIcon',await page.locator('[data-quest-icon-kind="material"] img').first().getAttribute('src').catch(()=>null));
+console.log('requests',errs);
+await page.screenshot({path:'data-engine/reports/quest-race-filter-all-4173.png',fullPage:false});
+const human=page.locator('[data-race-filter="human"]');await human.click();await page.waitForTimeout(500);
+console.log('human active',await human.getAttribute('aria-pressed'),'rows',await page.locator('[data-quest-row],.kaos-qe-quest-row').count(),'text', (await page.locator('.kaos-qe-table-wrap').innerText()).slice(0,220));
+await page.screenshot({path:'data-engine/reports/quest-race-filter-human-4173.png',fullPage:false});
+await b.close();})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
-import { ItemIcon } from '../../components/visual/KaosVisualKit'
+import { createPortal } from 'react-dom'
+import { ItemIcon, RaceIcon } from '../../components/visual/KaosVisualKit'
 import classPortraitsBundle from '../../data/class-portraits-c6.json'
-import { CLASS_TRANSFER_REQUIREMENTS } from '../../data/classRequirementsC6'
 import { resolveShortLang, type ShortLang } from '../../lib/heroAndPortalI18n'
 import { useI18n } from '../../lib/i18nContext'
 import type { ApiClassRow } from '../../lib/kaosApiClient'
+import { ProfessionRequirementsBox } from './ProfessionRequirementsBox'
 
 type PortraitEntry = {
   src: string
@@ -598,8 +599,8 @@ export function ClassTreeFourBlocks({
   const openPreviewAtRect = (clsId: number, rect: DOMRect) => {
     cancelCloseTimer()
     setHoveredClassId(clsId)
-    const cardW = 376
-    const cardH = 460
+    const cardW = 416
+    const cardH = 510
     const vw = window.innerWidth
     const vh = window.innerHeight
     let x = rect.right + 12
@@ -755,7 +756,6 @@ export function ClassTreeFourBlocks({
   const hoveredChain = hoveredCls ? buildLineageChain(hoveredCls.id, byId, childrenMap) : []
   const hoveredMatchedSkills = hoveredCls && matchedSkillNamesByClassId ? matchedSkillNamesByClassId.get(hoveredCls.id) : undefined
   const hoveredPortrait = hoveredCls ? CLASS_PORTRAITS[String(hoveredCls.id)] : undefined
-  const hoveredReq = hoveredCls ? CLASS_TRANSFER_REQUIREMENTS[hoveredCls.id] : undefined
 
   return (
     <div className="kaos-ct-four-blocks" data-testid="kaos-class-tree-4blocks">
@@ -901,163 +901,121 @@ export function ClassTreeFourBlocks({
         </>
       )}
 
-      {/* Interactive Contextual Profession Preview Popover (individual portraits + canonical Marks & Quests) */}
-      {hoveredCls && previewPos && hoveredIcon && (
-        <aside
-          ref={previewCardRef}
-          className={`kaos-ct-preview-card is-tier-${hoveredTier}`}
-          style={{ left: previewPos.x, top: previewPos.y }}
-          role="dialog"
-          aria-label={hoveredCls.name}
-          data-testid="kaos-class-hover-preview"
-          data-portrait-source={hoveredPortrait?.sourceType ?? 'race-fallback'}
-          onMouseEnter={cancelCloseTimer}
-          onMouseLeave={scheduleClosePreview}
-          onFocusCapture={cancelCloseTimer}
-          onBlurCapture={(e) => {
-            if (!e.currentTarget.contains(e.relatedTarget as Node)) {
-              scheduleClosePreview()
-            }
-          }}
-        >
-          <div className="kaos-ct-preview-top">
-            <img
-              src={hoveredPortrait?.src || RACE_PORTRAIT[hoveredCls.race] || '/assets/classes/race-human.webp'}
-              alt={hoveredCls.name}
-              className="kaos-ct-preview-portrait"
-              width={96}
-              height={96}
-            />
-            <div className="kaos-ct-preview-meta">
-              <div className="kaos-ct-preview-title-row">
-                <ItemIcon
-                  entityKind="skill"
-                  canonicalId={hoveredIcon.skillId}
-                  iconKey={hoveredIcon.icon}
-                  name={hoveredCls.name}
-                  size={28}
-                  decorative
-                />
-                <div style={{ minWidth: 0, flex: 1 }}>
-                  <strong>{hoveredCls.name}</strong>
-                  <span className={`kaos-ct-preview-tier is-tier-${hoveredTier}`}>
-                    {copy.stageLevels[hoveredTier]} · {copy.stageHeaders[hoveredTier]}
-                  </span>
+      {/* Interactive Contextual Profession Preview Popover (portaled to body so ancestor backdrop-filter/overflow never clips or offsets it!) */}
+      {hoveredCls && previewPos && hoveredIcon && typeof document !== 'undefined' &&
+        createPortal(
+          <aside
+            ref={previewCardRef}
+            className={`kaos-ct-preview-card is-tier-${hoveredTier}`}
+            style={{ left: previewPos.x, top: previewPos.y, zIndex: 9500 }}
+            role="dialog"
+            aria-label={hoveredCls.name}
+            data-testid="kaos-class-hover-preview"
+            data-portrait-source={hoveredPortrait?.sourceType ?? 'race-fallback'}
+            onMouseEnter={cancelCloseTimer}
+            onMouseLeave={scheduleClosePreview}
+            onFocusCapture={cancelCloseTimer}
+            onBlurCapture={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget as Node)) {
+                scheduleClosePreview()
+              }
+            }}
+          >
+            <div className="kaos-ct-preview-top">
+              <img
+                src={hoveredPortrait?.src || RACE_PORTRAIT[hoveredCls.race] || '/assets/classes/race-human.webp'}
+                alt={hoveredCls.name}
+                className="kaos-ct-preview-portrait"
+                width={96}
+                height={96}
+              />
+              <div className="kaos-ct-preview-meta">
+                <div className="kaos-ct-preview-title-row">
+                  <ItemIcon
+                    entityKind="skill"
+                    canonicalId={hoveredIcon.skillId}
+                    iconKey={hoveredIcon.icon}
+                    name={hoveredCls.name}
+                    size={28}
+                    decorative
+                  />
+                  <div style={{ minWidth: 0, flex: 1 }}>
+                    <strong>{hoveredCls.name}</strong>
+                    <span className={`kaos-ct-preview-tier is-tier-${hoveredTier}`}>
+                      {copy.stageLevels[hoveredTier]} · {copy.stageHeaders[hoveredTier]}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    className="kaos-ct-preview-close"
+                    aria-label={copy.closePreview}
+                    onClick={() => {
+                      cancelCloseTimer()
+                      setHoveredClassId(null)
+                    }}
+                  >
+                    ✕
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  className="kaos-ct-preview-close"
-                  aria-label={copy.closePreview}
-                  onClick={() => {
-                    cancelCloseTimer()
-                    setHoveredClassId(null)
-                  }}
-                >
-                  ✕
-                </button>
-              </div>
-              <div className="kaos-ct-preview-tags">
-                <span className="kaos-ct-preview-tag is-race">{hoveredCls.race}</span>
-                {(hoveredSpec?.roles || [hoveredCls.type]).slice(0, 3).map((r) => (
-                  <span key={r} className="kaos-ct-preview-tag">{r}</span>
-                ))}
-              </div>
-              {hoveredSpec && (
-                <p className="kaos-ct-preview-desc">
-                  {lang === 'en' ? hoveredSpec.summaryEn : hoveredSpec.summaryPt}
-                </p>
-              )}
-            </div>
-          </div>
-
-          {hoveredMatchedSkills && hoveredMatchedSkills.length > 0 && (
-            <div className="kaos-ct-preview-skill-hit">
-              <span>{copy.matchedSkillLabel}:</span>{' '}
-              <strong>{hoveredMatchedSkills.slice(0, 3).join(', ')}</strong>
-            </div>
-          )}
-
-          {/* Requisitos de Profissão (Marks / Itens / Quests C6 Reais) */}
-          {hoveredReq && (
-            <div className="kaos-ct-preview-reqs" data-testid="kaos-class-preview-reqs">
-              <div className="kaos-ct-preview-reqs-head">
-                <span>{copy.reqHeading}</span>
-                <small>Lv. {hoveredReq.minLevel}+</small>
-              </div>
-              <p className="kaos-ct-preview-reqs-note">
-                {lang === 'en' ? hoveredReq.noteEn : hoveredReq.notePt}
-              </p>
-              {hoveredReq.items.length > 0 && (
-                <ul className="kaos-ct-preview-marks">
-                  {hoveredReq.items.map((it) => {
-                    const href = `/quests/${it.questSlug}`
-                    return (
-                      <li key={`${it.questId}:${it.itemId}`} className="kaos-ct-preview-mark-row">
-                        <ItemIcon
-                          entityKind="item"
-                          canonicalId={it.itemId}
-                          iconKey={it.iconKey}
-                          name={it.name}
-                          size={22}
-                          decorative
-                        />
-                        <div className="kaos-ct-preview-mark-info">
-                          <strong>
-                            {it.name} <span className="kaos-ct-mark-qty">×{it.quantity}</span>
-                          </strong>
-                          <small>
-                            #{it.questId} · {it.questName} (Lv.{it.minLevel}+)
-                          </small>
-                        </div>
-                        <a
-                          href={href}
-                          className="kaos-ct-mark-link"
-                          onClick={(e) => {
-                            e.preventDefault()
-                            cancelCloseTimer()
-                            setHoveredClassId(null)
-                            if (onNavigate) onNavigate(href)
-                            else window.location.assign(href)
-                          }}
-                        >
-                          {copy.questGuideLink} →
-                        </a>
-                      </li>
-                    )
-                  })}
-                </ul>
-              )}
-              {hoveredReq.extraRequirementsPt && hoveredReq.extraRequirementsPt.length > 0 && (
-                <ul className="kaos-ct-preview-extra">
-                  {(lang === 'en' ? hoveredReq.extraRequirementsEn || hoveredReq.extraRequirementsPt : hoveredReq.extraRequirementsPt).map((line) => (
-                    <li key={line}>{line}</li>
+                <div className="kaos-ct-preview-tags">
+                  <RaceIcon race={hoveredCls.race} size={18} showLabel locale={locale} compact />
+                  {(hoveredSpec?.roles || [hoveredCls.type]).slice(0, 3).map((r) => (
+                    <span key={r} className="kaos-ct-preview-tag">{r}</span>
                   ))}
-                </ul>
-              )}
+                </div>
+                {hoveredSpec && (
+                  <p className="kaos-ct-preview-desc">
+                    {lang === 'en' ? hoveredSpec.summaryEn : hoveredSpec.summaryPt}
+                  </p>
+                )}
+              </div>
             </div>
-          )}
 
-          <div className="kaos-ct-preview-lineage">
-            <small>{copy.lineageLabel}:</small>
-            <span>{hoveredChain.join(' → ')}</span>
-          </div>
+            {hoveredMatchedSkills && hoveredMatchedSkills.length > 0 && (
+              <div className="kaos-ct-preview-skill-hit">
+                <span>{copy.matchedSkillLabel}:</span>{' '}
+                <strong>{hoveredMatchedSkills.slice(0, 3).join(', ')}</strong>
+              </div>
+            )}
 
-          <div className="kaos-ct-preview-foot">
-            <span>{hoveredCls.skills_count ?? 0} {copy.skillsUnit}</span>
-            <button
-              type="button"
-              className="kaos-ct-preview-open-btn"
-              onClick={() => {
+            <div className="kaos-ct-preview-lineage">
+              <small>{copy.lineageLabel}:</small>
+              <span>{hoveredChain.join(' → ')}</span>
+            </div>
+
+            <ProfessionRequirementsBox
+              classId={hoveredCls.id}
+              lang={lang}
+              locale={locale}
+              onOpenQuest={(slug) => {
                 cancelCloseTimer()
                 setHoveredClassId(null)
-                onSelectClass(hoveredCls.id)
+                if (onNavigate) {
+                  onNavigate(`/quests/${slug}`)
+                } else if (typeof window !== 'undefined') {
+                  window.history.pushState({}, '', `/quests/${slug}`)
+                  window.dispatchEvent(new PopStateEvent('popstate'))
+                }
               }}
-            >
-              {copy.openSkillsCta}
-            </button>
-          </div>
-        </aside>
-      )}
+            />
+
+            <div className="kaos-ct-preview-foot">
+              <span>{hoveredCls.skills_count ?? 0} {copy.skillsUnit}</span>
+              <button
+                type="button"
+                className="kaos-ct-preview-open-btn"
+                onClick={() => {
+                  cancelCloseTimer()
+                  setHoveredClassId(null)
+                  onSelectClass(hoveredCls.id)
+                }}
+              >
+                {copy.openSkillsCta}
+              </button>
+            </div>
+          </aside>,
+          document.body,
+        )}
     </div>
   )
 }

@@ -13,6 +13,16 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
+# KAOS Gamer Mode & Dota 2 Guard (never launch scrapers/mirrors while gaming)
+if (Get-Process -Name 'dota2' -ErrorAction SilentlyContinue) { exit 0 }
+$kaosStateFile = 'D:\KAOS-Research\KaosControl\state.json'
+if (Test-Path $kaosStateFile) {
+  try {
+    $st = Get-Content -LiteralPath $kaosStateFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($st.mode -eq 'gamer') { exit 0 }
+  } catch {}
+}
+
 $venvPython = 'D:\KAOS-Research\.venv\Scripts\python.exe'
 $engineScript = 'D:\Projetos\KAOS-Atlas\scripts\research-engine\engine.py'
 $mirrorScript = 'D:\KAOS-Research\L2Servera-Local\mirror_v5.py'

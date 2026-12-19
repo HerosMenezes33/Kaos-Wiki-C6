@@ -1,7 +1,7 @@
 {
-  "runId": "run-2c884b83",
-  "startedAt": "2026-12-15T10:26:58.946Z",
-  "finishedAt": "2026-12-15T10:27:00.585Z",
+  "runId": "run-72f8a927",
+  "startedAt": "2026-12-19T02:49:59.927Z",
+  "finishedAt": "2026-12-19T02:50:08.359Z",
   "mode": "offline-cache",
   "source": {
     "id": "l2-servera",
@@ -75,7 +75,7 @@
     "skills": 621,
     "spawnCentroidsCalibrated": 38,
     "maps": 1,
-    "assets": 1283,
+    "assets": 6459,
     "recipeIngredients": 60,
     "monsterDrops": 527,
     "monsterSpoils": 114,

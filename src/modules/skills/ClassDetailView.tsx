@@ -1,6 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
+import { hasProfessionRequirements, ProfessionRequirementsBox } from './ProfessionRequirementsBox'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
-import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
+import {
+  AttributeBadge,
+  GradeBadge,
+  ItemIcon,
+  QuestIcon,
+  RaceIcon,
+  type BaseAttributeKey,
+} from '../../components/visual/KaosVisualKit'
 import bossJewelryData from '../../data/boss-jewelry-c6.json'
 import classPortraitsData from '../../data/class-portraits-c6.json'
 import { CLASS_TRANSFER_REQUIREMENTS, type ClassRequirementItem } from '../../data/classRequirementsC6'
@@ -1158,7 +1166,10 @@ export function ClassDetailView({
           </div>
         </div>
 
-      <section className={`kaos-class-hero ${raceThemeClass}`} aria-label={`${classInfo.name} — ${classInfo.race}`}>
+      <section
+        className={`kaos-class-hero ${raceThemeClass} ${hasProfessionRequirements(classInfo.id) ? 'has-reqs-col' : 'is-no-reqs'}`}
+        aria-label={`${classInfo.name} — ${classInfo.race}`}
+      >
         {/* LEFT: Complete Untruncated Identity & Attributes */}
         <div className="kaos-class-hero-left">
           <div className="kaos-class-title-row">
@@ -1181,7 +1192,10 @@ export function ClassDetailView({
           </div>
 
           <dl className="kaos-class-attrs-grid">
-            <div className="kaos-class-attr-cell"><dt>{copy.race}</dt><dd>{classInfo.race}</dd></div>
+            <div className="kaos-class-attr-cell">
+              <dt>{copy.race}</dt>
+              <dd><RaceIcon race={classInfo.race} size={22} showLabel locale={locale} /></dd>
+            </div>
             <div className="kaos-class-attr-cell"><dt>{copy.levelRange}</dt><dd>Lv.{data.levelRange.min}–{data.levelRange.max}</dd></div>
             <div className="kaos-class-attr-cell is-wide"><dt>{copy.role}</dt><dd>{profile.role}</dd></div>
             <div className="kaos-class-attr-cell"><dt>{copy.weapons}</dt><dd>{profile.weapon}</dd></div>
@@ -1206,30 +1220,17 @@ export function ClassDetailView({
           </div>
         </div>
 
-        {/* CENTER: Section 05 — Centralized Class Avatar System (ZERO placeholders / ZERO technical errors) */}
-        <div
-          className={`kaos-class-hero-center ${raceThemeClass}`}
-          data-avatar-source={portrait.sourceType}
-          data-testid="kaos-class-avatar-stage"
-        >
-          <div className="kaos-class-avatar-frame">
-            <span className="kaos-class-avatar-glow" aria-hidden="true" />
-            <img
-              src={portrait.src}
-              alt={`${classInfo.name} — ${classInfo.race} (Lineage II Interlude C6)`}
-              className={`kaos-class-avatar-img ${portrait.sourceType === 'race-fallback' ? 'is-race-render' : 'is-portrait-render'}`}
-              loading="eager"
-              decoding="async"
+        {/* CENTER: Existing Profession Requirements (only when applicable — zero empty column on base classes) */}
+        {hasProfessionRequirements(classInfo.id) && (
+          <div className="kaos-class-hero-center is-reqs-col" data-testid="kaos-class-reqs-col">
+            <ProfessionRequirementsBox
+              classId={classInfo.id}
+              lang={lang}
+              locale={locale}
+              onOpenQuest={openQuestPreservingClass}
             />
-            <div className="kaos-class-avatar-caption">
-              <strong>{classInfo.name}</strong>
-              <span>
-                {classInfo.race} · {classInfo.type}
-                {portrait.sourceType === 'race-fallback' ? ` · ${copy.avatarRaceFallbackNote}` : ''}
-              </span>
-            </div>
           </div>
-        </div>
+        )}
 
         {/* RIGHT: Section 10 — Qualitative C6 Performance Profile + Canonical Skill Breakdown (NO arbitrary %) */}
         <div className="kaos-class-hero-right">
@@ -1543,7 +1544,10 @@ export function ClassDetailView({
       {activeTab === 'quests' && (
         <section className="l2-window-box" data-testid="class-panel-quests">
           <div style={{ marginBottom: 14 }}>
-            <h3>{copy.questsReqTitle} — {classInfo.name}</h3>
+            <h3 style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+              <QuestIcon kind="quest" size={24} locale={locale} decorative />
+              <span>{copy.questsReqTitle} — {classInfo.name}</span>
+            </h3>
             {CLASS_TRANSFER_REQUIREMENTS[classInfo.id] && (
               <p className="window-note" style={{ margin: '4px 0 0' }}>
                 {lang === 'en'
@@ -1562,17 +1566,21 @@ export function ClassDetailView({
                 return (
                   <article key={`${item.questId}-${item.itemId}`} className="kaos-class-quest-card is-required">
                     <div className="kaos-class-quest-head">
-                      <ItemIcon
-                        entityKind="item"
-                        canonicalId={item.itemId}
-                        iconKey={item.iconKey}
-                        name={item.name}
-                        size={42}
-                      />
+                      <QuestIcon kind="quest" size={38} locale={locale} />
                       <div style={{ minWidth: 0, flex: 1 }}>
                         <span className="eyebrow">QUEST #{item.questId} · LV.{item.minLevel}+</span>
                         <h4>{item.questName}</h4>
-                        <span className="mini-tag gold">{item.name} ×{item.quantity}</span>
+                        <span className="mini-tag gold" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                          <ItemIcon
+                            entityKind="item"
+                            canonicalId={item.itemId}
+                            iconKey={item.iconKey}
+                            name={item.name}
+                            size={16}
+                            decorative
+                          />
+                          {item.name} ×{item.quantity}
+                        </span>
                       </div>
                       <ShareTriggerButton
                         compact
@@ -1616,11 +1624,14 @@ export function ClassDetailView({
                   grp.items.map((item) => (
                     <article key={`prev-${grp.className}-${item.questId}`} className="kaos-class-quest-card">
                       <div className="kaos-class-quest-head">
-                        <ItemIcon entityKind="item" canonicalId={item.itemId} iconKey={item.iconKey} name={item.name} size={36} />
+                        <QuestIcon kind="quest" size={32} locale={locale} />
                         <div style={{ minWidth: 0, flex: 1 }}>
                           <span className="eyebrow">{grp.className.toUpperCase()} · #{item.questId} · LV.{item.minLevel}+</span>
                           <h4>{item.questName}</h4>
-                          <span className="mini-tag">{item.name}</span>
+                          <span className="mini-tag" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                            <ItemIcon entityKind="item" canonicalId={item.itemId} iconKey={item.iconKey} name={item.name} size={15} decorative />
+                            {item.name}
+                          </span>
                         </div>
                       </div>
                       <div className="kaos-class-quest-actions">
@@ -1680,8 +1691,12 @@ export function ClassDetailView({
           <div className="kaos-class-base-stats">
             {(['str', 'dex', 'con', 'int', 'wit', 'men'] as const).map((k) => (
               <div key={k} className="kaos-stat-pillar">
-                <span>{k.toUpperCase()}</span>
-                <strong>{raceTemplate.baseStats[k]}</strong>
+                <AttributeBadge
+                  stat={k.toUpperCase() as BaseAttributeKey}
+                  value={raceTemplate.baseStats[k]}
+                  size={24}
+                  locale={locale}
+                />
               </div>
             ))}
             <div className="kaos-stat-pillar"><span>Run Spd</span><strong>{raceTemplate.baseRunSpd}</strong></div>

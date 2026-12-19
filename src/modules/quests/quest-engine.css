@@ -1,3 +1,26 @@
+.kaos-qe-hero-rewards-box .kaos-qe-hero-rewards-head {
+  flex-wrap: wrap;
+}
+
+.kaos-qe-hero-rewards-head small {
+  min-width: 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.quest-inline-asset {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  gap: 4px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.quest-inline-asset > :first-child {
+  flex: none;
+}
+
 /* ============================================================================
  * KAOS WIKI — QUEST ENGINE (Unified Catalog Table + Dedicated Individual Page)
  * Matches Encyclopedia & Luxury Shop standard with translucent location art
@@ -27,6 +50,11 @@
   overflow-x: auto;
 }
 
+.kaos-qe-table-wrap.is-empty {
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
 .kaos-qe-table {
   width: 100%;
   border-collapse: collapse;
@@ -47,22 +75,37 @@
 }
 
 .kaos-qe-table tbody tr {
-  border-bottom: 1px solid rgba(114, 168, 228, 0.14);
+  position: relative;
+  border-bottom: 2px solid #09101c;
   cursor: pointer;
   transition: background-color 140ms ease;
 }
 
+.kaos-qe-table tbody tr.has-loc-backdrop {
+  clip-path: inset(0);
+}
+
 .kaos-qe-table tbody tr:hover {
-  background: rgba(56, 130, 224, 0.11);
+  background: rgba(56, 130, 224, 0.14);
+}
+
+.kaos-qe-table tbody tr.has-loc-backdrop:hover .kaos-loc-backdrop.is-table-row {
+  opacity: calc(var(--kaos-loc-row-opacity, 0.72) + 0.1);
 }
 
 .kaos-qe-table tbody tr.is-done {
-  background: rgba(34, 197, 94, 0.06);
+  background: rgba(34, 197, 94, 0.08);
 }
 
 .kaos-qe-table td {
-  padding: 10px 12px;
+  padding: 13px 12px;
   vertical-align: middle;
+  position: static;
+}
+
+.kaos-qe-table tbody tr td > *:not(.kaos-loc-backdrop) {
+  position: relative;
+  z-index: 1;
 }
 
 .kaos-qe-quest-cell {
@@ -83,6 +126,25 @@
   justify-content: center;
   flex-shrink: 0;
   overflow: hidden;
+}
+
+.kaos-qe-quest-icon.is-special,
+.kaos-qe-detail-icon-box.is-special {
+  border-color: rgba(232, 189, 98, 0.85);
+  box-shadow: 0 0 0 1px rgba(232, 189, 98, 0.25), inset 0 0 8px rgba(232, 189, 98, 0.16);
+  background: linear-gradient(145deg, rgba(32, 24, 12, 0.92), rgba(14, 18, 28, 0.92));
+}
+
+.kaos-qe-type-pill.is-type-special {
+  border-color: rgba(232, 189, 98, 0.65);
+  color: #f6d58e;
+  background: rgba(180, 132, 46, 0.18);
+}
+
+.kaos-qe-type-pill.is-type-material {
+  border-color: rgba(114, 198, 228, 0.52);
+  color: #bae6fd;
+  background: rgba(48, 130, 178, 0.16);
 }
 
 .kaos-qe-quest-meta {
@@ -138,47 +200,30 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* ---------- Translucent Location Artwork Pill in Table ---------- */
+/* ---------- Clean Translucent Location Chip (Backdrop lives across full row) ---------- */
 .kaos-qe-loc-pill {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 6px 11px;
-  border-radius: 8px;
-  border: 1px solid rgba(148, 184, 228, 0.28);
-  overflow: hidden;
-  background: #0d1524;
-  color: #f0f6ff;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  border: 1px solid rgba(176, 208, 245, 0.34);
+  background: rgba(8, 14, 26, 0.74);
+  backdrop-filter: blur(6px);
+  color: #f4f8ff;
   font-size: 0.78rem;
   font-weight: 700;
   cursor: pointer;
   max-width: 215px;
   text-align: left;
-  transition: border-color 140ms ease, transform 140ms ease;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 140ms ease;
 }
 
 .kaos-qe-loc-pill:hover {
-  border-color: rgba(212, 168, 90, 0.7);
+  border-color: rgba(224, 180, 96, 0.85);
+  background: rgba(12, 22, 40, 0.88);
   transform: translateY(-1px);
-}
-
-.kaos-qe-loc-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.32;
-  filter: saturate(1.1);
-  pointer-events: none;
-}
-
-.kaos-qe-loc-scrim {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(10, 16, 28, 0.86) 0%, rgba(10, 16, 28, 0.56) 100%);
-  pointer-events: none;
 }
 
 .kaos-qe-loc-label {
@@ -187,6 +232,98 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.kaos-qe-step-sub-title {
+  font-weight: 600;
+  color: #b7cce6;
+  margin-left: 6px;
+}
+
+.kaos-qe-table tbody tr.has-loc-backdrop .quest-table-progress,
+.kaos-qe-table tbody tr.has-loc-backdrop .kaos-qe-prog-cell .pill {
+  backdrop-filter: blur(6px);
+  background: rgba(8, 14, 26, 0.78);
+  border-color: rgba(176, 208, 245, 0.34);
+  color: #f2f7ff;
+  padding: 4px 9px;
+  border-radius: 7px;
+}
+
+.kaos-qe-table tbody tr.has-loc-backdrop .kaos-qe-rewards-col .quest-reward-chip,
+.kaos-qe-table tbody tr.has-loc-backdrop .kaos-qe-rewards-col button {
+  backdrop-filter: blur(5px);
+  background: rgba(9, 16, 28, 0.78);
+}
+
+html[data-theme='light'] .kaos-qe-table tbody tr.has-loc-backdrop .kaos-qe-loc-pill,
+html[data-theme='light'] .kaos-qe-table tbody tr.has-loc-backdrop .quest-table-progress,
+html[data-theme='light'] .kaos-qe-table tbody tr.has-loc-backdrop .kaos-qe-prog-cell .pill,
+html[data-theme='light'] .kaos-qe-table tbody tr.has-loc-backdrop .kaos-qe-rewards-col button {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(132, 162, 196, 0.58);
+  color: #10243a;
+}
+
+html[data-theme='light'] .kaos-qe-table tbody tr .kaos-qe-rewards-col strong,
+html[data-theme='light'] .kaos-qe-table tbody tr .kaos-qe-rewards-col em {
+  color: #7a4b06;
+}
+
+html[data-theme='light'] .kaos-qe-table tbody tr .quest-table-inline-link {
+  color: #144a86;
+}
+
+html[data-theme='light'] .kaos-qe-step-sub-title {
+  color: #2b445e;
+}
+
+html[data-theme='light'] .quest-step-card .quest-step-heading strong,
+html[data-theme='light'] .quest-step-card .quest-step-npc-meta,
+html[data-theme='light'] .quest-step-card .quest-step-npc-meta strong,
+html[data-theme='light'] .quest-step-card .quest-step-npc-meta span,
+html[data-theme='light'] .quest-step-card .quest-step-block p,
+html[data-theme='light'] .quest-step-card .quest-step-dialog-hint {
+  color: #13283f;
+}
+
+html[data-theme='light'] .quest-step-card .quest-step-dialog-hint strong,
+html[data-theme='light'] .quest-step-card .quest-step-block h4,
+html[data-theme='light'] .quest-step-card .quest-step-label {
+  color: #7c4d08;
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .chip-cloud .link-chip {
+  background: #edf3fa;
+  border-color: #b7cadf;
+  color: #132c47;
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .chip-cloud .link-chip.is-highlight {
+  background: #1d4d80;
+  border-color: #153c66;
+  color: #ffffff;
+}
+
+.quest-step-card.has-loc-backdrop .quest-step-body,
+.quest-step-card.has-loc-backdrop .quest-step-card-top {
+  position: relative;
+  z-index: 1;
+}
+
+.quest-step-card.has-loc-backdrop .quest-step-npc-bar {
+  background: rgba(8, 14, 26, 0.66);
+  backdrop-filter: blur(6px);
+}
+
+html[data-theme='light'] .quest-step-card.has-loc-backdrop {
+  background: #f8fbff;
+  border-color: #c5d5e6;
+}
+
+html[data-theme='light'] .quest-step-card.has-loc-backdrop .quest-step-npc-bar {
+  background: rgba(255, 255, 255, 0.84);
+  border-color: #cbd8e6;
 }
 
 .kaos-qe-rewards-col {
@@ -355,7 +492,7 @@ html[data-theme='light'] .kaos-qe-table thead th {
   border-bottom-color: #cbd5e1;
 }
 html[data-theme='light'] .kaos-qe-table tbody tr {
-  border-bottom-color: #e2e8f0;
+  border-bottom: 2px solid #d5e0ec;
 }
 html[data-theme='light'] .kaos-qe-table tbody tr:hover {
   background: #f1f5fb;
@@ -390,6 +527,542 @@ html[data-theme='light'] .kaos-qe-loc-pill {
     padding: 16px;
   }
   .kaos-qe-facts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================================
+ * KAOS QUEST PRESENTATION V2 — Sticky Integrated Header, Translucent Hero
+ * Filter Overlay, Thematic Section Icons, Logical 7-Section Order & Race Strip
+ * ============================================================================ */
+.kaos-qe-sticky-nav {
+  position: sticky;
+  top: var(--kaos-header-h, 58px);
+  z-index: 24;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: rgba(10, 17, 30, 0.92);
+  border: 1px solid rgba(200, 155, 90, 0.34);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+}
+
+.kaos-qe-sticky-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #f6eedf;
+}
+
+.kaos-qe-sticky-title small {
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: #d4a85a;
+}
+
+.kaos-qe-section-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.kaos-qe-section-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(132, 176, 224, 0.24);
+  background: rgba(16, 27, 46, 0.78);
+  color: #cfe0f5;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.kaos-qe-section-tab:hover,
+.kaos-qe-section-tab.is-active {
+  background: rgba(200, 155, 90, 0.2);
+  border-color: rgba(212, 168, 90, 0.65);
+  color: #f8ecd2;
+}
+
+.kaos-qe-hero-filter-overlay {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(8, 14, 26, 0.68);
+  border: 1px solid rgba(154, 194, 240, 0.28);
+  backdrop-filter: blur(10px);
+}
+
+.kaos-qe-hero-filter-input {
+  flex: 1 1 240px;
+  min-width: 180px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 188, 232, 0.34);
+  background: rgba(12, 20, 36, 0.86);
+  color: #f1f6ff;
+  font-size: 0.82rem;
+}
+
+.kaos-qe-hero-filter-input::placeholder {
+  color: #93accb;
+}
+
+.kaos-qe-section-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+}
+
+.kaos-qe-detail-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.kaos-qe-two-col-block {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.kaos-qe-dialogs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 8px;
+}
+
+.kaos-qe-dialog-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 8px 11px;
+  border-radius: 9px;
+  background: rgba(12, 20, 35, 0.72);
+  border: 1px solid rgba(126, 174, 226, 0.18);
+}
+
+.kaos-qe-dialog-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+}
+
+.kaos-qe-dialog-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.kaos-qe-dialog-quote {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #d6e4f6;
+  line-height: 1.4;
+}
+
+.kaos-qe-comp-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.kaos-qe-comp-top-grid > .subpanel {
+  height: 100%;
+  margin: 0;
+}
+
+.kaos-qe-req-pills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.kaos-qe-req-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  color: #dce9f9;
+  background: rgba(15, 25, 44, 0.78);
+  border: 1px solid rgba(114, 168, 228, 0.22);
+}
+
+.kaos-qe-entity-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 7px;
+}
+
+.kaos-qe-entity-grid.is-npcs {
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+}
+
+.kaos-qe-entity-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(12, 20, 35, 0.72);
+  border: 1px solid rgba(114, 168, 228, 0.18);
+  min-width: 0;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+
+.kaos-qe-entity-chip:hover {
+  border-color: rgba(212, 175, 55, 0.42);
+  background: rgba(18, 29, 49, 0.9);
+}
+
+.kaos-qe-entity-chip .quest-entity-inline {
+  min-width: 0;
+  flex: 1;
+}
+
+.kaos-qe-entity-chip .inline-link {
+  text-align: left;
+  font-size: 0.82rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.kaos-qe-location-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.95fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.kaos-qe-filter-bars {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid rgba(114, 168, 228, 0.16);
+  background: rgba(9, 15, 26, 0.45);
+}
+
+.kaos-qe-race-filter-strip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+}
+
+.kaos-qe-race-filter-label {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9bb4d4;
+  margin-right: 4px;
+}
+
+.kaos-qe-race-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 5px;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 172, 224, 0.28);
+  background: rgba(15, 25, 42, 0.82);
+  color: #d7e6f7;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.kaos-qe-race-btn:hover {
+  border-color: rgba(200, 155, 90, 0.55);
+}
+
+.kaos-qe-race-btn.is-all-btn {
+  padding: 5px 11px;
+}
+
+.kaos-qe-race-btn.is-active {
+  background: rgba(200, 155, 90, 0.24);
+  border-color: rgba(224, 180, 96, 0.72);
+  color: #fff3d6;
+}
+
+.kaos-qe-filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.69rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #a8c1de;
+}
+
+.kaos-qe-race-btn.is-active .kaos-qe-filter-count {
+  background: rgba(255, 255, 255, 0.18);
+  color: inherit;
+}
+
+/* Professional Empty & Error States (zero scrollbars, centered, active filters) */
+.kaos-qe-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 36px 20px;
+  min-height: 180px;
+  color: #c8daef;
+}
+
+.kaos-qe-empty-state h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #f3f7ff;
+}
+
+.kaos-qe-empty-state p {
+  margin: 0;
+  max-width: 520px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #9cb4d2;
+}
+
+.kaos-qe-empty-state.is-error h3 {
+  color: #fca5a5;
+}
+
+.kaos-qe-empty-filters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 2px 0 4px;
+}
+
+.kaos-qe-empty-filters-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #93accb;
+}
+
+.kaos-qe-active-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 168, 90, 0.48);
+  background: rgba(200, 155, 90, 0.16);
+  color: #f6e0b3;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Light theme overrides for V2 Quest Presentation */
+html[data-theme='light'] .kaos-qe-sticky-nav {
+  background: rgba(248, 251, 255, 0.94);
+  border-color: #c5d5e6;
+  box-shadow: 0 6px 18px rgba(15, 30, 50, 0.08);
+}
+
+html[data-theme='light'] .kaos-qe-sticky-title {
+  color: #102136;
+}
+
+html[data-theme='light'] .kaos-qe-sticky-title small {
+  color: #8c5c12;
+}
+
+html[data-theme='light'] .kaos-qe-section-tab {
+  background: #edf3fa;
+  border-color: #c2d2e4;
+  color: #1c344d;
+}
+
+html[data-theme='light'] .kaos-qe-section-tab:hover,
+html[data-theme='light'] .kaos-qe-section-tab.is-active {
+  background: #1d4d80;
+  border-color: #153c66;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .kaos-qe-sticky-nav .link-chip {
+  background: #edf3fa;
+  border-color: #b7cadf;
+  color: #132c47;
+}
+
+html[data-theme='light'] .kaos-qe-sticky-nav .link-chip:hover {
+  background: #dce8f6;
+  border-color: #1d4d80;
+  color: #0d223a;
+}
+
+html[data-theme='light'] .kaos-qe-sticky-nav .link-chip.is-highlight {
+  background: #1d4d80;
+  border-color: #153c66;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .kaos-qe-detail-hero .category-chip,
+html[data-theme='light'] .kaos-qe-detail-hero .mini-tag {
+  background: rgba(15, 28, 48, 0.72);
+  border-color: rgba(212, 168, 90, 0.45);
+  color: #f4ead6;
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel {
+  background: #ffffff;
+  border-color: #cbd8e6;
+  color: #162a40;
+  box-shadow: 0 4px 16px rgba(15, 30, 50, 0.06);
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel > header {
+  background: #eef4fb;
+  border-bottom: 1px solid #d5e2ef;
+  color: #10243a;
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel h2,
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel h3,
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel p,
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel li {
+  color: #172d45;
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel .loot-empty {
+  color: #4d647d;
+}
+
+html[data-theme='light'] .kaos-qe-detail-sections .subpanel .inline-link {
+  color: #144a86;
+}
+
+html[data-theme='light'] .kaos-qe-dialog-card {
+  background: #f5f8fc;
+  border-color: #d2dfec;
+}
+
+html[data-theme='light'] .kaos-qe-dialog-quote {
+  color: #213750;
+}
+
+html[data-theme='light'] .kaos-qe-req-pill,
+html[data-theme='light'] .kaos-qe-entity-chip {
+  background: #f5f8fc;
+  border-color: #d2dfec;
+  color: #162d46;
+}
+
+html[data-theme='light'] .kaos-qe-entity-chip:hover {
+  background: #eaf2fb;
+  border-color: #c4912a;
+}
+
+html[data-theme='light'] .kaos-qe-filter-bars {
+  background: #f2f6fb;
+  border-bottom-color: #d5e2ef;
+}
+
+html[data-theme='light'] .kaos-qe-race-filter-label {
+  color: #3a5470;
+}
+
+html[data-theme='light'] .kaos-qe-race-btn {
+  background: #ffffff;
+  border-color: #c2d3e4;
+  color: #162d46;
+}
+
+html[data-theme='light'] .kaos-qe-race-btn.is-active {
+  background: #1d4d80;
+  border-color: #153c66;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .kaos-qe-filter-count {
+  background: rgba(15, 36, 62, 0.08);
+  color: #334e6b;
+}
+
+html[data-theme='light'] .kaos-qe-active-filter-chip {
+  background: #e8f1fb;
+  border-color: #9ebce0;
+  color: #143d6b;
+}
+
+html[data-theme='light'] .kaos-qe-quest-icon.is-special,
+html[data-theme='light'] .kaos-qe-detail-icon-box.is-special {
+  border-color: #c4912a;
+  box-shadow: 0 0 0 1px rgba(196, 145, 42, 0.25);
+  background: #fff8e8;
+}
+
+html[data-theme='light'] .kaos-qe-empty-state h3 {
+  color: #10243a;
+}
+
+html[data-theme='light'] .kaos-qe-empty-state p,
+html[data-theme='light'] .kaos-qe-empty-filters-label {
+  color: #46607a;
+}
+
+@media (max-width: 960px) {
+  .kaos-qe-two-col-block,
+  .kaos-qe-comp-top-grid,
+  .kaos-qe-location-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kaos-qe-dialogs-list {
     grid-template-columns: 1fr;
   }
 }

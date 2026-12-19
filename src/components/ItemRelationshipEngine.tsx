@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { GradeBadge, ItemIcon } from './visual/KaosVisualKit'
+import { GradeBadge, ItemIcon, QuestTypeIcon, RichAttributeText } from './visual/KaosVisualKit'
 import { buildRoute } from '../lib/router'
 import type { WeaponSaRecord, WeaponSaVariant } from '../types/weaponSa'
 
@@ -167,12 +167,18 @@ export function ItemRelationshipEngine({ weapon, highlightedSaId, onNavigate }: 
           </div>
           {selectedSa && (
             <div className="kaos-ire-sa-detail">
-              <p>{selectedSa.effect}</p>
+              <p><RichAttributeText text={selectedSa.effect} iconSize={16} /></p>
               <div className="kaos-ire-links">
                 {!weapon.isDualEnchant4 && (
                   <>
-                    <button type="button" className="kaos-mini-link" onClick={() => onNavigate('/quests/350')}>
-                      Quest #350 Enhance Your Weapon
+                    <button
+                      type="button"
+                      className="kaos-mini-link"
+                      style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
+                      onClick={() => onNavigate('/quests/350')}
+                    >
+                      <QuestTypeIcon quest={{ id: 350, nameEn: 'Enhance Your Weapon' }} size={16} decorative />
+                      <span>Quest #350 Enhance Your Weapon</span>
                     </button>
                     <button type="button" className="kaos-mini-link" onClick={() => onNavigate('/mechanics')}>
                       Guia Soul Crystal

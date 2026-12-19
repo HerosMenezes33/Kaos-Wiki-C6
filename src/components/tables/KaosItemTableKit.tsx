@@ -510,6 +510,10 @@ export interface ContextualToolsCellProps {
   smartFarmHref?: string | null
   workshopLabel?: string
   smartFarmLabel?: string
+  onOpenMap?: () => void
+  mapLabel?: string
+  onOpen3d?: () => void
+  label3d?: string
   onNavigate?: (path: string) => void
 }
 
@@ -525,12 +529,18 @@ export function ContextualToolsCell({
   smartFarmHref,
   workshopLabel = 'Workshop',
   smartFarmLabel = 'Smart Farm',
+  onOpenMap,
+  mapLabel = 'Mapa',
+  onOpen3d,
+  label3d = 'Ver 3D',
   onNavigate,
 }: ContextualToolsCellProps) {
   const showWorkshop = Boolean(canWorkshop && workshopHref)
   const showSmartFarm = Boolean(canSmartFarm && smartFarmHref)
+  const showMap = Boolean(onOpenMap)
+  const show3d = Boolean(onOpen3d)
 
-  if (!showWorkshop && !showSmartFarm) {
+  if (!showWorkshop && !showSmartFarm && !showMap && !show3d) {
     return <span className="kaos-tools-none" aria-hidden="true">—</span>
   }
 
@@ -582,6 +592,55 @@ export function ContextualToolsCell({
           />
           <span>{smartFarmLabel}</span>
         </a>
+      ) : null}
+      {showMap && onOpenMap ? (
+        <button
+          type="button"
+          className="kaos-tool-pill is-map"
+          title="Ver drops, chances (melhor para pior) e localização no mapa 2D"
+          data-testid="item-drop-map-btn"
+          onClick={(e) => {
+            e.stopPropagation()
+            onOpenMap()
+          }}
+          style={{
+            border: '1px solid rgba(244, 201, 93, 0.55)',
+            background: 'linear-gradient(135deg, rgba(244, 201, 93, 0.2), rgba(217, 119, 6, 0.14))',
+            color: '#fde68a',
+            cursor: 'pointer',
+          }}
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+            <circle cx="12" cy="11" r="2.2" />
+          </svg>
+          <span>{mapLabel}</span>
+        </button>
+      ) : null}
+      {show3d && onOpen3d ? (
+        <button
+          type="button"
+          className="kaos-tool-pill is-3d"
+          title="Inspecionar modelo 3D canônico"
+          data-testid="item-3d-btn"
+          onClick={(e) => {
+            e.stopPropagation()
+            onOpen3d()
+          }}
+          style={{
+            border: '1px solid rgba(139, 92, 246, 0.52)',
+            background: 'linear-gradient(135deg, rgba(139, 92, 246, 0.22), rgba(59, 130, 246, 0.14))',
+            color: '#ddd6fe',
+            cursor: 'pointer',
+          }}
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M12 2 3 7v10l9 5 9-5V7l-9-5z" />
+            <path d="M3 7l9 5 9-5" />
+            <path d="M12 12v10" />
+          </svg>
+          <span>{label3d}</span>
+        </button>
       ) : null}
     </div>
   )

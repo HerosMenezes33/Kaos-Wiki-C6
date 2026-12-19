@@ -1,0 +1,109 @@
+/* ============================================================================
+ * KAOS GLOBAL CONTENT CONTAINER STANDARD
+ * Padroniza largura externa, alinhamento lateral, padding interno, bordas,
+ * border-radius e divisores horizontais internos em todas as páginas da Wiki.
+ * Preserva o banner principal (GlobalContextualHeroHeader) independente acima.
+ * ============================================================================ */
+
+.kaos-content-container {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.22));
+  background: var(--surface-panel, rgba(12, 20, 36, 0.86));
+  box-shadow: 0 12px 32px rgba(4, 9, 20, 0.28);
+  overflow: clip;
+}
+
+:root[data-theme='light'] .kaos-content-container,
+[data-theme='light'] .kaos-content-container {
+  background: var(--surface-panel, #ffffff);
+  border-color: rgba(15, 23, 42, 0.14);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.kaos-content-section {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 18px 20px;
+}
+
+.kaos-content-section + .kaos-content-section {
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+:root[data-theme='light'] .kaos-content-section + .kaos-content-section,
+[data-theme='light'] .kaos-content-section + .kaos-content-section {
+  border-top-color: rgba(15, 23, 42, 0.1);
+}
+
+.kaos-content-section.is-flush {
+  padding: 0;
+}
+
+/* Remove redundant nested outer card borders/margins/shadows for direct children integrated into KaosContentContainer */
+.kaos-content-section > .kaos-luxury-calc-shell,
+.kaos-content-section > .kaos-luxury-grid,
+.kaos-content-section > .kaos-luxury-grid > .kaos-catalog-panel,
+.kaos-content-section > .l2-window-box,
+.kaos-content-section > .subpanel,
+.kaos-content-section > .kaos-catalog-panel,
+.kaos-content-section > .kaos-cat-cards-section,
+.kaos-content-section > .kaos-unified-table-shell,
+.kaos-content-section > .kaos-qe-catalog-shell,
+.kaos-content-section > .sets-catalog-toolbar,
+.kaos-content-section > .lux-calc-panel,
+.kaos-content-section > .lux-catalog-panel,
+.kaos-content-section > .enc-filter-bar,
+.kaos-content-section > .enc-results-shell,
+.kaos-content-section > .kaos-filter-panel,
+.kaos-content-section > section.l2-window-box,
+.kaos-content-section > section.subpanel,
+.kaos-content-section > section.kaos-catalog-panel,
+.kaos-content-section > section.kaos-cat-cards-section {
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+.kaos-content-section:not(.is-flush) > .l2-window-box,
+.kaos-content-section:not(.is-flush) > .subpanel,
+.kaos-content-section:not(.is-flush) > .kaos-cat-cards-section,
+.kaos-content-section:not(.is-flush) > section.l2-window-box,
+.kaos-content-section:not(.is-flush) > section.subpanel,
+.kaos-content-section:not(.is-flush) > section.kaos-cat-cards-section {
+  padding: 0 !important;
+}
+
+/* Keep internal category grids, grade panels & filter toolbars tightly integrated without floating margins */
+.kaos-content-section .kaos-cat-grid,
+.kaos-content-section .kaos-qe-category-grid,
+.kaos-content-section .sets-category-strip,
+.kaos-content-section .lux-category-grid,
+.kaos-content-section .enc-category-grid {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Remove redundant double padding when an inner table/grid sits in a non-flush section */
+.kaos-content-section .kaos-pagination-bar:first-child {
+  margin-top: 0;
+}
+
+.kaos-content-section .kaos-pagination-bar:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .kaos-content-container {
+    border-radius: 12px;
+  }
+  .kaos-content-section {
+    padding: 14px 14px;
+  }
+}

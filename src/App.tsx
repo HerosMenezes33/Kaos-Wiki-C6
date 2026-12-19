@@ -1,4 +1,5 @@
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import { encyclopediaTab } from './modules/portal2/routes'
+import { Fragment, lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import databaseJson from './data/atlas.json'
 import { AtlasHeroHeader } from './components/AtlasHeroHeader'
 import { GlobalDropdownMenu } from './components/GlobalDropdownMenu'
@@ -24,6 +25,13 @@ import { filterRecipes, groupByGrade, type Filters } from './lib/catalog'
 import { buildDiscordAuthorizeUrl, getDiscordOAuthConfig } from './lib/discordAuth'
 import { useI18n } from './lib/i18nContext'
 import { buildRoute, useRouter, type ModuleId } from './lib/router'
+import { smartSearch } from './lib/smartSearch'
+import {
+  classifyItemRolePt,
+  fetchApiItems,
+  fetchApiMonsters,
+  fetchApiSkills,
+} from './lib/kaosApiClient'
 import { exportCollected, importCollected, loadCollected, saveCollected } from './lib/storage'
 import {
   applyThemeToDocument,
@@ -45,6 +53,7 @@ const CommandPalette = lazy(() => import('./components/CommandPalette').then((m)
 const KaosAuthModal = lazy(() => import('./components/KaosAuthModal').then((m) => ({ default: m.KaosAuthModal })))
 const CommunityFeedHub = lazy(() => import('./modules/community/CommunityFeedHub').then((m) => ({ default: m.CommunityFeedHub })))
 const UserProfileHub = lazy(() => import('./modules/profile/UserProfileHub').then((m) => ({ default: m.UserProfileHub })))
+const PortalTwo = lazy(() => import('./modules/portal2/PortalTwo'))
 const ClanManager = lazy(() => import('./modules/clan/ClanManager').then((m) => ({ default: m.ClanManager })))
 const SmartCompanion = lazy(() => import('./modules/companion/SmartCompanion').then((m) => ({ default: m.SmartCompanion })))
 const CraftAtlas = lazy(() => import('./modules/craft/CraftAtlas').then((m) => ({ default: m.CraftAtlas })))
@@ -166,14 +175,8 @@ const INTENT_NAV_GROUPS: IntentNavGroup[] = [
       { id: 'map', label: 'Mapa Interativo de Aden', href: '/map', desc: 'Mapa dominante, camadas, dungeons e andares' },
       { id: 'recipes', label: 'Recipes Crafter (/side)', href: '/side', desc: 'Rastreador rápido de 43 receitas + mapa' },
       { id: 'workshop', label: 'Craft Workshop', href: '/workshop', desc: 'Workspace 3 colunas, grafo, estoque e lista' },
-      { id: 'simulator', label: 'Character Simulator & 3D', href: '/simulator', desc: 'Build Forge C6: equipamentos, dyes, buffs, combate e 3D' },
       { id: 'farm', label: 'Smart Farm & Spots', href: '/farm', desc: 'Exploração pública por nível, EXP, Adena e Spoil' },
-      { id: 'augmentation', label: 'Augmentation C6', href: '/augmentation', desc: 'Life Stones, custos em Gemstones e Item Skills C6' },
-      { id: 'mob-comparator', label: 'Mob Comparator', href: '/mob-comparator', desc: 'Compare 2–4 monstros por XP/HP, SP/HP e drops' },
-      { id: 'xp-curve', label: 'XP Curve & Leveling', href: '/xp-curve', desc: 'Tabela oficial Lv.1–80, abates e tempo estimado' },
       { id: 'teleport-cost', label: 'Teleport Cost Planner', href: '/teleport-cost', desc: 'Rotas Gatekeeper mais baratas vs menos saltos' },
-      { id: 'msg-editor', label: 'SystemMsg Studio & Packs', href: '/msg-editor', desc: 'Editor sanitizado de cores RGB/BGR e biblioteca' },
-      { id: 'tier-list', label: 'Class Tier List', href: '/tier-list', desc: 'Ranking subjetivo de 31 classes (Drag & Teclado)' },
       { id: 'craft', label: 'Teleport · Soul Crystal · Market', href: '/craft', desc: 'Soul Crystals 0→13, SS/SPS/BSPS, Gatekeepers e cotações reais' },
     ],
   },
@@ -237,6 +240,104 @@ export default function App() {
           : `Tema: ${themeLabel} — Alternar tema`
   const googleCfg = useMemo(() => getGoogleOidcConfig(), [])
   const discordCfg = useMemo(() => getDiscordOAuthConfig(), [])
+
+  const [headerSearchQuery, setHeaderSearchQuery] = useState('')
+  const [headerSearchOpen, setHeaderSearchOpen] = useState(false)
+  const [headerSearchIdx, setHeaderSearchIdx] = useState(0)
+  const [headerApiHits, setHeaderApiHits] = useState<Array<{ id: string; kind: string; title: string; subtitle: string; route: string }>>([])
+  const [headerSearchLoading, setHeaderSearchLoading] = useState(false)
+  const headerSearchRef = useRef<HTMLFormElement>(null)
+
+  useEffect(() => {
+    const trimmed = headerSearchQuery.trim()
+    if (trimmed.length < 2) {
+      setHeaderApiHits([])
+      setHeaderSearchLoading(false)
+      return
+    }
+    const ctrl = new AbortController()
+    const timer = window.setTimeout(async () => {
+      setHeaderSearchLoading(true)
+      try {
+        const [itRes, mobRes, skRes] = await Promise.all([
+          fetchApiItems({ q: trimmed, limit: 12 }, ctrl.signal).catch(() => null),
+          fetchApiMonsters({ q: trimmed, limit: 6 }, ctrl.signal).catch(() => null),
+          fetchApiSkills({ q: trimmed, category: 'all', limit: 6 }, ctrl.signal).catch(() => null),
+        ])
+        if (ctrl.signal.aborted) return
+        const next: Array<{ id: string; kind: string; title: string; subtitle: string; route: string }> = []
+        for (const it of itRes?.items ?? []) {
+          next.push({
+            id: `api-item-${it.id}`,
+            kind: classifyItemRolePt(it),
+            title: it.name,
+            subtitle: [it.grade && it.grade !== 'NONE' ? `Grade ${it.grade}` : null, `ID ${it.id}`].filter(Boolean).join(' · '),
+            route: `/items/${it.id}`,
+          })
+        }
+        for (const mob of mobRes?.items ?? []) {
+          const isBoss = mob.npc_type === 'L2RaidBoss' || mob.npc_type === 'L2GrandBoss'
+          next.push({
+            id: `api-mob-${mob.id}`,
+            kind: isBoss ? 'Raid Boss' : 'Monstro',
+            title: mob.name,
+            subtitle: `Lv.${mob.level ?? '?'} · ID ${mob.id}`,
+            route: `/monsters/${mob.id}`,
+          })
+        }
+        for (const sk of skRes?.items ?? []) {
+          next.push({
+            id: `api-skill-${sk.skill_id}`,
+            kind: 'Skill',
+            title: sk.name,
+            subtitle: `ID ${sk.skill_id}`,
+            route: `/skills?skillId=${sk.skill_id}`,
+          })
+        }
+        setHeaderApiHits(next)
+      } finally {
+        if (!ctrl.signal.aborted) setHeaderSearchLoading(false)
+      }
+    }, 120)
+    return () => {
+      window.clearTimeout(timer)
+      ctrl.abort()
+    }
+  }, [headerSearchQuery])
+
+  const headerSearchHits = useMemo(() => {
+    const trimmed = headerSearchQuery.trim()
+    if (trimmed.length < 2) return []
+    const localHits = smartSearch(trimmed, { limit: 14, includePrivate: false }).hits.map((h) => ({
+      id: h.id,
+      kind: String(h.kind),
+      title: h.title,
+      subtitle: h.subtitle,
+      route: h.route,
+    }))
+    const merged = [...headerApiHits]
+    for (const hit of localHits) {
+      if (!merged.some((m) => m.title.toLowerCase() === hit.title.toLowerCase())) {
+        merged.push(hit)
+      }
+    }
+    return merged.slice(0, 24)
+  }, [headerSearchQuery, headerApiHits])
+
+  useEffect(() => {
+    setHeaderSearchIdx(0)
+  }, [headerSearchQuery])
+
+  useEffect(() => {
+    if (!headerSearchOpen) return
+    const onDocDown = (event: MouseEvent) => {
+      if (headerSearchRef.current && !headerSearchRef.current.contains(event.target as Node)) {
+        setHeaderSearchOpen(false)
+      }
+    }
+    document.addEventListener('mousedown', onDocDown)
+    return () => document.removeEventListener('mousedown', onDocDown)
+  }, [headerSearchOpen])
 
   // Hidrata sessão autenticada do cookie HttpOnly do backend ao recarregar a página
   useEffect(() => {
@@ -350,6 +451,7 @@ export default function App() {
 
   useEffect(() => {
     const titles: Record<string, string> = {
+      'portal-2': 'KAOS WIKI | Portal 2',
       portal: 'KAOS WIKI | Lineage II — Interlude C6',
       search: 'KAOS WIKI | Smart Search & Knowledge Engine',
       recipes: 'KAOS WIKI | Recipe Tracker',
@@ -477,6 +579,111 @@ export default function App() {
             <div className="kaos-site-brand-label"><h1>KAOS WIKI</h1><small>LINEAGE II — INTERLUDE C6</small></div>
           </a>
         )}
+        {route.module !== 'recipes' && (
+          <form
+            ref={headerSearchRef}
+            className="kaos-header-inline-search"
+            role="search"
+            onSubmit={(e) => {
+              e.preventDefault()
+              const trimmed = headerSearchQuery.trim()
+              if (!trimmed) {
+                setCommandOpen(true)
+                return
+              }
+              const picked = headerSearchHits[headerSearchIdx] ?? headerSearchHits[0]
+              setHeaderSearchOpen(false)
+              if (picked) {
+                navigate(picked.route)
+              } else {
+                navigate(`/search/${encodeURIComponent(trimmed)}`)
+              }
+            }}
+          >
+            <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.9">
+              <circle cx="8.5" cy="8.5" r="5.5" />
+              <path d="M13 13l4 4" strokeLinecap="round" />
+            </svg>
+            <label className="sr-only" htmlFor="kaos-global-header-search">Pesquisar na KAOS Wiki</label>
+            <input
+              id="kaos-global-header-search"
+              type="search"
+              autoComplete="off"
+              placeholder="Pesquisar classes, itens, quests…"
+              value={headerSearchQuery}
+              onFocus={() => setHeaderSearchOpen(true)}
+              onChange={(e) => {
+                setHeaderSearchQuery(e.target.value)
+                setHeaderSearchOpen(true)
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') {
+                  setHeaderSearchOpen(false)
+                  return
+                }
+                if (!headerSearchHits.length) return
+                if (e.key === 'ArrowDown') {
+                  e.preventDefault()
+                  setHeaderSearchOpen(true)
+                  setHeaderSearchIdx((i) => (i + 1) % headerSearchHits.length)
+                } else if (e.key === 'ArrowUp') {
+                  e.preventDefault()
+                  setHeaderSearchOpen(true)
+                  setHeaderSearchIdx((i) => (i - 1 + headerSearchHits.length) % headerSearchHits.length)
+                }
+              }}
+              data-testid="global-header-search-input"
+            />
+            {headerSearchOpen && headerSearchQuery.trim().length >= 2 && (
+              <div className="kaos-header-search-dropdown" role="listbox" data-testid="global-header-search-results">
+                {headerSearchHits.length > 0 ? (
+                  <>
+                    <div className="kaos-header-search-list">
+                      {headerSearchHits.map((hit, idx) => (
+                        <button
+                          key={hit.id}
+                          type="button"
+                          role="option"
+                          aria-selected={idx === headerSearchIdx}
+                          className={`kaos-header-search-item${idx === headerSearchIdx ? ' is-active' : ''}`}
+                          onMouseEnter={() => setHeaderSearchIdx(idx)}
+                          onMouseDown={(ev) => {
+                            ev.preventDefault()
+                            setHeaderSearchOpen(false)
+                            navigate(hit.route)
+                          }}
+                        >
+                          <span className="kaos-header-search-kind">{hit.kind}</span>
+                          <span className="kaos-header-search-main">
+                            <strong>{hit.title}</strong>
+                            <small>{hit.subtitle}</small>
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                    <button
+                      type="button"
+                      className="kaos-header-search-all"
+                      onMouseDown={(ev) => {
+                        ev.preventDefault()
+                        setHeaderSearchOpen(false)
+                        navigate(`/search/${encodeURIComponent(headerSearchQuery.trim())}`)
+                      }}
+                    >
+                      Ver todos os resultados para “{headerSearchQuery.trim()}” →
+                    </button>
+                  </>
+                ) : (
+                  <div className="kaos-header-search-empty">
+                    {headerSearchLoading
+                      ? 'Buscando na database Interlude C6…'
+                      : `Nenhum resultado instantâneo para “${headerSearchQuery.trim()}”. Pressione Enter para buscar na Enciclopédia.`}
+                  </div>
+                )}
+              </div>
+            )}
+          </form>
+        )}
         {route.module === 'recipes' && (
         <div className="header-identity">
           <div className="brand-crest" aria-hidden="true">
@@ -518,8 +725,8 @@ export default function App() {
               const isOpen = openIntentMenu === group.id
               const isWikiGroup = group.id === 'database'
               return (
+                <Fragment key={group.id}>
                 <div
-                  key={group.id}
                   className={`intent-group ${isWikiGroup ? 'kaos-wiki-split is-primary-wiki' : ''}`}
                 >
                   {isWikiGroup ? (
@@ -584,6 +791,14 @@ export default function App() {
                     />
                   )}
                 </div>
+                {isWikiGroup && (
+                  <a href="/portal-2"
+                    className={route.module === 'portal-2' ? 'intent-trigger is-active' : 'intent-trigger'}
+                    aria-current={route.module === 'portal-2' ? 'page' : undefined}
+                    onClick={(event) => { setOpenIntentMenu(null); handleNavClick(event, '/portal-2') }}
+                  >Portal 2</a>
+                )}
+                </Fragment>
               )
             })}
 
@@ -714,7 +929,8 @@ export default function App() {
         </Suspense>
       )}
 
-      {route.module !== 'sets' &&
+      {route.module !== 'portal-2' &&
+        route.module !== 'sets' &&
         route.module !== 'special-abilities' &&
         route.module !== 'quests' &&
         route.module !== 'skills' &&
@@ -741,6 +957,10 @@ export default function App() {
             </div>
           }
         >
+        {route.module === 'portal-2' && (
+          <PortalTwo onNavigate={navigate} query={headerSearchQuery} setQuery={setHeaderSearchQuery}
+            hits={headerSearchHits} loading={headerSearchLoading} />
+        )}
         {route.module === 'portal' && <PortalHome onNavigate={navigate} />}
 
         {(route.module === 'encyclopedia' ||
@@ -756,8 +976,8 @@ export default function App() {
                   ? 'raid-bosses'
                   : route.module === 'encyclopedia' && route.slug === 'npcs-all'
                     ? 'npcs-all'
-                    : route.module === 'encyclopedia' && route.slug === 'raid-bosses'
-                      ? 'raid-bosses'
+                    : route.module === 'encyclopedia'
+                      ? encyclopediaTab(route.slug)
                       : 'weapons'
             }
             initialQuery={route.module === 'search' ? (route.slug ?? '') : ''}
@@ -1019,7 +1239,7 @@ export default function App() {
         {route.module === 'graph' && <KnowledgeGraph initialSeed={route.slug} onNavigate={navigate} />}
         {route.module === 'servers' && <ServersDirectory selectedSlug={route.slug} onNavigate={navigate} />}
         {route.module === 'community' && (
-          <CommunityFeedHub googleUser={googleUser} onRequestGoogleAuth={openContextualGoogleAuth} />
+          <CommunityFeedHub key={route.slug} initialKind={route.slug} googleUser={googleUser} onRequestGoogleAuth={openContextualGoogleAuth} />
         )}
         {route.module === 'profile' && (
           <UserProfileHub

@@ -1,7 +1,15 @@
 import { useEffect, useMemo, useState } from 'react'
 import { AtlasMap } from '../../components/AtlasMap'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
-import { ItemIcon } from '../../components/visual/KaosVisualKit'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import {
+  AttributeBadge,
+  ExperienceAmount,
+  ItemIcon,
+  LocationBackdrop,
+  QuestTypeIcon,
+  SkillPointsAmount,
+} from '../../components/visual/KaosVisualKit'
 import {
   fetchApiMonsterDetail,
   fetchApiMonsters,
@@ -277,6 +285,8 @@ export function MonsterAtlas({ selectedSlug, onNavigate }: MonsterAtlasProps) {
 
   return (
     <div className="module-shell" id="catalogo">
+      <KaosContentContainer data-testid="monsters-global-container">
+        <KaosContentSection>
       <form className="toolbar" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="filter-pills" role="tablist" aria-label="Tipo de entidade do Bestiário">
           <button
@@ -446,7 +456,12 @@ export function MonsterAtlas({ selectedSlug, onNavigate }: MonsterAtlasProps) {
           )}
           {selected && (
             <>
-              <header className="detail-topbar">
+              <header className="detail-topbar kaos-loc-host">
+                <LocationBackdrop
+                  coords={apiDetail?.spawns?.[0] ? { x: apiDetail.spawns[0].x, y: apiDetail.spawns[0].y } : null}
+                  allowCoordFallback
+                  variant="entity-card"
+                />
                 <div className="recipe-compact" style={{ gap: 12 }}>
                   <div className="recipe-slot" style={{ width: 84, height: 84, minWidth: 84, padding: 2 }}>
                     <ItemIcon
@@ -492,18 +507,35 @@ export function MonsterAtlas({ selectedSlug, onNavigate }: MonsterAtlasProps) {
 
               <dl className="meta-grid">
                 <div><dt>HP / MP Base</dt><dd>{selected.hp ? Math.round(selected.hp).toLocaleString('pt-BR') : '—'} / {selected.mp ? Math.round(selected.mp).toLocaleString('pt-BR') : '—'}</dd></div>
-                <div><dt>EXP / SP</dt><dd>{selected.exp ? `${selected.exp.toLocaleString('pt-BR')} / ${(selected.sp ?? 0).toLocaleString('pt-BR')}` : '—'}</dd></div>
+                <div>
+                  <dt>EXP / SP</dt>
+                  <dd style={{ display: 'inline-flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                    {selected.exp ? (
+                      <>
+                        <ExperienceAmount amount={selected.exp} size={18} />
+                        <SkillPointsAmount amount={selected.sp ?? 0} size={18} />
+                      </>
+                    ) : '—'}
+                  </dd>
+                </div>
                 <div><dt>P.Atk / M.Atk</dt><dd>{selected.pAtk ? Math.round(selected.pAtk) : '—'} / {selected.mAtk ? Math.round(selected.mAtk) : '—'}</dd></div>
                 <div><dt>P.Def / M.Def</dt><dd>{selected.pDef ? Math.round(selected.pDef) : '—'} / {selected.mDef ? Math.round(selected.mDef) : '—'}</dd></div>
                 <div><dt>Aggro / AI Clan</dt><dd>{selected.aggro && selected.aggro > 0 ? `Agressivo (${selected.aggro})` : 'Passivo'}{enriched?.aiClan ? ` · ${enriched.aiClan}` : ''}</dd></div>
                 <div><dt>Vel. Corrida / Atk.Spd</dt><dd>{enriched?.runSpd ?? '—'} / {selected.atkSpd ?? '—'}</dd></div>
                 <div><dt>Spawns Verificados</dt><dd>{apiDetail ? apiDetail.spawnsCount : selected.spawnCount}</dd></div>
-                <div>
+                <div style={{ gridColumn: '1 / -1' }}>
                   <dt>Atributos Base</dt>
-                  <dd>
-                    {enriched && enriched.str !== null
-                      ? `STR ${enriched.str} · DEX ${enriched.dex} · CON ${enriched.con} · INT ${enriched.int} · WIT ${enriched.wit} · MEN ${enriched.men}`
-                      : '—'}
+                  <dd style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 4 }}>
+                    {enriched && enriched.str !== null ? (
+                      <>
+                        <AttributeBadge stat="STR" value={enriched.str} size={19} />
+                        <AttributeBadge stat="DEX" value={enriched.dex} size={19} />
+                        <AttributeBadge stat="CON" value={enriched.con} size={19} />
+                        <AttributeBadge stat="INT" value={enriched.int} size={19} />
+                        <AttributeBadge stat="WIT" value={enriched.wit} size={19} />
+                        <AttributeBadge stat="MEN" value={enriched.men} size={19} />
+                      </>
+                    ) : '—'}
                   </dd>
                 </div>
               </dl>
@@ -705,9 +737,19 @@ export function MonsterAtlas({ selectedSlug, onNavigate }: MonsterAtlasProps) {
                         key={`rq-${rq.id}`}
                         type="button"
                         className="link-chip"
+                        style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
                         onClick={() => onNavigate(`/quests/${rq.slug}`)}
                       >
-                        #{rq.id} {rq.name} ({rq.role})
+                        <QuestTypeIcon
+                          quest={{
+                            id: rq.id,
+                            nameEn: rq.name,
+                            slug: rq.slug,
+                          }}
+                          size={18}
+                          decorative
+                        />
+                        <span>#{rq.id} {rq.name} ({rq.role})</span>
                       </button>
                     ))}
                   </div>
@@ -755,6 +797,8 @@ export function MonsterAtlas({ selectedSlug, onNavigate }: MonsterAtlasProps) {
           )}
         </aside>
       </div>
+        </KaosContentSection>
+      </KaosContentContainer>
 
       {selected && (
         <ContextualMapModal

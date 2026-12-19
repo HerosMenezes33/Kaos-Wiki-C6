@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { ContextualMapModal } from '../ContextualMapModal'
 import { ShareTriggerButton } from '../ShareTriggerButton'
-import { GradeBadge, ItemIcon } from '../visual/KaosVisualKit'
+import { GradeBadge, ItemIcon, QuestTypeIcon } from '../visual/KaosVisualKit'
 import { buildRoute } from '../../lib/router'
 import { useToast } from '../../lib/toastContext'
 
@@ -415,8 +415,9 @@ export function RecipeDetailModal({
                       <ul className="kaos-recipe-drop-list">
                         {acq.quests.slice(0, 5).map((q) => (
                           <li key={`q:${q.id}`}>
-                            <button type="button" className="kaos-inline-entity-btn" onClick={() => go(buildRoute('quests', String(q.id)))}>
-                              {q.name} {q.level ? `(Lv.${q.level}+)` : ''}
+                            <button type="button" className="kaos-inline-entity-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }} onClick={() => go(buildRoute('quests', String(q.id)))}>
+                              <QuestTypeIcon quest={{ id: q.id, nameEn: q.name }} size={16} decorative />
+                              <span>{q.name} {q.level ? `(Lv.${q.level}+)` : ''}</span>
                             </button>
                             <span className="kaos-acq-pill is-quest">Quest</span>
                           </li>

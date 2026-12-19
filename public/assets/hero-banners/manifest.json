@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 21,
+  "count": 27,
   "banners": [
     {
       "file": "/assets/hero-banners/hero-encyclopedia-equip.webp",
@@ -232,6 +232,121 @@
       "bytes": 157524,
       "chronicle": "Interlude C6",
       "provenanceNote": "Curated from local L2Servera/KAOS research archive; verify commercial redistribution rights before commercial publishing."
+    },
+    {
+      "file": "/assets/hero-banners/hero-portal-dion-c6.webp",
+      "source": "D:\\KAOS-Visual-Engine\\workspace\\portal-hero-dion-c6\\hero-portal-dion-c6-original.jpg",
+      "description": "KAOS WIKI — Interlude C6 approved 3:1 scenic panorama (Dion Castle Town gatehouse & autumn oak)",
+      "objectPosition": "center top",
+      "originalSize": "2000x666",
+      "optimizedSize": "2000x666",
+      "aspectRatio": "3:1",
+      "bytes": 352972,
+      "sha256": "CEC0C4B1B86F2BC58E2E2D2D8AEBCFCF01775556ADA7E3AB2C500116C9DBC51D",
+      "chronicle": "Interlude C6",
+      "engine": "KAOS Visual Engine V3 (WebP q90, method 6, sharpness 1.06)",
+      "rollbackAssets": [
+        "/assets/art/bg-aden-pixel.png",
+        "/assets/media/kaos-wiki-portal-trailer.mp4"
+      ],
+      "provenanceNote": "Owner-approved original KAOS WIKI Portal hero illustration; applied exclusively on /portal following Skills & Classes scenic hero pattern."
+    },
+    {
+      "file": "/assets/hero-banners/hero-quests-c6-4k.webp",
+      "source": "D:\\KAOS-Visual-Engine\\workspace\\quests-hero-c6\\hero-quests-c6-original.jpg",
+      "description": "QUESTS — Interlude C6 approved 4K 3:1 scenic panorama (Elven citadel & waterfalls)",
+      "objectPosition": "center top",
+      "originalSize": "2000x666",
+      "optimizedSize": "3840x1280",
+      "aspectRatio": "3:1",
+      "bytes": 694580,
+      "sha256": "A8A2B03AA9BCFEA6C130D8F5620FBBFD4B271C17561B3C0A204BAE55656B0B4E",
+      "chronicle": "Interlude C6",
+      "engine": "KAOS Visual Engine V3 (Lanczos 4K 3840x1280, WebP q90, method 6, sharpness 1.06)",
+      "rollbackAssets": [
+        "/assets/hero-banners/hero-quests.webp"
+      ],
+      "provenanceNote": "Owner-approved original KAOS WIKI Quests hero illustration; applied exclusively on /quests following Skills & Classes and Portal scenic hero pattern."
+    },
+    {
+      "file": "/assets/hero-banners/hero-special-abilities-c6-4k.webp",
+      "source": "D:\\KAOS-Visual-Engine\\workspace\\special-abilities-hero-c6\\hero-special-abilities-giran-original.png",
+      "description": "SPECIAL ABILITIES — Interlude C6 approved 4K 3:1 scenic panorama (Giran townscape with surgical title replacement preserving original scenery and INTERLUDE C6 subtitle)",
+      "objectPosition": "center top",
+      "originalSize": "3840x1280",
+      "optimizedSize": "3840x1280",
+      "aspectRatio": "3:1",
+      "bytes": 740874,
+      "sha256": "060AFA0FB0D0F9225F11FE8865FB3E57BC78068B5497F7CE04115936BD498D71",
+      "chronicle": "Interlude C6",
+      "assetOrigin": "Owner-approved Giran illustration (title-updated via KAOS Visual Engine V3)",
+      "engine": "KAOS Visual Engine V3 (OpenCV Telea surgical title inpaint + Georgia Bold ivory serif, WebP q90, method 6)",
+      "rollbackAssets": [
+        "/assets/hero-banners/hero-special-abilities.webp",
+        "D:\\KAOS-Visual-Engine\\workspace\\special-abilities-hero-c6\\hero-special-abilities-giran-original.png"
+      ],
+      "provenanceNote": "Owner-approved 4K Giran panorama; only 'WEAPONS & ITEMS' replaced with 'SPECIAL ABILITIES', preserving 100% of original Giran scenery and 'INTERLUDE C6'. Applied exclusively on /special-abilities."
+    },
+    {
+      "file": "/assets/hero-banners/hero-armor-sets-c6-4k.webp",
+      "source": "D:\\KAOS-Visual-Engine\\workspace\\armor-sets-hero-c6\\hero-armor-sets-c6-l2-original.jpg",
+      "description": "ARMOR SETS & BOSS JEWELRY — Interlude C6 4K 3:1 original illustration inspired by Giran blacksmith forge with Lineage II Interlude C6 armors, weapons and boss jewelry",
+      "objectPosition": "center top",
+      "originalSize": "1344x756 (cropped 1344x448 3:1)",
+      "optimizedSize": "3840x1280",
+      "aspectRatio": "3:1",
+      "bytes": 441486,
+      "sha256": "347556B1231EADD5A34612BE7E1B50C001CE2F5C66078D2A196B6EF5656EFE9F",
+      "chronicle": "Interlude C6",
+      "assetOrigin": "ARTE ORIGINAL INSPIRADA (Original illustration inspired by Giran Blacksmith — NOT an in-game screenshot)",
+      "engine": "KAOS Visual Engine V3 (3:1 crop + Lanczos 4K 3840x1280, sharpness 1.06, WebP q90, method 6)",
+      "rollbackAssets": [
+        "/assets/hero-banners/hero-sets.webp"
+      ],
+      "provenanceNote": "Explicitly authorized by project owner as original art inspired by the Giran blacksmith forge (no clean UI-free in-game screenshot existed in local archives). Features Lineage II Interlude C6 equipment identity (Imperial Crusader, Draconic Leather, Major Arcana, Arcana Mace, Draconic Bow, Valakas/Antharas/Baium/Queen Ant jewelry). Never presented as an in-game capture. Applied exclusively on /sets."
+    },
+    {
+      "file": "/assets/hero-banners/hero-luxury-shop-c6-v2-4k.webp",
+      "source": "D:\\KAOS-Visual-Engine\\workspace\\luxury-encyclopedia-hero-c6-v2\\hero-luxury-shop-c6-v2-approved-2172x724.png",
+      "sourceSha256": "3F789BC7BAAFFCC13DD86E037752BC8983FB5879C3A42A2F83B7C9B730291B06",
+      "description": "LUXURY SHOP — Interlude C6 V2 approved 4K 3:1 editorial panorama (Giran Luxury Shop with Red/Green/Blue Soul Crystals, Composite/Theca armor, Tower Shield, Flamberge & jewelry)",
+      "objectPosition": "center top",
+      "originalSize": "2172x724 PNG",
+      "optimizedSize": "3840x1280",
+      "aspectRatio": "3:1",
+      "bytes": 959504,
+      "sha256": "B179A4BFD29A71452D02D80B5476BA0F319D483D1FFBA0ED0FD76D6AC7EE751D",
+      "chronicle": "Interlude C6",
+      "assetOrigin": "ARTE EDITORIAL ORIGINAL V2 APROVADA (anexo aprovado 2172x724 PNG, escalado/recodificado para 3840x1280 WebP, sem regeneração nem alteração artística/título)",
+      "engine": "KAOS Render / Visual Engine V3 (Lanczos 2172x724 PNG -> 3840x1280 WebP q94, method 6)",
+      "rollbackAssets": [
+        "/assets/hero-banners/hero-luxury.webp",
+        "D:\\KAOS-Visual-Engine\\workspace\\luxury-encyclopedia-hero-c6-v2\\hero-luxury-shop-c6-v2-approved-2172x724.png"
+      ],
+      "provenanceNote": "Anexo aprovado 2172x724 PNG preservado em D:\\KAOS-Visual-Engine\\workspace\\luxury-encyclopedia-hero-c6-v2\\, escalado/recodificado para 3840x1280 WebP sem regeneração nem alteração artística ou de título. Aplicado exclusivamente em /luxury."
+    },
+    {
+      "file": "/assets/hero-banners/hero-encyclopedia-c6-v2-4k.webp",
+      "source": "D:\\KAOS-Visual-Engine\\workspace\\luxury-encyclopedia-hero-c6-v2\\hero-encyclopedia-c6-v2-approved-2172x724.png",
+      "sourceSha256": "12592848E0F12E3D78F063E87D7E033B2AA37CD85FED3A815B6428BF3E5E33EB",
+      "description": "ENCYCLOPEDIA — Interlude C6 V2 approved 4K 3:1 editorial panorama (Grand Library codex showing C6 weapons, armor, soul crystals, dragons & Aden cartography)",
+      "objectPosition": "center top",
+      "originalSize": "2172x724 PNG",
+      "optimizedSize": "3840x1280",
+      "aspectRatio": "3:1",
+      "bytes": 765772,
+      "sha256": "C500309C6427379D48C0D00F91D9713E77A03CE8BC821C70800327178C3ED1DC",
+      "chronicle": "Interlude C6",
+      "assetOrigin": "ARTE EDITORIAL ORIGINAL V2 APROVADA (anexo aprovado 2172x724 PNG, escalado/recodificado para 3840x1280 WebP, sem regeneração nem alteração artística/título)",
+      "engine": "KAOS Render / Visual Engine V3 (Lanczos 2172x724 PNG -> 3840x1280 WebP q94, method 6)",
+      "rollbackAssets": [
+        "/assets/hero-banners/hero-encyclopedia-equip.webp",
+        "/assets/hero-banners/hero-encyclopedia-items.webp",
+        "/assets/hero-banners/hero-encyclopedia-bestiary.webp",
+        "/assets/hero-banners/hero-encyclopedia-npcs.webp",
+        "D:\\KAOS-Visual-Engine\\workspace\\luxury-encyclopedia-hero-c6-v2\\hero-encyclopedia-c6-v2-approved-2172x724.png"
+      ],
+      "provenanceNote": "Anexo aprovado 2172x724 PNG preservado em D:\\KAOS-Visual-Engine\\workspace\\luxury-encyclopedia-hero-c6-v2\\, escalado/recodificado para 3840x1280 WebP sem regeneração nem alteração artística ou de título. Aplicado exclusivamente em /encyclopedia."
     }
   ]
 }

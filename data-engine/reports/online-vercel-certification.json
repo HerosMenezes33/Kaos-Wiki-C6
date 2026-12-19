@@ -1,0 +1,572 @@
+{
+  "certifiedAt": "2026-12-16T20:53:22.661Z",
+  "publicUrl": "https://kaos-wiki-c6.vercel.app",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "loadMs": 1818,
+      "ok": true,
+      "title": "KAOS WIKI | Recipe Tracker",
+      "textLen": 3197,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/encyclopedia",
+      "status": 200,
+      "loadMs": 1369,
+      "ok": true,
+      "title": "KAOS WIKI | Lineage II — Interlude C6",
+      "textLen": 8433,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/sets",
+      "status": 200,
+      "loadMs": 996,
+      "ok": true,
+      "title": "KAOS WIKI | Armor Sets C6",
+      "textLen": 28254,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/luxury",
+      "status": 200,
+      "loadMs": 1032,
+      "ok": true,
+      "title": "KAOS WIKI | Luxury Shop de Giran C6",
+      "textLen": 4827,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/special-abilities",
+      "status": 200,
+      "loadMs": 1120,
+      "ok": true,
+      "title": "KAOS WIKI | Lineage II — Interlude C6",
+      "textLen": 29989,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/skills",
+      "status": 200,
+      "loadMs": 980,
+      "ok": true,
+      "title": "KAOS WIKI | Skills & Classes C6",
+      "textLen": 2150,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/skills?classId=2",
+      "status": 200,
+      "loadMs": 1359,
+      "ok": true,
+      "title": "KAOS WIKI | Skills & Classes C6",
+      "textLen": 7756,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/quests",
+      "status": 200,
+      "loadMs": 1035,
+      "ok": true,
+      "title": "KAOS WIKI | Quest Atlas",
+      "textLen": 5553,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/mechanics",
+      "status": 200,
+      "loadMs": 960,
+      "ok": true,
+      "title": "KAOS WIKI | Mecânicas & Guias C6",
+      "textLen": 5769,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/map",
+      "status": 200,
+      "loadMs": 1065,
+      "ok": true,
+      "title": "KAOS WIKI | Mapa de Aden C6",
+      "textLen": 6545,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/workshop",
+      "status": 200,
+      "loadMs": 1088,
+      "ok": true,
+      "title": "KAOS WIKI | Craft Workshop & Grafo C6",
+      "textLen": 3628,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/side",
+      "status": 200,
+      "loadMs": 1091,
+      "ok": true,
+      "title": "KAOS WIKI | Recipe Tracker",
+      "textLen": 3197,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/farm",
+      "status": 200,
+      "loadMs": 979,
+      "ok": true,
+      "title": "KAOS WIKI | Smart Farm C6",
+      "textLen": 5283,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/simulator",
+      "status": 200,
+      "loadMs": 1013,
+      "ok": true,
+      "title": "KAOS WIKI | Character Simulator C6",
+      "textLen": 6042,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/servers",
+      "status": 200,
+      "loadMs": 978,
+      "ok": true,
+      "title": "KAOS WIKI | Servidores Interlude C6",
+      "textLen": 3425,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "loadMs": 969,
+      "ok": true,
+      "title": "Sobre o KAOS — KAOS Wiki (Lineage II Interlude C6)",
+      "textLen": 7744,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": false
+    },
+    {
+      "route": "/embed/model/7575",
+      "status": 200,
+      "loadMs": 1124,
+      "ok": true,
+      "title": "KAOS WIKI | Lineage II — Interlude C6",
+      "textLen": 262,
+      "overflowX": 0,
+      "brokenImgs": [],
+      "hasCanvas": true
+    }
+  ],
+  "draconicBow3dOnline": {
+    "ok": true,
+    "status3d": "ready",
+    "has3dCanvas": true
+  },
+  "valakasOnline": {
+    "ok": true,
+    "valakasTitle": "Valakas",
+    "valakasImgOk": true
+  },
+  "shareAndOg": {
+    "shareHasPublicHttps": false,
+    "shareHasChannels": true,
+    "ogTagsCount": 1,
+    "ogTags": [
+      {
+        "key": "description",
+        "content": "Rastreador de recipes básicos de Lineage II Interlude com checklist persistente e mapa local."
+      }
+    ]
+  },
+  "i18nAndTheme": {
+    "ok": true,
+    "langOk": {
+      "en-US": "EN",
+      "ru-RU": "RU",
+      "es-ES": "ES",
+      "pt-BR": "PT"
+    },
+    "themeSwitched": "light"
+  },
+  "mobile390": {
+    "ok": true,
+    "overflowX": 0
+  },
+  "security": {
+    "ok": true,
+    "adminStatus": 403,
+    "clanStatus": 401,
+    "commentPostStatus": 503
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 401 ()",
+    "Failed to load resource: the server responded with a status of 503 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/v1/supporters"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/v1/supporters"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/v1/share/snapshots"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/assets/hero-banners/hero-encyclopedia.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/12775.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/12779.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/12778.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/12776.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/13017.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/13016.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/18003.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20334.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/18342.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20091.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20407.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20529.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20536.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20119.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20116.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20535.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20533.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20532.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20441.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20465.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20544.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20534.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20309.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20545.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20475.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20530.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20456.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20531.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20444.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/27155.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/27154.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/27153.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20537.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20538.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20151.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20539.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20120.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20432.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20443.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20481.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/assets/creature/20317.webp"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    },
+    {
+      "status": 404,
+      "url": "https://kaos-wiki-c6.vercel.app/api/auth/providers/status"
+    }
+  ]
+}

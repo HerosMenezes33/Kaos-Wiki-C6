@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
+import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import { CrystallizationCell, KaosItemCell, KaosItemTable } from '../../components/tables/KaosItemTableKit'
-import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
+import { GradeBadge, ItemIcon, LocationBackdrop } from '../../components/visual/KaosVisualKit'
 import { mapCatalog } from '../../lib/mapEngine'
 import { buildRoute } from '../../lib/router'
 import { useToast } from '../../lib/toastContext'
@@ -152,7 +153,9 @@ export function RaidBossCenter({ onNavigate }: RaidBossCenterProps) {
         </div>
       </section>
 
-      <section className="l2-window-box">
+      <KaosContentContainer data-testid="raids-global-container">
+        <KaosContentSection>
+          <section className="l2-window-box">
         <div className="map-engine-bar">
           <div className="map-engine-selectors">
             <label className="map-select-field map-search-inline">
@@ -212,7 +215,12 @@ export function RaidBossCenter({ onNavigate }: RaidBossCenterProps) {
             const killEntry = manualLog[rb.npcId]
 
             return (
-              <article key={rb.npcId} className="raid-row-card">
+              <article key={rb.npcId} className="raid-row-card kaos-loc-host">
+                <LocationBackdrop
+                  coords={{ x: rb.worldX, y: rb.worldY }}
+                  allowCoordFallback
+                  variant="entity-card"
+                />
                 <div className="raid-row-main">
                   <div className="raid-row-identity">
                     <ItemIcon
@@ -393,7 +401,9 @@ export function RaidBossCenter({ onNavigate }: RaidBossCenterProps) {
             )
           })}
         </div>
-      </section>
+          </section>
+        </KaosContentSection>
+      </KaosContentContainer>
 
       <ContextualMapModal
         open={Boolean(mapPopupBoss)}

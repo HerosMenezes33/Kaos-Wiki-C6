@@ -762,6 +762,9 @@ export interface ReconciledQuestDivergence {
   note: string
 }
 
+export type QuestVisualType = 'class_transfer' | 'special' | 'material' | 'normal'
+export type RaceEligibilityStatus = 'universal' | 'specific' | 'unknown'
+
 export interface ReconciledQuestSummary {
   id: number
   questId: string
@@ -771,10 +774,18 @@ export interface ReconciledQuestSummary {
   family: QuestFamilyId
   familyLabelPt: string
   category: string
+  questType?: QuestVisualType
+  classTransferStage?: 1 | 2 | 3 | null
   minLevel: number | null
   maxLevel: number | null
   repeatable: boolean
   raceRestriction: string
+  eligibleRaces?: string[]
+  eligibleClasses?: string[]
+  raceEligibilityStatus?: RaceEligibilityStatus
+  classEligibilityStatus?: RaceEligibilityStatus
+  classificationSource?: string | null
+  classificationVerified?: boolean
   classRestrictions?: number[]
   classRestrictionLabel?: string
   startingNpc: string | null
@@ -807,10 +818,18 @@ export interface ReconciledQuestDetail {
   family: QuestFamilyId
   familyLabelPt: string
   category: string
+  questType?: QuestVisualType
+  classTransferStage?: 1 | 2 | 3 | null
   minLevel: number | null
   maxLevel: number | null
   repeatable: boolean
   raceRestriction: string
+  eligibleRaces?: string[]
+  eligibleClasses?: string[]
+  raceEligibilityStatus?: RaceEligibilityStatus
+  classEligibilityStatus?: RaceEligibilityStatus
+  classificationSource?: string | null
+  classificationVerified?: boolean
   classRestrictions: number[]
   startingNpc: string | null
   startingNpcId: number | null
@@ -870,6 +889,8 @@ export async function fetchApiQuests(
   params?: {
     q?: string
     family?: string
+    questType?: QuestVisualType
+    race?: string
     guideStatus?: string
     editorialStatus?: string
     reward?: string
@@ -879,10 +900,12 @@ export async function fetchApiQuests(
     offset?: number
   },
   signal?: AbortSignal,
-): Promise<{ total: number; catalogTotal: number; items: ReconciledQuestSummary[]; offlineFallback: boolean }> {
+): Promise<{ total: number; catalogTotal: number; items: ReconciledQuestSummary[]; offlineFallback: boolean; error?: string | null }> {
   const qs = new URLSearchParams()
   if (params?.q) qs.set('q', params.q)
   if (params?.family) qs.set('family', params.family)
+  if (params?.questType) qs.set('questType', params.questType)
+  if (params?.race) qs.set('race', params.race)
   if (params?.guideStatus) qs.set('guideStatus', params.guideStatus)
   if (params?.editorialStatus) qs.set('editorialStatus', params.editorialStatus)
   if (params?.reward) qs.set('reward', params.reward)
@@ -904,46 +927,65 @@ export async function fetchApiQuests(
       catalogTotal: res.catalogTotal ?? res.items.length,
       items: res.items,
       offlineFallback: false,
+      error: null,
     }
   }
 
   // Fallback 100% offline usando o bundle reconciliado lazy-loaded
-  const bundle = await loadOfflineQuestsBundle()
-  const items: ReconciledQuestSummary[] = bundle.quests.map((quest) => ({
-    id: quest.gameQuestId,
-    questId: quest.id,
-    slug: quest.slug,
-    name: quest.nameEn,
-    nameEn: quest.nameEn,
-    family: quest.family,
-    familyLabelPt: quest.familyLabelPt,
-    category: quest.category,
-    minLevel: quest.minLevel,
-    maxLevel: quest.maxLevel,
-    repeatable: quest.repeatable,
-    raceRestriction: quest.raceRestriction,
-    classRestrictions: quest.classRestrictions ?? [],
-    classRestrictionLabel: (quest as { classRestrictionLabel?: string }).classRestrictionLabel ?? 'Todas',
-    startingNpc: quest.startingNpc,
-    startingNpcId: quest.startingNpcId,
-    startingNpcPortrait: quest.startingNpcs?.[0]?.portrait ?? null,
-    startingLocation: quest.startingLocation,
-    startingCoords: quest.startingCoords ?? null,
-    stepsCount: quest.steps.length,
-    monstersCount: quest.monsters.length,
-    rewardsCount: quest.rewards.length,
-    rewards: quest.rewards || [],
-    rewardSummaryText: quest.rewardSummaryText ?? null,
-    rewardsVerified: Boolean(quest.rewardsVerified),
-    guideStatus: quest.guideStatus,
-    editorialStatus: quest.editorialStatus ?? 'partial-guide',
-    editorialMeta: quest.editorialMeta ?? null,
-    reconciliationStatus: quest.reconciliationStatus,
-    divergencesCount: quest.divergences.length,
-    gaps: quest.gaps,
-    sourceUrl: quest.sourceUrl,
-  }))
-  return { total: items.length, catalogTotal: items.length, items, offlineFallback: true }
+  try {
+    const bundle = await loadOfflineQuestsBundle()
+    const items: ReconciledQuestSummary[] = bundle.quests.map((quest) => ({
+      id: quest.gameQuestId,
+      questId: quest.id,
+      slug: quest.slug,
+      name: quest.nameEn,
+      nameEn: quest.nameEn,
+      family: quest.family,
+      familyLabelPt: quest.familyLabelPt,
+      category: quest.category,
+      questType: quest.questType ?? 'normal',
+      classTransferStage: quest.classTransferStage ?? null,
+      minLevel: quest.minLevel,
+      maxLevel: quest.maxLevel,
+      repeatable: quest.repeatable,
+      raceRestriction: quest.raceRestriction,
+      eligibleRaces: quest.eligibleRaces ?? [],
+      eligibleClasses: quest.eligibleClasses ?? [],
+      raceEligibilityStatus: quest.raceEligibilityStatus ?? 'unknown',
+      classEligibilityStatus: quest.classEligibilityStatus ?? 'unknown',
+      classificationSource: quest.classificationSource ?? null,
+      classificationVerified: Boolean(quest.classificationVerified),
+      classRestrictions: quest.classRestrictions ?? [],
+      classRestrictionLabel: (quest as { classRestrictionLabel?: string }).classRestrictionLabel ?? 'Todas',
+      startingNpc: quest.startingNpc,
+      startingNpcId: quest.startingNpcId,
+      startingNpcPortrait: quest.startingNpcs?.[0]?.portrait ?? null,
+      startingLocation: quest.startingLocation,
+      startingCoords: quest.startingCoords ?? null,
+      stepsCount: quest.steps.length,
+      monstersCount: quest.monsters.length,
+      rewardsCount: quest.rewards.length,
+      rewards: quest.rewards || [],
+      rewardSummaryText: quest.rewardSummaryText ?? null,
+      rewardsVerified: Boolean(quest.rewardsVerified),
+      guideStatus: quest.guideStatus,
+      editorialStatus: quest.editorialStatus ?? 'partial-guide',
+      editorialMeta: quest.editorialMeta ?? null,
+      reconciliationStatus: quest.reconciliationStatus,
+      divergencesCount: quest.divergences.length,
+      gaps: quest.gaps,
+      sourceUrl: quest.sourceUrl,
+    }))
+    return { total: items.length, catalogTotal: items.length, items, offlineFallback: true, error: null }
+  } catch (err) {
+    return {
+      total: 0,
+      catalogTotal: 0,
+      items: [],
+      offlineFallback: true,
+      error: err instanceof Error ? err.message : 'Falha ao carregar o catálogo de quests Interlude C6.',
+    }
+  }
 }
 
 export async function fetchApiQuestDetail(

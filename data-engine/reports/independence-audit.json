@@ -1,12 +1,12 @@
 {
-  "ok": true,
-  "checkedAt": "2026-12-16T03:02:47.532Z",
+  "ok": false,
+  "checkedAt": "2026-12-19T02:50:11.005Z",
   "summary": {
     "missingImages": 0,
-    "corruptedFiles": 0,
-    "brokenInternalLinks": 0,
-    "runtimeExternalReferences": 0,
-    "duplicateLocalAssetGroups": 11,
+    "corruptedFiles": 1,
+    "brokenInternalLinks": 4,
+    "runtimeExternalReferences": 2,
+    "duplicateLocalAssetGroups": 334,
     "invalidCoordinates": 0,
     "orphanEntities": {
       "orphanMonsters": 0,
@@ -18,27 +18,3941 @@
     "unauthorizedExternalResourcesLoadedAtRuntime": 0
   },
   "localAssets": {
-    "totalLocalAssets": 1298,
+    "totalLocalAssets": 7192,
     "byCategory": {
+      "3d-pilot": 46,
       "art": 4,
+      "attributes": 12,
+      "classes": 81,
+      "creatures": 268,
       "grades": 15,
+      "hero-banners": 30,
       "items": 199,
+      "l2-icons": 4175,
+      "locations": 37,
       "maps": 1,
       "mechanics-covers": 83,
       "mechanics-media": 220,
+      "media": 2,
       "monsters": 38,
-      "npcs": 2,
+      "navigation": 5,
+      "npcs": 649,
       "portal-covers": 22,
+      "portal2": 13,
       "quest-media": 655,
+      "quests": 5,
+      "races": 5,
       "recipes": 12,
+      "renders-3d": 568,
       "skills": 3,
       "spawns": 38,
       "ui": 6
     },
-    "corruptedFiles": [],
+    "corruptedFiles": [
+      {
+        "file": "/assets/l2-icons/skill4717.png",
+        "sizeBytes": 13000,
+        "reason": "invalid-png-header"
+      }
+    ],
     "duplicateGroups": [
       {
-        "sha256": "b57b58ad873f2bd30d26f55adb19a35a429a2a73a4fb6b11f1fe4a0a2fbf3cfc",
+        "sha256": "354b7ecda365f39efa0f496a78944b19979b99bae291190c86d6789b42bdd851",
+        "count": 2,
+        "files": [
+          "/assets/classes/portraits/class-116.webp",
+          "/assets/classes/portraits/class-52.webp"
+        ]
+      },
+      {
+        "sha256": "39823c5effb65ffe4dc887bc587c870307ad1ce6bd95dfc2233a969df535deda",
+        "count": 2,
+        "files": [
+          "/assets/hero-banners/hero-encyclopedia-equip.webp",
+          "/assets/hero-banners/hero-encyclopedia.webp"
+        ]
+      },
+      {
+        "sha256": "70bf50dc4b182b8ff1f12da62a7b7a2958bf9b601a6e4a7a42aac9ec728e7163",
+        "count": 2,
+        "files": [
+          "/assets/items/accessary_catseye_earing_i00.png",
+          "/assets/l2-icons/accessary_catseye_earing_i00.png"
+        ]
+      },
+      {
+        "sha256": "4026bf0e8fb9c0d335dd166fa7e6e388e5e3dac276ca87310d4f94cc9bc164bd",
+        "count": 2,
+        "files": [
+          "/assets/items/accessary_earing_of_protection_i00.png",
+          "/assets/l2-icons/accessary_earing_of_protection_i00.png"
+        ]
+      },
+      {
+        "sha256": "6274d4e11ec3daf7783f18b5f09b96e0a4c6a55cf9d85e3ddf75f1cb1d5f58e5",
+        "count": 2,
+        "files": [
+          "/assets/items/accessary_necklace_of_protection_i00.png",
+          "/assets/l2-icons/accessary_necklace_of_protection_i00.png"
+        ]
+      },
+      {
+        "sha256": "202a32e89c9594a22c63be680c653142acce4a7c82247d6829a9358ac74b9150",
+        "count": 2,
+        "files": [
+          "/assets/items/accessary_necklace_of_wisdom_i00.png",
+          "/assets/l2-icons/accessary_necklace_of_wisdom_i00.png"
+        ]
+      },
+      {
+        "sha256": "8420d0761fe8706cff59ef521661f48b58eccdfdc2f69ce2b1a92913c8e6371f",
+        "count": 2,
+        "files": [
+          "/assets/items/accessary_ring_of_protection_i00.png",
+          "/assets/l2-icons/accessary_ring_of_protection_i00.png"
+        ]
+      },
+      {
+        "sha256": "4afdf55d61457fa7cf4c16eebc794959899fa9ba7794cf0c86b6b55ec034746a",
+        "count": 2,
+        "files": [
+          "/assets/items/accessary_ring_of_wisdom_i00.png",
+          "/assets/l2-icons/accessary_ring_of_wisdom_i00.png"
+        ]
+      },
+      {
+        "sha256": "0754c3e574387a2e9f1ebb79541b05e96b5abf5ae67e44d4351c7ffb0158e001",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_helmet_i00.png",
+          "/assets/l2-icons/armor_helmet_i00.png"
+        ]
+      },
+      {
+        "sha256": "884c95dee30886da20ee930b1454d1d65d9af1e1002b7d28ca327ac05081ed64",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_leather_helmet_i00.png",
+          "/assets/l2-icons/armor_leather_helmet_i00.png"
+        ]
+      },
+      {
+        "sha256": "8fa792994f635bd1f994a332c979137300be7f815bd51f81067201e669ee850c",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t04_l_i00.png",
+          "/assets/l2-icons/armor_t04_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "9ff3617afce9d618e4cc0c2c7e5c127afd93c7ea13ce5ef063c7cdef80e606ca",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t04_u_i00.png",
+          "/assets/l2-icons/armor_t04_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "f3a0489527be4fb0afa57787370690cd38de107df09222133a444635f5492ed1",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t10_l_i00.png",
+          "/assets/l2-icons/armor_t10_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "aa6cb072ef38f74acb4471fffa2e015051ddeaf5036c6c29082900f9d905ca92",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t10_u_i00.png",
+          "/assets/l2-icons/armor_t10_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "6238ba69856a074d3f43c69afb9daa31571df2f64fa2727263b8a204d761d24c",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t13_l_i00.png",
+          "/assets/l2-icons/armor_t13_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "c66c58150c12f913f621a59c71f93f04b7a7f0d772e06746aefe990769b778c2",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t13_u_i00.png",
+          "/assets/l2-icons/armor_t13_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "2a63818028ba70c515429d55f3de180e4ce4ce065bdf2aa91e8ab06867f1279a",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t30_b_i00.png",
+          "/assets/l2-icons/armor_t30_b_i00.png"
+        ]
+      },
+      {
+        "sha256": "374fd0a1a5c69bfde00f559b00c4e64808eb9ee37227c4c2be2a86bcfe2d59d0",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t30_g_i00.png",
+          "/assets/l2-icons/armor_t30_g_i00.png"
+        ]
+      },
+      {
+        "sha256": "44d185e60a748b392174a8dd86b1ea2490cd289cceb5b14fc03bd078a87889d0",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t32_b_i00.png",
+          "/assets/l2-icons/armor_t32_b_i00.png"
+        ]
+      },
+      {
+        "sha256": "b3a0dee60b42a05ddf48aa61b0589ee316f9b6389d52498ce5321261c0761d56",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t32_g_i00.png",
+          "/assets/l2-icons/armor_t32_g_i00.png"
+        ]
+      },
+      {
+        "sha256": "eac0df20c5d6422025af314dc910d7da8c19447356db82b1e37871fd4ad973d9",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t40_l_i00.png",
+          "/assets/l2-icons/armor_t40_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "d679becedc753c8f6835ecb82057917a7afa7d2d0bf86acc4189fe956eb4ad31",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t43_l_i00.png",
+          "/assets/l2-icons/armor_t43_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "daa624636f538bab0115b9780c5e9fc7ce65a9a9ae3830e5ab56508eb93a040e",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t43_u_i00.png",
+          "/assets/l2-icons/armor_t43_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "0953ceea4476620de414be33f9bce10ba587d3c6a4f9906f8fb29c503dd6b3fb",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t45_ul_i00.png",
+          "/assets/l2-icons/armor_t45_ul_i00.png"
+        ]
+      },
+      {
+        "sha256": "3294148a4ce1a0afa4c09977ede64dbcabc23bc168ccd013a9a9c66882ce1099",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t50_l_i00.png",
+          "/assets/l2-icons/armor_t50_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "dc7e981760e4637659e6ad136df65da35b492c4d1129f6ff6d1a9fe830f6f420",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t50_u_i00.png",
+          "/assets/l2-icons/armor_t50_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "547d88b2a3ae807c170f9702acdec84087fe4747e6658aa5b7d3eda93e44092e",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t52_l_i00.png",
+          "/assets/l2-icons/armor_t52_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "5d1e487f5c67b323939db97d3cbe475961d9b3815f7689b8d54017952332be04",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t52_u_i00.png",
+          "/assets/l2-icons/armor_t52_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "209a9bcbf6c989e783c323a6b3e136b3792eb4d5a63671b523d5ef11368ee5b7",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t57_l_i00.png",
+          "/assets/l2-icons/armor_t57_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "6c9ad1f5652bbb3815807a1ee528c556ff7accf14bc7f4dafe3306c058224673",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t57_u_i00.png",
+          "/assets/l2-icons/armor_t57_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "29a8e80c288b343cd5ce347c191ecb1742a780ee1439c003486e053baf8c9f1a",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t61_g_i00.png",
+          "/assets/l2-icons/armor_t61_g_i00.png"
+        ]
+      },
+      {
+        "sha256": "47c72015407468550a1fe0bb067653429f069594c5a8eb1464bd21f4bb56c955",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t68_b_i02.png",
+          "/assets/l2-icons/armor_t68_b_i02.png"
+        ]
+      },
+      {
+        "sha256": "3ebcaeb94d0c51bec4f117eddfe46faa0f0c9ccff4bace0b3fed741acfbefb32",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t68_g_i02.png",
+          "/assets/l2-icons/armor_t68_g_i02.png"
+        ]
+      },
+      {
+        "sha256": "26131c122f9b30d07839ba13837af3a1ccf6c11f6bd8be72b342bc596c6ac080",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t68_l_i00.png",
+          "/assets/l2-icons/armor_t68_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "651cad0f1f2210bde589d0b5c8712f0a4a2f2745307780aee91303f05702e832",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t68_u_i00.png",
+          "/assets/l2-icons/armor_t68_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "a2ace3473d047a189c90acb055b7f2b045860d43a88c91e0e1333f0640634acd",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t70_l_i00.png",
+          "/assets/l2-icons/armor_t70_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "115396fef63d465f80e54900804753069ca93cd33f85915c0b008ac5a6ba90d6",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t70_u_i00.png",
+          "/assets/l2-icons/armor_t70_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "e905608c7a77bb42880e7f7b2b6fcf81e5bdc6e39239a776618c59643b94a09c",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t71_b_i02.png",
+          "/assets/l2-icons/armor_t71_b_i02.png"
+        ]
+      },
+      {
+        "sha256": "273cb74107a2b3e0bba6f18e0d4823107dfd00e3e506ee4d76cc591b4bc48297",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t71_g_i02.png",
+          "/assets/l2-icons/armor_t71_g_i02.png"
+        ]
+      },
+      {
+        "sha256": "d27a7a0e8728cd9f46c33a6bfb06934181409ddd85d6e2d68b4f0e185cdcfbd6",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t71_ul_i00.png",
+          "/assets/l2-icons/armor_t71_ul_i00.png"
+        ]
+      },
+      {
+        "sha256": "7834c836eda6c68f7094a26e8603f4aca6aaee23bc52a3848f27f5d3a3216bfb",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t73_l_i00.png",
+          "/assets/l2-icons/armor_t73_l_i00.png"
+        ]
+      },
+      {
+        "sha256": "511e0ccaea66b979feaab935b44bcb1b3be0dc8ce4e50d39d3931a058eb07ff6",
+        "count": 2,
+        "files": [
+          "/assets/items/armor_t73_u_i00.png",
+          "/assets/l2-icons/armor_t73_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "a4682c51e8d0ad4009725a6b8a0e235ef32c109f808388d5978915f025ec5b9d",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_adamantite_i00.png",
+          "/assets/l2-icons/etc_adamantite_i00.png"
+        ]
+      },
+      {
+        "sha256": "db7b462d03be155a4d310b1970ae18c91c2ac2b09f9ab7df322ea01ff9e526f6",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_adena_i00.png",
+          "/assets/l2-icons/etc_adena_i00.png"
+        ]
+      },
+      {
+        "sha256": "06a9a2cd770ff2515e0689341bff5f5010e614ff3fc4dce22cc2da8052c20c24",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_artisans_frame_i00.png",
+          "/assets/l2-icons/etc_artisans_frame_i00.png"
+        ]
+      },
+      {
+        "sha256": "d011f5a852c85b175f0b1a7ba3491554e6a492dff1f05cdc42bc412844617588",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_bead_silver_i00.png",
+          "/assets/l2-icons/etc_bead_silver_i00.png"
+        ]
+      },
+      {
+        "sha256": "6ffa3f1eb739c6fbad94c63d645b8320f3b8464709ae436c0c16741e561e7358",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_blacksmiths_frame_i00.png",
+          "/assets/l2-icons/etc_blacksmiths_frame_i00.png"
+        ]
+      },
+      {
+        "sha256": "e92c1ba8fbc5a85238fbcea80a4a69be7f60b4f22fec1a0ee3f70f382da4db23",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_braided_hemp_i00.png",
+          "/assets/l2-icons/etc_braided_hemp_i00.png"
+        ]
+      },
+      {
+        "sha256": "74cbca6136d128c3df59346d16f540ef9809b6c526148a5715f3035f872d1ce2",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_branch_gold_i00.png",
+          "/assets/l2-icons/etc_branch_gold_i00.png"
+        ]
+      },
+      {
+        "sha256": "030d1263cfdcf7e0cc7d0c130111b5883a39885aa1107a36196ef34d0ef4a443",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_charcoal_i00.png",
+          "/assets/l2-icons/etc_charcoal_i00.png"
+        ]
+      },
+      {
+        "sha256": "8ecf10c9642f44c1488ec0cd989fa5b26f4932334084e57fbd151cc6aa3623e5",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_coal_i00.png",
+          "/assets/l2-icons/etc_coal_i00.png"
+        ]
+      },
+      {
+        "sha256": "efba8aa69f23e82260b8824bc00a6af35009ced55694688b0e931041922e6702",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_compound_braid_i00.png",
+          "/assets/l2-icons/etc_compound_braid_i00.png"
+        ]
+      },
+      {
+        "sha256": "09962bcfb1640eaf6e1fa4b5d0ea98c29fc3057b4fc1f6428008b294e132432e",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_crafted_leather_i00.png",
+          "/assets/l2-icons/etc_crafted_leather_i00.png"
+        ]
+      },
+      {
+        "sha256": "fe0a84132a2b0214deafc74b23494d25601d4a755bc03f6fa83b4735f8e2494d",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_crystal_ball_green_i00.png",
+          "/assets/l2-icons/etc_crystal_ball_green_i00.png"
+        ]
+      },
+      {
+        "sha256": "d8350ba0abaded9879dd940b71fe6b34fe699a29f8c40cfd3c722bbf1c1a809c",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_crystal_ball_white_i00.png",
+          "/assets/l2-icons/etc_crystal_ball_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "c57d753ecbf43c9078c52e64c061ed5be871294cf396d444e5c6e6bf82138581",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_dex_hena_i02.png",
+          "/assets/l2-icons/etc_dex_hena_i02.png"
+        ]
+      },
+      {
+        "sha256": "5d24066d120706f4613463f6f757df9f53786eb2e57e69ea6c482128d15b10b7",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_fine_steel_quiver_i00.png",
+          "/assets/l2-icons/etc_fine_steel_quiver_i00.png"
+        ]
+      },
+      {
+        "sha256": "2b83a4b8530cce257c1299671e5dff1a98f72198976795b375d5eb156123bb49",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_gem_black_i00.png",
+          "/assets/l2-icons/etc_gem_black_i00.png"
+        ]
+      },
+      {
+        "sha256": "500ac2a1e977fbe3a6e1004f1521a5eccd43d8e20d1bd588779504e1efb2fb7d",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_gem_blue_i00.png",
+          "/assets/l2-icons/etc_gem_blue_i00.png"
+        ]
+      },
+      {
+        "sha256": "9c6c7df146f89c1f90ef556f5c7240b3e5c5407941ee358c5d2c1d076d8d449f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_gem_clear_i00.png",
+          "/assets/l2-icons/etc_gem_clear_i00.png"
+        ]
+      },
+      {
+        "sha256": "b8233f39071375157898deed97f41f4c15900641580a1188d896cb97002fa1c7",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_gem_red_i00.png",
+          "/assets/l2-icons/etc_gem_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "9d0df36e3a418a2b57e22031632d4aea12f77f2e0d8c3832efbca1aa76938c17",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_gem_yellow_i00.png",
+          "/assets/l2-icons/etc_gem_yellow_i00.png"
+        ]
+      },
+      {
+        "sha256": "38abaed162efa56b60ae999f081bd4cc4f3bb465d7ca40806ba39247802fc6d2",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_herb_green_i00.png",
+          "/assets/l2-icons/etc_herb_green_i00.png"
+        ]
+      },
+      {
+        "sha256": "14e3aa695930a23fd467ea244aa76d4c545d3f7bea9f95ad6c9e046118770d4b",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_jewel_box_i00.png",
+          "/assets/l2-icons/etc_jewel_box_i00.png"
+        ]
+      },
+      {
+        "sha256": "08f9abf422cfccec928338219090f80fa7d1febe777e43502b7af6baac1dec28",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_jewel_gold_i00.png",
+          "/assets/l2-icons/etc_jewel_gold_i00.png"
+        ]
+      },
+      {
+        "sha256": "8830630d967777d61622552eb4f4191a0b268e79ab7096cc76d4643892a29ace",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_leather_brown_i00.png",
+          "/assets/l2-icons/etc_leather_brown_i00.png"
+        ]
+      },
+      {
+        "sha256": "3ed0a18211233c406844b15a01f6c2b7b150c742c5952acbd8b8130c45513255",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_leather_gray_i00.png",
+          "/assets/l2-icons/etc_leather_gray_i00.png"
+        ]
+      },
+      {
+        "sha256": "b7f1694e118656c03a011a9fcaa119cd5e91351fb6d3519bb54750ebf5be1f3f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_leather_i00.png",
+          "/assets/l2-icons/etc_leather_i00.png"
+        ]
+      },
+      {
+        "sha256": "a01907e3c9d7109e33ec3cc5ce0c14acaf424ff0edcb5aecfbecb3ef476acabc",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_lesser_potion_red_i00.png",
+          "/assets/l2-icons/etc_lesser_potion_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "2dec362c4b0a66f04369f1adfced8b91446de791aad83abe7c252f1affb237b3",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_letter_red_i00.png",
+          "/assets/l2-icons/etc_letter_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "1d18f7a20b5f0454ada5efb10138e4af0a5ddc7ab890e62f0d9e1644e840d464",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_lump_black_i00.png",
+          "/assets/l2-icons/etc_lump_black_i00.png"
+        ]
+      },
+      {
+        "sha256": "72493e022cae3bd915cac45194178bb5dce1e00d217960ffcd88de92c317e837",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_lump_dark_gray_i00.png",
+          "/assets/l2-icons/etc_lump_dark_gray_i00.png"
+        ]
+      },
+      {
+        "sha256": "4460c52e4b81c962052fa9cd7ecb41b80b610f39451f3601d8a0e30fbff6f05f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_lump_gray_i00.png",
+          "/assets/l2-icons/etc_lump_gray_i00.png"
+        ]
+      },
+      {
+        "sha256": "289adfbc8540b432fc7c6116c3ec377e660af3f534b3b58b350ddc4c5c43516c",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_lump_white_i00.png",
+          "/assets/l2-icons/etc_lump_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "de3d04ee86f809ff451e47032b4f58d12f6faced0f6bf9507b87d77d235516c0",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_lump_yellow_i00.png",
+          "/assets/l2-icons/etc_lump_yellow_i00.png"
+        ]
+      },
+      {
+        "sha256": "3a0a559f3d68e7366ce983e4a7610529c7d67da01227cd2ef420fe0c85616fc6",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_metallic_fiber_i00.png",
+          "/assets/l2-icons/etc_metallic_fiber_i00.png"
+        ]
+      },
+      {
+        "sha256": "69a487b856d663a9844601eccf13aade653e74fdbb5815398802b941a91308fc",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_general_i00.png",
+          "/assets/l2-icons/etc_mineral_general_i00.png"
+        ]
+      },
+      {
+        "sha256": "bde6845da01032339dd9e9b66f9482e9a9ac712e25dacf08472327e8f65ba4ba",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_general_i02.png",
+          "/assets/l2-icons/etc_mineral_general_i02.png"
+        ]
+      },
+      {
+        "sha256": "b827e5d3b0a7a4b52df7a89108649418fe265d1652af0ac6899bdf823c158d46",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_rare_i00.png",
+          "/assets/l2-icons/etc_mineral_rare_i00.png"
+        ]
+      },
+      {
+        "sha256": "99d94aea0f5127ac22db956bbe282363db6249b983e8942887c0dee527a4c91a",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_rare_i01.png",
+          "/assets/l2-icons/etc_mineral_rare_i01.png"
+        ]
+      },
+      {
+        "sha256": "7e9a10b8dd71160244515e9c0b39eaf6749d5e41ea778e5e7b3bf06d27dd24c0",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_rare_i02.png",
+          "/assets/l2-icons/etc_mineral_rare_i02.png"
+        ]
+      },
+      {
+        "sha256": "495e4a55e0f30e2ae36f65d988e361717003d3aaad9976ee33711093ab0ec8a6",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_special_i00.png",
+          "/assets/l2-icons/etc_mineral_special_i00.png"
+        ]
+      },
+      {
+        "sha256": "5247f53dcefdaf8f3a55fcb8de6d4470d859086c30e90c5f0b2ee1bed24b7315",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_special_i02.png",
+          "/assets/l2-icons/etc_mineral_special_i02.png"
+        ]
+      },
+      {
+        "sha256": "3c3235a571c0f988e7eeec0c53435a66f8693df6bbabc777b90c1c75267dc32a",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_unique_i00.png",
+          "/assets/l2-icons/etc_mineral_unique_i00.png"
+        ]
+      },
+      {
+        "sha256": "6a4236f489309f6ef48b460fe9604de03cf33a06754a3d0c35275e5792336191",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_unique_i01.png",
+          "/assets/l2-icons/etc_mineral_unique_i01.png"
+        ]
+      },
+      {
+        "sha256": "99c743fe134e49515ab9956a9b868a7c409dbb011f6f0e045060943817c32965",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mineral_unique_i02.png",
+          "/assets/l2-icons/etc_mineral_unique_i02.png"
+        ]
+      },
+      {
+        "sha256": "c462e99715c710a4c2c90f8d3b6094fc3d46be463b195cfcc0d03e828dc0c0c1",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mithril_ore_i00.png",
+          "/assets/l2-icons/etc_mithril_ore_i00.png"
+        ]
+      },
+      {
+        "sha256": "1fdd34061f3773cd0d8d59236368c6f771154df9095492fbdc9cbbcb44c7629b",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mithril_quiver_i00.png",
+          "/assets/l2-icons/etc_mithril_quiver_i00.png"
+        ]
+      },
+      {
+        "sha256": "730e563b02bacac61ef597ee970afe947886bfd91f0a5ecabe6d34e30e89c565",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_mold_i00.png",
+          "/assets/l2-icons/etc_mold_i00.png"
+        ]
+      },
+      {
+        "sha256": "49d8c3d21a52e8d2b336ba7ca48fd5e3bb937eab284fd74ea9a1e1ff398c7eef",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_oil_pot_black_i00.png",
+          "/assets/l2-icons/etc_oil_pot_black_i00.png"
+        ]
+      },
+      {
+        "sha256": "68c4e38fdba0335f17b13a772bfee44f39f2f07a7b8b5698e35eaba7cc98bd37",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_old_key_i00.png",
+          "/assets/l2-icons/etc_old_key_i00.png"
+        ]
+      },
+      {
+        "sha256": "7c387fc8f058922ef60d7b580bbcd1defc88d5bd84d4f128797754f563ef917f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_orcish_talisman_i00.png",
+          "/assets/l2-icons/etc_orcish_talisman_i00.png"
+        ]
+      },
+      {
+        "sha256": "dbf3c4b18801826f7c5809266b9fa31a3ea01aa5b297b4328eff5d9325f41514",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_oriharukon_i00.png",
+          "/assets/l2-icons/etc_oriharukon_i00.png"
+        ]
+      },
+      {
+        "sha256": "0e73662835ee45d8067c47b8e9ecb7f78fc588940f09624511b0b9e25b9a2dc0",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_oriharukon_ore_i00.png",
+          "/assets/l2-icons/etc_oriharukon_ore_i00.png"
+        ]
+      },
+      {
+        "sha256": "c47ca15ac9dc41fab86e5af7dabfa0aebf0b37057faaa467edfa5f01d2cf24ee",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_piece_bone_red_i00.png",
+          "/assets/l2-icons/etc_piece_bone_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "cf6c347b5c4873985faba17f779978ac705babd8db35b4b1f61af8532b9646ec",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_piece_bone_white_i00.png",
+          "/assets/l2-icons/etc_piece_bone_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "cc13205fd89dedb20e60031ffde4b0b93038c12ca255b7709e25eb7416c2d166",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_piece_of_cloth_white_i00.png",
+          "/assets/l2-icons/etc_piece_of_cloth_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "19bb1f509cf5939edb1acf206acba180b454bac17b7853a3578387ad28ad034f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_piece_of_paper_white_i00.png",
+          "/assets/l2-icons/etc_piece_of_paper_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "b24c83821b13ebd6b10f6ac6a4ed8dcf6f9bfc4f81ab11065e7fb09538a7ae3f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_plan_i00.png",
+          "/assets/l2-icons/etc_plan_i00.png"
+        ]
+      },
+      {
+        "sha256": "4fed88b4b06c4ea85f8e198ba7713f621172fb7010b881f70f114aed5564c4d9",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_plate_blue_i00.png",
+          "/assets/l2-icons/etc_plate_blue_i00.png"
+        ]
+      },
+      {
+        "sha256": "0acedd9a19c7c24fd8073a1be3630dff115f2f29ac362629762b8146341dae7f",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_plate_glay_i00.png",
+          "/assets/l2-icons/etc_plate_glay_i00.png"
+        ]
+      },
+      {
+        "sha256": "9d7dde20b48e9d8c7e121024eeb22454fc16e31eba4ff1f973ed115b180eebf1",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_plate_silver_i00.png",
+          "/assets/l2-icons/etc_plate_silver_i00.png"
+        ]
+      },
+      {
+        "sha256": "c7ef7bfacc31ed7c0a703e450886eab79cbd2a9f174535818f728044b04442b2",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_potion_clear_i00.png",
+          "/assets/l2-icons/etc_potion_clear_i00.png"
+        ]
+      },
+      {
+        "sha256": "9f4e9715e78ae3bd7dac2ca16ce5dfb616f4b52e1ee45110d53274650c01f305",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_potion_green_i00.png",
+          "/assets/l2-icons/etc_potion_green_i00.png"
+        ]
+      },
+      {
+        "sha256": "456ec5dd4c6e5d88272e8ecc5e8749a420ba14b8e86c434c2dc3639ef0612d5a",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_potion_of_acumen3_i00.png",
+          "/assets/l2-icons/etc_potion_of_acumen3_i00.png"
+        ]
+      },
+      {
+        "sha256": "95c5efd1fa18a958dbabc0cdd16ee23e42cd7dcdc1da2499b7eed9f647034ff8",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_pouch_brown_i00.png",
+          "/assets/l2-icons/etc_pouch_brown_i00.png"
+        ]
+      },
+      {
+        "sha256": "1732206054b33026523a7ee2cdcd27d028172f45918512b02d9a96d089da61a4",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_pouch_yellow_i00.png",
+          "/assets/l2-icons/etc_pouch_yellow_i00.png"
+        ]
+      },
+      {
+        "sha256": "69da429778eadac24c89db92d9d73ff9300d713e74c77c45c8e9d2292a0c2ccd",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_powder_white_i00.png",
+          "/assets/l2-icons/etc_powder_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "3f7f2313f65d13cf89589ebfe1b341261b03140d18335921cc3decfac9dac6b1",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_reagent_blue_i00.png",
+          "/assets/l2-icons/etc_reagent_blue_i00.png"
+        ]
+      },
+      {
+        "sha256": "2089400bdcb2ab2398509669a23b45b445cff74043c0ce4ad7c527a705cd6fd1",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_reagent_gold_i00.png",
+          "/assets/l2-icons/etc_reagent_gold_i00.png"
+        ]
+      },
+      {
+        "sha256": "5576e3750abea268e92c23c1bf5b4478cab1111d3a81bce26e3142f569546ff4",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_reagent_green_i00.png",
+          "/assets/l2-icons/etc_reagent_green_i00.png"
+        ]
+      },
+      {
+        "sha256": "4c6773c86f1d32d6ef317a845b8ba57c89496b97024dc262c3b03d9c3e1489e5",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_reagent_red_i00.png",
+          "/assets/l2-icons/etc_reagent_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "13e7cb7166c55569bbeb566de5d2ddf83a4fdad954858477516bfc95b1e5ed7d",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_recipe_black_i00.png",
+          "/assets/l2-icons/etc_recipe_black_i00.png"
+        ]
+      },
+      {
+        "sha256": "11b7ce46c972a384a22c698739dc84726821ed7765493992cc1886597d9dc3df",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_recipe_blue_i00.png",
+          "/assets/l2-icons/etc_recipe_blue_i00.png"
+        ]
+      },
+      {
+        "sha256": "c90296ed7bd42743fe73957e71c82714d4935565817511d5419f8e9a90b14c74",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_recipe_red_i00.png",
+          "/assets/l2-icons/etc_recipe_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "97f71cf3bd14aa1cb7c24d411c49d1fb36e263fca58a41ea728154992fd5ce42",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_recipe_violet_i00.png",
+          "/assets/l2-icons/etc_recipe_violet_i00.png"
+        ]
+      },
+      {
+        "sha256": "4de0f4fec6ee8e031387c3a872266b9e8d4d2a7d96d240d31f35f22c5a0449ea",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_recipe_white_i00.png",
+          "/assets/l2-icons/etc_recipe_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "36159f7fbc61a5a8219527bf60c3d65a736efcdd29a6e03254cb6f3563fd3999",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_recipe_yellow_i00.png",
+          "/assets/l2-icons/etc_recipe_yellow_i00.png"
+        ]
+      },
+      {
+        "sha256": "de09ead2c10100af4aad81f44e58a5a14d7bb20118abd42035e406421a411069",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_scroll_of_enchant_weapon_i02.png",
+          "/assets/l2-icons/etc_scroll_of_enchant_weapon_i02.png"
+        ]
+      },
+      {
+        "sha256": "e7e4d97d2893dacb42f457cdfc961b0a7b34f8e243d28b53a7e920080bdc7bb5",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_scroll_of_resurrection_i00.png",
+          "/assets/l2-icons/etc_scroll_of_resurrection_i00.png"
+        ]
+      },
+      {
+        "sha256": "8ff81b91f5b85490865ed280d50db26798fd1997b5fb2057bba0a8abcb80ab9e",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_silver_i00.png",
+          "/assets/l2-icons/etc_silver_i00.png"
+        ]
+      },
+      {
+        "sha256": "cbce48e84b4dfa30a73c2a9641b945485b70dbfb1765f9b50c2aff083a691f64",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_silver_mold_i00.png",
+          "/assets/l2-icons/etc_silver_mold_i00.png"
+        ]
+      },
+      {
+        "sha256": "2a9987aca4e00b61d77060797a909ac889c514b95ba0510d7578b17ec650c2f3",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_silver_quiver_i00.png",
+          "/assets/l2-icons/etc_silver_quiver_i00.png"
+        ]
+      },
+      {
+        "sha256": "18bdb6e46f22b4ab61939169d7709b116f1c7e161528c090f6889962ce5d00bd",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_skein_gray_i00.png",
+          "/assets/l2-icons/etc_skein_gray_i00.png"
+        ]
+      },
+      {
+        "sha256": "34415e8efe99f681b1e524a1fc5c6b39c3f08518d241d63cbb338f9573794cd9",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_skein_white_i00.png",
+          "/assets/l2-icons/etc_skein_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "0c68d3877e6897804400a88b0f50592392e68129e1c9d730f7f02a12ffa0a093",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_books_assistance_i00.png",
+          "/assets/l2-icons/etc_spell_books_assistance_i00.png"
+        ]
+      },
+      {
+        "sha256": "0a9d1f737557ef919a04ff0a6526f3b50447cd7b7a8cabe8b71f6e98cc7ae4a9",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_books_black_i00.png",
+          "/assets/l2-icons/etc_spell_books_black_i00.png"
+        ]
+      },
+      {
+        "sha256": "c1c9f96a71737cd0b4b6320087c6302fa96bba8f471f435cb1bcc0f1fa9f871d",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_books_hfighter_i00.png",
+          "/assets/l2-icons/etc_spell_books_hfighter_i00.png"
+        ]
+      },
+      {
+        "sha256": "523ff59a2a7cd50d1aa694a72c454f77a81e57dd3bcd27b30c3d4830d8d2fbd2",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_books_white_i00.png",
+          "/assets/l2-icons/etc_spell_books_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "f322e210a8990b54b98b98b8818267efc0738ec2cc9cb22c2f561d7ae049592b",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_blue_i00.png",
+          "/assets/l2-icons/etc_spell_shot_blue_i00.png"
+        ]
+      },
+      {
+        "sha256": "fbfea6e7b3922af3fce52930bb94304bea55323a17b47413a60be62b3b403309",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_blue_i01.png",
+          "/assets/l2-icons/etc_spell_shot_blue_i01.png"
+        ]
+      },
+      {
+        "sha256": "8ff6680277f43a7bb92d6a7d439d88d1c76c2bbf43376fae9ccd072496d2d8f6",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_gold_i00.png",
+          "/assets/l2-icons/etc_spell_shot_gold_i00.png"
+        ]
+      },
+      {
+        "sha256": "a222270d92a476e446565d463ca6df5f7c63625cda14c471e2452fe35ac3582b",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_gold_i01.png",
+          "/assets/l2-icons/etc_spell_shot_gold_i01.png"
+        ]
+      },
+      {
+        "sha256": "b20949eda04e38e55e5fae7694f1e58f6d8ca5bc9312967ee17f1776647d9a2d",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_green_i00.png",
+          "/assets/l2-icons/etc_spell_shot_green_i00.png"
+        ]
+      },
+      {
+        "sha256": "5b6b804d6ae7cdbea3f9dc593e75ed742ecadb77b6dc590e4bfc6585d8df987c",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_green_i01.png",
+          "/assets/l2-icons/etc_spell_shot_green_i01.png"
+        ]
+      },
+      {
+        "sha256": "106982fc0d41c3ed92fbd89b3ff75dd85cb984aaa3bcb19e235e5964018755fd",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_red_i00.png",
+          "/assets/l2-icons/etc_spell_shot_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "bf872c4cc3a8265628a914a4578a7f749fca43de15022c3c7a4c4e834e63a9b9",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_red_i01.png",
+          "/assets/l2-icons/etc_spell_shot_red_i01.png"
+        ]
+      },
+      {
+        "sha256": "c6e0fdfd43941e34dc3c92b677d4f12ba60d6d6f95e14091a9939b76c5f010a3",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_silver_i00.png",
+          "/assets/l2-icons/etc_spell_shot_silver_i00.png"
+        ]
+      },
+      {
+        "sha256": "a765b3e83e7e7f62a14a8d6b7ba25e1ac682c96ae99222f431774fd4fc1adbb2",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_silver_i01.png",
+          "/assets/l2-icons/etc_spell_shot_silver_i01.png"
+        ]
+      },
+      {
+        "sha256": "d6c107a6aebd27c4d68a00994be472a8472e09cf61f1d450f53a4b7ee7ff7315",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spell_shot_white_i00.png",
+          "/assets/l2-icons/etc_spell_shot_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "326df3f045501ff7b3462c500a06b9fff168b7cfc036271ff4e240cb033cc55e",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spirit_bullet_blue_i00.png",
+          "/assets/l2-icons/etc_spirit_bullet_blue_i00.png"
+        ]
+      },
+      {
+        "sha256": "1b5d456c12c306a9fec2590eda1c2365db8f21d1a62fc172ad2ab15160a3409b",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spirit_bullet_gold_i00.png",
+          "/assets/l2-icons/etc_spirit_bullet_gold_i00.png"
+        ]
+      },
+      {
+        "sha256": "a6916d8fe421f2914d3147e950054f573a22f815ae14eca44a79fec4b0c61c19",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spirit_bullet_green_i00.png",
+          "/assets/l2-icons/etc_spirit_bullet_green_i00.png"
+        ]
+      },
+      {
+        "sha256": "c7e339acadf179e98111afc443b165aa514bb8f7dd48cbddfd766f74686ba7ac",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spirit_bullet_red_i00.png",
+          "/assets/l2-icons/etc_spirit_bullet_red_i00.png"
+        ]
+      },
+      {
+        "sha256": "ec4bb9eb67810e5c734207329cee16185917501ec271733acd50d2068ebdafe4",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spirit_bullet_silver_i00.png",
+          "/assets/l2-icons/etc_spirit_bullet_silver_i00.png"
+        ]
+      },
+      {
+        "sha256": "bc8c10f395d0a3ec93f6af31f87e28f8da399257a0dd502b7f78200718f5a254",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_spirit_bullet_white_i00.png",
+          "/assets/l2-icons/etc_spirit_bullet_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "432d666cf7edd4bd6f16d2cb282457a5ad0ec9ea152dcf9eddc9217dfd91b499",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_sp_crystal_i00.png",
+          "/assets/l2-icons/etc_sp_crystal_i00.png"
+        ]
+      },
+      {
+        "sha256": "c3832d2007bda699e63ea2beb0a0a4b2a8cec9dca8668e44e63e5b9b0afcd296",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_sp_scroll1_i00.png",
+          "/assets/l2-icons/etc_sp_scroll1_i00.png"
+        ]
+      },
+      {
+        "sha256": "ea5ec3c8a272c01b1490f59f37ccfdaec206ef370145c22a34ca8fb4c164b208",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_squares_gray_i00.png",
+          "/assets/l2-icons/etc_squares_gray_i00.png"
+        ]
+      },
+      {
+        "sha256": "af82b2db7a76cfa3d2022c4f82aeaa1b75c945f97bb2edfc2b4e143186b9517b",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_squares_silver_i00.png",
+          "/assets/l2-icons/etc_squares_silver_i00.png"
+        ]
+      },
+      {
+        "sha256": "cb6cda5b838ac77ee34eaa0f13cc19e11b3932730378c5f8d8db4c7475ddcc55",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_squares_wood_i00.png",
+          "/assets/l2-icons/etc_squares_wood_i00.png"
+        ]
+      },
+      {
+        "sha256": "a9f592d7ce7011576db4e150572ee2770382a9e8525270beb39092752a77a0a9",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_suede_i00.png",
+          "/assets/l2-icons/etc_suede_i00.png"
+        ]
+      },
+      {
+        "sha256": "220918d801fd5d3f245aa801d209ad3d0a1b84ed4a2ff4d667c2e8c2c07617d7",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_sword_body_i00.png",
+          "/assets/l2-icons/etc_sword_body_i00.png"
+        ]
+      },
+      {
+        "sha256": "b27d243c636e323acd9505986e099a71a681a8f7484def12287f4b7e0a9c9ae5",
+        "count": 2,
+        "files": [
+          "/assets/items/etc_synthetic_cokes_i00.png",
+          "/assets/l2-icons/etc_synthetic_cokes_i00.png"
+        ]
+      },
+      {
+        "sha256": "e3771e953b1c970ac26f5f44692c2110e419d9a7a99d7161fbe4b84077ef67b0",
+        "count": 2,
+        "files": [
+          "/assets/items/shield_brigandine_shield_i00.png",
+          "/assets/l2-icons/shield_brigandine_shield_i00.png"
+        ]
+      },
+      {
+        "sha256": "ad4104ad9d1081e6fae903549bd13c04c3e9792245b40bf5df18445765ef10b2",
+        "count": 2,
+        "files": [
+          "/assets/items/shield_bronze_shield_i00.png",
+          "/assets/l2-icons/shield_bronze_shield_i00.png"
+        ]
+      },
+      {
+        "sha256": "aa876944518bd06152cc2244375e734fa7f060b6f448e6898294c863d9c5f4a6",
+        "count": 2,
+        "files": [
+          "/assets/items/shield_full_plate_shield_i00.png",
+          "/assets/l2-icons/shield_full_plate_shield_i00.png"
+        ]
+      },
+      {
+        "sha256": "ebc8cbbcf77a2b5a96b9c3eab8ef0802b0f6f41778d05d1136e5419e91451859",
+        "count": 2,
+        "files": [
+          "/assets/items/shield_hoplon_i00.png",
+          "/assets/l2-icons/shield_hoplon_i00.png"
+        ]
+      },
+      {
+        "sha256": "7513ea8bee55f6ee078d9c2633062d44849c62f028464889e73c830dfe672d5f",
+        "count": 2,
+        "files": [
+          "/assets/items/shield_kite_shield_i00.png",
+          "/assets/l2-icons/shield_kite_shield_i00.png"
+        ]
+      },
+      {
+        "sha256": "df4472ee846fe3e8fa8fb2ea22a0e53aec33775559fd4b3f996d2f11ba838dd7",
+        "count": 2,
+        "files": [
+          "/assets/items/shield_small_shield_i00.png",
+          "/assets/l2-icons/shield_small_shield_i00.png"
+        ]
+      },
+      {
+        "sha256": "5fff920710a7f915b7e6d2d9734e749b293d302d2dfea3f5f26d23d2d38c34e6",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_apprentices_spellbook_i00.png",
+          "/assets/l2-icons/weapon_apprentices_spellbook_i00.png"
+        ]
+      },
+      {
+        "sha256": "5d196831f534ae3adcb7e0d62361c28272dfc39b2be44033734883121ff0e489",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_bech_de_corbin_i00.png",
+          "/assets/l2-icons/weapon_bech_de_corbin_i00.png"
+        ]
+      },
+      {
+        "sha256": "fbb9ce78e98d84104fc0dc87f127cb08c6fa88aca487ef88d28c147545002a8f",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_bichhwa_i00.png",
+          "/assets/l2-icons/weapon_bichhwa_i00.png"
+        ]
+      },
+      {
+        "sha256": "d4ee11416e5fc79ecae19af10369fb4894ed0fd413acebaab4c0d648a82cf323",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_bow_i00.png",
+          "/assets/l2-icons/weapon_bow_i00.png"
+        ]
+      },
+      {
+        "sha256": "bb33281359f6a49b0659e77b22fb04d012cc8840d1637c99f0c8ca37949b8b6a",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_cedar_staff_i00.png",
+          "/assets/l2-icons/weapon_cedar_staff_i00.png"
+        ]
+      },
+      {
+        "sha256": "5eb8931c0a20bf8bd6008b263c959add45c011a6cb135823f00e71a465633d55",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_claymore_i00.png",
+          "/assets/l2-icons/weapon_claymore_i00.png"
+        ]
+      },
+      {
+        "sha256": "f6e43b366b70c8e4c730025ed147e38f7059c4c5da512dbaf5a25fee61c2fd7b",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_crucifix_of_blood_i00.png",
+          "/assets/l2-icons/weapon_crucifix_of_blood_i00.png"
+        ]
+      },
+      {
+        "sha256": "88e6d8792a5a3de7cffeb0e24402f7d6f57346a4c4c9b8fbcd0bba562f1a994a",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_cyclone_bow_i00.png",
+          "/assets/l2-icons/weapon_cyclone_bow_i00.png"
+        ]
+      },
+      {
+        "sha256": "c7ff83ad7b0ef1a3176904cb4a656730bd05d9748bb21e0977551bfa25dd88b0",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_dasparions_staff_i00.png",
+          "/assets/l2-icons/weapon_dasparions_staff_i00.png"
+        ]
+      },
+      {
+        "sha256": "b769dd95d6ec5bbb57789f044296ada53d20126fbd1e8a92d707b1bae4711721",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_deadmans_staff_i00.png",
+          "/assets/l2-icons/weapon_deadmans_staff_i00.png"
+        ]
+      },
+      {
+        "sha256": "50b9bcb6d72baa003e9233c97cbde74996f594bb45095649a5110766609e93d9",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_demons_staff_i00.png",
+          "/assets/l2-icons/weapon_demons_staff_i00.png"
+        ]
+      },
+      {
+        "sha256": "33b2c3cc0140c6ce0a656cd2f3b9e31ff7aee235475ab22c4bc3fa21b6c742bf",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_dwarven_mace_i00.png",
+          "/assets/l2-icons/weapon_dwarven_mace_i00.png"
+        ]
+      },
+      {
+        "sha256": "3a93b32be29707ed34984f6db2bb6655d8e9eaef81288d65c251465ecf8b6351",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_dwarven_pike_i00.png",
+          "/assets/l2-icons/weapon_dwarven_pike_i00.png"
+        ]
+      },
+      {
+        "sha256": "355167208cdc2a62dc1dde0ba1e7bd6be50f7ef9bd361ece5f5f48b7b6627714",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_elemental_sword_i00.png",
+          "/assets/l2-icons/weapon_elemental_sword_i00.png"
+        ]
+      },
+      {
+        "sha256": "94040cb6d2039e25e5ccaf9bbe0a30798281ea16b8fb41f9a5c33292e18669d9",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_elven_long_sword_i00.png",
+          "/assets/l2-icons/weapon_elven_long_sword_i00.png"
+        ]
+      },
+      {
+        "sha256": "556549a1b64c3d882c5cae0ed9e67ca86172316e87733816bd6d6611e72049b6",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_eye_of_soul_i00.png",
+          "/assets/l2-icons/weapon_eye_of_soul_i00.png"
+        ]
+      },
+      {
+        "sha256": "d16d46860baa9bb4594f4807af6f8e2a5ec1f676feb61b4c2e0ca1701d53119a",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_ghouls_staff_i00.png",
+          "/assets/l2-icons/weapon_ghouls_staff_i00.png"
+        ]
+      },
+      {
+        "sha256": "0880f8bf2366bd9e44c928548bc50135df8582bd4b2d74ca5d58894df32c4565",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_guardians_sword_i00.png",
+          "/assets/l2-icons/weapon_guardians_sword_i00.png"
+        ]
+      },
+      {
+        "sha256": "f23d937a038fc0314600d78e3d8e88af768fd7fc9bc5c8977c30331821a91dd0",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_hammer_of_destroyer_i00.png",
+          "/assets/l2-icons/weapon_hammer_of_destroyer_i00.png"
+        ]
+      },
+      {
+        "sha256": "11fc31a9381319f5c26a743d75d2c67a467156c37d92346a59dc00c1fe3855e1",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_heavy_chisel_i00.png",
+          "/assets/l2-icons/weapon_heavy_chisel_i00.png"
+        ]
+      },
+      {
+        "sha256": "248f400655c13e30b27318bc541d3557cf25a4ffd991b211f004f2a8f2ee75fa",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_inferno_master_i00.png",
+          "/assets/l2-icons/weapon_inferno_master_i00.png"
+        ]
+      },
+      {
+        "sha256": "e941c668884a138c5079b90b4788ffa91c0c3fd1983e95d5067f7c14b71a1de1",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_long_sword_i00.png",
+          "/assets/l2-icons/weapon_long_sword_i00.png"
+        ]
+      },
+      {
+        "sha256": "3863c6e3999417be1d644289bb9306b25c0d7ba35f5a9421d96781f1d8eecf25",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_mace_i00.png",
+          "/assets/l2-icons/weapon_mace_i00.png"
+        ]
+      },
+      {
+        "sha256": "e633c89e18deff752053f280b2432c63574dff7e09f295cfe7bcb229ff56dd68",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_maingauche_i00.png",
+          "/assets/l2-icons/weapon_maingauche_i00.png"
+        ]
+      },
+      {
+        "sha256": "b17a3c875a6b5b9a092ca485e7de7afabc19918d5f317ef8937570105953fa2a",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_maingauche_i01.png",
+          "/assets/l2-icons/weapon_maingauche_i01.png"
+        ]
+      },
+      {
+        "sha256": "73b3898d1609e3c2d9268c7572dd72fd5655c0af942083c0b6123ba2cc7a42ec",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_meteor_shower_i00.png",
+          "/assets/l2-icons/weapon_meteor_shower_i00.png"
+        ]
+      },
+      {
+        "sha256": "904871ccbb0728b22c7ed2a18eabde9a3822fe4dbc41248a3a94b0d246dd476d",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_paagrio_axe_i00.png",
+          "/assets/l2-icons/weapon_paagrio_axe_i00.png"
+        ]
+      },
+      {
+        "sha256": "80606e7eb7d454c009694a83e31079533644f1d2bcc3dcd8061b8200d321f069",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_shining_knife_i00.png",
+          "/assets/l2-icons/weapon_shining_knife_i00.png"
+        ]
+      },
+      {
+        "sha256": "d0c1eced9125e2d3bf0e1b93f253ecf15d40ed15a7be4c6a28e770936ed7b38a",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_sword_of_damascus_i00.png",
+          "/assets/l2-icons/weapon_sword_of_damascus_i00.png"
+        ]
+      },
+      {
+        "sha256": "0cbdabced1ea4568f80f65ae49176acbf4695973cb8453b639a7fc6107f37975",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_sword_of_watershadow_i00.png",
+          "/assets/l2-icons/weapon_sword_of_watershadow_i00.png"
+        ]
+      },
+      {
+        "sha256": "36e7fc65cc23094a3227db5a38b000e00884578c4116113b84142d3b9a0f2da7",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_tallum_blade_i00.png",
+          "/assets/l2-icons/weapon_tallum_blade_i00.png"
+        ]
+      },
+      {
+        "sha256": "4e393a298a55ce6d0f46da20f7fdb420aabf3d7c84ecd94e49d739d6ddc066e8",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_tears_of_eva_i00.png",
+          "/assets/l2-icons/weapon_tears_of_eva_i00.png"
+        ]
+      },
+      {
+        "sha256": "700ae18289c72cdd2a3283264674edf3f7bf4aa2dfeb7723298109698c192f86",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_tears_of_wizard_i00.png",
+          "/assets/l2-icons/weapon_tears_of_wizard_i00.png"
+        ]
+      },
+      {
+        "sha256": "58c655b23674686c7da50015fbc5902abbca2f282676e9716f8d8f95d1392e78",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_throw_knife_i00.png",
+          "/assets/l2-icons/weapon_throw_knife_i00.png"
+        ]
+      },
+      {
+        "sha256": "7aed292a0a82068f8d55570ab2c03e8455b31cc355364caadc68b2b984b32963",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_vipers_canine_i00.png",
+          "/assets/l2-icons/weapon_vipers_canine_i00.png"
+        ]
+      },
+      {
+        "sha256": "ecbadabc5de4ef8e33c22abdb4223a0155bc9d24fb1918497767aa6d256950d7",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_war_hammer_i00.png",
+          "/assets/l2-icons/weapon_war_hammer_i00.png"
+        ]
+      },
+      {
+        "sha256": "bf8e6b128a05e25d43cd3ef717d838922c981cd6c520bade565763a9c39b9bf6",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_willow_staff_i00.png",
+          "/assets/l2-icons/weapon_willow_staff_i00.png"
+        ]
+      },
+      {
+        "sha256": "182f4a91b2b359fdef956b2250a37225a8aea3da1986f658d89a6d0afbc3597b",
+        "count": 2,
+        "files": [
+          "/assets/items/weapon_yaksa_mace_i00.png",
+          "/assets/l2-icons/weapon_yaksa_mace_i00.png"
+        ]
+      },
+      {
+        "sha256": "478ab6e47661e997f378b94ad68ef52b5c248018eff71e0510bcebf4543996ba",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/armor_apprentices_shoes_i00.png",
+          "/assets/l2-icons/armor_t01_b_i00.png"
+        ]
+      },
+      {
+        "sha256": "85e20d58f179858512a9fa1325d6e1830873d90c4800a0fa14003dd83f242ab1",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/armor_cotton_shoes_i00.png",
+          "/assets/l2-icons/armor_t50_b_i00.png"
+        ]
+      },
+      {
+        "sha256": "0ea1ab8a0f75860ab120f1f5d6c9c3cc4b4730d51d45351116f6c210b4b0d0ea",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/armor_elven_tunic_i00.png",
+          "/assets/l2-icons/armor_t11_u_i00.png"
+        ]
+      },
+      {
+        "sha256": "3008802892a60cccfda022eba3037ccf97d00462703e09f5be28e8c3cee7c107",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/armor_gauntlet_i00.png",
+          "/assets/l2-icons/armor_t40_g_i00.png"
+        ]
+      },
+      {
+        "sha256": "39894d93c83baafd26dca0c4c76433acde355ddcd2ca8ef609518def3da89e8a",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/armor_iron_boots_i00.png",
+          "/assets/l2-icons/armor_t40_b_i00.png"
+        ]
+      },
+      {
+        "sha256": "982313bf1f7b444d843fa2657023dd8db09de9a52576f3c396e5a06a2ebc10f9",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/armor_short_leather_gloves_i00.png",
+          "/assets/l2-icons/armor_t04_g_i00.png"
+        ]
+      },
+      {
+        "sha256": "75e08caeb09f2bbf77e785151f99c2af087e6d9721f47eba3b437ae33600e98b",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/etc_jewel_silver_i00.png",
+          "/assets/l2-icons/etc_jewel_white_i00.png"
+        ]
+      },
+      {
+        "sha256": "b237a06781f256f5e60f74013589115ffc48876331f7ecb7adc5f4bb2c65bf8f",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill0016.png",
+          "/assets/l2-icons/skill3035.png",
+          "/assets/l2-icons/skill4522.png"
+        ]
+      },
+      {
+        "sha256": "cbe3148ab21a1734a6cf3b4cd5df5817c68bea8dd4ea7f827d1bd1009320d3b3",
+        "count": 18,
+        "files": [
+          "/assets/l2-icons/skill0042.png",
+          "/assets/l2-icons/skill3006.png",
+          "/assets/l2-icons/skill4497.png",
+          "/assets/l2-icons/skill4498.png",
+          "/assets/l2-icons/skill4499.png",
+          "/assets/l2-icons/skill4500.png",
+          "/assets/l2-icons/skill4501.png",
+          "/assets/l2-icons/skill4502.png",
+          "/assets/l2-icons/skill4503.png",
+          "/assets/l2-icons/skill4504.png",
+          "/assets/l2-icons/skill4505.png",
+          "/assets/l2-icons/skill4506.png",
+          "/assets/l2-icons/skill4507.png",
+          "/assets/l2-icons/skill4508.png",
+          "/assets/l2-icons/skill4509.png",
+          "/assets/l2-icons/skill4510.png",
+          "/assets/l2-icons/skill4511.png",
+          "/assets/l2-icons/skill4512.png"
+        ]
+      },
+      {
+        "sha256": "3ee12cbcf8a0b0ff9d89e07cdb267f21f8852668a201786dc53132960e516044",
+        "count": 4,
+        "files": [
+          "/assets/l2-icons/skill0046.png",
+          "/assets/l2-icons/skill4361.png",
+          "/assets/l2-icons/skill4362.png",
+          "/assets/l2-icons/skill4363.png"
+        ]
+      },
+      {
+        "sha256": "e7acdfe39b7e3f8611cfd46cfc37b51e71640a217569777532937568f64473a3",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0070.png",
+          "/assets/l2-icons/skill3022.png"
+        ]
+      },
+      {
+        "sha256": "adc89bd3e80095d19dfd9daa45925e807f509d7ef639d873aa22ff21b3228fb2",
+        "count": 11,
+        "files": [
+          "/assets/l2-icons/skill0091.png",
+          "/assets/l2-icons/skill3543.png",
+          "/assets/l2-icons/skill3544.png",
+          "/assets/l2-icons/skill3545.png",
+          "/assets/l2-icons/skill3546.png",
+          "/assets/l2-icons/skill3547.png",
+          "/assets/l2-icons/skill3548.png",
+          "/assets/l2-icons/skill3549.png",
+          "/assets/l2-icons/skill3550.png",
+          "/assets/l2-icons/skill3551.png",
+          "/assets/l2-icons/skill3554.png"
+        ]
+      },
+      {
+        "sha256": "fe33da78e425636214a773d3a3842827c150ec519671cf92b0855acd12317737",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0110.png",
+          "/assets/l2-icons/skill4711.png"
+        ]
+      },
+      {
+        "sha256": "8c8639b19c972ae26e145e127e4652fd2e1599fb8d216b5b957a89b47aae6a0c",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0131.png",
+          "/assets/l2-icons/skill4547.png"
+        ]
+      },
+      {
+        "sha256": "768955d8591e9f1fe193a22d446be5950c6ed08e8d3d1cd5e96f27f3b9fa0576",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0164.png",
+          "/assets/l2-icons/skill4126.png"
+        ]
+      },
+      {
+        "sha256": "fd080baa2a3d92a2c97286785e165c38e3e025561aa97615b42cbb2a51c291bd",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0172.png",
+          "/assets/l2-icons/skill1321.png"
+        ]
+      },
+      {
+        "sha256": "f1a80699619db7abf2b230c737aadad65e59c55dc1f9ee3776c9813f04f7f04a",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill0193.png",
+          "/assets/l2-icons/skill3023.png",
+          "/assets/l2-icons/skill3042.png",
+          "/assets/l2-icons/skill3043.png",
+          "/assets/l2-icons/skill3066.png",
+          "/assets/l2-icons/skill3067.png",
+          "/assets/l2-icons/skill3542.png",
+          "/assets/l2-icons/skill3572.png"
+        ]
+      },
+      {
+        "sha256": "04577fb17618936d6ed0c05054ea7cd0b650d983bee8ef7e846a39ff98951a98",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0194.png",
+          "/assets/l2-icons/skill5182.png"
+        ]
+      },
+      {
+        "sha256": "3f499ac84c9c58dbd30590e9fd5e0a0267d20f62528f8463037035df438afd34",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill0198.png",
+          "/assets/l2-icons/skill3009.png",
+          "/assets/l2-icons/skill3028.png",
+          "/assets/l2-icons/skill3029.png",
+          "/assets/l2-icons/skill3030.png",
+          "/assets/l2-icons/skill3031.png",
+          "/assets/l2-icons/skill3069.png"
+        ]
+      },
+      {
+        "sha256": "f1a911cc0043e27dfc27beaa70881560f2dc2c610b0164ec7a397c8dca00b933",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0211.png",
+          "/assets/l2-icons/skill3013.png"
+        ]
+      },
+      {
+        "sha256": "1cfb9ef7cfc13ddf5b0f1ff1dcfb21fc3a17185e2b5c0ec0830898572c42b297",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0213.png",
+          "/assets/l2-icons/skill3014.png"
+        ]
+      },
+      {
+        "sha256": "fbbbd4e104bcb2eb5d19661b36c3d87aa16b23eeef625f43af39ac560d6e0795",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0216.png",
+          "/assets/l2-icons/skill3599.png"
+        ]
+      },
+      {
+        "sha256": "724ea391792894ac1134bedb9b2466a5c95a036c9068e92f25d7fb7634c15fe4",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0221.png",
+          "/assets/l2-icons/skill4476.png"
+        ]
+      },
+      {
+        "sha256": "70a47c039d6f1865dda7cae58f315b5572db061138b3230a306834f3c499aacc",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill0223.png",
+          "/assets/l2-icons/skill3005.png",
+          "/assets/l2-icons/skill3020.png",
+          "/assets/l2-icons/skill3021.png",
+          "/assets/l2-icons/skill3052.png",
+          "/assets/l2-icons/skill3053.png",
+          "/assets/l2-icons/skill3054.png",
+          "/assets/l2-icons/skill3055.png"
+        ]
+      },
+      {
+        "sha256": "4ee43b6d08d18a4cc94a82a51e37a8f1524fdfe68d7f92259b0cebbde15ba0ce",
+        "count": 9,
+        "files": [
+          "/assets/l2-icons/skill0227.png",
+          "/assets/l2-icons/skill0233.png",
+          "/assets/l2-icons/skill0236.png",
+          "/assets/l2-icons/skill3612.png",
+          "/assets/l2-icons/skill3615.png",
+          "/assets/l2-icons/skill3618.png",
+          "/assets/l2-icons/skill3621.png",
+          "/assets/l2-icons/skill3624.png",
+          "/assets/skills/skill0227.png"
+        ]
+      },
+      {
+        "sha256": "94a583fc070127ae37404aa47eb174a43564a399e268d343c4d60f721b9e64fc",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill0231.png",
+          "/assets/l2-icons/skill0232.png",
+          "/assets/l2-icons/skill3611.png",
+          "/assets/l2-icons/skill3614.png",
+          "/assets/l2-icons/skill3617.png",
+          "/assets/l2-icons/skill3620.png",
+          "/assets/l2-icons/skill3623.png",
+          "/assets/skills/skill0231.png"
+        ]
+      },
+      {
+        "sha256": "bc100c4d3f901912280a3996ef0a7173883c8ca9807beb9877cccdd656697453",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill0234.png",
+          "/assets/l2-icons/skill0235.png",
+          "/assets/l2-icons/skill3613.png",
+          "/assets/l2-icons/skill3616.png",
+          "/assets/l2-icons/skill3619.png",
+          "/assets/l2-icons/skill3622.png",
+          "/assets/l2-icons/skill3625.png",
+          "/assets/skills/skill0234.png"
+        ]
+      },
+      {
+        "sha256": "7444d03ce6376d9b447fcf4063a90f76ba63b233262d1cb4c4e4e66bf89f7e55",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0266.png",
+          "/assets/l2-icons/skill4537.png"
+        ]
+      },
+      {
+        "sha256": "374d7b5738230de7b8a20b6021b0dda97948b5e823b066508fed7f9140897d92",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0268.png",
+          "/assets/l2-icons/skill4536.png"
+        ]
+      },
+      {
+        "sha256": "ae68307ea14bce62932b3a09a8afb9ddf088ec7fca9434e9836ced1f89391147",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0272.png",
+          "/assets/l2-icons/skill4533.png"
+        ]
+      },
+      {
+        "sha256": "8d142bf30b58f2e9e6f0d7c6a4bb6dffebd248310cec43b2a37d7f22a41da212",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0275.png",
+          "/assets/l2-icons/skill4534.png"
+        ]
+      },
+      {
+        "sha256": "09bd71259d2c89b9f3eb6643bfdb2f377dc09f1a78848e9dfc68a7ef8a13fa34",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0279.png",
+          "/assets/l2-icons/skill4166.png"
+        ]
+      },
+      {
+        "sha256": "d5a7ab740bf18a6e3acd3a85a9594548ed98419cc7e71437adbfc15700f5170e",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0305.png",
+          "/assets/l2-icons/skill4538.png"
+        ]
+      },
+      {
+        "sha256": "47c0bb98c77955fc19775e61fd4384f40d5cf587617eed772c205558898c015a",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0310.png",
+          "/assets/l2-icons/skill4535.png"
+        ]
+      },
+      {
+        "sha256": "0074489d536ac7dde636eb2ff66a6d667d74d8f77dc32b6ed54aea2ece442e57",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0330.png",
+          "/assets/l2-icons/skill0331.png"
+        ]
+      },
+      {
+        "sha256": "811c127baea8e65cb949dbc7cd2c6a6f1fa0e4b85ecaf09d1207648eaccc0bf0",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0332.png",
+          "/assets/l2-icons/skill1372.png"
+        ]
+      },
+      {
+        "sha256": "3bb37b12eb739930695823e5462a0bdb3266a5fa56bc60c7f5415728df2c5e9a",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0333.png",
+          "/assets/l2-icons/skill1371.png"
+        ]
+      },
+      {
+        "sha256": "64f9292f6ee351c19059855c21fb7747f6261db604fcf5dcf282c666eb5673a5",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0427.png",
+          "/assets/l2-icons/skill5105.png"
+        ]
+      },
+      {
+        "sha256": "069457c8c7bde5363f1e5d4d4d35937d6952f6c7920cfafcc96b4fc141e122ee",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0454.png",
+          "/assets/l2-icons/skill5123.png"
+        ]
+      },
+      {
+        "sha256": "fbe4385d3607ab7d550cbc2d3e8dc553d97bfb7deba980a61b1cd0146e7c8df2",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0456.png",
+          "/assets/l2-icons/skill5125.png"
+        ]
+      },
+      {
+        "sha256": "d6a5f2c9d224c94f80d58bd9f48f873db924c564dcef3c6f2cdae8b09ea4eeaa",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0457.png",
+          "/assets/l2-icons/skill5126.png"
+        ]
+      },
+      {
+        "sha256": "544c2047e2cf277ee2ef1f36c77b60839c8fcef05399b4f004370acb4d83bc25",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0458.png",
+          "/assets/l2-icons/skill5127.png"
+        ]
+      },
+      {
+        "sha256": "c08027d4501b7ddccd212a51f5cc1a4b0092fde67ef47bcc08be093e97218b9e",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0459.png",
+          "/assets/l2-icons/skill5128.png"
+        ]
+      },
+      {
+        "sha256": "57ab012068edb611b30d78c70b594eef0a43685954838fa7b203fb2cfe41c7bf",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill0460.png",
+          "/assets/l2-icons/skill5129.png"
+        ]
+      },
+      {
+        "sha256": "9beccc14b87ad079af84e6a81c4f99a51e75f2d2b7178d4e1b81be57eea5006a",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1013.png",
+          "/assets/l2-icons/skill5200.png"
+        ]
+      },
+      {
+        "sha256": "44bead11eeb37a1f88b948f87f31bbd62959fa2ba8e5d72605f0010ba36e9ca4",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1035.png",
+          "/assets/l2-icons/skill4332.png",
+          "/assets/l2-icons/skill4346.png"
+        ]
+      },
+      {
+        "sha256": "492f17aa1e972435987858e08effe913409871431cfb0e55fb4ce1e611ad1e6b",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1036.png",
+          "/assets/l2-icons/skill4349.png",
+          "/assets/l2-icons/skill4396.png"
+        ]
+      },
+      {
+        "sha256": "c999c401f03adea460c2c51c763ea72e50051fc821b8b6e476285ef8bf23e8ff",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill1040.png",
+          "/assets/l2-icons/skill4266.png",
+          "/assets/l2-icons/skill4323.png",
+          "/assets/l2-icons/skill4344.png",
+          "/assets/l2-icons/skill4392.png",
+          "/assets/l2-icons/skill4540.png",
+          "/assets/l2-icons/skill5209.png"
+        ]
+      },
+      {
+        "sha256": "0e50dc23c492c76a6d24eecbce05f69a648ba67e14386c98f29bd2375171e1d1",
+        "count": 9,
+        "files": [
+          "/assets/l2-icons/skill1044.png",
+          "/assets/l2-icons/skill2139.png",
+          "/assets/l2-icons/skill3569.png",
+          "/assets/l2-icons/skill4326.png",
+          "/assets/l2-icons/skill4364.png",
+          "/assets/l2-icons/skill4365.png",
+          "/assets/l2-icons/skill4366.png",
+          "/assets/l2-icons/skill5188.png",
+          "/assets/l2-icons/skill5212.png"
+        ]
+      },
+      {
+        "sha256": "f0545766d191120fba6cd5bb6a96d8a9ad6d213a12b9328141b833708017f80f",
+        "count": 6,
+        "files": [
+          "/assets/l2-icons/skill1045.png",
+          "/assets/l2-icons/skill4324.png",
+          "/assets/l2-icons/skill4347.png",
+          "/assets/l2-icons/skill4394.png",
+          "/assets/l2-icons/skill5189.png",
+          "/assets/l2-icons/skill5210.png"
+        ]
+      },
+      {
+        "sha256": "deb74075a3616ba788c2681fdacc4167e188ae806ff43dcdf15e494f83a5c182",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1047.png",
+          "/assets/l2-icons/skill3576.png"
+        ]
+      },
+      {
+        "sha256": "778c5262203817fab01b7d682acdfa70b55064296b9790cb62956d1e74ce700a",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill1048.png",
+          "/assets/l2-icons/skill3048.png",
+          "/assets/l2-icons/skill4328.png",
+          "/assets/l2-icons/skill4348.png",
+          "/assets/l2-icons/skill4395.png",
+          "/assets/l2-icons/skill5190.png",
+          "/assets/l2-icons/skill5214.png"
+        ]
+      },
+      {
+        "sha256": "dff9eb20a90572f32778217694c6df44cc5b73718c3767bac1ebd3f269717332",
+        "count": 16,
+        "files": [
+          "/assets/l2-icons/skill1077.png",
+          "/assets/l2-icons/skill3010.png",
+          "/assets/l2-icons/skill3011.png",
+          "/assets/l2-icons/skill3018.png",
+          "/assets/l2-icons/skill3019.png",
+          "/assets/l2-icons/skill3027.png",
+          "/assets/l2-icons/skill3044.png",
+          "/assets/l2-icons/skill3050.png",
+          "/assets/l2-icons/skill3051.png",
+          "/assets/l2-icons/skill3063.png",
+          "/assets/l2-icons/skill3071.png",
+          "/assets/l2-icons/skill3565.png",
+          "/assets/l2-icons/skill3566.png",
+          "/assets/l2-icons/skill3567.png",
+          "/assets/l2-icons/skill4359.png",
+          "/assets/l2-icons/skill4404.png"
+        ]
+      },
+      {
+        "sha256": "54bdc8cc12fd63a5ff44b26dfffb2a05eb5727eaac8ad807f13e56ef538c80a0",
+        "count": 5,
+        "files": [
+          "/assets/l2-icons/skill1078.png",
+          "/assets/l2-icons/skill4330.png",
+          "/assets/l2-icons/skill4351.png",
+          "/assets/l2-icons/skill5201.png",
+          "/assets/l2-icons/skill5216.png"
+        ]
+      },
+      {
+        "sha256": "6cba8a57e630b39c7edecb5965767128320b88849ffc77139ed17b8c024fa3f2",
+        "count": 19,
+        "files": [
+          "/assets/l2-icons/skill1086.png",
+          "/assets/l2-icons/skill3032.png",
+          "/assets/l2-icons/skill3033.png",
+          "/assets/l2-icons/skill3034.png",
+          "/assets/l2-icons/skill3036.png",
+          "/assets/l2-icons/skill3037.png",
+          "/assets/l2-icons/skill3038.png",
+          "/assets/l2-icons/skill3045.png",
+          "/assets/l2-icons/skill3056.png",
+          "/assets/l2-icons/skill3068.png",
+          "/assets/l2-icons/skill3564.png",
+          "/assets/l2-icons/skill3601.png",
+          "/assets/l2-icons/skill4074.png",
+          "/assets/l2-icons/skill4263.png",
+          "/assets/l2-icons/skill4327.png",
+          "/assets/l2-icons/skill4357.png",
+          "/assets/l2-icons/skill4402.png",
+          "/assets/l2-icons/skill5186.png",
+          "/assets/l2-icons/skill5213.png"
+        ]
+      },
+      {
+        "sha256": "12b39c405e8592016d1444e74b755907524417417e4e8c38605617509d98858f",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1182.png",
+          "/assets/l2-icons/skill4479.png"
+        ]
+      },
+      {
+        "sha256": "73670a46cad8368dd421726d3988bd410e34de93586727aa052fd641911e4a4b",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1183.png",
+          "/assets/l2-icons/skill4165.png"
+        ]
+      },
+      {
+        "sha256": "ddd0c03e63cefb1bf9878ec2ac2c991c3408fa764d196b71ef4afd348f418d47",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill1204.png",
+          "/assets/l2-icons/skill4262.png",
+          "/assets/l2-icons/skill4322.png",
+          "/assets/l2-icons/skill4342.png",
+          "/assets/l2-icons/skill4391.png",
+          "/assets/l2-icons/skill5192.png",
+          "/assets/l2-icons/skill5208.png"
+        ]
+      },
+      {
+        "sha256": "104941c54225891ac713f467f49c8abf549822996c372f98af4d984cea3821db",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1217.png",
+          "/assets/l2-icons/skill5195.png"
+        ]
+      },
+      {
+        "sha256": "6641960816d34af40728f8470c9342b50dad7ff04d4e70262ddd36a7da8bb80b",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1236.png",
+          "/assets/l2-icons/skill4237.png"
+        ]
+      },
+      {
+        "sha256": "951cb2c641fb40073956f25ed814fd472cec79bdaf0a4efe611983b948583562",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1243.png",
+          "/assets/l2-icons/skill4353.png",
+          "/assets/l2-icons/skill4398.png"
+        ]
+      },
+      {
+        "sha256": "e9f4f57f3ed73538ee130178489ebb4fc6b511725cab6f2fbbd333d97c23779c",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1248.png",
+          "/assets/l2-icons/skill4238.png"
+        ]
+      },
+      {
+        "sha256": "47b792ab0cee6d4457d50716270bd0fbd9576522e64189ba58a482557e3c9400",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1257.png",
+          "/assets/l2-icons/skill4343.png"
+        ]
+      },
+      {
+        "sha256": "05eda4147e073a8deb8fc724a0964ec463db06d0c98db62e225cfa9160044daf",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1259.png",
+          "/assets/l2-icons/skill4350.png"
+        ]
+      },
+      {
+        "sha256": "fb12fac64d36b47fe768ba3cfe41fc0181edc12dcb9beea68ae5d47c5c62542a",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1263.png",
+          "/assets/l2-icons/skill5199.png"
+        ]
+      },
+      {
+        "sha256": "e75719592797ae57abe80fcd187ff19c2f1d42083f2819ffdacf484f11e0fdea",
+        "count": 4,
+        "files": [
+          "/assets/l2-icons/skill1269.png",
+          "/assets/l2-icons/skill4236.png",
+          "/assets/l2-icons/skill4387.png",
+          "/assets/l2-icons/skill4624.png"
+        ]
+      },
+      {
+        "sha256": "b7102dcf061430da2afe3b7a914f5f8859903130da0dea242bb2c4a6061f9dfc",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1292.png",
+          "/assets/l2-icons/skill1293.png",
+          "/assets/l2-icons/skill1294.png"
+        ]
+      },
+      {
+        "sha256": "3123037dd79bbb9c3191453f9ba307f963d6eada1369bc136f3b6cafb7334a18",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1311.png",
+          "/assets/l2-icons/skill3570.png"
+        ]
+      },
+      {
+        "sha256": "684b50f4d1a75a125b135015c4bab6f1713c24a9a1e97368d069209f8c205e33",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1320.png",
+          "/assets/l2-icons/skill1322.png"
+        ]
+      },
+      {
+        "sha256": "f4ee9bb84c40415f42b061ffd65d51ad2487355cc81d5e2b7e5051643efad23e",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1331.png",
+          "/assets/l2-icons/skill4699.png",
+          "/assets/l2-icons/skill4700.png"
+        ]
+      },
+      {
+        "sha256": "f6314e61758c719a43b35ebcb4bd999e195ead7227be3f89561d9a2644725317",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1332.png",
+          "/assets/l2-icons/skill4702.png",
+          "/assets/l2-icons/skill4703.png"
+        ]
+      },
+      {
+        "sha256": "b22fa638511d304d09f000b786ebfbf56c1c5bfaa3e7fb95b5c83072e4e70666",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill1333.png",
+          "/assets/l2-icons/skill4705.png",
+          "/assets/l2-icons/skill4706.png"
+        ]
+      },
+      {
+        "sha256": "f897a7dd935a55de8f80c8be81cf1c6af4023016c4bb63f08f5a93912f89f179",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1363.png",
+          "/assets/l2-icons/skill1366.png"
+        ]
+      },
+      {
+        "sha256": "b59d31e09eecbe1f7d438a6bf05188439e198e1da71123a078c6832443d7dcba",
+        "count": 4,
+        "files": [
+          "/assets/l2-icons/skill1373.png",
+          "/assets/l2-icons/skill4714.png",
+          "/assets/l2-icons/skill4715.png",
+          "/assets/l2-icons/skill4716.png"
+        ]
+      },
+      {
+        "sha256": "a4326257ed481995cbd6597db70c11d596b67a55f86ef7296fcc3aab7e9888fc",
+        "count": 903,
+        "files": [
+          "/assets/l2-icons/skill1404.png",
+          "/assets/l2-icons/skill2001.png",
+          "/assets/l2-icons/skill2002.png",
+          "/assets/l2-icons/skill2003.png",
+          "/assets/l2-icons/skill2004.png",
+          "/assets/l2-icons/skill2005.png",
+          "/assets/l2-icons/skill2006.png",
+          "/assets/l2-icons/skill2007.png",
+          "/assets/l2-icons/skill2008.png",
+          "/assets/l2-icons/skill2009.png",
+          "/assets/l2-icons/skill2010.png",
+          "/assets/l2-icons/skill2011.png",
+          "/assets/l2-icons/skill2012.png",
+          "/assets/l2-icons/skill2013.png",
+          "/assets/l2-icons/skill2014.png",
+          "/assets/l2-icons/skill2015.png",
+          "/assets/l2-icons/skill2016.png",
+          "/assets/l2-icons/skill2017.png",
+          "/assets/l2-icons/skill2018.png",
+          "/assets/l2-icons/skill2019.png",
+          "/assets/l2-icons/skill2020.png",
+          "/assets/l2-icons/skill2021.png",
+          "/assets/l2-icons/skill2022.png",
+          "/assets/l2-icons/skill2023.png",
+          "/assets/l2-icons/skill2024.png",
+          "/assets/l2-icons/skill2025.png",
+          "/assets/l2-icons/skill2026.png",
+          "/assets/l2-icons/skill2027.png",
+          "/assets/l2-icons/skill2028.png",
+          "/assets/l2-icons/skill2029.png",
+          "/assets/l2-icons/skill2030.png",
+          "/assets/l2-icons/skill2031.png",
+          "/assets/l2-icons/skill2032.png",
+          "/assets/l2-icons/skill2033.png",
+          "/assets/l2-icons/skill2034.png",
+          "/assets/l2-icons/skill2035.png",
+          "/assets/l2-icons/skill2036.png",
+          "/assets/l2-icons/skill2037.png",
+          "/assets/l2-icons/skill2038.png",
+          "/assets/l2-icons/skill2039.png",
+          "/assets/l2-icons/skill2040.png",
+          "/assets/l2-icons/skill2041.png",
+          "/assets/l2-icons/skill2042.png",
+          "/assets/l2-icons/skill2043.png",
+          "/assets/l2-icons/skill2044.png",
+          "/assets/l2-icons/skill2045.png",
+          "/assets/l2-icons/skill2046.png",
+          "/assets/l2-icons/skill2047.png",
+          "/assets/l2-icons/skill2048.png",
+          "/assets/l2-icons/skill2049.png",
+          "/assets/l2-icons/skill2050.png",
+          "/assets/l2-icons/skill2051.png",
+          "/assets/l2-icons/skill2052.png",
+          "/assets/l2-icons/skill2053.png",
+          "/assets/l2-icons/skill2054.png",
+          "/assets/l2-icons/skill2055.png",
+          "/assets/l2-icons/skill2056.png",
+          "/assets/l2-icons/skill2057.png",
+          "/assets/l2-icons/skill2058.png",
+          "/assets/l2-icons/skill2059.png",
+          "/assets/l2-icons/skill2060.png",
+          "/assets/l2-icons/skill2061.png",
+          "/assets/l2-icons/skill2062.png",
+          "/assets/l2-icons/skill2063.png",
+          "/assets/l2-icons/skill2064.png",
+          "/assets/l2-icons/skill2065.png",
+          "/assets/l2-icons/skill2066.png",
+          "/assets/l2-icons/skill2067.png",
+          "/assets/l2-icons/skill2068.png",
+          "/assets/l2-icons/skill2069.png",
+          "/assets/l2-icons/skill2070.png",
+          "/assets/l2-icons/skill2071.png",
+          "/assets/l2-icons/skill2072.png",
+          "/assets/l2-icons/skill2073.png",
+          "/assets/l2-icons/skill2074.png",
+          "/assets/l2-icons/skill2075.png",
+          "/assets/l2-icons/skill2076.png",
+          "/assets/l2-icons/skill2077.png",
+          "/assets/l2-icons/skill2078.png",
+          "/assets/l2-icons/skill2079.png",
+          "/assets/l2-icons/skill2080.png",
+          "/assets/l2-icons/skill2081.png",
+          "/assets/l2-icons/skill2082.png",
+          "/assets/l2-icons/skill2083.png",
+          "/assets/l2-icons/skill2084.png",
+          "/assets/l2-icons/skill2085.png",
+          "/assets/l2-icons/skill2086.png",
+          "/assets/l2-icons/skill2087.png",
+          "/assets/l2-icons/skill2088.png",
+          "/assets/l2-icons/skill2089.png",
+          "/assets/l2-icons/skill2090.png",
+          "/assets/l2-icons/skill2091.png",
+          "/assets/l2-icons/skill2092.png",
+          "/assets/l2-icons/skill2093.png",
+          "/assets/l2-icons/skill2094.png",
+          "/assets/l2-icons/skill2095.png",
+          "/assets/l2-icons/skill2096.png",
+          "/assets/l2-icons/skill2097.png",
+          "/assets/l2-icons/skill2098.png",
+          "/assets/l2-icons/skill2099.png",
+          "/assets/l2-icons/skill2100.png",
+          "/assets/l2-icons/skill2101.png",
+          "/assets/l2-icons/skill2102.png",
+          "/assets/l2-icons/skill2103.png",
+          "/assets/l2-icons/skill2104.png",
+          "/assets/l2-icons/skill2105.png",
+          "/assets/l2-icons/skill2106.png",
+          "/assets/l2-icons/skill2107.png",
+          "/assets/l2-icons/skill2108.png",
+          "/assets/l2-icons/skill2109.png",
+          "/assets/l2-icons/skill2110.png",
+          "/assets/l2-icons/skill2111.png",
+          "/assets/l2-icons/skill2112.png",
+          "/assets/l2-icons/skill2113.png",
+          "/assets/l2-icons/skill2114.png",
+          "/assets/l2-icons/skill2115.png",
+          "/assets/l2-icons/skill2116.png",
+          "/assets/l2-icons/skill2117.png",
+          "/assets/l2-icons/skill2118.png",
+          "/assets/l2-icons/skill2119.png",
+          "/assets/l2-icons/skill2120.png",
+          "/assets/l2-icons/skill2121.png",
+          "/assets/l2-icons/skill2122.png",
+          "/assets/l2-icons/skill2123.png",
+          "/assets/l2-icons/skill2124.png",
+          "/assets/l2-icons/skill2125.png",
+          "/assets/l2-icons/skill2126.png",
+          "/assets/l2-icons/skill2127.png",
+          "/assets/l2-icons/skill2128.png",
+          "/assets/l2-icons/skill2129.png",
+          "/assets/l2-icons/skill2130.png",
+          "/assets/l2-icons/skill2131.png",
+          "/assets/l2-icons/skill2132.png",
+          "/assets/l2-icons/skill2133.png",
+          "/assets/l2-icons/skill2134.png",
+          "/assets/l2-icons/skill2135.png",
+          "/assets/l2-icons/skill2136.png",
+          "/assets/l2-icons/skill2137.png",
+          "/assets/l2-icons/skill2138.png",
+          "/assets/l2-icons/skill2140.png",
+          "/assets/l2-icons/skill2141.png",
+          "/assets/l2-icons/skill2142.png",
+          "/assets/l2-icons/skill2143.png",
+          "/assets/l2-icons/skill2144.png",
+          "/assets/l2-icons/skill2145.png",
+          "/assets/l2-icons/skill2146.png",
+          "/assets/l2-icons/skill2147.png",
+          "/assets/l2-icons/skill2148.png",
+          "/assets/l2-icons/skill2149.png",
+          "/assets/l2-icons/skill2150.png",
+          "/assets/l2-icons/skill2151.png",
+          "/assets/l2-icons/skill2152.png",
+          "/assets/l2-icons/skill2153.png",
+          "/assets/l2-icons/skill2154.png",
+          "/assets/l2-icons/skill2155.png",
+          "/assets/l2-icons/skill2156.png",
+          "/assets/l2-icons/skill2157.png",
+          "/assets/l2-icons/skill2158.png",
+          "/assets/l2-icons/skill2159.png",
+          "/assets/l2-icons/skill2160.png",
+          "/assets/l2-icons/skill2161.png",
+          "/assets/l2-icons/skill2162.png",
+          "/assets/l2-icons/skill2163.png",
+          "/assets/l2-icons/skill2164.png",
+          "/assets/l2-icons/skill2165.png",
+          "/assets/l2-icons/skill2166.png",
+          "/assets/l2-icons/skill2167.png",
+          "/assets/l2-icons/skill2168.png",
+          "/assets/l2-icons/skill2169.png",
+          "/assets/l2-icons/skill2170.png",
+          "/assets/l2-icons/skill2171.png",
+          "/assets/l2-icons/skill2172.png",
+          "/assets/l2-icons/skill2173.png",
+          "/assets/l2-icons/skill2174.png",
+          "/assets/l2-icons/skill2175.png",
+          "/assets/l2-icons/skill2177.png",
+          "/assets/l2-icons/skill2178.png",
+          "/assets/l2-icons/skill2179.png",
+          "/assets/l2-icons/skill2180.png",
+          "/assets/l2-icons/skill2181.png",
+          "/assets/l2-icons/skill2182.png",
+          "/assets/l2-icons/skill2183.png",
+          "/assets/l2-icons/skill2184.png",
+          "/assets/l2-icons/skill2185.png",
+          "/assets/l2-icons/skill2186.png",
+          "/assets/l2-icons/skill2187.png",
+          "/assets/l2-icons/skill2188.png",
+          "/assets/l2-icons/skill2189.png",
+          "/assets/l2-icons/skill2190.png",
+          "/assets/l2-icons/skill2191.png",
+          "/assets/l2-icons/skill2192.png",
+          "/assets/l2-icons/skill2193.png",
+          "/assets/l2-icons/skill2194.png",
+          "/assets/l2-icons/skill2195.png",
+          "/assets/l2-icons/skill2196.png",
+          "/assets/l2-icons/skill2197.png",
+          "/assets/l2-icons/skill2198.png",
+          "/assets/l2-icons/skill2199.png",
+          "/assets/l2-icons/skill2200.png",
+          "/assets/l2-icons/skill2201.png",
+          "/assets/l2-icons/skill2202.png",
+          "/assets/l2-icons/skill2203.png",
+          "/assets/l2-icons/skill2204.png",
+          "/assets/l2-icons/skill2205.png",
+          "/assets/l2-icons/skill2206.png",
+          "/assets/l2-icons/skill2207.png",
+          "/assets/l2-icons/skill2208.png",
+          "/assets/l2-icons/skill2209.png",
+          "/assets/l2-icons/skill2210.png",
+          "/assets/l2-icons/skill2211.png",
+          "/assets/l2-icons/skill2212.png",
+          "/assets/l2-icons/skill2213.png",
+          "/assets/l2-icons/skill2214.png",
+          "/assets/l2-icons/skill2215.png",
+          "/assets/l2-icons/skill2216.png",
+          "/assets/l2-icons/skill2217.png",
+          "/assets/l2-icons/skill2218.png",
+          "/assets/l2-icons/skill2219.png",
+          "/assets/l2-icons/skill2220.png",
+          "/assets/l2-icons/skill2221.png",
+          "/assets/l2-icons/skill2222.png",
+          "/assets/l2-icons/skill2223.png",
+          "/assets/l2-icons/skill2224.png",
+          "/assets/l2-icons/skill2225.png",
+          "/assets/l2-icons/skill2226.png",
+          "/assets/l2-icons/skill2227.png",
+          "/assets/l2-icons/skill2228.png",
+          "/assets/l2-icons/skill2229.png",
+          "/assets/l2-icons/skill2230.png",
+          "/assets/l2-icons/skill2234.png",
+          "/assets/l2-icons/skill2236.png",
+          "/assets/l2-icons/skill2238.png",
+          "/assets/l2-icons/skill2239.png",
+          "/assets/l2-icons/skill2240.png",
+          "/assets/l2-icons/skill2241.png",
+          "/assets/l2-icons/skill2242.png",
+          "/assets/l2-icons/skill2243.png",
+          "/assets/l2-icons/skill2244.png",
+          "/assets/l2-icons/skill2245.png",
+          "/assets/l2-icons/skill2246.png",
+          "/assets/l2-icons/skill2247.png",
+          "/assets/l2-icons/skill2248.png",
+          "/assets/l2-icons/skill2249.png",
+          "/assets/l2-icons/skill2250.png",
+          "/assets/l2-icons/skill2251.png",
+          "/assets/l2-icons/skill2252.png",
+          "/assets/l2-icons/skill2253.png",
+          "/assets/l2-icons/skill2254.png",
+          "/assets/l2-icons/skill2255.png",
+          "/assets/l2-icons/skill2256.png",
+          "/assets/l2-icons/skill2257.png",
+          "/assets/l2-icons/skill2258.png",
+          "/assets/l2-icons/skill2259.png",
+          "/assets/l2-icons/skill2260.png",
+          "/assets/l2-icons/skill2261.png",
+          "/assets/l2-icons/skill2262.png",
+          "/assets/l2-icons/skill2263.png",
+          "/assets/l2-icons/skill2264.png",
+          "/assets/l2-icons/skill2265.png",
+          "/assets/l2-icons/skill2266.png",
+          "/assets/l2-icons/skill2267.png",
+          "/assets/l2-icons/skill2268.png",
+          "/assets/l2-icons/skill2269.png",
+          "/assets/l2-icons/skill2270.png",
+          "/assets/l2-icons/skill2271.png",
+          "/assets/l2-icons/skill2272.png",
+          "/assets/l2-icons/skill2273.png",
+          "/assets/l2-icons/skill2274.png",
+          "/assets/l2-icons/skill2275.png",
+          "/assets/l2-icons/skill2276.png",
+          "/assets/l2-icons/skill2277.png",
+          "/assets/l2-icons/skill2278.png",
+          "/assets/l2-icons/skill2279.png",
+          "/assets/l2-icons/skill2280.png",
+          "/assets/l2-icons/skill2281.png",
+          "/assets/l2-icons/skill2282.png",
+          "/assets/l2-icons/skill2283.png",
+          "/assets/l2-icons/skill2284.png",
+          "/assets/l2-icons/skill2285.png",
+          "/assets/l2-icons/skill2286.png",
+          "/assets/l2-icons/skill2287.png",
+          "/assets/l2-icons/skill2288.png",
+          "/assets/l2-icons/skill2289.png",
+          "/assets/l2-icons/skill2290.png",
+          "/assets/l2-icons/skill2291.png",
+          "/assets/l2-icons/skill2292.png",
+          "/assets/l2-icons/skill2293.png",
+          "/assets/l2-icons/skill2294.png",
+          "/assets/l2-icons/skill2295.png",
+          "/assets/l2-icons/skill2296.png",
+          "/assets/l2-icons/skill2297.png",
+          "/assets/l2-icons/skill2298.png",
+          "/assets/l2-icons/skill2299.png",
+          "/assets/l2-icons/skill2300.png",
+          "/assets/l2-icons/skill2301.png",
+          "/assets/l2-icons/skill2302.png",
+          "/assets/l2-icons/skill2303.png",
+          "/assets/l2-icons/skill2304.png",
+          "/assets/l2-icons/skill2305.png",
+          "/assets/l2-icons/skill2306.png",
+          "/assets/l2-icons/skill2307.png",
+          "/assets/l2-icons/skill2308.png",
+          "/assets/l2-icons/skill2309.png",
+          "/assets/l2-icons/skill2310.png",
+          "/assets/l2-icons/skill2311.png",
+          "/assets/l2-icons/skill2312.png",
+          "/assets/l2-icons/skill2313.png",
+          "/assets/l2-icons/skill2314.png",
+          "/assets/l2-icons/skill2315.png",
+          "/assets/l2-icons/skill2316.png",
+          "/assets/l2-icons/skill2317.png",
+          "/assets/l2-icons/skill2318.png",
+          "/assets/l2-icons/skill2319.png",
+          "/assets/l2-icons/skill2320.png",
+          "/assets/l2-icons/skill2321.png",
+          "/assets/l2-icons/skill2322.png",
+          "/assets/l2-icons/skill2323.png",
+          "/assets/l2-icons/skill2324.png",
+          "/assets/l2-icons/skill2325.png",
+          "/assets/l2-icons/skill2326.png",
+          "/assets/l2-icons/skill2327.png",
+          "/assets/l2-icons/skill2328.png",
+          "/assets/l2-icons/skill3001.png",
+          "/assets/l2-icons/skill3002.png",
+          "/assets/l2-icons/skill3003.png",
+          "/assets/l2-icons/skill3004.png",
+          "/assets/l2-icons/skill3025.png",
+          "/assets/l2-icons/skill3039.png",
+          "/assets/l2-icons/skill3049.png",
+          "/assets/l2-icons/skill3059.png",
+          "/assets/l2-icons/skill3060.png",
+          "/assets/l2-icons/skill3263.png",
+          "/assets/l2-icons/skill3264.png",
+          "/assets/l2-icons/skill3265.png",
+          "/assets/l2-icons/skill3266.png",
+          "/assets/l2-icons/skill3500.png",
+          "/assets/l2-icons/skill3501.png",
+          "/assets/l2-icons/skill3502.png",
+          "/assets/l2-icons/skill3503.png",
+          "/assets/l2-icons/skill3504.png",
+          "/assets/l2-icons/skill3505.png",
+          "/assets/l2-icons/skill3506.png",
+          "/assets/l2-icons/skill3507.png",
+          "/assets/l2-icons/skill3508.png",
+          "/assets/l2-icons/skill3509.png",
+          "/assets/l2-icons/skill3510.png",
+          "/assets/l2-icons/skill3511.png",
+          "/assets/l2-icons/skill3512.png",
+          "/assets/l2-icons/skill3513.png",
+          "/assets/l2-icons/skill3514.png",
+          "/assets/l2-icons/skill3515.png",
+          "/assets/l2-icons/skill3516.png",
+          "/assets/l2-icons/skill3517.png",
+          "/assets/l2-icons/skill3518.png",
+          "/assets/l2-icons/skill3519.png",
+          "/assets/l2-icons/skill3520.png",
+          "/assets/l2-icons/skill3521.png",
+          "/assets/l2-icons/skill3522.png",
+          "/assets/l2-icons/skill3523.png",
+          "/assets/l2-icons/skill3524.png",
+          "/assets/l2-icons/skill3525.png",
+          "/assets/l2-icons/skill3526.png",
+          "/assets/l2-icons/skill3527.png",
+          "/assets/l2-icons/skill3528.png",
+          "/assets/l2-icons/skill3529.png",
+          "/assets/l2-icons/skill3530.png",
+          "/assets/l2-icons/skill3531.png",
+          "/assets/l2-icons/skill3532.png",
+          "/assets/l2-icons/skill3533.png",
+          "/assets/l2-icons/skill3534.png",
+          "/assets/l2-icons/skill3535.png",
+          "/assets/l2-icons/skill3536.png",
+          "/assets/l2-icons/skill3537.png",
+          "/assets/l2-icons/skill3538.png",
+          "/assets/l2-icons/skill3539.png",
+          "/assets/l2-icons/skill3540.png",
+          "/assets/l2-icons/skill3541.png",
+          "/assets/l2-icons/skill3552.png",
+          "/assets/l2-icons/skill3553.png",
+          "/assets/l2-icons/skill3555.png",
+          "/assets/l2-icons/skill3556.png",
+          "/assets/l2-icons/skill3557.png",
+          "/assets/l2-icons/skill3558.png",
+          "/assets/l2-icons/skill3559.png",
+          "/assets/l2-icons/skill3560.png",
+          "/assets/l2-icons/skill3561.png",
+          "/assets/l2-icons/skill3562.png",
+          "/assets/l2-icons/skill3563.png",
+          "/assets/l2-icons/skill3578.png",
+          "/assets/l2-icons/skill3580.png",
+          "/assets/l2-icons/skill3582.png",
+          "/assets/l2-icons/skill3583.png",
+          "/assets/l2-icons/skill3585.png",
+          "/assets/l2-icons/skill3587.png",
+          "/assets/l2-icons/skill3589.png",
+          "/assets/l2-icons/skill3591.png",
+          "/assets/l2-icons/skill3592.png",
+          "/assets/l2-icons/skill3593.png",
+          "/assets/l2-icons/skill3595.png",
+          "/assets/l2-icons/skill3597.png",
+          "/assets/l2-icons/skill3603.png",
+          "/assets/l2-icons/skill3604.png",
+          "/assets/l2-icons/skill3605.png",
+          "/assets/l2-icons/skill3606.png",
+          "/assets/l2-icons/skill3607.png",
+          "/assets/l2-icons/skill3608.png",
+          "/assets/l2-icons/skill3609.png",
+          "/assets/l2-icons/skill3610.png",
+          "/assets/l2-icons/skill3626.png",
+          "/assets/l2-icons/skill3627.png",
+          "/assets/l2-icons/skill3628.png",
+          "/assets/l2-icons/skill3629.png",
+          "/assets/l2-icons/skill3632.png",
+          "/assets/l2-icons/skill3633.png",
+          "/assets/l2-icons/skill4001.png",
+          "/assets/l2-icons/skill4002.png",
+          "/assets/l2-icons/skill4003.png",
+          "/assets/l2-icons/skill4004.png",
+          "/assets/l2-icons/skill4005.png",
+          "/assets/l2-icons/skill4006.png",
+          "/assets/l2-icons/skill4007.png",
+          "/assets/l2-icons/skill4008.png",
+          "/assets/l2-icons/skill4013.png",
+          "/assets/l2-icons/skill4014.png",
+          "/assets/l2-icons/skill4015.png",
+          "/assets/l2-icons/skill4016.png",
+          "/assets/l2-icons/skill4017.png",
+          "/assets/l2-icons/skill4020.png",
+          "/assets/l2-icons/skill4021.png",
+          "/assets/l2-icons/skill4022.png",
+          "/assets/l2-icons/skill4023.png",
+          "/assets/l2-icons/skill4024.png",
+          "/assets/l2-icons/skill4025.png",
+          "/assets/l2-icons/skill4026.png",
+          "/assets/l2-icons/skill4027.png",
+          "/assets/l2-icons/skill4030.png",
+          "/assets/l2-icons/skill4032.png",
+          "/assets/l2-icons/skill4033.png",
+          "/assets/l2-icons/skill4039.png",
+          "/assets/l2-icons/skill4040.png",
+          "/assets/l2-icons/skill4041.png",
+          "/assets/l2-icons/skill4042.png",
+          "/assets/l2-icons/skill4043.png",
+          "/assets/l2-icons/skill4044.png",
+          "/assets/l2-icons/skill4045.png",
+          "/assets/l2-icons/skill4048.png",
+          "/assets/l2-icons/skill4049.png",
+          "/assets/l2-icons/skill4050.png",
+          "/assets/l2-icons/skill4051.png",
+          "/assets/l2-icons/skill4056.png",
+          "/assets/l2-icons/skill4057.png",
+          "/assets/l2-icons/skill4058.png",
+          "/assets/l2-icons/skill4060.png",
+          "/assets/l2-icons/skill4061.png",
+          "/assets/l2-icons/skill4062.png",
+          "/assets/l2-icons/skill4065.png",
+          "/assets/l2-icons/skill4066.png",
+          "/assets/l2-icons/skill4067.png",
+          "/assets/l2-icons/skill4068.png",
+          "/assets/l2-icons/skill4069.png",
+          "/assets/l2-icons/skill4077.png",
+          "/assets/l2-icons/skill4078.png",
+          "/assets/l2-icons/skill4079.png",
+          "/assets/l2-icons/skill4080.png",
+          "/assets/l2-icons/skill4081.png",
+          "/assets/l2-icons/skill4083.png",
+          "/assets/l2-icons/skill4087.png",
+          "/assets/l2-icons/skill4089.png",
+          "/assets/l2-icons/skill4090.png",
+          "/assets/l2-icons/skill4091.png",
+          "/assets/l2-icons/skill4092.png",
+          "/assets/l2-icons/skill4094.png",
+          "/assets/l2-icons/skill4096.png",
+          "/assets/l2-icons/skill4100.png",
+          "/assets/l2-icons/skill4101.png",
+          "/assets/l2-icons/skill4103.png",
+          "/assets/l2-icons/skill4105.png",
+          "/assets/l2-icons/skill4110.png",
+          "/assets/l2-icons/skill4112.png",
+          "/assets/l2-icons/skill4121.png",
+          "/assets/l2-icons/skill4123.png",
+          "/assets/l2-icons/skill4124.png",
+          "/assets/l2-icons/skill4127.png",
+          "/assets/l2-icons/skill4128.png",
+          "/assets/l2-icons/skill4129.png",
+          "/assets/l2-icons/skill4130.png",
+          "/assets/l2-icons/skill4132.png",
+          "/assets/l2-icons/skill4134.png",
+          "/assets/l2-icons/skill4135.png",
+          "/assets/l2-icons/skill4136.png",
+          "/assets/l2-icons/skill4137.png",
+          "/assets/l2-icons/skill4138.png",
+          "/assets/l2-icons/skill4139.png",
+          "/assets/l2-icons/skill4141.png",
+          "/assets/l2-icons/skill4142.png",
+          "/assets/l2-icons/skill4143.png",
+          "/assets/l2-icons/skill4144.png",
+          "/assets/l2-icons/skill4147.png",
+          "/assets/l2-icons/skill4151.png",
+          "/assets/l2-icons/skill4152.png",
+          "/assets/l2-icons/skill4154.png",
+          "/assets/l2-icons/skill4155.png",
+          "/assets/l2-icons/skill4156.png",
+          "/assets/l2-icons/skill4157.png",
+          "/assets/l2-icons/skill4158.png",
+          "/assets/l2-icons/skill4159.png",
+          "/assets/l2-icons/skill4160.png",
+          "/assets/l2-icons/skill4161.png",
+          "/assets/l2-icons/skill4163.png",
+          "/assets/l2-icons/skill4168.png",
+          "/assets/l2-icons/skill4170.png",
+          "/assets/l2-icons/skill4171.png",
+          "/assets/l2-icons/skill4173.png",
+          "/assets/l2-icons/skill4174.png",
+          "/assets/l2-icons/skill4175.png",
+          "/assets/l2-icons/skill4176.png",
+          "/assets/l2-icons/skill4177.png",
+          "/assets/l2-icons/skill4178.png",
+          "/assets/l2-icons/skill4179.png",
+          "/assets/l2-icons/skill4181.png",
+          "/assets/l2-icons/skill4191.png",
+          "/assets/l2-icons/skill4192.png",
+          "/assets/l2-icons/skill4193.png",
+          "/assets/l2-icons/skill4194.png",
+          "/assets/l2-icons/skill4195.png",
+          "/assets/l2-icons/skill4207.png",
+          "/assets/l2-icons/skill4209.png",
+          "/assets/l2-icons/skill4210.png",
+          "/assets/l2-icons/skill4211.png",
+          "/assets/l2-icons/skill4212.png",
+          "/assets/l2-icons/skill4213.png",
+          "/assets/l2-icons/skill4214.png",
+          "/assets/l2-icons/skill4216.png",
+          "/assets/l2-icons/skill4220.png",
+          "/assets/l2-icons/skill4221.png",
+          "/assets/l2-icons/skill4222.png",
+          "/assets/l2-icons/skill4223.png",
+          "/assets/l2-icons/skill4224.png",
+          "/assets/l2-icons/skill4226.png",
+          "/assets/l2-icons/skill4227.png",
+          "/assets/l2-icons/skill4228.png",
+          "/assets/l2-icons/skill4229.png",
+          "/assets/l2-icons/skill4230.png",
+          "/assets/l2-icons/skill4231.png",
+          "/assets/l2-icons/skill4232.png",
+          "/assets/l2-icons/skill4234.png",
+          "/assets/l2-icons/skill4242.png",
+          "/assets/l2-icons/skill4244.png",
+          "/assets/l2-icons/skill4245.png",
+          "/assets/l2-icons/skill4246.png",
+          "/assets/l2-icons/skill4247.png",
+          "/assets/l2-icons/skill4248.png",
+          "/assets/l2-icons/skill4250.png",
+          "/assets/l2-icons/skill4251.png",
+          "/assets/l2-icons/skill4252.png",
+          "/assets/l2-icons/skill4253.png",
+          "/assets/l2-icons/skill4254.png",
+          "/assets/l2-icons/skill4255.png",
+          "/assets/l2-icons/skill4257.png",
+          "/assets/l2-icons/skill4260.png",
+          "/assets/l2-icons/skill4261.png",
+          "/assets/l2-icons/skill4270.png",
+          "/assets/l2-icons/skill4314.png",
+          "/assets/l2-icons/skill4316.png",
+          "/assets/l2-icons/skill4317.png",
+          "/assets/l2-icons/skill4318.png",
+          "/assets/l2-icons/skill4334.png",
+          "/assets/l2-icons/skill4338.png",
+          "/assets/l2-icons/skill4339.png",
+          "/assets/l2-icons/skill4340.png",
+          "/assets/l2-icons/skill4341.png",
+          "/assets/l2-icons/skill4367.png",
+          "/assets/l2-icons/skill4368.png",
+          "/assets/l2-icons/skill4369.png",
+          "/assets/l2-icons/skill4370.png",
+          "/assets/l2-icons/skill4371.png",
+          "/assets/l2-icons/skill4372.png",
+          "/assets/l2-icons/skill4373.png",
+          "/assets/l2-icons/skill4374.png",
+          "/assets/l2-icons/skill4375.png",
+          "/assets/l2-icons/skill4377.png",
+          "/assets/l2-icons/skill4378.png",
+          "/assets/l2-icons/skill4380.png",
+          "/assets/l2-icons/skill4382.png",
+          "/assets/l2-icons/skill4383.png",
+          "/assets/l2-icons/skill4390.png",
+          "/assets/l2-icons/skill4408.png",
+          "/assets/l2-icons/skill4409.png",
+          "/assets/l2-icons/skill4411.png",
+          "/assets/l2-icons/skill4413.png",
+          "/assets/l2-icons/skill4415.png",
+          "/assets/l2-icons/skill4418.png",
+          "/assets/l2-icons/skill4419.png",
+          "/assets/l2-icons/skill4420.png",
+          "/assets/l2-icons/skill4421.png",
+          "/assets/l2-icons/skill4468.png",
+          "/assets/l2-icons/skill4469.png",
+          "/assets/l2-icons/skill4470.png",
+          "/assets/l2-icons/skill4471.png",
+          "/assets/l2-icons/skill4472.png",
+          "/assets/l2-icons/skill4474.png",
+          "/assets/l2-icons/skill4475.png",
+          "/assets/l2-icons/skill4477.png",
+          "/assets/l2-icons/skill4478.png",
+          "/assets/l2-icons/skill4480.png",
+          "/assets/l2-icons/skill4481.png",
+          "/assets/l2-icons/skill4484.png",
+          "/assets/l2-icons/skill4485.png",
+          "/assets/l2-icons/skill4486.png",
+          "/assets/l2-icons/skill4487.png",
+          "/assets/l2-icons/skill4488.png",
+          "/assets/l2-icons/skill4489.png",
+          "/assets/l2-icons/skill4490.png",
+          "/assets/l2-icons/skill4491.png",
+          "/assets/l2-icons/skill4492.png",
+          "/assets/l2-icons/skill4493.png",
+          "/assets/l2-icons/skill4495.png",
+          "/assets/l2-icons/skill4513.png",
+          "/assets/l2-icons/skill4514.png",
+          "/assets/l2-icons/skill4516.png",
+          "/assets/l2-icons/skill4517.png",
+          "/assets/l2-icons/skill4518.png",
+          "/assets/l2-icons/skill4519.png",
+          "/assets/l2-icons/skill4520.png",
+          "/assets/l2-icons/skill4521.png",
+          "/assets/l2-icons/skill4523.png",
+          "/assets/l2-icons/skill4524.png",
+          "/assets/l2-icons/skill4525.png",
+          "/assets/l2-icons/skill4526.png",
+          "/assets/l2-icons/skill4527.png",
+          "/assets/l2-icons/skill4528.png",
+          "/assets/l2-icons/skill4529.png",
+          "/assets/l2-icons/skill4530.png",
+          "/assets/l2-icons/skill4531.png",
+          "/assets/l2-icons/skill4532.png",
+          "/assets/l2-icons/skill4542.png",
+          "/assets/l2-icons/skill4543.png",
+          "/assets/l2-icons/skill4544.png",
+          "/assets/l2-icons/skill4545.png",
+          "/assets/l2-icons/skill4546.png",
+          "/assets/l2-icons/skill4548.png",
+          "/assets/l2-icons/skill4549.png",
+          "/assets/l2-icons/skill4550.png",
+          "/assets/l2-icons/skill4555.png",
+          "/assets/l2-icons/skill4556.png",
+          "/assets/l2-icons/skill4557.png",
+          "/assets/l2-icons/skill4558.png",
+          "/assets/l2-icons/skill4559.png",
+          "/assets/l2-icons/skill4560.png",
+          "/assets/l2-icons/skill4561.png",
+          "/assets/l2-icons/skill4562.png",
+          "/assets/l2-icons/skill4563.png",
+          "/assets/l2-icons/skill4564.png",
+          "/assets/l2-icons/skill4565.png",
+          "/assets/l2-icons/skill4566.png",
+          "/assets/l2-icons/skill4567.png",
+          "/assets/l2-icons/skill4568.png",
+          "/assets/l2-icons/skill4569.png",
+          "/assets/l2-icons/skill4570.png",
+          "/assets/l2-icons/skill4571.png",
+          "/assets/l2-icons/skill4572.png",
+          "/assets/l2-icons/skill4573.png",
+          "/assets/l2-icons/skill4574.png",
+          "/assets/l2-icons/skill4575.png",
+          "/assets/l2-icons/skill4576.png",
+          "/assets/l2-icons/skill4585.png",
+          "/assets/l2-icons/skill4588.png",
+          "/assets/l2-icons/skill4595.png",
+          "/assets/l2-icons/skill4601.png",
+          "/assets/l2-icons/skill4607.png",
+          "/assets/l2-icons/skill4608.png",
+          "/assets/l2-icons/skill4609.png",
+          "/assets/l2-icons/skill4610.png",
+          "/assets/l2-icons/skill4611.png",
+          "/assets/l2-icons/skill4612.png",
+          "/assets/l2-icons/skill4613.png",
+          "/assets/l2-icons/skill4614.png",
+          "/assets/l2-icons/skill4616.png",
+          "/assets/l2-icons/skill4617.png",
+          "/assets/l2-icons/skill4618.png",
+          "/assets/l2-icons/skill4619.png",
+          "/assets/l2-icons/skill4621.png",
+          "/assets/l2-icons/skill4622.png",
+          "/assets/l2-icons/skill4623.png",
+          "/assets/l2-icons/skill4626.png",
+          "/assets/l2-icons/skill4627.png",
+          "/assets/l2-icons/skill4628.png",
+          "/assets/l2-icons/skill4629.png",
+          "/assets/l2-icons/skill4630.png",
+          "/assets/l2-icons/skill4631.png",
+          "/assets/l2-icons/skill4632.png",
+          "/assets/l2-icons/skill4633.png",
+          "/assets/l2-icons/skill4634.png",
+          "/assets/l2-icons/skill4635.png",
+          "/assets/l2-icons/skill4636.png",
+          "/assets/l2-icons/skill4637.png",
+          "/assets/l2-icons/skill4638.png",
+          "/assets/l2-icons/skill4639.png",
+          "/assets/l2-icons/skill4641.png",
+          "/assets/l2-icons/skill4642.png",
+          "/assets/l2-icons/skill4644.png",
+          "/assets/l2-icons/skill4645.png",
+          "/assets/l2-icons/skill4646.png",
+          "/assets/l2-icons/skill4647.png",
+          "/assets/l2-icons/skill4648.png",
+          "/assets/l2-icons/skill4650.png",
+          "/assets/l2-icons/skill4651.png",
+          "/assets/l2-icons/skill4652.png",
+          "/assets/l2-icons/skill4653.png",
+          "/assets/l2-icons/skill4654.png",
+          "/assets/l2-icons/skill4655.png",
+          "/assets/l2-icons/skill4656.png",
+          "/assets/l2-icons/skill4663.png",
+          "/assets/l2-icons/skill4664.png",
+          "/assets/l2-icons/skill4665.png",
+          "/assets/l2-icons/skill4666.png",
+          "/assets/l2-icons/skill4667.png",
+          "/assets/l2-icons/skill4668.png",
+          "/assets/l2-icons/skill4669.png",
+          "/assets/l2-icons/skill4672.png",
+          "/assets/l2-icons/skill4673.png",
+          "/assets/l2-icons/skill4674.png",
+          "/assets/l2-icons/skill4675.png",
+          "/assets/l2-icons/skill4676.png",
+          "/assets/l2-icons/skill4677.png",
+          "/assets/l2-icons/skill4678.png",
+          "/assets/l2-icons/skill4679.png",
+          "/assets/l2-icons/skill4680.png",
+          "/assets/l2-icons/skill4681.png",
+          "/assets/l2-icons/skill4682.png",
+          "/assets/l2-icons/skill4685.png",
+          "/assets/l2-icons/skill4686.png",
+          "/assets/l2-icons/skill4687.png",
+          "/assets/l2-icons/skill4690.png",
+          "/assets/l2-icons/skill4691.png",
+          "/assets/l2-icons/skill4692.png",
+          "/assets/l2-icons/skill4693.png",
+          "/assets/l2-icons/skill4694.png",
+          "/assets/l2-icons/skill4695.png",
+          "/assets/l2-icons/skill4696.png",
+          "/assets/l2-icons/skill4697.png",
+          "/assets/l2-icons/skill4698.png",
+          "/assets/l2-icons/skill4701.png",
+          "/assets/l2-icons/skill4704.png",
+          "/assets/l2-icons/skill4707.png",
+          "/assets/l2-icons/skill4709.png",
+          "/assets/l2-icons/skill4719.png",
+          "/assets/l2-icons/skill4720.png",
+          "/assets/l2-icons/skill4721.png",
+          "/assets/l2-icons/skill4722.png",
+          "/assets/l2-icons/skill4723.png",
+          "/assets/l2-icons/skill4729.png",
+          "/assets/l2-icons/skill4730.png",
+          "/assets/l2-icons/skill4731.png",
+          "/assets/l2-icons/skill4732.png",
+          "/assets/l2-icons/skill4733.png",
+          "/assets/l2-icons/skill4734.png",
+          "/assets/l2-icons/skill4735.png",
+          "/assets/l2-icons/skill4736.png",
+          "/assets/l2-icons/skill4737.png",
+          "/assets/l2-icons/skill4738.png",
+          "/assets/l2-icons/skill4739.png",
+          "/assets/l2-icons/skill4740.png",
+          "/assets/l2-icons/skill4741.png",
+          "/assets/l2-icons/skill4742.png",
+          "/assets/l2-icons/skill4743.png",
+          "/assets/l2-icons/skill4749.png",
+          "/assets/l2-icons/skill4750.png",
+          "/assets/l2-icons/skill4751.png",
+          "/assets/l2-icons/skill4752.png",
+          "/assets/l2-icons/skill4753.png",
+          "/assets/l2-icons/skill4754.png",
+          "/assets/l2-icons/skill4755.png",
+          "/assets/l2-icons/skill4756.png",
+          "/assets/l2-icons/skill4757.png",
+          "/assets/l2-icons/skill4758.png",
+          "/assets/l2-icons/skill4764.png",
+          "/assets/l2-icons/skill4765.png",
+          "/assets/l2-icons/skill4766.png",
+          "/assets/l2-icons/skill4767.png",
+          "/assets/l2-icons/skill4768.png",
+          "/assets/l2-icons/skill4774.png",
+          "/assets/l2-icons/skill4775.png",
+          "/assets/l2-icons/skill4776.png",
+          "/assets/l2-icons/skill4777.png",
+          "/assets/l2-icons/skill4778.png",
+          "/assets/l2-icons/skill4779.png",
+          "/assets/l2-icons/skill4780.png",
+          "/assets/l2-icons/skill4781.png",
+          "/assets/l2-icons/skill4782.png",
+          "/assets/l2-icons/skill4783.png",
+          "/assets/l2-icons/skill4784.png",
+          "/assets/l2-icons/skill4785.png",
+          "/assets/l2-icons/skill4786.png",
+          "/assets/l2-icons/skill4787.png",
+          "/assets/l2-icons/skill4788.png",
+          "/assets/l2-icons/skill4789.png",
+          "/assets/l2-icons/skill4989.png",
+          "/assets/l2-icons/skill4990.png",
+          "/assets/l2-icons/skill4991.png",
+          "/assets/l2-icons/skill4992.png",
+          "/assets/l2-icons/skill4993.png",
+          "/assets/l2-icons/skill4994.png",
+          "/assets/l2-icons/skill4995.png",
+          "/assets/l2-icons/skill4996.png",
+          "/assets/l2-icons/skill4997.png",
+          "/assets/l2-icons/skill4998.png",
+          "/assets/l2-icons/skill4999.png",
+          "/assets/l2-icons/skill5002.png",
+          "/assets/l2-icons/skill5003.png",
+          "/assets/l2-icons/skill5005.png",
+          "/assets/l2-icons/skill5006.png",
+          "/assets/l2-icons/skill5007.png",
+          "/assets/l2-icons/skill5008.png",
+          "/assets/l2-icons/skill5009.png",
+          "/assets/l2-icons/skill5010.png",
+          "/assets/l2-icons/skill5011.png",
+          "/assets/l2-icons/skill5013.png",
+          "/assets/l2-icons/skill5014.png",
+          "/assets/l2-icons/skill5015.png",
+          "/assets/l2-icons/skill5017.png",
+          "/assets/l2-icons/skill5018.png",
+          "/assets/l2-icons/skill5019.png",
+          "/assets/l2-icons/skill5020.png",
+          "/assets/l2-icons/skill5038.png",
+          "/assets/l2-icons/skill5039.png",
+          "/assets/l2-icons/skill5040.png",
+          "/assets/l2-icons/skill5042.png",
+          "/assets/l2-icons/skill5043.png",
+          "/assets/l2-icons/skill5044.png",
+          "/assets/l2-icons/skill5045.png",
+          "/assets/l2-icons/skill5046.png",
+          "/assets/l2-icons/skill5047.png",
+          "/assets/l2-icons/skill5048.png",
+          "/assets/l2-icons/skill5049.png",
+          "/assets/l2-icons/skill5050.png",
+          "/assets/l2-icons/skill5051.png",
+          "/assets/l2-icons/skill5052.png",
+          "/assets/l2-icons/skill5053.png",
+          "/assets/l2-icons/skill5054.png",
+          "/assets/l2-icons/skill5055.png",
+          "/assets/l2-icons/skill5056.png",
+          "/assets/l2-icons/skill5057.png",
+          "/assets/l2-icons/skill5058.png",
+          "/assets/l2-icons/skill5059.png",
+          "/assets/l2-icons/skill5060.png",
+          "/assets/l2-icons/skill5061.png",
+          "/assets/l2-icons/skill5062.png",
+          "/assets/l2-icons/skill5063.png",
+          "/assets/l2-icons/skill5064.png",
+          "/assets/l2-icons/skill5065.png",
+          "/assets/l2-icons/skill5066.png",
+          "/assets/l2-icons/skill5067.png",
+          "/assets/l2-icons/skill5072.png",
+          "/assets/l2-icons/skill5073.png",
+          "/assets/l2-icons/skill5076.png",
+          "/assets/l2-icons/skill5077.png",
+          "/assets/l2-icons/skill5078.png",
+          "/assets/l2-icons/skill5082.png",
+          "/assets/l2-icons/skill5084.png",
+          "/assets/l2-icons/skill5087.png",
+          "/assets/l2-icons/skill5088.png",
+          "/assets/l2-icons/skill5089.png",
+          "/assets/l2-icons/skill5090.png",
+          "/assets/l2-icons/skill5091.png",
+          "/assets/l2-icons/skill5098.png",
+          "/assets/l2-icons/skill5099.png",
+          "/assets/l2-icons/skill5100.png",
+          "/assets/l2-icons/skill5101.png",
+          "/assets/l2-icons/skill5102.png",
+          "/assets/l2-icons/skill5103.png",
+          "/assets/l2-icons/skill5106.png",
+          "/assets/l2-icons/skill5107.png",
+          "/assets/l2-icons/skill5108.png",
+          "/assets/l2-icons/skill5109.png",
+          "/assets/l2-icons/skill5110.png",
+          "/assets/l2-icons/skill5111.png",
+          "/assets/l2-icons/skill5113.png",
+          "/assets/l2-icons/skill5118.png",
+          "/assets/l2-icons/skill5121.png",
+          "/assets/l2-icons/skill5122.png",
+          "/assets/l2-icons/skill5124.png",
+          "/assets/l2-icons/skill5130.png",
+          "/assets/l2-icons/skill5131.png",
+          "/assets/l2-icons/skill5132.png",
+          "/assets/l2-icons/skill5133.png",
+          "/assets/l2-icons/skill5134.png",
+          "/assets/l2-icons/skill5135.png",
+          "/assets/l2-icons/skill5136.png",
+          "/assets/l2-icons/skill5139.png",
+          "/assets/l2-icons/skill5141.png",
+          "/assets/l2-icons/skill5142.png",
+          "/assets/l2-icons/skill5143.png",
+          "/assets/l2-icons/skill5144.png",
+          "/assets/l2-icons/skill5184.png",
+          "/assets/l2-icons/skill5185.png",
+          "/assets/l2-icons/skill5202.png",
+          "/assets/l2-icons/skill5203.png",
+          "/assets/l2-icons/skill5204.png",
+          "/assets/l2-icons/skill5205.png",
+          "/assets/l2-icons/skill5218.png",
+          "/assets/l2-icons/skill5219.png",
+          "/assets/l2-icons/skill5220.png"
+        ]
+      },
+      {
+        "sha256": "39861298479d670e6574aa885d2b1f80afa09752285b1b274bd8c05d8132d9c1",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill1422.png",
+          "/assets/l2-icons/skill5145.png"
+        ]
+      },
+      {
+        "sha256": "1af3afff517d9b633d20325ad4c9b1b79f4c42df2f280bb4d23f102162a605ae",
+        "count": 11,
+        "files": [
+          "/assets/l2-icons/skill3007.png",
+          "/assets/l2-icons/skill3008.png",
+          "/assets/l2-icons/skill3046.png",
+          "/assets/l2-icons/skill3064.png",
+          "/assets/l2-icons/skill3065.png",
+          "/assets/l2-icons/skill3573.png",
+          "/assets/l2-icons/skill3602.png",
+          "/assets/l2-icons/skill4358.png",
+          "/assets/l2-icons/skill4403.png",
+          "/assets/l2-icons/skill4539.png",
+          "/assets/l2-icons/skill5191.png"
+        ]
+      },
+      {
+        "sha256": "ea91fca1fbe3f140937a2889bac8c46e2d96db90cf897f25fd250685c9a58add",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill3012.png",
+          "/assets/l2-icons/skill3026.png",
+          "/assets/l2-icons/skill3057.png",
+          "/assets/l2-icons/skill3058.png",
+          "/assets/l2-icons/skill3600.png",
+          "/assets/l2-icons/skill4099.png",
+          "/assets/l2-icons/skill4352.png",
+          "/assets/l2-icons/skill4397.png"
+        ]
+      },
+      {
+        "sha256": "fd031bfc1a97c8b2a37ec76fe3f1acdf94ede3ad995081a0abd2d39f0d429983",
+        "count": 33,
+        "files": [
+          "/assets/l2-icons/skill3016.png",
+          "/assets/l2-icons/skill3070.png",
+          "/assets/l2-icons/skill3571.png",
+          "/assets/l2-icons/skill3588.png",
+          "/assets/l2-icons/skill4072.png",
+          "/assets/l2-icons/skill4073.png",
+          "/assets/l2-icons/skill4169.png",
+          "/assets/l2-icons/skill4172.png",
+          "/assets/l2-icons/skill4180.png",
+          "/assets/l2-icons/skill4584.png",
+          "/assets/l2-icons/skill4600.png",
+          "/assets/l2-icons/skill4670.png",
+          "/assets/l2-icons/skill4708.png",
+          "/assets/l2-icons/skill4710.png",
+          "/assets/l2-icons/skill4724.png",
+          "/assets/l2-icons/skill4725.png",
+          "/assets/l2-icons/skill4726.png",
+          "/assets/l2-icons/skill4727.png",
+          "/assets/l2-icons/skill4728.png",
+          "/assets/l2-icons/skill4744.png",
+          "/assets/l2-icons/skill4745.png",
+          "/assets/l2-icons/skill4746.png",
+          "/assets/l2-icons/skill4747.png",
+          "/assets/l2-icons/skill4748.png",
+          "/assets/l2-icons/skill5004.png",
+          "/assets/l2-icons/skill5079.png",
+          "/assets/l2-icons/skill5080.png",
+          "/assets/l2-icons/skill5112.png",
+          "/assets/l2-icons/skill5115.png",
+          "/assets/l2-icons/skill5117.png",
+          "/assets/l2-icons/skill5120.png",
+          "/assets/l2-icons/skill5138.png",
+          "/assets/l2-icons/skill5183.png"
+        ]
+      },
+      {
+        "sha256": "c60eeae189373d16bc9b82677f71af10c5fca1f77728bc15ced6de20346d5a6b",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill3024.png",
+          "/assets/l2-icons/skill3040.png",
+          "/assets/l2-icons/skill3041.png",
+          "/assets/l2-icons/skill3061.png",
+          "/assets/l2-icons/skill3062.png",
+          "/assets/l2-icons/skill4052.png",
+          "/assets/l2-icons/skill4182.png",
+          "/assets/l2-icons/skill4198.png"
+        ]
+      },
+      {
+        "sha256": "92db94b29afadc11359649cbc26ba6c5b9a928368535ec90617461604c62b8b5",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill3047.png",
+          "/assets/l2-icons/skill5193.png",
+          "/assets/l2-icons/skill5215.png"
+        ]
+      },
+      {
+        "sha256": "6d771faacb3ef0a52ed2a8778a085a176043827463d207fedbc6c12e9f944059",
+        "count": 11,
+        "files": [
+          "/assets/l2-icons/skill3072.png",
+          "/assets/l2-icons/skill3073.png",
+          "/assets/l2-icons/skill3076.png",
+          "/assets/l2-icons/skill3077.png",
+          "/assets/l2-icons/skill3575.png",
+          "/assets/l2-icons/skill4264.png",
+          "/assets/l2-icons/skill4331.png",
+          "/assets/l2-icons/skill4356.png",
+          "/assets/l2-icons/skill4401.png",
+          "/assets/l2-icons/skill5194.png",
+          "/assets/l2-icons/skill5217.png"
+        ]
+      },
+      {
+        "sha256": "c5195c3235524753e58fccc5e311340b034bb55dd2690158eff29bb1a6c464ac",
+        "count": 5,
+        "files": [
+          "/assets/l2-icons/skill3074.png",
+          "/assets/l2-icons/skill3078.png",
+          "/assets/l2-icons/skill4098.png",
+          "/assets/l2-icons/skill4215.png",
+          "/assets/l2-icons/skill4482.png"
+        ]
+      },
+      {
+        "sha256": "937ef26600f535673c5d68effbe83077a364c0c991ddbd6468d74da3bee418ab",
+        "count": 13,
+        "files": [
+          "/assets/l2-icons/skill3075.png",
+          "/assets/l2-icons/skill3079.png",
+          "/assets/l2-icons/skill4063.png",
+          "/assets/l2-icons/skill4064.png",
+          "/assets/l2-icons/skill4117.png",
+          "/assets/l2-icons/skill4118.png",
+          "/assets/l2-icons/skill4131.png",
+          "/assets/l2-icons/skill4164.png",
+          "/assets/l2-icons/skill4189.png",
+          "/assets/l2-icons/skill4205.png",
+          "/assets/l2-icons/skill4206.png",
+          "/assets/l2-icons/skill4319.png",
+          "/assets/l2-icons/skill4620.png"
+        ]
+      },
+      {
+        "sha256": "7353d5b8b013fcb7b056e283516afc6ce412ade58bf4b7e29221f1b90896ee9b",
+        "count": 80,
+        "files": [
+          "/assets/l2-icons/skill3082.png",
+          "/assets/l2-icons/skill3083.png",
+          "/assets/l2-icons/skill3084.png",
+          "/assets/l2-icons/skill3085.png",
+          "/assets/l2-icons/skill3086.png",
+          "/assets/l2-icons/skill3087.png",
+          "/assets/l2-icons/skill3088.png",
+          "/assets/l2-icons/skill3089.png",
+          "/assets/l2-icons/skill3091.png",
+          "/assets/l2-icons/skill3093.png",
+          "/assets/l2-icons/skill3095.png",
+          "/assets/l2-icons/skill3096.png",
+          "/assets/l2-icons/skill3097.png",
+          "/assets/l2-icons/skill3098.png",
+          "/assets/l2-icons/skill3099.png",
+          "/assets/l2-icons/skill3100.png",
+          "/assets/l2-icons/skill3101.png",
+          "/assets/l2-icons/skill3102.png",
+          "/assets/l2-icons/skill3104.png",
+          "/assets/l2-icons/skill3106.png",
+          "/assets/l2-icons/skill3110.png",
+          "/assets/l2-icons/skill3111.png",
+          "/assets/l2-icons/skill3112.png",
+          "/assets/l2-icons/skill3113.png",
+          "/assets/l2-icons/skill3114.png",
+          "/assets/l2-icons/skill3115.png",
+          "/assets/l2-icons/skill3116.png",
+          "/assets/l2-icons/skill3117.png",
+          "/assets/l2-icons/skill3119.png",
+          "/assets/l2-icons/skill3121.png",
+          "/assets/l2-icons/skill3207.png",
+          "/assets/l2-icons/skill3209.png",
+          "/assets/l2-icons/skill3210.png",
+          "/assets/l2-icons/skill3212.png",
+          "/assets/l2-icons/skill3213.png",
+          "/assets/l2-icons/skill3215.png",
+          "/assets/l2-icons/skill3218.png",
+          "/assets/l2-icons/skill3219.png",
+          "/assets/l2-icons/skill3222.png",
+          "/assets/l2-icons/skill3223.png",
+          "/assets/l2-icons/skill3224.png",
+          "/assets/l2-icons/skill3226.png",
+          "/assets/l2-icons/skill3227.png",
+          "/assets/l2-icons/skill3228.png",
+          "/assets/l2-icons/skill3229.png",
+          "/assets/l2-icons/skill3230.png",
+          "/assets/l2-icons/skill3231.png",
+          "/assets/l2-icons/skill3232.png",
+          "/assets/l2-icons/skill3234.png",
+          "/assets/l2-icons/skill3236.png",
+          "/assets/l2-icons/skill5146.png",
+          "/assets/l2-icons/skill5147.png",
+          "/assets/l2-icons/skill5148.png",
+          "/assets/l2-icons/skill5149.png",
+          "/assets/l2-icons/skill5150.png",
+          "/assets/l2-icons/skill5151.png",
+          "/assets/l2-icons/skill5152.png",
+          "/assets/l2-icons/skill5153.png",
+          "/assets/l2-icons/skill5154.png",
+          "/assets/l2-icons/skill5156.png",
+          "/assets/l2-icons/skill5157.png",
+          "/assets/l2-icons/skill5158.png",
+          "/assets/l2-icons/skill5159.png",
+          "/assets/l2-icons/skill5160.png",
+          "/assets/l2-icons/skill5162.png",
+          "/assets/l2-icons/skill5163.png",
+          "/assets/l2-icons/skill5164.png",
+          "/assets/l2-icons/skill5165.png",
+          "/assets/l2-icons/skill5166.png",
+          "/assets/l2-icons/skill5167.png",
+          "/assets/l2-icons/skill5168.png",
+          "/assets/l2-icons/skill5169.png",
+          "/assets/l2-icons/skill5170.png",
+          "/assets/l2-icons/skill5171.png",
+          "/assets/l2-icons/skill5172.png",
+          "/assets/l2-icons/skill5173.png",
+          "/assets/l2-icons/skill5174.png",
+          "/assets/l2-icons/skill5175.png",
+          "/assets/l2-icons/skill5176.png",
+          "/assets/l2-icons/skill5177.png"
+        ]
+      },
+      {
+        "sha256": "29f39626488359432b069f9afc3b7086f6b1b0bd984d4e09aa33cb5aaa5bee8f",
+        "count": 61,
+        "files": [
+          "/assets/l2-icons/skill3126.png",
+          "/assets/l2-icons/skill3127.png",
+          "/assets/l2-icons/skill3129.png",
+          "/assets/l2-icons/skill3130.png",
+          "/assets/l2-icons/skill3132.png",
+          "/assets/l2-icons/skill3135.png",
+          "/assets/l2-icons/skill3136.png",
+          "/assets/l2-icons/skill3138.png",
+          "/assets/l2-icons/skill3140.png",
+          "/assets/l2-icons/skill3142.png",
+          "/assets/l2-icons/skill3143.png",
+          "/assets/l2-icons/skill3145.png",
+          "/assets/l2-icons/skill3146.png",
+          "/assets/l2-icons/skill3147.png",
+          "/assets/l2-icons/skill3148.png",
+          "/assets/l2-icons/skill3151.png",
+          "/assets/l2-icons/skill3152.png",
+          "/assets/l2-icons/skill3153.png",
+          "/assets/l2-icons/skill3154.png",
+          "/assets/l2-icons/skill3155.png",
+          "/assets/l2-icons/skill3157.png",
+          "/assets/l2-icons/skill3159.png",
+          "/assets/l2-icons/skill3160.png",
+          "/assets/l2-icons/skill3161.png",
+          "/assets/l2-icons/skill3162.png",
+          "/assets/l2-icons/skill3163.png",
+          "/assets/l2-icons/skill3165.png",
+          "/assets/l2-icons/skill3167.png",
+          "/assets/l2-icons/skill3168.png",
+          "/assets/l2-icons/skill3169.png",
+          "/assets/l2-icons/skill3170.png",
+          "/assets/l2-icons/skill3171.png",
+          "/assets/l2-icons/skill3173.png",
+          "/assets/l2-icons/skill3174.png",
+          "/assets/l2-icons/skill3175.png",
+          "/assets/l2-icons/skill3176.png",
+          "/assets/l2-icons/skill3177.png",
+          "/assets/l2-icons/skill3178.png",
+          "/assets/l2-icons/skill3180.png",
+          "/assets/l2-icons/skill3181.png",
+          "/assets/l2-icons/skill3182.png",
+          "/assets/l2-icons/skill3183.png",
+          "/assets/l2-icons/skill3184.png",
+          "/assets/l2-icons/skill3185.png",
+          "/assets/l2-icons/skill3187.png",
+          "/assets/l2-icons/skill3188.png",
+          "/assets/l2-icons/skill3189.png",
+          "/assets/l2-icons/skill3190.png",
+          "/assets/l2-icons/skill3191.png",
+          "/assets/l2-icons/skill3192.png",
+          "/assets/l2-icons/skill3193.png",
+          "/assets/l2-icons/skill3195.png",
+          "/assets/l2-icons/skill3197.png",
+          "/assets/l2-icons/skill3199.png",
+          "/assets/l2-icons/skill3200.png",
+          "/assets/l2-icons/skill3201.png",
+          "/assets/l2-icons/skill3202.png",
+          "/assets/l2-icons/skill3203.png",
+          "/assets/l2-icons/skill3204.png",
+          "/assets/l2-icons/skill3205.png",
+          "/assets/l2-icons/skill3206.png"
+        ]
+      },
+      {
+        "sha256": "86f270bc4003cb17ad1055da84651556dc459fcb342bcbf8dc9fe3f21f160bbf",
+        "count": 15,
+        "files": [
+          "/assets/l2-icons/skill3239.png",
+          "/assets/l2-icons/skill3240.png",
+          "/assets/l2-icons/skill3244.png",
+          "/assets/l2-icons/skill3245.png",
+          "/assets/l2-icons/skill3246.png",
+          "/assets/l2-icons/skill3248.png",
+          "/assets/l2-icons/skill3249.png",
+          "/assets/l2-icons/skill3250.png",
+          "/assets/l2-icons/skill3251.png",
+          "/assets/l2-icons/skill3252.png",
+          "/assets/l2-icons/skill3254.png",
+          "/assets/l2-icons/skill3255.png",
+          "/assets/l2-icons/skill3256.png",
+          "/assets/l2-icons/skill3257.png",
+          "/assets/l2-icons/skill3259.png"
+        ]
+      },
+      {
+        "sha256": "41c4dc68c96e07c1e963ca8b5f2c7f71b27f4d4450bf81a37e4316f2e9dfb171",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill3260.png",
+          "/assets/l2-icons/skill3261.png",
+          "/assets/l2-icons/skill3262.png"
+        ]
+      },
+      {
+        "sha256": "3dc7a15afc062d8a34b953a01cbe50fa738a87bb635b2f8c620e0571cb201a41",
+        "count": 6,
+        "files": [
+          "/assets/l2-icons/skill3568.png",
+          "/assets/l2-icons/skill4325.png",
+          "/assets/l2-icons/skill4354.png",
+          "/assets/l2-icons/skill4399.png",
+          "/assets/l2-icons/skill5187.png",
+          "/assets/l2-icons/skill5211.png"
+        ]
+      },
+      {
+        "sha256": "751292c7dae323ee3c26d76387d3c7842a0e542bc14e6568d8abf1e30dacd33f",
+        "count": 17,
+        "files": [
+          "/assets/l2-icons/skill3574.png",
+          "/assets/l2-icons/skill4076.png",
+          "/assets/l2-icons/skill4187.png",
+          "/assets/l2-icons/skill4203.png",
+          "/assets/l2-icons/skill4258.png",
+          "/assets/l2-icons/skill4583.png",
+          "/assets/l2-icons/skill4589.png",
+          "/assets/l2-icons/skill4590.png",
+          "/assets/l2-icons/skill4591.png",
+          "/assets/l2-icons/skill4599.png",
+          "/assets/l2-icons/skill4625.png",
+          "/assets/l2-icons/skill4643.png",
+          "/assets/l2-icons/skill5022.png",
+          "/assets/l2-icons/skill5068.png",
+          "/assets/l2-icons/skill5140.png",
+          "/assets/l2-icons/skill5198.png",
+          "/assets/l2-icons/skill5206.png"
+        ]
+      },
+      {
+        "sha256": "f38470d4f3eedf81efce8a76db855aea72c236433061d9feaf9e598b6c06b223",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill3577.png",
+          "/assets/l2-icons/skill4186.png",
+          "/assets/l2-icons/skill4197.png",
+          "/assets/l2-icons/skill4202.png",
+          "/assets/l2-icons/skill4219.png",
+          "/assets/l2-icons/skill4315.png",
+          "/assets/l2-icons/skill5137.png"
+        ]
+      },
+      {
+        "sha256": "3ab755249792560508010b4baa39b2f72a1eb28895ce836c3c4dbb656abbf162",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill4018.png",
+          "/assets/l2-icons/skill4019.png",
+          "/assets/l2-icons/skill4034.png"
+        ]
+      },
+      {
+        "sha256": "2c5c288c458648ec199cadbba762e2b5f9baac86a2367df3951537cab44611e9",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill4053.png",
+          "/assets/l2-icons/skill4183.png",
+          "/assets/l2-icons/skill4199.png",
+          "/assets/l2-icons/skill4551.png",
+          "/assets/l2-icons/skill4552.png",
+          "/assets/l2-icons/skill4553.png",
+          "/assets/l2-icons/skill4554.png"
+        ]
+      },
+      {
+        "sha256": "4fc0fe19775c8c98ee8486a3f43c4824ddb44cacc25f8f060a21ac6e3e963be8",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill4054.png",
+          "/assets/l2-icons/skill4146.png",
+          "/assets/l2-icons/skill4321.png",
+          "/assets/l2-icons/skill4384.png",
+          "/assets/l2-icons/skill4592.png",
+          "/assets/l2-icons/skill4593.png",
+          "/assets/l2-icons/skill4594.png",
+          "/assets/l2-icons/skill5197.png"
+        ]
+      },
+      {
+        "sha256": "a2ca973d86e284d8e7d64996b670f7a9ca3d1bf600d78e898f02c51648ca25da",
+        "count": 9,
+        "files": [
+          "/assets/l2-icons/skill4055.png",
+          "/assets/l2-icons/skill4070.png",
+          "/assets/l2-icons/skill4162.png",
+          "/assets/l2-icons/skill4167.png",
+          "/assets/l2-icons/skill4184.png",
+          "/assets/l2-icons/skill4200.png",
+          "/assets/l2-icons/skill5037.png",
+          "/assets/l2-icons/skill5070.png",
+          "/assets/l2-icons/skill5196.png"
+        ]
+      },
+      {
+        "sha256": "86fc92e2ea8923e78f81dffe0ebe6bf218fefa29d335069a8ba56e87f40374ac",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4082.png",
+          "/assets/l2-icons/skill4243.png"
+        ]
+      },
+      {
+        "sha256": "31add3c3be8b275748fff8fd6aab34c493ddd60f52159b53038012fab8a202b4",
+        "count": 9,
+        "files": [
+          "/assets/l2-icons/skill4088.png",
+          "/assets/l2-icons/skill4149.png",
+          "/assets/l2-icons/skill4188.png",
+          "/assets/l2-icons/skill4204.png",
+          "/assets/l2-icons/skill4579.png",
+          "/assets/l2-icons/skill4596.png",
+          "/assets/l2-icons/skill4597.png",
+          "/assets/l2-icons/skill4598.png",
+          "/assets/l2-icons/skill4615.png"
+        ]
+      },
+      {
+        "sha256": "0cb5912963c35ca6c19c1a67ae36e9ac0be7aefae3e58b18b2c971048fb83285",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill4102.png",
+          "/assets/l2-icons/skill4279.png",
+          "/assets/l2-icons/skill4605.png"
+        ]
+      },
+      {
+        "sha256": "aa3b6db696186a88880178c2761621b8304c320c2965e1140056d7dfd69b00ff",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill4104.png",
+          "/assets/l2-icons/skill4140.png",
+          "/assets/l2-icons/skill4150.png"
+        ]
+      },
+      {
+        "sha256": "2283d4330881ad87698410efa8ba0f3be5e9949dc1fb36ed49c3d76b58c94e1b",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill4119.png",
+          "/assets/l2-icons/skill4577.png",
+          "/assets/l2-icons/skill4586.png"
+        ]
+      },
+      {
+        "sha256": "b9b7873681d4696b78971c343b88d65bffb5be215eda5689e4435720010cb61e",
+        "count": 14,
+        "files": [
+          "/assets/l2-icons/skill4120.png",
+          "/assets/l2-icons/skill4208.png",
+          "/assets/l2-icons/skill4473.png",
+          "/assets/l2-icons/skill4496.png",
+          "/assets/l2-icons/skill4759.png",
+          "/assets/l2-icons/skill4760.png",
+          "/assets/l2-icons/skill4761.png",
+          "/assets/l2-icons/skill4762.png",
+          "/assets/l2-icons/skill4763.png",
+          "/assets/l2-icons/skill4769.png",
+          "/assets/l2-icons/skill4770.png",
+          "/assets/l2-icons/skill4771.png",
+          "/assets/l2-icons/skill4772.png",
+          "/assets/l2-icons/skill4773.png"
+        ]
+      },
+      {
+        "sha256": "c0dfec1a5a11c03886ef2b0e7fa49f728c1148dd9a8157b87da0a73b5977cf36",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill4145.png",
+          "/assets/l2-icons/skill4385.png",
+          "/assets/l2-icons/skill4580.png",
+          "/assets/l2-icons/skill4587.png",
+          "/assets/l2-icons/skill4602.png",
+          "/assets/l2-icons/skill4603.png",
+          "/assets/l2-icons/skill4604.png",
+          "/assets/l2-icons/skill5071.png"
+        ]
+      },
+      {
+        "sha256": "a75eda5f13b6d3b5707509021bd4154b008f76fd1c699c7366e06be51cce9077",
+        "count": 7,
+        "files": [
+          "/assets/l2-icons/skill4148.png",
+          "/assets/l2-icons/skill4259.png",
+          "/assets/l2-icons/skill4320.png",
+          "/assets/l2-icons/skill4386.png",
+          "/assets/l2-icons/skill4582.png",
+          "/assets/l2-icons/skill4606.png",
+          "/assets/l2-icons/skill4649.png"
+        ]
+      },
+      {
+        "sha256": "9e549a419c303e7e00e1e419037e6e62fb1e5b523c2bfb66f4e1dbd0a7892014",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill4153.png",
+          "/assets/l2-icons/skill4196.png",
+          "/assets/l2-icons/skill4249.png"
+        ]
+      },
+      {
+        "sha256": "bfde3ed3ec6f72f6fd7c6f824a7b69bed8fc09aafa43909445f5dc1201443b17",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4185.png",
+          "/assets/l2-icons/skill4201.png"
+        ]
+      },
+      {
+        "sha256": "5bbdbbedcfb3f1effc08bff13de63172482d2d264ed7e8dc4e3f7d31e3051d9f",
+        "count": 4,
+        "files": [
+          "/assets/l2-icons/skill4265.png",
+          "/assets/l2-icons/skill4345.png",
+          "/assets/l2-icons/skill4393.png",
+          "/assets/l2-icons/skill4541.png"
+        ]
+      },
+      {
+        "sha256": "137bfd5e42d355bcff1f4415a1d81fc2083226b67e5944a9cf3b214e30599aa7",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4275.png",
+          "/assets/l2-icons/skill4467.png"
+        ]
+      },
+      {
+        "sha256": "a0cc06721ba50efbb0e26856871932e4c751636257c31dd30a02c7c034b16969",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4280.png",
+          "/assets/l2-icons/skill4463.png"
+        ]
+      },
+      {
+        "sha256": "c549d4e9ccce651f7ff90b87b60e69a37794c405f7f163986dd34bf46c0d5306",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4281.png",
+          "/assets/l2-icons/skill4464.png"
+        ]
+      },
+      {
+        "sha256": "cf35038fd763454d9b176e7117105f139b31305d953578a8806363adae1d4a49",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4282.png",
+          "/assets/l2-icons/skill4465.png"
+        ]
+      },
+      {
+        "sha256": "2768736080ca9f74872bc3b68d2e7bf618dff996a36ef04f632dbdf29891e0bc",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4301.png",
+          "/assets/mechanics-media/skill4301-2768736080.png"
+        ]
+      },
+      {
+        "sha256": "631f9e182f26570d986566572bc23f377b5c67ed16338dc7c3176c9639f0c6ff",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4335.png",
+          "/assets/l2-icons/skill5021.png"
+        ]
+      },
+      {
+        "sha256": "f4b89f1fc9fbc1f3cb9ff371f995e561b7f59a87275249a948173b6f69674ff8",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4336.png",
+          "/assets/l2-icons/skill4466.png"
+        ]
+      },
+      {
+        "sha256": "495815459600bd55108a2bd1902ed716ac9af29e620cdfa91ddf6b4621b18cb3",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4360.png",
+          "/assets/l2-icons/skill4405.png"
+        ]
+      },
+      {
+        "sha256": "272679bd56aa204f4150becfd20789092267fb831ae74ff7055ff0098627c4b0",
+        "count": 8,
+        "files": [
+          "/assets/l2-icons/skill4483.png",
+          "/assets/l2-icons/skill4581.png",
+          "/assets/l2-icons/skill4657.png",
+          "/assets/l2-icons/skill4658.png",
+          "/assets/l2-icons/skill4659.png",
+          "/assets/l2-icons/skill5023.png",
+          "/assets/l2-icons/skill5114.png",
+          "/assets/l2-icons/skill5116.png"
+        ]
+      },
+      {
+        "sha256": "89c0d8e4a8c14c59c23faa5e108bce43edcf7d74535e845d6e499c1c20ed94ce",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4515.png",
+          "/assets/l2-icons/skill4578.png"
+        ]
+      },
+      {
+        "sha256": "67e4375adad16ea36c606134b488bac1e59f37e75bfe85aa2aa1a7826546ae26",
+        "count": 4,
+        "files": [
+          "/assets/l2-icons/skill4640.png",
+          "/assets/l2-icons/skill4660.png",
+          "/assets/l2-icons/skill4661.png",
+          "/assets/l2-icons/skill4662.png"
+        ]
+      },
+      {
+        "sha256": "4e96a84f3e97f3cc1db17134b69730429530302254d9bcaf4cb1e9d0953e8534",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4683.png",
+          "/assets/l2-icons/skill4684.png"
+        ]
+      },
+      {
+        "sha256": "3ae5e9252e5a8c773ed6a5bc8f120357dc579d074795d56f5cb2b2f603d8b50d",
+        "count": 2,
+        "files": [
+          "/assets/l2-icons/skill4713.png",
+          "/assets/l2-icons/skill4718.png"
+        ]
+      },
+      {
+        "sha256": "67c61d86f9a2430925321511f7ac41070395bbc90f709cbcbf7c2fc94dffca3a",
+        "count": 3,
+        "files": [
+          "/assets/l2-icons/skill5024.png",
+          "/assets/l2-icons/skill5069.png",
+          "/assets/l2-icons/skill5207.png"
+        ]
+      },
+      {
+        "sha256": "9bf9230a0f72351eda530b5e32286e47427e1faffe406394c8b42efaa2406cdf",
         "count": 2,
         "files": [
           "/assets/mechanics-media/fallen-orc-b57b58ad87.jpg",
@@ -54,7 +3968,7 @@
         ]
       },
       {
-        "sha256": "7435d4a54036116ddd7d9998d65c998c2998cb263641a7d9d730abbe8fa8461e",
+        "sha256": "431c0e0d7d3d5786ff3a17355cd44791d5e93a3c4167c3d7365be51b8ede2639",
         "count": 2,
         "files": [
           "/assets/mechanics-media/grave-robber-fighter-7435d4a540.jpg",
@@ -62,7 +3976,7 @@
         ]
       },
       {
-        "sha256": "5dad9c9386f3a126d5e9475f132988d164b59f8a3ed24507a4724379f13fc6f4",
+        "sha256": "af32e7568a45391d3478a78ab5f41bd2a6aeabe2d9a97a54768445095075d4c1",
         "count": 2,
         "files": [
           "/assets/mechanics-media/grave-robber-ranger-5dad9c9386.jpg",
@@ -70,7 +3984,7 @@
         ]
       },
       {
-        "sha256": "073fde6977dbb1db0adbfa6682be69da60f0287de781c2892ca184892efde74a",
+        "sha256": "c5949c1476ddeda8d0e3a6fdeeff57c4ad04d1f8778bee07cbbd86ac5a66fd25",
         "count": 2,
         "files": [
           "/assets/mechanics-media/malruk-succubus-073fde6977.jpg",
@@ -86,7 +4000,7 @@
         ]
       },
       {
-        "sha256": "9ac66f202c83f0ceb1db82c44c14f9162b66e231007761cf6fc42a1253ffd6fb",
+        "sha256": "2d36135559b4758edd278b1533bf037d8531f73b5725c2c8167de3b069bbf2e7",
         "count": 2,
         "files": [
           "/assets/mechanics-media/varka-silenos-recruit-9ac66f202c.jpg",
@@ -118,6 +4032,48 @@
         ]
       },
       {
+        "sha256": "0e0a4e10231498f7b9faae362e7786005501b1cd61cc14aa8ec70443dc8e446f",
+        "count": 4,
+        "files": [
+          "/assets/npcs/32045.webp",
+          "/assets/npcs/32119.webp",
+          "/assets/npcs/32120.webp",
+          "/assets/npcs/32121.webp"
+        ]
+      },
+      {
+        "sha256": "c7beeddb344cb362133f9889bbb9ca1b37463f6b672c58903bd89f5b720cc9b9",
+        "count": 2,
+        "files": [
+          "/assets/renders-3d/thumb-framed/6373.webp",
+          "/assets/renders-3d/_framing-preview/6373.webp"
+        ]
+      },
+      {
+        "sha256": "1a7723ed3067846a4ca27f90f1b396cd30d45052bd8496fa5b18faa8dbb8d6fe",
+        "count": 2,
+        "files": [
+          "/assets/renders-3d/thumb-framed/6379.webp",
+          "/assets/renders-3d/_framing-preview/6379.webp"
+        ]
+      },
+      {
+        "sha256": "da5c017cb86b63b27a34cf61510ff0c3ff2d59149b607ec2422638a2cc54a5c1",
+        "count": 2,
+        "files": [
+          "/assets/renders-3d/thumb-framed/6383.webp",
+          "/assets/renders-3d/_framing-preview/6383.webp"
+        ]
+      },
+      {
+        "sha256": "a385e233f2782ad5a3d6e21599fe5c68fabf4cf6fb7f04b58fd58e59c180ad96",
+        "count": 2,
+        "files": [
+          "/assets/renders-3d/thumb-framed/7869.webp",
+          "/assets/renders-3d/_framing-preview/7869.webp"
+        ]
+      },
+      {
         "sha256": "29553d746c7dda1d13d53ae212479d141082bb9b081df85bc6e716ebc6a988c6",
         "count": 2,
         "files": [
@@ -131,10 +4087,24 @@
     "checkedReferences": 276,
     "missingAssets": []
   },
-  "runtimeExternalViolations": [],
+  "runtimeExternalViolations": [
+    {
+      "file": "src/components/ShareEmbedModal.tsx",
+      "type": "external-iframe"
+    },
+    {
+      "file": "src/lib/shareEmbedEngine.ts",
+      "type": "external-iframe"
+    }
+  ],
   "database": {
     "exists": true,
-    "brokenLinks": [],
+    "brokenLinks": [
+      "FK violation in community_votes row 1 -> users",
+      "FK violation in community_votes row 1 -> community_comments",
+      "FK violation in community_votes row 2 -> users",
+      "FK violation in community_votes row 2 -> community_comments"
+    ],
     "invalidCoordinates": [],
     "orphanSummary": {
       "orphanMonsters": 0,
@@ -165,5 +4135,13 @@
     "dynamicScriptUrls": 0,
     "iframesFound": 0
   },
-  "blockingErrors": []
+  "blockingErrors": [
+    "Arquivo corrompido: /assets/l2-icons/skill4717.png (invalid-png-header)",
+    "Referência externa em runtime: src/components/ShareEmbedModal.tsx (external-iframe)",
+    "Referência externa em runtime: src/lib/shareEmbedEngine.ts (external-iframe)",
+    "FK violation in community_votes row 1 -> users",
+    "FK violation in community_votes row 1 -> community_comments",
+    "FK violation in community_votes row 2 -> users",
+    "FK violation in community_votes row 2 -> community_comments"
+  ]
 }
