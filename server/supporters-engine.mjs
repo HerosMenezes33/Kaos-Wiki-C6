@@ -9,8 +9,8 @@ const ALLOWED_IMAGE_SIGS = [
   { mime: 'image/webp', ext: '.webp', check: (b) => b.length >= 12 && b.subarray(0, 4).toString('ascii') === 'RIFF' && b.subarray(8, 12).toString('ascii') === 'WEBP' },
 ]
 
-const VALID_PLACEMENTS = new Set(['portal_hero', 'portal_mid', 'catalog_top', 'sidebar_rail', 'servers_banner', 'footer_bar'])
-const VALID_FORMATS = new Set(['970x90', '728x90', '160x600', '300x250', '16:9'])
+const VALID_PLACEMENTS = new Set(['portal_hero', 'portal_mid', 'portal2_promo_1', 'portal2_promo_2', 'catalog_top', 'sidebar_rail', 'servers_banner', 'footer_bar'])
+const VALID_FORMATS = new Set(['970x90', '728x90', '468x90', '160x600', '300x250', '16:9'])
 const VALID_RECRUIT = new Set(['open', 'selective', 'closed'])
 
 export function ensureSupportersSchema(db) {

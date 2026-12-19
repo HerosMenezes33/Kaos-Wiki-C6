@@ -24,6 +24,9 @@ export type ModuleId =
   | 'xp-curve'
   | 'skills'
   | 'mechanics'
+  | 'seven-signs'
+  | 'olympiad'
+  | 'clan-hall'
   | 'map'
   | 'graph'
   | 'raids'
@@ -67,6 +70,9 @@ const VALID_MODULES = new Set<ModuleId>([
   'xp-curve',
   'skills',
   'mechanics',
+  'seven-signs',
+  'olympiad',
+  'clan-hall',
   'map',
   'graph',
   'raids',
@@ -117,6 +123,15 @@ export function parseRoute(pathname: string): ParsedRoute {
   if (first === 'contato' || first === 'contact') {
     return { module: 'about', slug: 'colaboracao', pathname: cleanPath }
   }
+  if (first === 'seven-seals' || first === 'seven-sings') {
+    return { module: 'seven-signs', slug: parts[1] || undefined, pathname: cleanPath }
+  }
+  if (first === 'hero' || first === 'olympiad-hero') {
+    return { module: 'olympiad', slug: parts[1] || undefined, pathname: cleanPath }
+  }
+  if (first === 'clan-halls' || first === 'clan-and-clan-hall') {
+    return { module: 'clan-hall', slug: parts[1] || undefined, pathname: cleanPath }
+  }
   if (first === 'embed') {
     return { module: 'embed', slug: parts.slice(1).join('/') || 'portal/overview', pathname: cleanPath }
   }
@@ -148,7 +163,8 @@ export function useRouter() {
 
   const navigate = useCallback((to: string, { replace = false } = {}) => {
     const normalized = to.startsWith('/') ? to : `/${to}`
-    if (window.location.pathname !== normalized) {
+    const currentFull = `${window.location.pathname}${window.location.search}`
+    if (currentFull !== normalized) {
       if (replace) window.history.replaceState(null, '', normalized)
       else window.history.pushState(null, '', normalized)
     }

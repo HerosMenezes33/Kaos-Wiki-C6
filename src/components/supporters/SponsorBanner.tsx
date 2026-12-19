@@ -5,12 +5,14 @@ import { useI18n } from '../../lib/i18nContext'
 export type BannerPlacementId =
   | 'portal_hero'
   | 'portal_mid'
+  | 'portal2_promo_1'
+  | 'portal2_promo_2'
   | 'catalog_top'
   | 'sidebar_rail'
   | 'servers_banner'
   | 'footer_bar'
 
-export type BannerFormatId = '970x90' | '728x90' | '160x600' | '300x250' | '16:9'
+export type BannerFormatId = '970x90' | '728x90' | '468x90' | '160x600' | '300x250' | '16:9'
 
 export interface PublicServerNewsItem {
   title: string

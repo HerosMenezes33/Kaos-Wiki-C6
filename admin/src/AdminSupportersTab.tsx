@@ -438,6 +438,8 @@ export function AdminSupportersTab({ onNotice, onError }: AdminSupportersTabProp
                 <select value={banPlacement} onChange={(e) => setBanPlacement(e.target.value)}>
                   <option value="servers_banner">Apoiadores (/servers)</option>
                   <option value="portal_mid">Portal (intermediário)</option>
+                  <option value="portal2_promo_1">Portal V2 — Banner 01 (468×90)</option>
+                  <option value="portal2_promo_2">Portal V2 — Banner 02 (468×90)</option>
                   <option value="portal_hero">Portal (topo)</option>
                   <option value="catalog_top">Catálogos (topo)</option>
                   <option value="footer_bar">Rodapé Global</option>
@@ -449,6 +451,7 @@ export function AdminSupportersTab({ onNotice, onError }: AdminSupportersTabProp
                 <select value={banFormat} onChange={(e) => setBanFormat(e.target.value)}>
                   <option value="970x90">970×90 (Billboard)</option>
                   <option value="728x90">728×90 (Leaderboard)</option>
+                  <option value="468x90">468×90 (Banner Horizontal L2)</option>
                   <option value="300x250">300×250 (Card)</option>
                   <option value="160x600">160×600 (Lateral)</option>
                   <option value="16:9">16:9 (Responsivo)</option>
@@ -458,9 +461,9 @@ export function AdminSupportersTab({ onNotice, onError }: AdminSupportersTabProp
               <label>Páginas permitidas (* ou /portal,/servers)<input value={banPages} onChange={(e) => setBanPages(e.target.value)} /></label>
               <label>Prioridade<input type="number" value={banPriority} onChange={(e) => setBanPriority(e.target.value)} /></label>
               <label>
-                Imagem do Banner * (Upload PNG/JPG/WebP)
+                Imagem do Banner * (Upload PNG/JPG/WebP/GIF)
                 <input required value={banImage} onChange={(e) => setBanImage(e.target.value)} placeholder="/uploads/supporters/..." />
-                <input type="file" accept="image/png,image/jpeg,image/webp" disabled={uploading} onChange={(e) => uploadImage(e.target.files?.[0], 'banner', setBanImage)} />
+                <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" disabled={uploading} onChange={(e) => uploadImage(e.target.files?.[0], 'banner', setBanImage)} />
               </label>
               {banImage && (
                 <div style={{ gridColumn: '1 / -1' }}>

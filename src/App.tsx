@@ -46,6 +46,9 @@ import {
   type GoogleUserProfile,
 } from './lib/googleAuth'
 import { PortalHome } from './modules/portal/PortalHome'
+import { SEVEN_SIGNS_DATA } from './modules/knowledge/sevenSignsData'
+import { OLYMPIAD_HERO_DATA } from './modules/knowledge/olympiadHeroData'
+import { CLAN_HALL_DATA } from './modules/knowledge/clanHallData'
 import type { AtlasDatabase, Grade, Method, Recipe } from './types'
 import './site-chrome.css'
 
@@ -62,6 +65,7 @@ const FarmAtlas = lazy(() => import('./modules/farm/FarmAtlas').then((m) => ({ d
 const KnowledgeGraph = lazy(() => import('./modules/graph/KnowledgeGraph').then((m) => ({ default: m.KnowledgeGraph })))
 const LuxuryShop = lazy(() => import('./modules/luxury/LuxuryShop').then((m) => ({ default: m.LuxuryShop })))
 const GameMechanicsAtlas = lazy(() => import('./modules/mechanics/GameMechanicsAtlas').then((m) => ({ default: m.GameMechanicsAtlas })))
+const KnowledgePillarPage = lazy(() => import('./modules/knowledge/KnowledgePillarPage').then((m) => ({ default: m.KnowledgePillarPage })))
 const QuestAtlas = lazy(() => import('./modules/quests/QuestAtlas').then((m) => ({ default: m.QuestAtlas })))
 const ServersDirectory = lazy(() => import('./modules/servers/ServersDirectory').then((m) => ({ default: m.ServersDirectory })))
 const ArmorSetsAtlas = lazy(() => import('./modules/sets/ArmorSetsAtlas').then((m) => ({ default: m.ArmorSetsAtlas })))
@@ -165,6 +169,9 @@ const INTENT_NAV_GROUPS: IntentNavGroup[] = [
     id: 'conhecimento',
     label: 'Conhecimento',
     items: [
+      { id: 'seven-signs', label: 'Seven Signs', href: '/seven-signs', desc: 'Ciclos, Dawn/Dusk, Selos, Catacumbas, Necrópoles e Mammon' },
+      { id: 'olympiad', label: 'Olympiad & Hero', href: '/olympiad', desc: 'Noblesse, pontuação, Infinity Weapons e Hero Skills C6' },
+      { id: 'clan-hall', label: 'Clan & Clan Hall', href: '/clan-hall', desc: 'Níveis 0–8, CRP, Academy, 38 leiloados e 6 conquistáveis' },
       { id: 'mechanics', label: 'Mecânicas & Guias', href: '/mechanics', desc: 'Fórmulas C6, guias e calculadoras' },
     ],
   },
@@ -1235,6 +1242,9 @@ export default function App() {
         {route.module === 'xp-curve' && <XpCurveTool onNavigate={navigate} />}
         {route.module === 'skills' && <SkillAtlas selectedSlug={route.slug} onNavigate={navigate} />}
         {route.module === 'mechanics' && <GameMechanicsAtlas selectedSlug={route.slug} onNavigate={navigate} />}
+        {route.module === 'seven-signs' && <KnowledgePillarPage config={SEVEN_SIGNS_DATA} onNavigate={navigate} />}
+        {route.module === 'olympiad' && <KnowledgePillarPage config={OLYMPIAD_HERO_DATA} onNavigate={navigate} />}
+        {route.module === 'clan-hall' && <KnowledgePillarPage config={CLAN_HALL_DATA} onNavigate={navigate} />}
         {route.module === 'map' && <WorldAtlas session={session} selectedSlug={route.slug} onNavigate={navigate} />}
         {route.module === 'graph' && <KnowledgeGraph initialSeed={route.slug} onNavigate={navigate} />}
         {route.module === 'servers' && <ServersDirectory selectedSlug={route.slug} onNavigate={navigate} />}
