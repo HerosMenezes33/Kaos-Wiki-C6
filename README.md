@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://github.com/HerosMenezes33/Kaos-Wiki-C6">
-    <img src="public/assets/brand/png/kaos-logo-full-gold-on-black-512.png" alt="KAOS Logo" width="220" />
+  <a href="https://www.kaoshub.com.br" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/HerosMenezes33/HerosMenezes33/main/assets/cards/card-kaos-atlas-official.jpg" alt="KAOS ATLAS — Game Knowledge & Tools" width="100%" />
   </a>
 </p>
 
-<h1 align="center">KAOS Atlas</h1>
-<p align="center">Base de conhecimento e ferramentas offline para <b>Lineage II Interlude C6</b> — identidade preta e amarela, tecnológica, minimalista e profissional.</p>
+<h1 align="center">KAOS Atlas · Lineage II Interlude C6</h1>
+<p align="center">Enciclopédia interativa e ferramentas para <b>Lineage II Interlude C6</b> — parte do <b>KAOS HUB · Independent Technology Lab</b> (<a href="https://www.kaoshub.com.br">www.kaoshub.com.br</a>).</p>
 
 <p align="center">
   <a><img src="https://img.shields.io/badge/Lineage_II-Interlude_C6-000000?style=for-the-badge&logo=playstation&logoColor=FFD700" alt="Lineage II Interlude C6"></a>
