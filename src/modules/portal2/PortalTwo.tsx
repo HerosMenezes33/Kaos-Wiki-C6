@@ -1,4 +1,14 @@
 ﻿import { useEffect, useMemo, useRef, useState } from 'react'
+import { Swiper, SwiperSlide, type SwiperRef } from 'swiper/react'
+import 'swiper/css'
+import 'swiper/css/pagination'
+import 'swiper/css/navigation'
+import {
+  Navigation,
+  Pagination,
+  Autoplay,
+  EffectFade,
+} from 'swiper/modules'
 import {
   fetchPublicSupporters,
   type PublicSponsorBanner,
@@ -92,12 +102,13 @@ export default function PortalTwo({ onNavigate }: Props) {
   const [adSlots, setAdSlots] = useState<[ServerAdSlot, ServerAdSlot]>(EMPTY_AD_SLOTS)
   const trackedImpressionsRef = useRef<Set<number>>(new Set())
 
-  // Full-bleed editorial carousel
-  const [slideIdx, setSlideIdx] = useState(0)
+  // Swiper instance (main carousel only)
+  const mainSwiperRef = useRef<SwiperRef>(null!)
+
+  // Carousel state
+  const [activeSlideIdx, setActiveSlideIdx] = useState(0)
   const [userPaused, setUserPaused] = useState(false)
-  const [hoverOrFocusPaused, setHoverOrFocusPaused] = useState(false)
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false)
-  const touchStartXRef = useRef<number | null>(null)
 
   const [apiFeed, setApiFeed] = useState<PublicFeedItem[]>([])
   const editorial = useMemo(() => loadEditorialState(), [])
@@ -162,15 +173,6 @@ export default function PortalTwo({ onNavigate }: Props) {
 
   const carouselSlides = FEATURED_GUIDES
   const totalSlides = carouselSlides.length
-  const currentSlide = carouselSlides[slideIdx % totalSlides] ?? FEATURED_GUIDES[0]
-
-  useEffect(() => {
-    if (userPaused || hoverOrFocusPaused || prefersReducedMotion || totalSlides <= 1) return
-    const timer = window.setInterval(() => {
-      setSlideIdx((cur) => (cur + 1) % totalSlides)
-    }, 7000)
-    return () => window.clearInterval(timer)
-  }, [userPaused, hoverOrFocusPaused, prefersReducedMotion, totalSlides])
 
   const newsCards = useMemo(() => {
     if (apiFeed.length > 0) {
@@ -218,65 +220,79 @@ export default function PortalTwo({ onNavigate }: Props) {
 
   return (
     <div className="p2v-shell" data-testid="portal-v2-root">
-      {/* Background panorâmico real Lineage II Interlude C6 (Giran Castle Town) */}
+      {/* Camada 01 — Background panorâmico cinemático (Giran Castle Town C6) */}
       <div className="p2v-scenic-backdrop" aria-hidden="true" />
 
+      {/* Camada 02 — Superfície escura semitransparente contínua */}
+      <div className="p2v-surface" aria-hidden="true" />
+
       <div className="p2v-page">
-        {/* 1. VÍDEO ORIGINAL — limpo, sem texto/pesquisa/CTA sobreposto */}
-        <section className="p2v-video-stage" aria-label={copy.videoAria} data-testid="p2v-video-stage">
-          <video
-            ref={videoRef}
-            className="p2v-video-media"
-            src="/assets/media/kaos-wiki-portal-trailer.mp4"
-            poster="/assets/media/kaos-wiki-portal-poster.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="metadata"
-          />
-          <button
-            type="button"
-            className="p2v-video-toggle"
-            aria-label={videoPaused ? copy.videoPlay : copy.videoPause}
-            onClick={() => {
-              const v = videoRef.current
-              if (!v) return
-              if (v.paused) {
-                v.play().catch(() => {})
-                setVideoPaused(false)
-              } else {
-                v.pause()
-                setVideoPaused(true)
-              }
-            }}
-          >
-            {videoPaused ? '▶' : '⏸'}
-          </button>
-        </section>
+        {/* Divisor entre vídeo e seções */}
+        <hr className="p2v-divider" aria-hidden="true" />
 
-        {/* 2. BANNERS PUBLICITÁRIOS DE SERVIDORES (2 x 468x90 — sem textos institucionais sobre artes ativas) */}
-        <section className="p2v-promo-row" aria-label={copy.adRowAria} data-testid="p2v-promo-row">
-          {adSlots.map((slot) => (
+        {/* 1. VÍDEO CINEMATOGRÁFICO (topo, preservado) */}
+        <section className="p2v-section" data-testid="p2v-video-section">
+          <div className="p2v-video-stage" aria-label={copy.videoAria} data-testid="p2v-video-stage">
+            <video
+              ref={videoRef}
+              className="p2v-video-media"
+              src="/assets/media/kaos-wiki-portal-trailer.mp4"
+              poster="/assets/media/kaos-wiki-portal-poster.jpg"
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+            />
             <button
-              key={slot.slotKey}
               type="button"
-              className={slot.isActiveAd ? 'p2v-promo-slot is-live-ad' : 'p2v-promo-slot is-empty-ad'}
-              onClick={() => handleAdClick(slot)}
+              className="p2v-video-toggle"
+              aria-label={videoPaused ? copy.videoPlay : copy.videoPause}
+              onClick={() => {
+                const v = videoRef.current
+                if (!v) return
+                if (v.paused) {
+                  v.play().catch(() => {})
+                  setVideoPaused(false)
+                } else {
+                  v.pause()
+                  setVideoPaused(true)
+                }
+              }}
             >
-              <img src={slot.imageUrl} alt={slot.alt} loading="eager" />
-              {!slot.isActiveAd && (
-                <span className="p2v-ad-placeholder-overlay">
-                  <span className="p2v-ad-placeholder-badge">{copy.adBadge}</span>
-                  <strong>{copy.adEmptyTitle}</strong>
-                  <small>{copy.adEmptySub}</small>
-                </span>
-              )}
+              {videoPaused ? '▶' : '⏸'}
             </button>
-          ))}
+          </div>
         </section>
 
-        {/* 3. JORNADA DO AVENTUREIRO (4 cards autênticos Lineage II C6) */}
+        <hr className="p2v-divider" aria-hidden="true" />
+
+        {/* 2. PUBLICIDADE DE SERVIDORES (2 x 468x90 — abaixo do vídeo) */}
+        <section className="p2v-section" aria-label={copy.adRowAria} data-testid="p2v-promo-row">
+          <div className="p2v-promo-row">
+            {adSlots.map((slot) => (
+              <button
+                key={slot.slotKey}
+                type="button"
+                className={slot.isActiveAd ? 'p2v-promo-slot is-live-ad' : 'p2v-promo-slot is-empty-ad'}
+                onClick={() => handleAdClick(slot)}
+              >
+                <img src={slot.imageUrl} alt={slot.alt} loading="eager" />
+                {!slot.isActiveAd && (
+                  <span className="p2v-ad-placeholder-overlay">
+                    <span className="p2v-ad-placeholder-badge">{copy.adBadge}</span>
+                    <strong>{copy.adEmptyTitle}</strong>
+                    <small>{copy.adEmptySub}</small>
+                  </span>
+                )}
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <hr className="p2v-divider" aria-hidden="true" />
+
+        {/* 3. JORNADA DO AVENTUREIRO (4 cards — composição em camadas) */}
         <section className="p2v-section" aria-labelledby="p2v-journey-heading" data-testid="p2v-journey">
           <header className="p2v-section-head is-centered">
             <span className="p2v-eyebrow">{copy.journeyEyebrow}</span>
@@ -291,25 +307,47 @@ export default function PortalTwo({ onNavigate }: Props) {
                 className="p2v-journey-card"
                 onClick={() => onNavigate(panel.route)}
               >
-                <img src={panel.image} alt={panel.title[lang]} className="p2v-journey-bg" loading="lazy" />
+                {/* Camada A — background da carta (cenário autêntico) */}
+                <img
+                  src={panel.image}
+                  alt={panel.title[lang]}
+                  className="p2v-journey-card-bg"
+                  loading="lazy"
+                  decoding="async"
+                />
+                {/* Camada B — foreground recortado (reserva para cutouts autênticos) */}
+                <img
+                  src={panel.image}
+                  alt=""
+                  className="p2v-journey-fg"
+                  aria-hidden="true"
+                  loading="lazy"
+                  decoding="async"
+                />
+                {/* Camada C — scrim de profundidade */}
                 <div className="p2v-journey-scrim" aria-hidden="true" />
-                <div className="p2v-journey-top">
-                  <span className="p2v-level-badge">{panel.levelBadge[lang]}</span>
-                  <span className="p2v-journey-icon-frame">
-                    <ItemIcon canonicalId={panel.iconId} iconKey={panel.iconKey} name={panel.title[lang]} size={36} decorative />
-                  </span>
-                </div>
-                <div className="p2v-journey-bottom">
-                  <h3>{panel.title[lang]}</h3>
-                  <p>{panel.subtitle[lang]}</p>
-                  <small>{panel.requirement[lang]}</small>
+                {/* Camada D — interface */}
+                <div className="p2v-journey-content">
+                  <div className="p2v-journey-top">
+                    <span className="p2v-level-badge">{panel.levelBadge[lang]}</span>
+                    <span className="p2v-journey-icon-frame">
+                      <ItemIcon canonicalId={String(panel.iconId)} iconKey={panel.iconKey} name={panel.title[lang]} size={36} decorative />
+                    </span>
+                  </div>
+                  <div className="p2v-journey-bottom">
+                    <h3>{panel.title[lang]}</h3>
+                    <p>{panel.subtitle[lang]}</p>
+                    <small>{panel.requirement[lang]}</small>
+                  </div>
                 </div>
               </button>
             ))}
           </div>
         </section>
 
-        {/* 4. CENTRAL DO JOGADOR (3 colunas x 6 linhas — cabeçalhos 132px + ícones 38px) */}
+        <hr className="p2v-divider" aria-hidden="true" />
+
+        {/* 4. CENTRAL DO JOGADOR (3 painéis temáticos, grade 2×3 por painel) */}
         <section className="p2v-section" aria-labelledby="p2v-central-heading" data-testid="p2v-central">
           <header className="p2v-section-head is-centered">
             <span className="p2v-eyebrow">{copy.centralEyebrow}</span>
@@ -320,10 +358,29 @@ export default function PortalTwo({ onNavigate }: Props) {
             {CENTRAL_COLUMNS.map((col) => (
               <div key={col.id} className="p2v-central-col" data-testid={`p2v-col-${col.id}`}>
                 <div className="p2v-central-head">
-                  <img src={col.banner} alt="" aria-hidden="true" loading="lazy" />
+                  <img
+                    src={col.banner}
+                    alt=""
+                    className="p2v-central-head-bg"
+                    aria-hidden="true"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <img
+                    src={col.banner}
+                    alt=""
+                    className="p2v-central-head-fg"
+                    aria-hidden="true"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <div className="p2v-central-head-scrim" aria-hidden="true" />
-                  <h3>{col.title[lang]}</h3>
+                  <div className="p2v-central-head-content">
+                    <h3>{col.title[lang]}</h3>
+                    <p>{col.rows.length} destinos</p>
+                  </div>
                 </div>
+
                 <ul className="p2v-central-list">
                   {col.rows.map((row) => (
                     <li key={`${col.id}-${row.label.en}`}>
@@ -333,7 +390,7 @@ export default function PortalTwo({ onNavigate }: Props) {
                         onClick={() => onNavigate(row.route)}
                       >
                         <span className="p2v-central-icon-wrap">
-                          <ItemIcon canonicalId={row.iconId} iconKey={row.iconKey} name={row.label[lang]} size={38} decorative />
+                          <ItemIcon canonicalId={String(row.iconId)} iconKey={row.iconKey} name={row.label[lang]} size={40} decorative />
                         </span>
                         <span className="p2v-central-row-label">{row.label[lang]}</span>
                         <span className="p2v-central-row-arrow" aria-hidden="true">›</span>
@@ -346,7 +403,9 @@ export default function PortalTwo({ onNavigate }: Props) {
           </div>
         </section>
 
-        {/* 5. CONHECIMENTO DE ADEN (Carrossel full-bleed cinematográfico + 4 cards temáticos) */}
+        <hr className="p2v-divider" aria-hidden="true" />
+
+        {/* 5. CONHECIMENTO DE ADEN — carrossel Swiper profissional + cards laterais */}
         <section className="p2v-section" aria-labelledby="p2v-knowledge-heading" data-testid="p2v-knowledge">
           <header className="p2v-section-head is-centered">
             <span className="p2v-eyebrow">{copy.knowledgeEyebrow}</span>
@@ -354,111 +413,123 @@ export default function PortalTwo({ onNavigate }: Props) {
           </header>
 
           <div className="p2v-knowledge-grid">
-            {/* Carrossel Cinematográfico Full-Bleed (sem barra superior) */}
-            <div
-              className="p2v-carousel"
-              role="region"
-              aria-roledescription="carousel"
-              aria-label={copy.featuredGuidesAria}
-              tabIndex={0}
-              data-testid="p2v-carousel"
-              onKeyDown={(e) => {
-                if (e.key === 'ArrowLeft') {
-                  e.preventDefault()
-                  setSlideIdx((cur) => (cur - 1 + totalSlides) % totalSlides)
-                } else if (e.key === 'ArrowRight') {
-                  e.preventDefault()
-                  setSlideIdx((cur) => (cur + 1) % totalSlides)
-                }
-              }}
-              onMouseEnter={() => setHoverOrFocusPaused(true)}
-              onMouseLeave={() => setHoverOrFocusPaused(false)}
-              onFocus={() => setHoverOrFocusPaused(true)}
-              onBlur={() => setHoverOrFocusPaused(false)}
-              onTouchStart={(e) => {
-                touchStartXRef.current = e.touches[0]?.clientX ?? null
-              }}
-              onTouchEnd={(e) => {
-                const startX = touchStartXRef.current
-                const endX = e.changedTouches[0]?.clientX
-                touchStartXRef.current = null
-                if (startX === null || endX === undefined) return
-                const dx = endX - startX
-                if (Math.abs(dx) < 40) return
-                setSlideIdx((cur) => (dx < 0 ? (cur + 1) % totalSlides : (cur - 1 + totalSlides) % totalSlides))
-              }}
-            >
-              <img
-                key={currentSlide.id}
-                src={currentSlide.image}
-                alt={currentSlide.title[lang]}
-                className="p2v-carousel-bg"
-                loading="eager"
-              />
-              <div className="p2v-carousel-scrim" aria-hidden="true" />
-
-              {/* Setas laterais centralizadas */}
-              <button
-                type="button"
-                className="p2v-car-arrow is-prev"
-                aria-label={copy.carouselPrev}
-                onClick={() => setSlideIdx((cur) => (cur - 1 + totalSlides) % totalSlides)}
+            {/* Carrossel Swiper cinematográfico */}
+            <div className="p2v-carousel-shell">
+              <div className="p2v-carousel-progress" aria-hidden="true" />
+              <Swiper
+                modules={[Navigation, Pagination, Autoplay, EffectFade]}
+                ref={mainSwiperRef}
+                spaceBetween={0}
+                slidesPerView={1}
+                effect="fade"
+                fadeEffect={{
+                  crossFade: true,
+                }}
+                autoplay={{
+                  delay: 7000,
+                  disableOnInteraction: false,
+                  pauseOnMouseEnter: true,
+                }}
+                speed={700}
+                loop={true}
+                allowTouchMove={true}
+                grabCursor={true}
+                watchSlidesProgress={true}
+                onSlideChange={(swiper) => {
+                  setActiveSlideIdx(swiper.activeIndex)
+                  const progressEl = document.querySelector('.p2v-carousel-progress') as HTMLElement | null
+                  if (progressEl) {
+                    progressEl.classList.remove('is-active')
+                    void progressEl.offsetHeight
+                    progressEl.classList.add('is-active')
+                  }
+                }}
+                className="p2v-swiper"
               >
-                ‹
-              </button>
-              <button
-                type="button"
-                className="p2v-car-arrow is-next"
-                aria-label={copy.carouselNext}
-                onClick={() => setSlideIdx((cur) => (cur + 1) % totalSlides)}
-              >
-                ›
-              </button>
-
-              {/* Conteúdo integrado à imagem */}
-              <div className="p2v-carousel-overlay">
-                <span className="p2v-carousel-tag">{currentSlide.tag[lang]}</span>
-                <h3>{currentSlide.title[lang]}</h3>
-                <p>{currentSlide.description[lang]}</p>
-
-                <div className="p2v-carousel-foot">
-                  <button
-                    type="button"
-                    className="p2v-carousel-cta"
-                    onClick={() => onNavigate(currentSlide.route)}
-                  >
-                    {copy.readFullGuide} →
-                  </button>
-
-                  <div className="p2v-carousel-bottom-nav">
-                    <div className="p2v-carousel-dots" role="tablist" aria-label={copy.featuredGuidesAria}>
-                      {carouselSlides.map((s, idx) => (
+                {carouselSlides.map((slide, idx) => (
+                  <SwiperSlide key={slide.id} className="p2v-swiper-slide">
+                    <img
+                      src={slide.image}
+                      alt={slide.title[lang]}
+                      className="p2v-carousel-bg"
+                      loading={idx === 0 ? 'eager' : 'lazy'}
+                      decoding="async"
+                    />
+                    <div className="p2v-carousel-scrim" aria-hidden="true" />
+                    <div className="p2v-carousel-content">
+                      <span className="p2v-carousel-tag">{slide.tag[lang]}</span>
+                      <h3>{slide.title[lang]}</h3>
+                      <p>{slide.description[lang]}</p>
+                      <div className="p2v-carousel-foot">
                         <button
-                          key={s.id}
                           type="button"
-                          role="tab"
-                          aria-selected={idx === slideIdx % totalSlides}
-                          aria-label={s.title[lang]}
-                          className={idx === slideIdx % totalSlides ? 'p2v-dot is-active' : 'p2v-dot'}
-                          onClick={() => setSlideIdx(idx)}
-                        />
-                      ))}
+                          className="p2v-carousel-cta"
+                          onClick={() => onNavigate(slide.route)}
+                        >
+                          {copy.readFullGuide} →
+                        </button>
+                      </div>
                     </div>
-                    <button
-                      type="button"
-                      className="p2v-car-pause"
-                      aria-label={userPaused ? copy.carouselResume : copy.carouselPause}
-                      aria-pressed={userPaused}
-                      onClick={() => setUserPaused((p) => !p)}
-                    >
-                      {userPaused ? '▶' : '⏸'}
-                    </button>
+                  </SwiperSlide>
+                ))}
+
+                {/* Setas laterais */}
+                <button type="button" className="p2v-car-arrow is-prev" aria-label={copy.carouselPrev} />
+                <button type="button" className="p2v-car-arrow is-next" aria-label={copy.carouselNext} />
+
+                {/* Miniaturas clicáveis (thumbs) */}
+                <div className="p2v-thumbs-wrap" aria-label={copy.featuredGuidesAria}>
+                  <div className="p2v-thumb-list">
+                    {carouselSlides.map((slide, idx) => (
+                      <button
+                        key={`${slide.id}-thumb`}
+                        type="button"
+                        className={`p2v-thumb-btn${activeSlideIdx === idx ? ' is-active' : ''}`}
+                        aria-label={slide.title[lang]}
+                        aria-pressed={activeSlideIdx === idx}
+                        onClick={() => mainSwiperRef.current?.swiper?.slideTo(idx)}
+                      >
+                        <img
+                          src={slide.image}
+                          alt={slide.title[lang]}
+                          className="p2v-thumb-img"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </button>
+                    ))}
                   </div>
                 </div>
-              </div>
+
+                {/* Barra inferior com indicadores + pausa */}
+                <div className="p2v-carousel-bottom-nav">
+                  <div className="p2v-carousel-dots" role="tablist" aria-label={copy.featuredGuidesAria}>
+                    {carouselSlides.map((s, idx) => (
+                      <button
+                        key={s.id}
+                        type="button"
+                        role="tab"
+                        aria-selected={idx === 0}
+                        aria-label={s.title[lang]}
+                        className="p2v-dot"
+                        onClick={() => mainSwiperRef.current?.swiper?.slideTo(idx)}
+                      />
+                    ))}
+                  </div>
+                  <button
+                    type="button"
+                    className="p2v-car-pause"
+                    aria-label={userPaused ? copy.carouselResume : copy.carouselPause}
+                    aria-pressed={userPaused}
+                    onClick={() => setUserPaused((p) => !p)}
+                  >
+                    {userPaused ? '▶' : '⏸'}
+                  </button>
+                </div>
+              </Swiper>
             </div>
 
-            {/* 4 Categorias de Conhecimento com backgrounds temáticos translúcidos */}
+            {/* 4 Cards pilares temáticos (lado direito) */}
             <div className="p2v-pillars-stack" data-testid="p2v-pillars">
               {KNOWLEDGE_PILLAR_LINKS.map((pillar) => (
                 <button
@@ -467,10 +538,10 @@ export default function PortalTwo({ onNavigate }: Props) {
                   className="p2v-pillar-card"
                   onClick={() => onNavigate(pillar.route)}
                 >
-                  <img src={pillar.bg} alt="" aria-hidden="true" className="p2v-pillar-bg" loading="lazy" />
+                  <img src={pillar.bg} alt="" aria-hidden="true" className="p2v-pillar-bg" loading="lazy" decoding="async" />
                   <div className="p2v-pillar-scrim" aria-hidden="true" />
                   <span className="p2v-pillar-icon-frame">
-                    <ItemIcon canonicalId={pillar.iconId} iconKey={pillar.iconKey} name={pillar.title[lang]} size={38} decorative />
+                    <ItemIcon canonicalId={String(pillar.iconId)} iconKey={pillar.iconKey} name={pillar.title[lang]} size={36} decorative />
                   </span>
                   <div className="p2v-pillar-text">
                     <strong>{pillar.title[lang]}</strong>
@@ -482,6 +553,8 @@ export default function PortalTwo({ onNavigate }: Props) {
             </div>
           </div>
         </section>
+
+        <hr className="p2v-divider" aria-hidden="true" />
 
         {/* 6. NOVIDADES DO PORTAL */}
         <section className="p2v-section" aria-labelledby="p2v-news-heading" data-testid="p2v-news">
@@ -500,7 +573,7 @@ export default function PortalTwo({ onNavigate }: Props) {
               <article key={item.id} className="p2v-news-card">
                 <button type="button" className="p2v-news-trigger" onClick={() => onNavigate(item.route)}>
                   <div className="p2v-news-cover">
-                    <img src={item.image} alt={item.title} loading="lazy" />
+                    <img src={item.image} alt={item.title} loading="lazy" decoding="async" />
                     <div className="p2v-news-cover-fade" aria-hidden="true" />
                     <span className="p2v-news-tag">{item.tag}</span>
                   </div>
@@ -514,9 +587,11 @@ export default function PortalTwo({ onNavigate }: Props) {
             ))}
           </div>
         </section>
+
+        <hr className="p2v-divider" aria-hidden="true" />
       </div>
 
-      {/* 7. COMUNIDADE DE ADEN — seção panorâmica integrada ao encerramento/footer */}
+      {/* 7. COMUNIDADE DE ADEN — seção panorâmica com background independente */}
       <section className="p2v-community-realm" aria-labelledby="p2v-comm-heading" data-testid="p2v-community">
         <div className="p2v-community-bg" aria-hidden="true" />
         <div className="p2v-community-inner">
@@ -534,11 +609,11 @@ export default function PortalTwo({ onNavigate }: Props) {
                 className="p2v-comm-card"
                 onClick={() => onNavigate(card.route)}
               >
-                <img src={card.bg} alt="" aria-hidden="true" className="p2v-comm-card-bg" loading="lazy" />
+                <img src={card.bg} alt="" aria-hidden="true" className="p2v-comm-card-bg" loading="lazy" decoding="async" />
                 <div className="p2v-comm-card-scrim" aria-hidden="true" />
                 <div className="p2v-comm-card-content">
                   <span className="p2v-comm-icon-frame">
-                    <ItemIcon canonicalId={card.iconId} iconKey={card.iconKey} name={card.title[lang]} size={38} decorative />
+                    <ItemIcon canonicalId={String(card.iconId)} iconKey={card.iconKey} name={card.title[lang]} size={36} decorative />
                   </span>
                   <h3>{card.title[lang]}</h3>
                   <p>{card.desc[lang]}</p>

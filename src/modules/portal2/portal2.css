@@ -1,48 +1,129 @@
-/* KAOS Atlas — Portal V2 (Lineage II Interlude C6 Cinematográfico · Preto, Dourado Envelhecido & Prata) */
+/* ============================================================================
+   KAOS ATLAS — Portal V2 (Lineage II Interlude C6) — Reconstrução Visual Rev 02
+   Identidade: preto, dourado envelhecido, prata · Composição em camadas
+   ============================================================================ */
 
+/* --- Design tokens (single source of truth, alinhado a src/site-chrome.css) --- */
+:root {
+  --p2v-container: var(--kaos-container-max, 1340px);
+  --p2v-gutter: var(--kaos-gutter, 18px);
+  --p2v-radius: 18px;
+  --p2v-radius-sm: 12px;
+  --p2v-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+  --p2v-shadow-card: 0 20px 40px rgba(0, 0, 0, 0.45);
+
+  --p2v-black: #0a0e16;
+  --p2v-black-soft: rgba(10, 14, 22, 0.62);
+  --p2v-surface: rgba(10, 14, 22, 0.52);
+  --p2v-surface-strong: rgba(10, 14, 22, 0.78);
+  --p2v-border: rgba(214, 173, 96, 0.28);
+  --p2v-border-hover: rgba(235, 198, 122, 0.7);
+
+  --p2v-gold: #d6ad60;
+  --p2v-gold-soft: rgba(214, 173, 96, 0.10);
+  --p2v-gold-glow: rgba(214, 173, 96, 0.25);
+  --p2v-silver: #c7cdd6;
+  --p2v-silver-soft: rgba(199, 205, 214, 0.12);
+
+  --p2v-text: #f6f1e5;
+  --p2v-text-muted: #c6d0e0;
+  --p2v-text-dim: #8fa3b8;
+
+  --p2v-section-gap: 40px;
+  --p2v-card-gap: 20px;
+
+  --p2v-journey-height: 340px;
+  --p2v-journey-height-tablet: 300px;
+  --p2v-journey-height-mobile: 260px;
+
+  --p2v-central-panel-height: 520px;
+  --p2v-central-icon: 52px;
+  --p2v-central-text: 17px;
+
+  --p2v-carousel-height: 520px;
+  --p2v-carousel-height-tablet: 440px;
+  --p2v-carousel-height-mobile: 360px;
+
+  --p2v-pillar-height: 128px;
+  --p2v-comm-card-height: 200px;
+
+  --p2v-transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* --- Shell e camada de superfície contínua --- */
 .p2v-shell {
   position: relative;
   width: 100%;
+  min-height: 100dvh;
   overflow-x: clip;
+  background: var(--p2v-black);
 }
 
-/* Background panorâmico real do Lineage II (Giran Castle Town C6) com profundidade e degradê */
+/* Camada 01 — Background panorâmico cinemático (Giran Castle Town C6) */
 .p2v-scenic-backdrop {
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(180deg, rgba(10, 14, 22, 0.58) 0%, rgba(10, 14, 22, 0.78) 46%, rgba(8, 11, 18, 0.94) 100%),
+    linear-gradient(180deg, rgba(8, 11, 18, 0.30) 0%, rgba(8, 11, 18, 0.50) 40%, rgba(6, 8, 14, 0.72) 100%),
+    linear-gradient(135deg, rgba(214, 173, 96, 0.04) 0%, rgba(214, 173, 96, 0.015) 45%, transparent 70%),
     url('/assets/portal2/bg-portal2-aden-c6.webp');
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
+/* Camada 02 — Superfície escura semitransparente contínua (conecta todas as seções) */
+.p2v-surface {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(8, 11, 18, 0.55) 0%, rgba(10, 14, 22, 0.42) 45%, rgba(8, 11, 18, 0.68) 100%);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Container principal integrado (1340px, simetria <= 1px) */
 .p2v-page {
   position: relative;
-  z-index: 1;
-  max-width: 1280px;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--p2v-container);
   margin: 0 auto;
-  padding: 8px 20px 36px;
+  padding: 32px var(--p2v-gutter) 60px;
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: var(--p2v-section-gap);
 }
 
-/* 1. Vídeo cinematográfico original (limpo, sem pesquisa/CTA/textos sobrepostos) */
+/* --- Divisor discreto entre seções --- */
+.p2v-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, var(--p2v-border), transparent);
+  margin: 8px 0;
+  border: none;
+  opacity: 0.6;
+}
+
+/* ============================================================================
+   1. VÍDEO CINEMATOGRÁFICO (topo, preservado)
+   ============================================================================ */
 .p2v-video-stage {
   position: relative;
   width: 100%;
   aspect-ratio: 21 / 8;
-  min-height: 230px;
-  max-height: 430px;
-  border-radius: 14px;
+  min-height: 220px;
+  max-height: 420px;
+  border-radius: var(--p2v-radius);
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.34);
+  border: 1px solid var(--p2v-border);
   background: #070a11;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  box-shadow: var(--p2v-shadow);
 }
 
 .p2v-video-media {
@@ -54,62 +135,71 @@
 
 .p2v-video-toggle {
   position: absolute;
-  right: 12px;
-  bottom: 12px;
-  width: 34px;
-  height: 34px;
+  right: 14px;
+  bottom: 14px;
+  width: 36px;
+  height: 36px;
   border-radius: 999px;
-  border: 1px solid rgba(214, 173, 96, 0.38);
-  background: rgba(8, 12, 20, 0.72);
+  border: 1px solid rgba(214, 173, 96, 0.4);
+  background: rgba(8, 12, 20, 0.75);
   color: #f0d396;
-  font-size: 12px;
+  font-size: 13px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  z-index: 3;
 }
 
 .p2v-video-toggle:hover {
-  background: rgba(214, 173, 96, 0.22);
-  border-color: rgba(214, 173, 96, 0.75);
+  background: rgba(214, 173, 96, 0.2);
+  border-color: rgba(235, 198, 122, 0.85);
+  transform: scale(1.05);
 }
 
-/* 2. Banners Publicitários de Servidores (2 x 468x90) */
+/* ============================================================================
+   2. PUBLICIDADE DE SERVIDORES (2 x 468x90)
+   ============================================================================ */
 .p2v-promo-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 468px));
   justify-content: center;
-  gap: 18px;
+  gap: 20px;
   width: 100%;
+  margin: 4px 0;
 }
 
 .p2v-promo-slot {
   position: relative;
-  padding: 0;
   width: 100%;
   aspect-ratio: 468 / 90;
-  border: 1px solid rgba(214, 173, 96, 0.32);
-  border-radius: 10px;
+  border: 1px solid var(--p2v-border);
+  border-radius: var(--p2v-radius-sm);
   overflow: hidden;
-  background: rgba(11, 16, 26, 0.88);
+  background: rgba(11, 16, 26, 0.82);
   cursor: pointer;
-  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
-}
-
-.p2v-promo-slot:hover {
-  border-color: rgba(235, 198, 122, 0.8);
-  transform: translateY(-1px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
-}
-
-.p2v-promo-slot img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
   display: block;
 }
 
+.p2v-promo-slot:hover {
+  border-color: var(--p2v-border-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+/* Preserva proporção integral da arte do anunciante (sem corte); suporta PNG/JPG/WebP/GIF */
+.p2v-promo-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background: #0b101b;
+}
+
+/* Overlay apenas quando não há campanha ativa (fallback) */
 .p2v-ad-placeholder-overlay {
   position: absolute;
   inset: 0;
@@ -117,23 +207,24 @@
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding: 0 22px;
+  padding: 0 24px;
   text-align: left;
-  background: linear-gradient(90deg, rgba(9, 13, 22, 0.82) 0%, rgba(9, 13, 22, 0.45) 68%, rgba(9, 13, 22, 0.18) 100%);
+  background: linear-gradient(90deg, rgba(9, 13, 22, 0.85) 0%, rgba(9, 13, 22, 0.45) 65%, rgba(9, 13, 22, 0.15) 100%);
+  z-index: 2;
 }
 
 .p2v-ad-placeholder-badge {
-  font-size: 9.5px;
+  font-size: 9px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: #e6c27a;
-  margin-bottom: 2px;
+  margin-bottom: 3px;
 }
 
 .p2v-ad-placeholder-overlay strong {
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 17px;
+  font-size: 16px;
   color: #f6f1e5;
   line-height: 1.2;
 }
@@ -141,296 +232,392 @@
 .p2v-ad-placeholder-overlay small {
   font-size: 11px;
   color: #c6d0e0;
-  margin-top: 2px;
+  margin-top: 3px;
 }
 
-/* Cabeçalhos de Seção */
-.p2v-section {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
+/* ============================================================================
+   Cabeçalhos de seção (editorial)
+   ============================================================================ */
 .p2v-section-head {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
 }
 
 .p2v-section-head.is-centered {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 5px;
+  gap: 6px;
 }
 
 .p2v-eyebrow {
   display: block;
   font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
+  font-weight: 700;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #d6ad60;
+  color: var(--p2v-gold);
 }
 
 .p2v-heading {
   margin: 0;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(22px, 2.5vw, 29px);
-  color: var(--text-primary, #f6f1e5);
+  font-size: clamp(24px, 2.6vw, 32px);
+  color: var(--p2v-text);
   letter-spacing: 0.02em;
+  line-height: 1.15;
 }
 
 .p2v-link-btn {
   background: rgba(14, 20, 32, 0.72);
-  border: 1px solid rgba(214, 173, 96, 0.36);
+  border: 1px solid var(--p2v-border);
   color: #f0d396;
   font-size: 13px;
   font-weight: 600;
-  padding: 7px 14px;
-  border-radius: 8px;
+  padding: 8px 16px;
+  border-radius: var(--p2v-radius-sm);
   cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .p2v-link-btn:hover {
   background: rgba(214, 173, 96, 0.18);
+  border-color: var(--p2v-border-hover);
+  color: #fff8e8;
 }
 
-/* 3. Jornada do Aventureiro (4 cards autênticos Lineage II C6) */
+/* ============================================================================
+   3. JORNADA DO AVENTUREIRO (4 cards — composição em camadas)
+   ============================================================================ */
 .p2v-journey-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  gap: var(--p2v-card-gap);
 }
 
 .p2v-journey-card {
   position: relative;
   display: flex;
   flex-direction: column;
+  min-height: var(--p2v-journey-height);
+  border-radius: var(--p2v-radius);
+  overflow: hidden;
+  border: 1px solid var(--p2v-border);
+  background: var(--p2v-surface);
+  cursor: pointer;
+  transition: border-color 0.3s ease, transform 0.35s ease, box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
   justify-content: space-between;
   text-align: left;
-  min-height: 235px;
-  padding: 15px;
-  border-radius: 13px;
-  overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.28);
-  background: #0c111c;
-  cursor: pointer;
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .p2v-journey-card:hover {
-  border-color: rgba(235, 198, 122, 0.8);
-  transform: translateY(-3px);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+  border-color: var(--p2v-border-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--p2v-shadow-card);
 }
 
-.p2v-journey-bg {
+/* Camada A — background da carta (cenário autêntico) */
+.p2v-journey-card-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
-  transition: transform 0.4s ease;
+  transition: transform 0.5s ease, opacity 0.3s ease;
+  filter: saturate(1.05) contrast(1.03);
 }
 
-.p2v-journey-card:hover .p2v-journey-bg {
-  transform: scale(1.045);
+.p2v-journey-card:hover .p2v-journey-card-bg {
+  transform: scale(1.05);
+  opacity: 0.92;
 }
 
+/* Camada B — foreground recortado (personagem/elemento, quando disponível) */
+.p2v-journey-fg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  transition: transform 0.6s ease, opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+}
+
+/* Camada C — scrim de profundidade (não escurece excessivamente) */
 .p2v-journey-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 11, 18, 0.24) 0%, rgba(8, 11, 18, 0.48) 52%, rgba(8, 11, 18, 0.92) 100%);
+  z-index: 3;
+  background:
+    linear-gradient(180deg, transparent 0%, rgba(8, 11, 18, 0.25) 35%, rgba(8, 11, 18, 0.62) 75%, rgba(8, 11, 18, 0.88) 100%);
 }
 
-.p2v-journey-top,
-.p2v-journey-bottom {
+/* Conteúdo da interface (Camada D) */
+.p2v-journey-content {
   position: relative;
-  z-index: 2;
+  z-index: 4;
+  padding: 20px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+  height: 100%;
 }
 
 .p2v-journey-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
 }
 
 .p2v-level-badge {
   font-size: 11.5px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 5px 11px;
+  padding: 6px 14px;
   border-radius: 999px;
-  background: rgba(10, 14, 23, 0.84);
-  border: 1px solid rgba(214, 173, 96, 0.52);
+  background: rgba(8, 11, 18, 0.82);
+  border: 1px solid rgba(214, 173, 96, 0.5);
   color: #f4d898;
+  white-space: nowrap;
 }
 
 .p2v-journey-icon-frame {
   display: inline-flex;
-  padding: 3px;
-  border-radius: 8px;
-  background: rgba(10, 14, 23, 0.78);
-  border: 1px solid rgba(214, 173, 96, 0.48);
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 10px;
+  background: rgba(8, 11, 18, 0.78);
+  border: 1px solid rgba(214, 173, 96, 0.45);
+  flex-shrink: 0;
 }
 
 .p2v-journey-bottom h3 {
-  margin: 0 0 5px;
+  margin: 0 0 6px;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 20px;
-  color: #f8f3e8;
+  font-size: 26px;
+  color: #faf6ed;
+  line-height: 1.15;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
 }
 
 .p2v-journey-bottom p {
   margin: 0 0 6px;
-  font-size: 13px;
-  line-height: 1.4;
+  font-size: 15px;
+  line-height: 1.45;
   color: #dce4f0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .p2v-journey-bottom small {
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
   color: #e4bd72;
+  letter-spacing: 0.04em;
 }
 
-/* 4. Central do Jogador (3 colunas x 6 linhas — cabeçalhos 132px, ícones 38px, linhas 58px) */
+/* ============================================================================
+   4. CENTRAL DO JOGADOR (3 painéis temáticos, grade 2×3 por painel)
+   ============================================================================ */
 .p2v-central-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  gap: var(--p2v-card-gap);
 }
 
 .p2v-central-col {
-  border-radius: 13px;
+  position: relative;
+  border-radius: var(--p2v-radius);
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.26);
-  background: rgba(13, 19, 30, 0.76);
-  backdrop-filter: blur(10px);
+  border: 1px solid var(--p2v-border);
+  background: var(--p2v-surface);
+  box-shadow: var(--p2v-shadow-card);
   display: flex;
   flex-direction: column;
+  transition: border-color 0.3s ease, transform 0.35s ease;
 }
 
+.p2v-central-col:hover {
+  border-color: var(--p2v-border-hover);
+  transform: translateY(-3px);
+}
+
+/* Cabeçalho em camadas do painel */
 .p2v-central-head {
   position: relative;
-  height: 132px;
-  display: flex;
-  align-items: flex-end;
-  padding: 16px 18px;
+  height: 150px;
   overflow: hidden;
-  border-bottom: 1px solid rgba(214, 173, 96, 0.3);
+  border-bottom: 1px solid rgba(214, 173, 96, 0.25);
 }
 
-.p2v-central-head img {
+.p2v-central-head-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: right center;
+  transition: transform 0.5s ease;
+}
+
+.p2v-central-col:hover .p2v-central-head-bg {
+  transform: scale(1.04);
+}
+
+.p2v-central-head-fg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.4s ease, transform 0.5s ease;
 }
 
 .p2v-central-head-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(9, 13, 21, 0.88) 0%, rgba(9, 13, 21, 0.42) 58%, rgba(9, 13, 21, 0.16) 100%);
+  z-index: 3;
+  background:
+    linear-gradient(90deg, rgba(8, 11, 18, 0.82) 0%, rgba(8, 11, 18, 0.5) 45%, rgba(8, 11, 18, 0.18) 85%, transparent 100%);
 }
 
-.p2v-central-head h3 {
+.p2v-central-head-content {
   position: relative;
-  z-index: 2;
-  margin: 0;
+  z-index: 4;
+  padding: 16px 18px;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.p2v-central-head-content h3 {
+  margin: 0 0 4px;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 20px;
+  font-size: 22px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #f4d898;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
 }
 
+.p2v-central-head-content p {
+  margin: 0;
+  font-size: 13px;
+  color: #c6d0e0;
+  font-style: italic;
+}
+
+/* Grade de navegação 2×3 dentro de cada painel */
 .p2v-central-list {
   list-style: none;
   margin: 0;
-  padding: 8px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  height: 100%;
 }
 
 .p2v-central-row {
-  width: 100%;
-  min-height: 58px;
+  position: relative;
   display: flex;
   align-items: center;
   gap: 14px;
-  padding: 8px 12px;
-  border-radius: 9px;
+  padding: 14px 16px;
+  border-radius: var(--p2v-radius-sm);
   border: 1px solid transparent;
   background: transparent;
-  color: var(--text-primary, #eef3fa);
-  font-size: 15.5px;
+  color: var(--p2v-text);
+  font-size: var(--p2v-central-text);
   font-weight: 500;
   text-align: left;
   cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .p2v-central-row:hover {
-  background: rgba(214, 173, 96, 0.12);
-  border-color: rgba(214, 173, 96, 0.42);
+  background: rgba(214, 173, 96, 0.1);
+  border-color: var(--p2v-border-hover);
   color: #f6dc9c;
-  transform: translateX(2px);
+  transform: translateX(3px);
 }
 
 .p2v-central-icon-wrap {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background: rgba(9, 13, 21, 0.65);
-  border: 1px solid rgba(214, 173, 96, 0.24);
+  width: var(--p2v-central-icon);
+  height: var(--p2v-central-icon);
+  border-radius: 10px;
+  background: rgba(9, 13, 21, 0.6);
+  border: 1px solid rgba(214, 173, 96, 0.2);
   flex-shrink: 0;
 }
 
 .p2v-central-row-label {
   flex: 1;
+  line-height: 1.35;
 }
 
 .p2v-central-row-arrow {
-  color: rgba(214, 173, 96, 0.7);
+  color: rgba(214, 173, 96, 0.65);
   font-size: 18px;
   line-height: 1;
+  flex-shrink: 0;
 }
 
-/* 5. Conhecimento de Aden (Carrossel Cinematográfico Full-Bleed + 4 Cards Temáticos) */
+/* ============================================================================
+   5. CONHECIMENTO DE ADEN — carrossel Swiper + cards laterais
+   ============================================================================ */
 .p2v-knowledge-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
-  gap: 18px;
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+  gap: var(--p2v-card-gap);
   align-items: stretch;
 }
 
-.p2v-carousel {
+/* Carrossel Swiper */
+.p2v-carousel-shell {
   position: relative;
-  min-height: 468px;
-  border-radius: 14px;
+  min-height: var(--p2v-carousel-height);
+  border-radius: var(--p2v-radius);
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.3);
+  border: 1px solid var(--p2v-border);
   background: #0a0e17;
+  box-shadow: var(--p2v-shadow);
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  outline: none;
 }
 
-.p2v-carousel:focus-visible {
-  box-shadow: 0 0 0 2px #e6c27a;
+.p2v-swiper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.p2v-swiper-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
 }
 
 .p2v-carousel-bg {
@@ -440,86 +627,62 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
-  transition: opacity 0.35s ease;
+  transition: opacity 0.4s ease, transform 0.6s ease;
+  will-change: transform;
 }
 
 .p2v-carousel-scrim {
   position: absolute;
   inset: 0;
+  z-index: 2;
   background:
-    linear-gradient(180deg, rgba(8, 11, 18, 0.14) 0%, rgba(8, 11, 18, 0.45) 45%, rgba(8, 11, 18, 0.94) 100%),
-    linear-gradient(90deg, rgba(8, 11, 18, 0.72) 0%, rgba(8, 11, 18, 0.18) 65%, transparent 100%);
+    linear-gradient(180deg, rgba(8, 11, 18, 0.12) 0%, rgba(8, 11, 18, 0.42) 45%, rgba(8, 11, 18, 0.92) 100%),
+    linear-gradient(90deg, rgba(8, 11, 18, 0.7) 0%, rgba(8, 11, 18, 0.15) 60%, transparent 100%);
 }
 
-.p2v-car-arrow {
+.p2v-carousel-content {
   position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
+  inset: 0;
   z-index: 4;
-  width: 40px;
-  height: 40px;
-  border-radius: 999px;
-  border: 1px solid rgba(214, 173, 96, 0.42);
-  background: rgba(9, 13, 21, 0.68);
-  color: #f4d898;
-  font-size: 22px;
-  line-height: 1;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.16s ease, border-color 0.16s ease;
-}
-
-.p2v-car-arrow:hover {
-  background: rgba(214, 173, 96, 0.25);
-  border-color: rgba(235, 198, 122, 0.85);
-}
-
-.p2v-car-arrow.is-prev {
-  left: 14px;
-}
-
-.p2v-car-arrow.is-next {
-  right: 14px;
-}
-
-.p2v-carousel-overlay {
-  position: relative;
-  z-index: 3;
-  padding: 26px 56px 22px 26px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  justify-content: flex-end;
+  padding: 32px 40px 28px 32px;
+  gap: 10px;
+  pointer-events: none;
 }
 
 .p2v-carousel-tag {
   align-self: flex-start;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.1em;
-  padding: 4px 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 12px;
   border-radius: 999px;
-  background: rgba(10, 14, 23, 0.84);
+  background: rgba(8, 11, 18, 0.8);
   border: 1px solid rgba(214, 173, 96, 0.5);
   color: #f4d898;
+  pointer-events: auto;
 }
 
-.p2v-carousel-overlay h3 {
+.p2v-carousel-content h3 {
   margin: 0;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(21px, 2.3vw, 27px);
-  line-height: 1.2;
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.18;
   color: #faf6ed;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
+  pointer-events: auto;
 }
 
-.p2v-carousel-overlay p {
-  margin: 0 0 8px;
-  max-width: 600px;
-  font-size: 14px;
+.p2v-carousel-content p {
+  margin: 0 0 14px;
+  max-width: 640px;
+  font-size: 15px;
   line-height: 1.55;
   color: #dbe3ef;
+  pointer-events: auto;
 }
 
 .p2v-carousel-foot {
@@ -528,66 +691,124 @@
   justify-content: space-between;
   gap: 14px;
   flex-wrap: wrap;
+  margin-top: 6px;
 }
 
 .p2v-carousel-cta {
-  background: rgba(214, 173, 96, 0.2);
+  background: rgba(214, 173, 96, 0.18);
   border: 1px solid rgba(230, 194, 122, 0.65);
   color: #faf0d4;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
-  padding: 9px 16px;
-  border-radius: 8px;
+  padding: 10px 18px;
+  border-radius: var(--p2v-radius-sm);
   cursor: pointer;
-  transition: background 0.15s ease;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .p2v-carousel-cta:hover {
-  background: rgba(214, 173, 96, 0.34);
+  background: rgba(214, 173, 96, 0.32);
+  border-color: rgba(235, 198, 122, 0.9);
+  color: #fffdf3;
+  transform: translateY(-1px);
 }
 
+/* Setas laterais Swiper */
+.p2v-car-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 6;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 173, 96, 0.42);
+  background: rgba(9, 13, 21, 0.7);
+  color: #f4d898;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.p2v-car-arrow:hover {
+  background: rgba(214, 173, 96, 0.25);
+  border-color: rgba(235, 198, 122, 0.85);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.p2v-car-arrow.is-prev { left: 16px; }
+.p2v-car-arrow.is-next { right: 16px; }
+
+/* Barra de progresso do autoplay */
+.p2v-carousel-progress {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 3px;
+  z-index: 7;
+  background: rgba(214, 173, 96, 0.18);
+  transform-origin: 0% 50%;
+  transform: scalex(0);
+  transition: transform 0.1s linear;
+}
+
+.p2v-carousel-progress.is-active {
+  background: var(--p2v-gold);
+  animation: p2v-progress 7s linear forwards;
+}
+
+@keyframes p2v-progress {
+  to { transform: scalex(1); }
+}
+
+/* Indicadores + pausa */
 .p2v-carousel-bottom-nav {
   display: flex;
   align-items: center;
   gap: 10px;
+  padding-top: 10px;
 }
 
 .p2v-carousel-dots {
   display: flex;
-  gap: 7px;
+  gap: 8px;
 }
 
 .p2v-dot {
-  width: 9px;
-  height: 9px;
+  width: 10px;
+  height: 10px;
   border-radius: 999px;
   border: none;
   padding: 0;
-  background: rgba(226, 232, 240, 0.38);
+  background: rgba(226, 232, 240, 0.4);
   cursor: pointer;
-  transition: width 0.18s ease, background 0.18s ease;
+  transition: width 0.2s ease, background 0.2s ease;
 }
 
 .p2v-dot.is-active {
-  width: 24px;
+  width: 28px;
   background: #e6c27a;
 }
 
 .p2v-car-pause {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 999px;
   border: 1px solid rgba(214, 173, 96, 0.38);
   background: rgba(9, 13, 21, 0.72);
   color: #f0d396;
-  font-size: 11px;
+  font-size: 12px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
-/* 4 Cards Laterais de Conhecimento com backgrounds temáticos translúcidos */
+/* 4 cards pilares (lado direito) */
 .p2v-pillars-stack {
   display: flex;
   flex-direction: column;
@@ -596,25 +817,24 @@
 
 .p2v-pillar-card {
   position: relative;
-  flex: 1;
-  min-height: 108px;
+  min-height: var(--p2v-pillar-height);
   display: flex;
   align-items: center;
   gap: 14px;
   padding: 16px 18px;
-  border-radius: 13px;
+  border-radius: var(--p2v-radius-sm);
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.28);
-  background: #0c111c;
+  border: 1px solid var(--p2v-border);
+  background: var(--p2v-surface);
   text-align: left;
   cursor: pointer;
-  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .p2v-pillar-card:hover {
-  border-color: rgba(235, 198, 122, 0.78);
-  transform: translateX(3px);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  border-color: var(--p2v-border-hover);
+  transform: translateX(4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
 }
 
 .p2v-pillar-bg {
@@ -624,17 +844,18 @@
   height: 100%;
   object-fit: cover;
   object-position: right center;
-  transition: transform 0.35s ease;
+  transition: transform 0.4s ease;
 }
 
 .p2v-pillar-card:hover .p2v-pillar-bg {
-  transform: scale(1.04);
+  transform: scale(1.05);
 }
 
 .p2v-pillar-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(9, 13, 21, 0.92) 0%, rgba(9, 13, 21, 0.74) 58%, rgba(9, 13, 21, 0.28) 100%);
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(8, 11, 18, 0.88) 0%, rgba(8, 11, 18, 0.7) 50%, rgba(8, 11, 18, 0.3) 100%);
 }
 
 .p2v-pillar-icon-frame,
@@ -646,10 +867,12 @@
 
 .p2v-pillar-icon-frame {
   display: inline-flex;
-  padding: 4px;
-  border-radius: 9px;
-  background: rgba(9, 13, 21, 0.78);
-  border: 1px solid rgba(214, 173, 96, 0.42);
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 10px;
+  background: rgba(8, 11, 18, 0.75);
+  border: 1px solid rgba(214, 173, 96, 0.4);
   flex-shrink: 0;
 }
 
@@ -660,42 +883,64 @@
 .p2v-pillar-text strong {
   display: block;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 18px;
+  font-size: 19px;
   color: #f4d898;
+  line-height: 1.2;
 }
 
 .p2v-pillar-text span {
   display: block;
-  font-size: 12.5px;
+  font-size: 13px;
   color: #cfd8e6;
   margin-top: 3px;
+  line-height: 1.35;
 }
 
 .p2v-pillar-arrow {
   color: #e6c27a;
-  font-size: 18px;
+  font-size: 20px;
 }
 
-/* 6. Novidades do Portal */
+/* ============================================================================
+   6. NOVIDADES DO PORTAL
+   ============================================================================ */
 .p2v-news-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: var(--p2v-card-gap);
 }
 
 .p2v-news-card {
-  border-radius: 13px;
+  position: relative;
+  border-radius: var(--p2v-radius);
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.24);
-  background: rgba(13, 19, 30, 0.8);
+  border: 1px solid var(--p2v-border);
+  background: var(--p2v-surface);
   backdrop-filter: blur(8px);
-  transition: border-color 0.18s ease, transform 0.18s ease;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
 }
 
 .p2v-news-card:hover {
   border-color: rgba(230, 194, 122, 0.65);
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
 }
+
+.p2v-news-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(214, 173, 96, 0.03) 0%, transparent 55%, rgba(214, 173, 96, 0.02) 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.p2v-news-card:hover::before { opacity: 1; }
 
 .p2v-news-trigger {
   width: 100%;
@@ -707,11 +952,13 @@
   cursor: pointer;
   display: flex;
   flex-direction: column;
+  position: relative;
+  z-index: 2;
 }
 
 .p2v-news-cover {
   position: relative;
-  height: 150px;
+  height: 170px;
   overflow: hidden;
 }
 
@@ -721,34 +968,40 @@
   object-fit: cover;
   object-position: center;
   display: block;
+  transition: transform 0.45s ease;
+}
+
+.p2v-news-card:hover .p2v-news-cover img {
+  transform: scale(1.06);
 }
 
 .p2v-news-cover-fade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 45%, rgba(13, 19, 30, 0.94) 100%);
+  background: linear-gradient(180deg, transparent 45%, rgba(13, 19, 30, 0.92) 100%);
 }
 
 .p2v-news-tag {
   position: absolute;
-  left: 12px;
-  bottom: 10px;
-  z-index: 2;
+  left: 14px;
+  bottom: 12px;
+  z-index: 3;
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  padding: 3px 9px;
+  letter-spacing: 0.09em;
+  padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(8, 12, 20, 0.86);
+  background: rgba(8, 12, 20, 0.84);
   border: 1px solid rgba(214, 173, 96, 0.44);
   color: #f0d396;
 }
 
 .p2v-news-body {
-  padding: 14px 16px 18px;
+  padding: 16px 18px 20px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
+  flex: 1;
 }
 
 .p2v-news-date {
@@ -759,26 +1012,32 @@
 .p2v-news-body h3 {
   margin: 0;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.35;
-  color: var(--text-primary, #f6f1e5);
+  color: var(--p2v-text);
 }
 
 .p2v-news-body p {
   margin: 0;
-  font-size: 13px;
+  font-size: 13.5px;
   line-height: 1.5;
-  color: var(--text-secondary, #c2cde0);
+  color: var(--p2v-text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
-/* 7. Comunidade de Aden — seção panorâmica com transição natural para o Footer */
+/* ============================================================================
+   7. COMUNIDADE DE ADEN (4 cards, identidade própria por categoria)
+   ============================================================================ */
 .p2v-community-realm {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: 100%;
   margin-top: 8px;
-  padding: 46px 20px 54px;
-  border-top: 1px solid rgba(214, 173, 96, 0.24);
+  padding: 56px var(--p2v-gutter) 70px;
+  border-top: 1px solid var(--p2v-border);
   overflow: hidden;
 }
 
@@ -787,7 +1046,8 @@
   inset: 0;
   z-index: 0;
   background-image:
-    linear-gradient(180deg, rgba(8, 11, 18, 0.86) 0%, rgba(10, 14, 22, 0.52) 45%, rgba(8, 11, 18, 0.96) 100%),
+    linear-gradient(180deg, rgba(8, 11, 18, 0.58) 0%, rgba(10, 14, 22, 0.38) 45%, rgba(8, 11, 18, 0.72) 100%),
+    linear-gradient(135deg, rgba(214, 173, 96, 0.04) 0%, rgba(214, 173, 96, 0.012) 45%, transparent 70%),
     url('/assets/portal2/community-aden-bg-c6.webp');
   background-size: cover;
   background-position: center;
@@ -796,46 +1056,61 @@
 .p2v-community-inner {
   position: relative;
   z-index: 2;
-  max-width: 1280px;
+  max-width: var(--p2v-container);
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
 }
 
 .p2v-comm-subtitle {
   margin: 4px 0 0;
-  font-size: 14px;
+  font-size: 15px;
   color: #cfd8e6;
-  max-width: 620px;
+  max-width: 640px;
 }
 
 .p2v-comm-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  gap: var(--p2v-card-gap);
 }
 
 .p2v-comm-card {
   position: relative;
-  min-height: 175px;
-  padding: 18px;
-  border-radius: 13px;
+  min-height: var(--p2v-comm-card-height);
+  padding: 20px;
+  border-radius: var(--p2v-radius);
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.3);
-  background: #0b101b;
+  border: 1px solid var(--p2v-border);
+  background: rgba(11, 16, 26, 0.82);
   text-align: left;
   cursor: pointer;
   display: flex;
-  align-items: flex-end;
-  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  isolation: isolate;
 }
 
 .p2v-comm-card:hover {
-  border-color: rgba(235, 198, 122, 0.82);
-  transform: translateY(-3px);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.42);
+  border-color: rgba(235, 198, 122, 0.8);
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
 }
+
+.p2v-comm-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(214, 173, 96, 0.04) 0%, transparent 55%, rgba(214, 173, 96, 0.02) 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.p2v-comm-card:hover::before { opacity: 1; }
 
 .p2v-comm-card-bg {
   position: absolute;
@@ -843,7 +1118,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.35s ease;
+  object-position: center;
+  transition: transform 0.45s ease;
 }
 
 .p2v-comm-card:hover .p2v-comm-card-bg {
@@ -853,23 +1129,26 @@
 .p2v-comm-card-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 11, 18, 0.25) 0%, rgba(8, 11, 18, 0.65) 52%, rgba(8, 11, 18, 0.94) 100%);
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(8, 11, 18, 0.22) 0%, rgba(8, 11, 18, 0.6) 52%, rgba(8, 11, 18, 0.92) 100%);
 }
 
 .p2v-comm-card-content {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
 }
 
 .p2v-comm-icon-frame {
   align-self: flex-start;
   display: inline-flex;
-  padding: 4px;
-  border-radius: 9px;
-  background: rgba(9, 13, 21, 0.8);
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 10px;
+  background: rgba(8, 11, 18, 0.78);
   border: 1px solid rgba(214, 173, 96, 0.45);
   margin-bottom: 4px;
 }
@@ -877,57 +1156,111 @@
 .p2v-comm-card-content h3 {
   margin: 0;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 18px;
+  font-size: 19px;
   color: #f4d898;
+  line-height: 1.2;
 }
 
 .p2v-comm-card-content p {
   margin: 0;
-  font-size: 13px;
+  font-size: 13.5px;
   color: #dbe3ef;
+  line-height: 1.45;
 }
 
-/* Light theme compatibility */
+/* ============================================================================
+   Tema claro (compatibilidade)
+   ============================================================================ */
 :root[data-theme='light'] .p2v-scenic-backdrop {
   background-image:
-    linear-gradient(180deg, rgba(246, 241, 230, 0.82) 0%, rgba(246, 241, 230, 0.9) 55%, rgba(240, 234, 220, 0.96) 100%),
+    linear-gradient(180deg, rgba(246, 241, 230, 0.78) 0%, rgba(246, 241, 230, 0.88) 55%, rgba(240, 234, 220, 0.94) 100%),
     url('/assets/portal2/bg-portal2-aden-c6.webp');
 }
 
-:root[data-theme='light'] .p2v-heading {
-  color: #1e293b;
+:root[data-theme='light'] .p2v-surface {
+  background: linear-gradient(180deg, rgba(246, 241, 230, 0.6) 0%, rgba(246, 241, 230, 0.45) 45%, rgba(240, 234, 220, 0.7) 100%);
 }
 
+:root[data-theme='light'] .p2v-heading { color: #1e293b; }
 :root[data-theme='light'] .p2v-central-col,
-:root[data-theme='light'] .p2v-news-card {
-  background: rgba(255, 252, 245, 0.94);
-  border-color: rgba(168, 132, 62, 0.34);
+:root[data-theme='light'] .p2v-news-card,
+:root[data-theme='light'] .p2v-journey-card,
+:root[data-theme='light'] .p2v-comm-card,
+:root[data-theme='light'] .p2v-pillar-card {
+  background: rgba(255, 252, 245, 0.92);
+  border-color: rgba(168, 132, 62, 0.3);
 }
 
 :root[data-theme='light'] .p2v-central-row,
-:root[data-theme='light'] .p2v-news-body h3 {
-  color: #1e293b;
+:root[data-theme='light'] .p2v-news-body h3,
+:root[data-theme='light'] .p2v-journey-bottom h3,
+:root[data-theme='light'] .p2v-pillar-text strong,
+:root[data-theme='light'] .p2v-comm-card-content h3 { color: #1e293b; }
+
+:root[data-theme='light'] .p2v-central-icon-wrap { background: #f4ecdc; border-color: rgba(168, 132, 62, 0.35); }
+:root[data-theme='light'] .p2v-pillar-text span,
+:root[data-theme='light'] .p2v-news-body p,
+:root[data-theme='light'] .p2v-journey-bottom p,
+:root[data-theme='light'] .p2v-comm-card-content p { color: #475569; }
+
+:root[data-theme='light'] .p2v-community-realm .p2v-heading { color: #f6f1e5; }
+
+/* --- Seção base --- */
+.p2v-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-:root[data-theme='light'] .p2v-central-icon-wrap {
-  background: #f4ecdc;
-  border-color: rgba(168, 132, 62, 0.35);
+/* --- Thumbnails do Swiper (navegação visual dos artigos) --- */
+.p2v-thumbs-wrap {
+  position: relative;
+  width: 100%;
+  padding: 10px 0;
+  overflow: hidden;
 }
 
-:root[data-theme='light'] .p2v-news-body p {
-  color: #475569;
+.p2v-thumbs-swiper {
+  position: relative;
+  width: 100%;
+  height: auto;
+  padding: 8px 0;
 }
 
-:root[data-theme='light'] .p2v-link-btn {
-  background: #fffaf0;
-  color: #7c5818;
+.p2v-thumb-slide {
+  width: auto;
+  padding: 4px 6px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  opacity: 0.65;
 }
 
-:root[data-theme='light'] .p2v-community-realm .p2v-heading {
-  color: #f6f1e5;
+.p2v-thumb-slide.swiper-slide-thumb-active {
+  opacity: 1;
+  border-color: rgba(214, 173, 96, 0.6);
+  box-shadow: 0 0 0 2px rgba(214, 173, 96, 0.35);
 }
 
-/* Responsive Breakpoints (2560, 1920, 1366, Tablet, Mobile) */
+.p2v-thumb-slide:hover {
+  opacity: 0.9;
+  border-color: rgba(214, 173, 96, 0.45);
+}
+
+.p2v-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+/* ============================================================================
+   Responsividade (2560 / 1920 / 1366 / tablet / mobile)
+   ============================================================================ */
 @media (max-width: 1120px) {
   .p2v-journey-grid,
   .p2v-comm-grid {
@@ -936,8 +1269,11 @@
   .p2v-knowledge-grid {
     grid-template-columns: 1fr;
   }
-  .p2v-carousel {
-    min-height: 390px;
+  .p2v-carousel-shell {
+    min-height: var(--p2v-carousel-height-tablet);
+  }
+  .p2v-promo-row {
+    grid-template-columns: repeat(2, minmax(0, 400px));
   }
 }
 
@@ -952,32 +1288,62 @@
   .p2v-video-stage {
     aspect-ratio: 16 / 9;
   }
+  .p2v-carousel-content {
+    padding: 24px 28px 20px 24px;
+  }
+  .p2v-car-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+  }
 }
 
 @media (max-width: 580px) {
   .p2v-page {
-    padding: 4px 12px 24px;
-    gap: 24px;
+    padding: 20px 12px 40px;
+    gap: 30px;
   }
   .p2v-journey-grid,
   .p2v-comm-grid {
     grid-template-columns: 1fr;
   }
   .p2v-journey-card {
-    min-height: 190px;
+    min-height: var(--p2v-journey-height-mobile);
   }
-  .p2v-carousel {
-    min-height: 350px;
+  .p2v-carousel-shell {
+    min-height: var(--p2v-carousel-height-mobile);
   }
-  .p2v-carousel-overlay {
-    padding: 18px 46px 18px 18px;
+  .p2v-carousel-content {
+    padding: 20px 24px 18px 20px;
   }
   .p2v-car-arrow {
     width: 34px;
     height: 34px;
     font-size: 18px;
   }
+  .p2v-car-arrow.is-prev { left: 10px; }
+  .p2v-car-arrow.is-next { right: 10px; }
   .p2v-community-realm {
-    padding: 32px 12px 38px;
+    padding: 40px 12px 50px;
+  }
+}
+
+/* Preferências de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  .p2v-journey-card-bg,
+  .p2v-journey-fg,
+  .p2v-carousel-bg,
+  .p2v-carousel-progress,
+  .p2v-news-cover img,
+  .p2v-comm-card-bg,
+  .p2v-pillar-bg,
+  .p2v-central-head-bg {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+  .p2v-carousel-progress.is-active {
+    animation: none;
+    transform: scalex(1);
   }
 }
