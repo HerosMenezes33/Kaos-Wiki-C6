@@ -7,6 +7,7 @@ const ALLOWED_IMAGE_SIGS = [
   { mime: 'image/png', ext: '.png', check: (b) => b.length >= 8 && b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47 },
   { mime: 'image/jpeg', ext: '.jpg', check: (b) => b.length >= 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff },
   { mime: 'image/webp', ext: '.webp', check: (b) => b.length >= 12 && b.subarray(0, 4).toString('ascii') === 'RIFF' && b.subarray(8, 12).toString('ascii') === 'WEBP' },
+  { mime: 'image/gif', ext: '.gif', check: (b) => b.length >= 6 && (b.subarray(0, 6).toString('ascii') === 'GIF89a' || b.subarray(0, 6).toString('ascii') === 'GIF87a') },
 ]
 
 const VALID_PLACEMENTS = new Set(['portal_hero', 'portal_mid', 'portal2_promo_1', 'portal2_promo_2', 'catalog_top', 'sidebar_rail', 'servers_banner', 'footer_bar'])
@@ -340,7 +341,7 @@ export function createSupportersRequestHandler({ db, uploadsRoot, verifyAdminSes
         return true
       }
       const ext = path.extname(safeName).toLowerCase()
-      const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg'
+      const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : ext === '.gif' ? 'image/gif' : 'image/jpeg'
       res.writeHead(200, {
         'Content-Type': mime,
         'Cache-Control': 'public, max-age=3600',
