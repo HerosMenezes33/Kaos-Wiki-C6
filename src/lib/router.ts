@@ -83,7 +83,7 @@ const VALID_MODULES = new Set<ModuleId>([
 
 export function parseRoute(pathname: string): ParsedRoute {
   const cleanPath = pathname.split('?')[0].replace(/\/+$/, '') || '/'
-  if (cleanPath === '/') return { module: 'recipes', pathname: '/' }
+  if (cleanPath === '/') return { module: 'portal', pathname: '/' }
 
   const parts = cleanPath.slice(1).split('/').map((part) => decodeURIComponent(part))
   const first = parts[0]

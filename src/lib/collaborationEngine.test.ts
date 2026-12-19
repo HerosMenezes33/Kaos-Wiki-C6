@@ -9,7 +9,7 @@ describe('Router — Master Plan 3.0 & preservação /side', () => {
   it('resolve /portal, /side, /sets, /companion, /raids e preserva aliases legados / e /recipes', () => {
     expect(parseRoute('/portal')).toEqual({ module: 'portal', slug: undefined, pathname: '/portal' })
     expect(parseRoute('/side')).toEqual({ module: 'recipes', slug: undefined, pathname: '/side' })
-    expect(parseRoute('/')).toEqual({ module: 'recipes', pathname: '/' })
+    expect(parseRoute('/')).toEqual({ module: 'portal', pathname: '/' })
     expect(parseRoute('/recipes/cokes')).toEqual({ module: 'recipes', slug: 'cokes', pathname: '/recipes/cokes' })
     expect(parseRoute('/sets/heavy-blue-wolf-set')).toEqual({
       module: 'sets',

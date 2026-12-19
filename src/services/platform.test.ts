@@ -15,7 +15,7 @@ const atlas = databaseJson as AtlasDatabase
 
 describe('roteador próprio do KAOS Atlas', () => {
   it('interpreta rotas principais, slugs e 404', () => {
-    expect(parseRoute('/')).toEqual({ module: 'recipes', pathname: '/' })
+    expect(parseRoute('/')).toEqual({ module: 'portal', pathname: '/' })
     expect(parseRoute('/recipes/cokes')).toEqual({ module: 'recipes', slug: 'cokes', pathname: '/recipes/cokes' })
     expect(parseRoute('/quests/a-game-of-cards/')).toEqual({ module: 'quests', slug: 'a-game-of-cards', pathname: '/quests/a-game-of-cards' })
     expect(parseRoute('/rota-inexistente')).toEqual({ module: 'not-found', pathname: '/rota-inexistente' })
