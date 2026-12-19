@@ -783,7 +783,7 @@ export function AboutInstitutionalPage({ initialSection, onNavigate }: AboutInst
                   highlights: ['Interlude C6', 'Public First', 'Open Knowledge'],
                 }}
               />
-              <button type="button" className="pill" onClick={() => onNavigate('/portal')}>
+              <button type="button" className="pill" onClick={() => onNavigate('/')}>
                 Explorar KAOS Wiki →
               </button>
             </div>

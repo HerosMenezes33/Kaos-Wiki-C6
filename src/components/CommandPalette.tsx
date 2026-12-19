@@ -13,7 +13,7 @@ export interface CommandEntry {
 }
 
 const STATIC_COMMANDS: CommandEntry[] = [
-  { id: 'cmd-portal', category: 'Navegação', title: 'Portal Principal', subtitle: 'Início, destaques e categorias', route: '/portal' },
+  { id: 'cmd-portal', category: 'Navegação', title: 'Portal Principal', subtitle: 'Início, destaques e categorias', route: '/' },
   { id: 'cmd-side', category: 'Ferramenta', title: 'Recipes Crafter (/side)', subtitle: '43 receitas C6 · Drop/Spoil e mapa Aden', route: '/side' },
   { id: 'cmd-workshop', category: 'Ferramenta', title: 'Smart Craft Canvas', subtitle: 'Grafo interativo de multirreceitas e custos', route: '/workshop' },
   { id: 'cmd-farm', category: 'Ferramenta', title: 'Smart Farm Visual', subtitle: 'Materiais faltantes, monstros e rotas', route: '/farm' },

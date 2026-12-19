@@ -58,7 +58,7 @@ export function ClanManager({ session, onRequestAuthModal, onNavigate }: ClanMan
             <button type="button" className="detail-action" onClick={onRequestAuthModal}>
               {t('auth.login')}
             </button>
-            <button type="button" className="detail-action ghost" onClick={() => onNavigate('/portal')}>
+            <button type="button" className="detail-action ghost" onClick={() => onNavigate('/')}>
               {t('common.backPortal')}
             </button>
           </div>

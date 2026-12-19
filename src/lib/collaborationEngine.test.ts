@@ -6,8 +6,10 @@ import { buildRoute, parseRoute } from './router'
 import { allMonsters, atlasDatabase, platformBundle } from '../services/platformData'
 
 describe('Router — Master Plan 3.0 & preservação /side', () => {
-  it('resolve /portal, /side, /sets, /companion, /raids e preserva aliases legados / e /recipes', () => {
-    expect(parseRoute('/portal')).toEqual({ module: 'portal', slug: undefined, pathname: '/portal' })
+  it('resolve o Portal oficial, a Wiki, /side e preserva aliases legados', () => {
+    expect(parseRoute('/portal')).toEqual({ module: 'portal', pathname: '/portal' })
+    expect(parseRoute('/portal-2')).toEqual({ module: 'portal', pathname: '/portal-2' })
+    expect(parseRoute('/wiki')).toEqual({ module: 'wiki', slug: undefined, pathname: '/wiki' })
     expect(parseRoute('/side')).toEqual({ module: 'recipes', slug: undefined, pathname: '/side' })
     expect(parseRoute('/')).toEqual({ module: 'portal', pathname: '/' })
     expect(parseRoute('/recipes/cokes')).toEqual({ module: 'recipes', slug: 'cokes', pathname: '/recipes/cokes' })
@@ -21,6 +23,8 @@ describe('Router — Master Plan 3.0 & preservação /side', () => {
     expect(parseRoute('/graph')).toEqual({ module: 'graph', slug: undefined, pathname: '/graph' })
     expect(parseRoute('/professions')).toEqual({ module: 'skills', slug: undefined, pathname: '/professions' })
     expect(buildRoute('recipes')).toBe('/side')
+    expect(buildRoute('portal')).toBe('/')
+    expect(buildRoute('wiki')).toBe('/wiki')
   })
 })
 

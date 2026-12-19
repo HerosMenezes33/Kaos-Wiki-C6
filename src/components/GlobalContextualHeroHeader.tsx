@@ -394,7 +394,7 @@ export function GlobalContextualHeroHeader({
                     : 'overview',
                 title,
                 description,
-                canonicalPath: typeof window !== 'undefined' ? window.location.pathname : '/portal',
+                canonicalPath: typeof window !== 'undefined' ? window.location.pathname : '/',
                 highlights: [eyebrow],
               }}
             />

@@ -77,7 +77,7 @@ export function KnowledgePillarPage({ config, onNavigate }: Props) {
         <div className="kp-hero-scrim" aria-hidden="true" />
         <div className="kp-hero-inner">
           <div className="kp-breadcrumb">
-            <button type="button" className="kp-back-btn" onClick={() => onNavigate('/portal-2')}>
+            <button type="button" className="kp-back-btn" onClick={() => onNavigate('/')}>
               {ui.backPortal}
             </button>
             <span className="kp-chronicle-pill">{config.chronicleTag}</span>

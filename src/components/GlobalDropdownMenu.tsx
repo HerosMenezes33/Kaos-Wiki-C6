@@ -1,9 +1,10 @@
-import { useRef, type KeyboardEvent } from 'react'
+import { useRef, type KeyboardEvent, type ReactNode } from 'react'
 
 export interface GlobalDropdownItem {
   id: string
   label: string
   desc?: string
+  icon?: ReactNode
   active?: boolean
   locked?: boolean
   onSelect: () => void
@@ -15,6 +16,7 @@ interface GlobalDropdownMenuProps {
   align?: 'start' | 'end'
   lockTooltip: string
   onClose?: () => void
+  dropdownId?: string
 }
 
 export function GlobalDropdownMenu({
@@ -23,6 +25,7 @@ export function GlobalDropdownMenu({
   align = 'start',
   lockTooltip,
   onClose,
+  dropdownId,
 }: GlobalDropdownMenuProps) {
   const menuRef = useRef<HTMLDivElement>(null)
 
@@ -54,6 +57,7 @@ export function GlobalDropdownMenu({
       className={`intent-dropdown kaos-dropdown-menu ${align === 'end' ? 'is-align-end' : ''}`}
       role="menu"
       aria-label={ariaLabel}
+      data-dropdown-id={dropdownId}
       onKeyDown={handleKeyDown}
     >
       {items.map((item) => (
@@ -64,6 +68,7 @@ export function GlobalDropdownMenu({
           className={`kaos-dropdown-item ${item.active ? 'is-active' : ''}`}
           onClick={item.onSelect}
         >
+          {item.icon && <span className="kaos-dropdown-icon">{item.icon}</span>}
           <span className="kaos-dropdown-copy">
             <strong className="kaos-dropdown-title">{item.label}</strong>
             {item.desc && <small className="kaos-dropdown-desc">{item.desc}</small>}

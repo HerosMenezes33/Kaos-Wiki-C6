@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 
 export type ModuleId =
   | 'portal'
-  | 'portal-2'
+  | 'wiki'
   | 'encyclopedia'
   | 'search'
   | 'recipes'
@@ -48,7 +48,7 @@ export interface ParsedRoute {
 
 const VALID_MODULES = new Set<ModuleId>([
   'portal',
-  'portal-2',
+  'wiki',
   'encyclopedia',
   'search',
   'recipes',
@@ -93,6 +93,11 @@ export function parseRoute(pathname: string): ParsedRoute {
 
   const parts = cleanPath.slice(1).split('/').map((part) => decodeURIComponent(part))
   const first = parts[0]
+
+  // Compatibility aliases: the approved preview is now the official portal.
+  if (first === 'portal' || first === 'portal-2') {
+    return { module: 'portal', pathname: cleanPath }
+  }
 
   // Rota oficial literal aprovada para o Recipes Crafter V3
   if (first === 'side') {
@@ -147,7 +152,11 @@ export function parseRoute(pathname: string): ParsedRoute {
 }
 
 export function buildRoute(module: ModuleId, slug?: string): string {
-  if (!slug) return module === 'recipes' ? '/side' : `/${module}`
+  if (!slug) {
+    if (module === 'portal') return '/'
+    if (module === 'recipes') return '/side'
+    return `/${module}`
+  }
   if (module === 'recipes') return `/recipes/${encodeURIComponent(slug)}`
   return `/${module}/${encodeURIComponent(slug)}`
 }

@@ -272,7 +272,7 @@ const COPY: Record<
 }
 
 const SITEMAP_LINKS = [
-  { href: '/portal', label: 'Wiki (Portal)' },
+  { href: '/wiki', label: 'Wiki' },
   { href: '/quests', label: 'Quests C6' },
   { href: '/monsters', label: 'Monstros & Bestiário' },
   { href: '/raids', label: 'Raid Bosses' },
@@ -390,7 +390,7 @@ export function GlobalFooter({ onNavigate }: { onNavigate: (href: string) => voi
   }[getLang(locale)]
 
   const buildCurrentShareContext = (): ShareContextInput => {
-    const pathname = typeof window !== 'undefined' ? window.location.pathname : '/portal'
+    const pathname = typeof window !== 'undefined' ? window.location.pathname : '/'
     const currentTitle =
       typeof document !== 'undefined' && document.title
         ? document.title
@@ -489,7 +489,7 @@ export function GlobalFooter({ onNavigate }: { onNavigate: (href: string) => voi
           kind: mode,
           title: subject,
           description: message,
-          entityRef: typeof window !== 'undefined' ? window.location.pathname : '/portal',
+          entityRef: typeof window !== 'undefined' ? window.location.pathname : '/',
           authorName,
         }),
       })
@@ -616,7 +616,7 @@ export function GlobalFooter({ onNavigate }: { onNavigate: (href: string) => voi
             <div className="kaos-footer-inst-top">
               <strong className="kaos-footer-brand-line">{copy.brandLine}</strong>
               <span className="kaos-footer-eco">
-                <a href="/portal" onClick={(e) => internalLink(e, '/portal')}>{copy.ecoWiki}</a>
+                <a href="/wiki" onClick={(e) => internalLink(e, '/wiki')}>{copy.ecoWiki}</a>
                 <span aria-hidden="true">•</span>
                 <a href="/community" onClick={(e) => internalLink(e, '/community')}>{copy.ecoBlog}</a>
                 <span aria-hidden="true">•</span>

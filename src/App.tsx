@@ -1,11 +1,9 @@
 import { encyclopediaTab } from './modules/portal2/routes'
-import { Fragment, lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import databaseJson from './data/atlas.json'
 import { AtlasHeroHeader } from './components/AtlasHeroHeader'
-import { GlobalDropdownMenu } from './components/GlobalDropdownMenu'
 import { DetailPanel } from './components/DetailPanel'
-import { HeaderFlags } from './components/HeaderFlags'
-import { NotificationBell } from './components/NotificationBell'
+import { GlobalNavigationHeader } from './components/GlobalNavigationHeader'
 import { RecipePanel } from './components/RecipePanel'
 import { GlobalFooter } from './components/GlobalFooter'
 import { SmartScrollTopButton } from './components/SmartScrollTopButton'
@@ -15,14 +13,13 @@ import { RecipeModalProvider } from './components/tables/RecipeDetailModal'
 import { ToastHost } from './components/ToastHost'
 import {
   buildGoogleOidcAuthorizeUrl,
-  getGoogleOidcConfig,
   loadAuthSession,
   VISITOR_SESSION,
   type AuthSession,
   type UserRole,
 } from './lib/authRbac'
 import { filterRecipes, groupByGrade, type Filters } from './lib/catalog'
-import { buildDiscordAuthorizeUrl, getDiscordOAuthConfig } from './lib/discordAuth'
+import { buildDiscordAuthorizeUrl } from './lib/discordAuth'
 import { useI18n } from './lib/i18nContext'
 import { buildRoute, useRouter, type ModuleId } from './lib/router'
 import { smartSearch } from './lib/smartSearch'
@@ -108,7 +105,7 @@ const statusOptions: Array<{ value: '' | 'pending' | 'done'; label: string }> = 
 const gradeOptions: Grade[] = ['D', 'C', 'B', 'A', 'S']
 
 const navModules: Array<{ id: ModuleId; label: string; href: string }> = [
-  { id: 'portal', label: 'Portal', href: '/portal' },
+  { id: 'portal', label: 'Portal', href: '/' },
   { id: 'search', label: 'Busca', href: '/search' },
   { id: 'recipes', label: 'Recipes', href: '/side' },
   { id: 'quests', label: 'Quests', href: '/quests' },
@@ -125,78 +122,6 @@ const navModules: Array<{ id: ModuleId; label: string; href: string }> = [
   { id: 'servers', label: 'Servidores', href: '/servers' },
 ]
 
-interface IntentNavGroup {
-  id: 'database' | 'conhecimento' | 'ferramentas' | 'minha-area'
-  label: string
-  items: Array<{ id: ModuleId; label: string; labelKey?: string; href: string; desc: string; descKey?: string; requiresAuth?: boolean }>
-}
-
-const INTENT_NAV_GROUPS: IntentNavGroup[] = [
-  {
-    id: 'database',
-    label: 'Wiki',
-    items: [
-      {
-        id: 'encyclopedia',
-        label: 'Itens & Monstros — Enciclopédia C6',
-        labelKey: 'nav.encyclopedia',
-        href: '/encyclopedia',
-        desc: 'Equipamentos, materiais, trocas, Raid Bosses, Grand Bosses e NPCs.',
-        descKey: 'nav.encyclopediaDesc',
-      },
-      { id: 'luxury', label: 'Luxury Shop (Giran)', href: '/luxury', desc: 'Galladucci & Alexandria · Cristais C/D e calculadora' },
-      {
-        id: 'sets',
-        label: 'Armor Sets C6 & Boss Jewelry',
-        labelKey: 'nav.sets',
-        href: '/sets',
-        desc: 'Conjuntos de armaduras, joias de Boss, atributos, bônus especiais, encantamento e comparador.',
-        descKey: 'nav.setsDesc',
-      },
-      {
-        id: 'special-abilities',
-        label: 'Weapon Special Abilities',
-        labelKey: 'nav.specialAbilities',
-        href: '/special-abilities',
-        desc: 'SA de armas C6, Soul Crystals, Gemstones e Craft',
-        descKey: 'nav.specialAbilitiesDesc',
-      },
-      { id: 'skills', label: 'Skills & Classes', href: '/skills', desc: '2.651 skills por nível e árvore de classes' },
-      { id: 'quests', label: 'Quests & Jornadas', href: '/quests', desc: 'Subclass, Noblesse e profissões' },
-    ],
-  },
-  {
-    id: 'conhecimento',
-    label: 'Conhecimento',
-    items: [
-      { id: 'seven-signs', label: 'Seven Signs', href: '/seven-signs', desc: 'Ciclos, Dawn/Dusk, Selos, Catacumbas, Necrópoles e Mammon' },
-      { id: 'olympiad', label: 'Olympiad & Hero', href: '/olympiad', desc: 'Noblesse, pontuação, Infinity Weapons e Hero Skills C6' },
-      { id: 'clan-hall', label: 'Clan & Clan Hall', href: '/clan-hall', desc: 'Níveis 0–8, CRP, Academy, 38 leiloados e 6 conquistáveis' },
-      { id: 'mechanics', label: 'Mecânicas & Guias', href: '/mechanics', desc: 'Fórmulas C6, guias e calculadoras' },
-    ],
-  },
-  {
-    id: 'ferramentas',
-    label: 'Ferramentas',
-    items: [
-      { id: 'map', label: 'Mapa Interativo de Aden', href: '/map', desc: 'Mapa dominante, camadas, dungeons e andares' },
-      { id: 'recipes', label: 'Recipes Crafter (/side)', href: '/side', desc: 'Rastreador rápido de 43 receitas + mapa' },
-      { id: 'workshop', label: 'Craft Workshop', href: '/workshop', desc: 'Workspace 3 colunas, grafo, estoque e lista' },
-      { id: 'farm', label: 'Smart Farm & Spots', href: '/farm', desc: 'Exploração pública por nível, EXP, Adena e Spoil' },
-      { id: 'teleport-cost', label: 'Teleport Cost Planner', href: '/teleport-cost', desc: 'Rotas Gatekeeper mais baratas vs menos saltos' },
-      { id: 'craft', label: 'Teleport · Soul Crystal · Market', href: '/craft', desc: 'Soul Crystals 0→13, SS/SPS/BSPS, Gatekeepers e cotações reais' },
-    ],
-  },
-  {
-    id: 'minha-area',
-    label: 'Clan Tools',
-    items: [
-      { id: 'companion', label: 'Player Hub & CP', href: '/companion', desc: 'Personagens, equipamentos, inventário e CP', requiresAuth: true },
-      { id: 'clan', label: 'Meu Clã & Discord Center', href: '/clan', desc: 'Gestão do Clã, CPs, permissões e Discord Center', requiresAuth: true },
-    ],
-  },
-]
-
 export default function App() {
   const { locale, setLocale, t } = useI18n()
   const { route, navigate } = useRouter()
@@ -207,12 +132,9 @@ export default function App() {
   const [contextualAuthReason, setContextualAuthReason] = useState('')
   const [googleUser, setGoogleUser] = useState<GoogleUserProfile | null>(null)
   const [authProvidersStatus, setAuthProvidersStatus] = useState<AuthProvidersStatus | null>(null)
-  const [userMenuOpen, setUserMenuOpen] = useState(false)
   const [commandOpen, setCommandOpen] = useState(false)
-  const [openIntentMenu, setOpenIntentMenu] = useState<IntentNavGroup['id'] | null>(null)
   const [authError, setAuthError] = useState('')
   const [themePref, setThemePref] = useState<ThemePreference>(loadThemePreference)
-  const intentNavRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
     applyThemeToDocument(themePref)
@@ -245,15 +167,9 @@ export default function App() {
         : locale.startsWith('es')
           ? `Tema: ${themePref === 'dark' ? 'Oscuro' : themePref === 'light' ? 'Claro' : 'Automático'} — Cambiar tema`
           : `Tema: ${themeLabel} — Alternar tema`
-  const googleCfg = useMemo(() => getGoogleOidcConfig(), [])
-  const discordCfg = useMemo(() => getDiscordOAuthConfig(), [])
-
   const [headerSearchQuery, setHeaderSearchQuery] = useState('')
-  const [headerSearchOpen, setHeaderSearchOpen] = useState(false)
-  const [headerSearchIdx, setHeaderSearchIdx] = useState(0)
   const [headerApiHits, setHeaderApiHits] = useState<Array<{ id: string; kind: string; title: string; subtitle: string; route: string }>>([])
   const [headerSearchLoading, setHeaderSearchLoading] = useState(false)
-  const headerSearchRef = useRef<HTMLFormElement>(null)
 
   useEffect(() => {
     const trimmed = headerSearchQuery.trim()
@@ -331,21 +247,6 @@ export default function App() {
     return merged.slice(0, 24)
   }, [headerSearchQuery, headerApiHits])
 
-  useEffect(() => {
-    setHeaderSearchIdx(0)
-  }, [headerSearchQuery])
-
-  useEffect(() => {
-    if (!headerSearchOpen) return
-    const onDocDown = (event: MouseEvent) => {
-      if (headerSearchRef.current && !headerSearchRef.current.contains(event.target as Node)) {
-        setHeaderSearchOpen(false)
-      }
-    }
-    document.addEventListener('mousedown', onDocDown)
-    return () => document.removeEventListener('mousedown', onDocDown)
-  }, [headerSearchOpen])
-
   // Hidrata sessão autenticada do cookie HttpOnly do backend ao recarregar a página
   useEffect(() => {
     let active = true
@@ -364,28 +265,6 @@ export default function App() {
     }
   }, [])
 
-  // Fecha menu de navegação por intenção ao clicar fora ou pressionar Escape
-  useEffect(() => {
-    if (!openIntentMenu) return
-    const onPointerDown = (event: MouseEvent) => {
-      if (intentNavRef.current && !intentNavRef.current.contains(event.target as Node)) {
-        setOpenIntentMenu(null)
-      }
-    }
-    const onEsc = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        intentNavRef.current?.querySelector<HTMLButtonElement>('button[aria-expanded="true"]')?.focus()
-        setOpenIntentMenu(null)
-      }
-    }
-    window.addEventListener('mousedown', onPointerDown)
-    window.addEventListener('keydown', onEsc)
-    return () => {
-      window.removeEventListener('mousedown', onPointerDown)
-      window.removeEventListener('keydown', onEsc)
-    }
-  }, [openIntentMenu])
-
   useEffect(() => {
     void fetchCurrentGoogleUser().then(setGoogleUser)
     void fetchAuthProvidersStatus().then(setAuthProvidersStatus)
@@ -403,7 +282,6 @@ export default function App() {
       // ignore offline
     }
     setGoogleUser(null)
-    setUserMenuOpen(false)
   }
 
   const handleLogout = async () => {
@@ -413,7 +291,6 @@ export default function App() {
       // ignore offline
     }
     setSession(VISITOR_SESSION)
-    setOpenIntentMenu(null)
   }
 
   const requestLocalEvalSession = async (role: Exclude<UserRole, 'visitor'>) => {
@@ -457,9 +334,15 @@ export default function App() {
   }, [route.module, route.slug])
 
   useEffect(() => {
+    if (route.pathname === '/portal' || route.pathname === '/portal-2') {
+      navigate('/', { replace: true })
+    }
+  }, [navigate, route.pathname])
+
+  useEffect(() => {
     const titles: Record<string, string> = {
-      'portal-2': 'KAOS WIKI | Portal 2',
-      portal: 'KAOS WIKI | Lineage II — Interlude C6',
+      portal: 'KAOS Atlas | Portal Oficial',
+      wiki: 'KAOS WIKI | Lineage II — Interlude C6',
       search: 'KAOS WIKI | Smart Search & Knowledge Engine',
       recipes: 'KAOS WIKI | Recipe Tracker',
       quests: 'KAOS WIKI | Quest Atlas',
@@ -578,136 +461,16 @@ export default function App() {
   return (
     <KaosIdentityProvider user={googleUser} onRequestAuth={openContextualGoogleAuth}>
       <RecipeModalProvider onNavigate={navigate}>
-      <header className={route.module === 'recipes' ? 'site-header' : 'site-header kaos-site-header'}>
-        <a className="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
-        {route.module !== 'recipes' && (
-          <a className="kaos-site-brand" href="/portal" onClick={(event) => handleNavClick(event, '/portal')}>
-            <span className="kaos-site-mark" aria-hidden="true">K</span>
-            <div className="kaos-site-brand-label"><h1>KAOS WIKI</h1><small>LINEAGE II — INTERLUDE C6</small></div>
-          </a>
-        )}
-        {route.module !== 'recipes' && (
-          <form
-            ref={headerSearchRef}
-            className="kaos-header-inline-search"
-            role="search"
-            onSubmit={(e) => {
-              e.preventDefault()
-              const trimmed = headerSearchQuery.trim()
-              if (!trimmed) {
-                setCommandOpen(true)
-                return
-              }
-              const picked = headerSearchHits[headerSearchIdx] ?? headerSearchHits[0]
-              setHeaderSearchOpen(false)
-              if (picked) {
-                navigate(picked.route)
-              } else {
-                navigate(`/search/${encodeURIComponent(trimmed)}`)
-              }
-            }}
-          >
-            <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.9">
-              <circle cx="8.5" cy="8.5" r="5.5" />
-              <path d="M13 13l4 4" strokeLinecap="round" />
-            </svg>
-            <label className="sr-only" htmlFor="kaos-global-header-search">Pesquisar na KAOS Wiki</label>
-            <input
-              id="kaos-global-header-search"
-              type="search"
-              autoComplete="off"
-              placeholder="Pesquisar classes, itens, quests…"
-              value={headerSearchQuery}
-              onFocus={() => setHeaderSearchOpen(true)}
-              onChange={(e) => {
-                setHeaderSearchQuery(e.target.value)
-                setHeaderSearchOpen(true)
-              }}
-              onKeyDown={(e) => {
-                if (e.key === 'Escape') {
-                  setHeaderSearchOpen(false)
-                  return
-                }
-                if (!headerSearchHits.length) return
-                if (e.key === 'ArrowDown') {
-                  e.preventDefault()
-                  setHeaderSearchOpen(true)
-                  setHeaderSearchIdx((i) => (i + 1) % headerSearchHits.length)
-                } else if (e.key === 'ArrowUp') {
-                  e.preventDefault()
-                  setHeaderSearchOpen(true)
-                  setHeaderSearchIdx((i) => (i - 1 + headerSearchHits.length) % headerSearchHits.length)
-                }
-              }}
-              data-testid="global-header-search-input"
-            />
-            {headerSearchOpen && headerSearchQuery.trim().length >= 2 && (
-              <div className="kaos-header-search-dropdown" role="listbox" data-testid="global-header-search-results">
-                {headerSearchHits.length > 0 ? (
-                  <>
-                    <div className="kaos-header-search-list">
-                      {headerSearchHits.map((hit, idx) => (
-                        <button
-                          key={hit.id}
-                          type="button"
-                          role="option"
-                          aria-selected={idx === headerSearchIdx}
-                          className={`kaos-header-search-item${idx === headerSearchIdx ? ' is-active' : ''}`}
-                          onMouseEnter={() => setHeaderSearchIdx(idx)}
-                          onMouseDown={(ev) => {
-                            ev.preventDefault()
-                            setHeaderSearchOpen(false)
-                            navigate(hit.route)
-                          }}
-                        >
-                          <span className="kaos-header-search-kind">{hit.kind}</span>
-                          <span className="kaos-header-search-main">
-                            <strong>{hit.title}</strong>
-                            <small>{hit.subtitle}</small>
-                          </span>
-                        </button>
-                      ))}
-                    </div>
-                    <button
-                      type="button"
-                      className="kaos-header-search-all"
-                      onMouseDown={(ev) => {
-                        ev.preventDefault()
-                        setHeaderSearchOpen(false)
-                        navigate(`/search/${encodeURIComponent(headerSearchQuery.trim())}`)
-                      }}
-                    >
-                      Ver todos os resultados para “{headerSearchQuery.trim()}” →
-                    </button>
-                  </>
-                ) : (
-                  <div className="kaos-header-search-empty">
-                    {headerSearchLoading
-                      ? 'Buscando na database Interlude C6…'
-                      : `Nenhum resultado instantâneo para “${headerSearchQuery.trim()}”. Pressione Enter para buscar na Enciclopédia.`}
-                  </div>
-                )}
-              </div>
-            )}
-          </form>
-        )}
-        {route.module === 'recipes' && (
-        <div className="header-identity">
-          <div className="brand-crest" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6">
-              <path d="M12 2L20 6.5V12.5C20 17.2 16.5 20.6 12 22C7.5 20.6 4 17.2 4 12.5V6.5L12 2Z" />
-              <path d="M12 6.5L15.5 12L12 17.5L8.5 12L12 6.5Z" fill="currentColor" fillOpacity="0.22" />
-            </svg>
+      {route.module === 'recipes' ? (
+        <header className="site-header">
+          <a className="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+          <div className="logo-block">
+            <div className="brand">LINEAGE II <span>/ KAOS</span></div>
+            <div className="header-title">
+              <h1>KAOS Atlas</h1>
+              <span>Crônica Interlude · Database</span>
+            </div>
           </div>
-          <div className="brand">LINEAGE II <span>/ KAOS</span></div>
-          <div className="header-title">
-            <h1>KAOS Atlas</h1>
-            <span>Crônica Interlude · Database</span>
-          </div>
-        </div>
-        )}
-
-        {route.module === 'recipes' ? (
           <nav className="module-nav" aria-label="Módulos do KAOS Atlas">
             {navModules.map((mod) => {
               const active = route.module === mod.id
@@ -723,107 +486,8 @@ export default function App() {
                 </a>
               )
             })}
-            <a href="/portal#kaos-contato">Contato e patrocínio</a>
+            <a href="/#kaos-contato">Contato e patrocínio</a>
           </nav>
-        ) : (
-          <nav className="intent-nav" ref={intentNavRef} aria-label="Navegação principal do KAOS WIKI">
-            {INTENT_NAV_GROUPS.map((group) => {
-              const groupActive = group.items.some((item) => item.id === route.module) || (group.id === 'database' && route.module === 'portal')
-              const isOpen = openIntentMenu === group.id
-              const isWikiGroup = group.id === 'database'
-              return (
-                <Fragment key={group.id}>
-                <div
-                  className={`intent-group ${isWikiGroup ? 'kaos-wiki-split is-primary-wiki' : ''}`}
-                >
-                  {isWikiGroup ? (
-                    <>
-                      <a
-                        href="/portal"
-                        className={`intent-trigger kaos-wiki-home-link ${route.module === 'portal' || groupActive ? 'is-active' : ''}`}
-                        aria-current={route.module === 'portal' ? 'page' : undefined}
-                        onClick={(event) => {
-                          setOpenIntentMenu(null)
-                          handleNavClick(event, '/portal')
-                        }}
-                      >
-                        {group.label}
-                      </a>
-                      <button
-                        type="button"
-                        className={`intent-trigger kaos-wiki-caret-btn ${isOpen ? 'is-active' : ''}`}
-                        aria-label="Wiki · Database"
-                        aria-expanded={isOpen}
-                        aria-haspopup="menu"
-                        onClick={() => setOpenIntentMenu(isOpen ? null : group.id)}
-                      >
-                        <span aria-hidden="true" className="intent-caret">▾</span>
-                      </button>
-                    </>
-                  ) : (
-                    <button
-                      type="button"
-                      className={`intent-trigger ${groupActive || isOpen ? 'is-active' : ''}`}
-                      aria-expanded={isOpen}
-                      aria-haspopup="menu"
-                      onClick={() => setOpenIntentMenu(isOpen ? null : group.id)}
-                    >
-                      {group.label} <span aria-hidden="true" className="intent-caret">▾</span>
-                    </button>
-                  )}
-                  {isOpen && (
-                    <GlobalDropdownMenu
-                      ariaLabel={group.label}
-                      align={group.id === 'minha-area' ? 'end' : 'start'}
-                      lockTooltip={lockTooltip}
-                      onClose={() => setOpenIntentMenu(null)}
-                      items={group.items.map((item) => {
-                        const locked = Boolean(item.requiresAuth && !session.authenticated)
-                        return {
-                          id: item.id,
-                          label: item.labelKey ? t(item.labelKey) : item.label,
-                          desc: item.descKey ? t(item.descKey) : item.desc,
-                          active: route.module === item.id,
-                          locked,
-                          onSelect: () => {
-                            setOpenIntentMenu(null)
-                            if (locked) {
-                              setAuthModalOpen(true)
-                            } else {
-                              navigate(item.href)
-                            }
-                          },
-                        }
-                      })}
-                    />
-                  )}
-                </div>
-                {isWikiGroup && (
-                  <a href="/portal-2"
-                    className={route.module === 'portal-2' ? 'intent-trigger is-active' : 'intent-trigger'}
-                    aria-current={route.module === 'portal-2' ? 'page' : undefined}
-                    onClick={(event) => { setOpenIntentMenu(null); handleNavClick(event, '/portal-2') }}
-                  >Portal 2</a>
-                )}
-                </Fragment>
-              )
-            })}
-
-            <a
-              href="/servers"
-              className={`intent-trigger ${route.module === 'servers' ? 'is-active' : ''}`}
-              aria-current={route.module === 'servers' ? 'page' : undefined}
-              onClick={(event) => {
-                setOpenIntentMenu(null)
-                handleNavClick(event, '/servers')
-              }}
-            >
-              Servidores
-            </a>
-          </nav>
-        )}
-
-        {route.module === 'recipes' ? (
           <section className="progress-strip" aria-label="Resumo da coleção">
             <div className="stat-tile"><span>Total</span><strong>{database.recipes.length}</strong></div>
             <div className="stat-tile complete"><span>Coletadas</span><strong>{collectedCount}</strong></div>
@@ -836,93 +500,28 @@ export default function App() {
               </div>
             </div>
           </section>
-        ) : (
-          <div className="global-header-controls">
-            <button
-              type="button"
-              className="pill cmd-trigger-pill"
-              aria-keyshortcuts="Control+K Meta+K"
-              title="Busca Rápida (Ctrl+K)"
-              onClick={() => setCommandOpen(true)}
-            >
-              Buscar <kbd aria-hidden="true">Ctrl+K</kbd>
-            </button>
-
-            <HeaderFlags locale={locale} onSelect={setLocale} />
-
-            <button
-              type="button"
-              className="kaos-theme-toggle"
-              aria-label={themeTooltip}
-              title={themeTooltip}
-              onClick={cycleTheme}
-            >
-              {themePref === 'light' ? (
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="4.2" />
-                  <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
-                </svg>
-              ) : themePref === 'dark' ? (
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z" />
-                </svg>
-              ) : (
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.5" />
-                  <path d="M12 3.5a8.5 8.5 0 0 0 0 17V3.5Z" fill="currentColor" stroke="none" />
-                </svg>
-              )}
-            </button>
-
-            {googleUser ? (
-              <>
-                <NotificationBell onNavigate={navigate} />
-                <div className="intent-group" style={{ position: 'relative' }}>
-                  <button
-                    type="button"
-                    className="pill is-active"
-                    aria-expanded={userMenuOpen}
-                    aria-haspopup="menu"
-                    onClick={() => setUserMenuOpen((prev) => !prev)}
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
-                  >
-                    {googleUser.avatarUrl ? (
-                      <img src={googleUser.avatarUrl} alt="" width={18} height={18} style={{ borderRadius: '50%' }} />
-                    ) : (
-                      <span aria-hidden="true" style={{ fontWeight: 700 }}>{googleUser.publicNickname.slice(0, 1).toUpperCase()}</span>
-                    )}
-                    <span>{googleUser.publicNickname}</span>
-                  </button>
-                  {userMenuOpen && (
-                    <GlobalDropdownMenu
-                      ariaLabel="Menu da conta"
-                      align="end"
-                      lockTooltip={lockTooltip}
-                      onClose={() => setUserMenuOpen(false)}
-                      items={[
-                        { id: 'u-profile', label: 'Meu perfil', desc: 'Apelido, servidor, classe e privacidade LGPD', onSelect: () => { setUserMenuOpen(false); navigate('/profile') } },
-                        { id: 'u-contrib', label: 'Minhas contribuições', desc: 'Prints, vídeos e sugestões enviadas', onSelect: () => { setUserMenuOpen(false); navigate('/community') } },
-                        { id: 'u-quests', label: 'Minhas quests', desc: 'Progresso e checklist Interlude C6', onSelect: () => { setUserMenuOpen(false); navigate('/quests') } },
-                        { id: 'u-builds', label: 'Minhas builds', desc: 'Simulações e equipamentos salvos', onSelect: () => { setUserMenuOpen(false); navigate('/simulator') } },
-                        { id: 'u-favs', label: 'Favoritos', desc: 'Itens, monstros e guias marcados', onSelect: () => { setUserMenuOpen(false); navigate('/profile/favorites') } },
-                        { id: 'u-settings', label: 'Notificações & Configurações', desc: 'Preferências de alertas e conta', onSelect: () => { setUserMenuOpen(false); navigate('/profile/settings') } },
-                        { id: 'u-logout', label: 'Sair', desc: 'Encerrar sessão neste navegador', onSelect: () => void handleGoogleLogout() },
-                      ]}
-                    />
-                  )}
-                </div>
-              </>
-            ) : session.authenticated ? (
-              <>
-                <NotificationBell onNavigate={navigate} />
-                <button type="button" className="pill" onClick={() => void handleLogout()}>
-                  {session.displayName} ({t('auth.logout')})
-                </button>
-              </>
-            ) : null}
-          </div>
-        )}
-      </header>
+        </header>
+      ) : (
+        <GlobalNavigationHeader
+          currentModule={route.module}
+          locale={locale}
+          onLocaleChange={setLocale}
+          theme={themePref}
+          themeTooltip={themeTooltip}
+          onCycleTheme={cycleTheme}
+          searchQuery={headerSearchQuery}
+          onSearchQueryChange={setHeaderSearchQuery}
+          searchHits={headerSearchHits}
+          searchLoading={headerSearchLoading}
+          googleUser={googleUser}
+          session={session}
+          onNavigate={navigate}
+          onOpenCommand={() => setCommandOpen(true)}
+          onOpenLogin={() => openContextualGoogleAuth('acessar sua conta KAOS')}
+          onGoogleLogout={() => void handleGoogleLogout()}
+          onSessionLogout={() => void handleLogout()}
+        />
+      )}
 
       {authModalOpen && (
         <Suspense fallback={null}>
@@ -936,7 +535,8 @@ export default function App() {
         </Suspense>
       )}
 
-      {route.module !== 'portal-2' &&
+      {route.module !== 'portal' &&
+        route.module !== 'wiki' &&
         route.module !== 'sets' &&
         route.module !== 'special-abilities' &&
         route.module !== 'quests' &&
@@ -964,11 +564,11 @@ export default function App() {
             </div>
           }
         >
-        {route.module === 'portal-2' && (
+        {route.module === 'portal' && (
           <PortalTwo onNavigate={navigate} query={headerSearchQuery} setQuery={setHeaderSearchQuery}
             hits={headerSearchHits} loading={headerSearchLoading} />
         )}
-        {route.module === 'portal' && <PortalHome onNavigate={navigate} />}
+        {route.module === 'wiki' && <PortalHome onNavigate={navigate} />}
 
         {(route.module === 'encyclopedia' ||
           route.module === 'items' ||
@@ -1279,7 +879,7 @@ export default function App() {
               e opera exclusivamente na aplicação administrativa independente com autenticação própria e 2FA obrigatório.
             </p>
             <div style={{ display: 'flex', gap: 8, justifyContent: 'center', marginTop: 12 }}>
-              <button type="button" className="detail-action" onClick={() => navigate('/portal')}>
+              <button type="button" className="detail-action" onClick={() => navigate('/')}>
                 Voltar ao Portal Público
               </button>
               <button type="button" className="detail-action" onClick={() => navigate('/community')}>
@@ -1295,7 +895,7 @@ export default function App() {
             <h2>Registro não encontrado em {route.pathname}</h2>
             <p>O endereço solicitado não corresponde a nenhum módulo ou entidade do KAOS Atlas.</p>
             <div style={{ display: 'flex', gap: 8, justifyContent: 'center', marginTop: 12 }}>
-              <button type="button" className="detail-action" onClick={() => navigate('/portal')}>
+              <button type="button" className="detail-action" onClick={() => navigate('/')}>
                 Ir para o Portal
               </button>
               <button type="button" className="detail-action" onClick={() => navigate('/side')}>

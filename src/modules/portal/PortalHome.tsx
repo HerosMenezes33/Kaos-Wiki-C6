@@ -376,7 +376,7 @@ export function PortalHome({ onNavigate }: PortalHomeProps) {
       )}
 
       {/* Active sponsor slot — renders null (0px height) when no campaign is active */}
-      <SponsorPlacement placement="portal_mid" page="/portal" />
+      <SponsorPlacement placement="portal_mid" page="/wiki" />
 
       <footer className="portal-footer">
         <span>{t('footer.note')}</span>

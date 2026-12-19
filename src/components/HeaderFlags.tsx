@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef } from 'react'
 import type { LocaleCode } from '../lib/i18n'
 
 interface HeaderFlagsProps {
   locale: LocaleCode
   onSelect: (next: LocaleCode) => void
+  open: boolean
+  onOpenChange: (open: boolean) => void
 }
 
 const FLAG_ITEMS: Array<{ code: LocaleCode; short: string; nativeName: string; label: string }> = [
@@ -54,28 +56,9 @@ function FlagSvg({ code }: { code: LocaleCode }) {
   )
 }
 
-export function HeaderFlags({ locale, onSelect }: HeaderFlagsProps) {
-  const [open, setOpen] = useState(false)
+export function HeaderFlags({ locale, onSelect, open, onOpenChange }: HeaderFlagsProps) {
   const wrapRef = useRef<HTMLDivElement>(null)
   const activeItem = FLAG_ITEMS.find((i) => i.code === locale) ?? FLAG_ITEMS[0]
-
-  useEffect(() => {
-    if (!open) return
-    const onOutside = (e: MouseEvent) => {
-      if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) {
-        setOpen(false)
-      }
-    }
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpen(false)
-    }
-    document.addEventListener('mousedown', onOutside)
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.removeEventListener('mousedown', onOutside)
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [open])
 
   return (
     <div ref={wrapRef} className="kaos-flag-dropdown-wrap" data-testid="kaos-lang-dropdown">
@@ -87,7 +70,7 @@ export function HeaderFlags({ locale, onSelect }: HeaderFlagsProps) {
         aria-label={activeItem.label}
         title={activeItem.label}
         data-testid="kaos-lang-trigger"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => onOpenChange(!open)}
       >
         <FlagSvg code={activeItem.code} />
         <span className="kaos-flag-code">{activeItem.short}</span>
@@ -110,7 +93,7 @@ export function HeaderFlags({ locale, onSelect }: HeaderFlagsProps) {
                 data-lang-option={item.code}
                 onClick={() => {
                   onSelect(item.code)
-                  setOpen(false)
+                  onOpenChange(false)
                 }}
               >
                 <FlagSvg code={item.code} />

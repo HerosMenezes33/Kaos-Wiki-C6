@@ -131,7 +131,7 @@ export function UserProfileHub({
     const resp = await fetch('/api/auth/account', { method: 'DELETE', credentials: 'include' })
     if (resp.ok) {
       onUserUpdated(null)
-      onNavigate('/portal')
+      onNavigate('/')
     }
   }
 

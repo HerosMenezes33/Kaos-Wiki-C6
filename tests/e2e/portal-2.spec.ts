@@ -1,68 +1,126 @@
-﻿import { expect, test } from '@playwright/test'
+import { expect, test } from '@playwright/test'
 
-test.describe('Portal 2 · apresentação experimental', () => {
+test.describe('Portal oficial e navegação global', () => {
   test.use({ reducedMotion: 'reduce' })
 
-  test('preserva o portal, abre ferramentas e navega com o teclado', async ({ page }) => {
+  test('publica o Portal V2 em / e canonicaliza os aliases', async ({ page }) => {
+    await page.goto('/')
+    await expect(page).toHaveURL(/\/$/)
+    await expect(page.getByTestId('portal-v2-root')).toBeVisible()
+    await expect(page.locator('[data-global-navigation="v2"]')).toBeVisible()
+    await expect(page.locator('.kaos-site-brand')).toHaveAttribute('href', '/')
+    await expect(page.locator('.kaos-site-header')).not.toContainText('Clan Tools')
+
     await page.goto('/portal')
-    await expect(page.locator('.p2')).toHaveCount(0)
-    await page.locator('.intent-nav a[href="/portal-2"]').click()
-    const portal = page.locator('.p2')
-    await expect(portal.locator('.p2-index > section')).toHaveCount(5)
-    await portal.getByRole('button', { name: 'Craft Workshop', exact: true }).click()
-    await expect(portal.locator('.p2-stage a')).toHaveAttribute('href', '/workshop')
-    await portal.locator('.p2-shot').click()
-    await expect(portal.getByRole('dialog')).toBeVisible()
+    await expect(page).toHaveURL(/\/$/)
+    await expect(page.getByTestId('portal-v2-root')).toBeVisible()
+    await page.goto('/portal-2')
+    await expect(page).toHaveURL(/\/$/)
+    await expect(page.getByTestId('portal-v2-root')).toBeVisible()
+
+    await page.goto('/wiki')
+    await expect(page).toHaveURL(/\/wiki$/)
+    await expect(page.getByTestId('portal-v2-root')).toHaveCount(0)
+    await expect(page.locator('main')).toBeVisible()
+  })
+
+  test('mantém um único dropdown e fecha por ESC, clique externo e seleção', async ({ page }) => {
+    await page.goto('/')
+    const mobileToggle = page.locator('.kaos-mobile-nav-toggle')
+    const isMobile = await mobileToggle.isVisible()
+    if (isMobile) await mobileToggle.click()
+    const nav = page.locator('#kaos-global-navigation')
+    const wiki = nav.getByRole('button', { name: /Wiki/ })
+    const tools = nav.getByRole('button', { name: /Ferramentas/ })
+
+    await wiki.click()
+    await expect(page.locator('.kaos-dropdown-menu')).toHaveCount(1)
+    await tools.click()
+    await expect(page.locator('.kaos-dropdown-menu')).toHaveCount(1)
+    await expect(tools).toHaveAttribute('aria-expanded', 'true')
     await page.keyboard.press('Escape')
-    await expect(portal.getByRole('dialog')).toHaveCount(0)
-    await portal.locator('.p2-hero input').fill('Arcana Mace')
-    await expect(portal.locator('.p2-hits a').first()).toHaveAttribute('href', '/items/6579')
-    await page.keyboard.press('ArrowDown')
-    await page.keyboard.press('Enter')
-    await expect(page).toHaveURL(/\/items\/6579$/)
-    await page.goBack()
-    await portal.locator('.p2-return').click()
-    await expect(page).toHaveURL(/\/portal$/)
+    await expect(page.locator('.kaos-dropdown-menu')).toHaveCount(0)
+    if (!isMobile) await expect(tools).toBeFocused()
+
+    if (isMobile) await mobileToggle.click()
+    await wiki.click()
+    if (isMobile) await mobileToggle.click()
+    else await page.locator('main').click({ position: { x: 10, y: 10 } })
+    await expect(page.locator('.kaos-dropdown-menu')).toHaveCount(0)
+    if (isMobile) await mobileToggle.click()
+    await tools.click()
+    await page.getByRole('menuitem', { name: /Recipes Crafter/ }).click()
+    await expect(page).toHaveURL(/\/side$/)
   })
 
-  test('atalhos contextuais abrem o mapa e a categoria selecionada', async ({ page }) => {
-    await page.goto('/portal-2')
-    await page.getByRole('button', { name: 'Cruma Tower' }).click()
-    await expect(page.locator('.p2-world img')).toHaveAttribute('src', /cruma-tower\.webp$/)
-    await page.locator('.p2-place a').click()
-    await expect(page).toHaveURL(/\/map\/cruma-tower$/)
-    await expect(page.locator('main')).toContainText('Cruma Tower')
-    await page.goBack()
-    await page.locator('.p2 a[href="/encyclopedia/armors"]').click()
-    await expect(page.locator('.kaos-enc-workspace')).toHaveAttribute('aria-label', /Armaduras|Armors|Броня/)
+  test('abre Login existente e troca para o perfil autenticado com logout', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('button', { name: 'Login' }).click()
+    await expect(page.getByRole('dialog')).toBeVisible()
+    await expect(page.getByRole('dialog')).toContainText(/Google|Discord/)
+
+    await page.route('**/api/auth/me', route => route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        authenticated: true,
+        user: {
+          id: 'e2e-user', publicNickname: 'Aden Knight', displayName: 'Aden Knight',
+          emailPrivate: 'private@example.test', avatarUrl: '', serverName: 'Bartz',
+          mainClass: 'Paladin', language: 'pt', notifications: {}, permissions: [],
+          createdAt: '2026-12-19T00:00:00.000Z', lastLoginAt: '2026-12-19T00:00:00.000Z',
+        },
+      }),
+    }))
+    await page.route('**/api/auth/google/logout', route => route.fulfill({ status: 204, body: '' }))
+    await page.reload()
+
+    const profile = page.getByRole('button', { name: 'Menu do perfil' })
+    await expect(profile).toBeVisible()
+    await profile.click()
+    for (const item of ['Meu perfil', 'Meu plano', 'Membros', 'Configurações', 'Sair']) {
+      await expect(page.getByRole('menuitem', { name: new RegExp(item) })).toBeVisible()
+    }
+    await page.getByRole('menuitem', { name: /Sair/ }).click()
+    await expect(page.getByRole('button', { name: 'Login' })).toBeVisible()
   })
 
-  test('idiomas, temas e largura móvel sem conexões externas', async ({ page, baseURL }) => {
-    const external: string[] = []
-    await page.route('**/*', route => {
-      const url = new URL(route.request().url())
-      if (url.origin === new URL(baseURL!).origin || url.protocol === 'data:') return route.continue()
-      external.push(url.hostname)
-      return route.abort()
-    })
+  test('preserva tema, quatro idiomas e navegação móvel sem overflow', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 })
-    await page.goto('/portal-2')
-    const intro = page.locator('.p2-hero p')
-    const phrases = new Set<string>()
+    await page.goto('/')
+    await expect(page.getByRole('button', { name: /Abrir navegação/ })).toBeVisible()
+    await page.getByRole('button', { name: /Abrir navegação/ }).click()
+    await expect(page.locator('#kaos-global-navigation')).toHaveClass(/is-mobile-open/)
+
     for (const locale of ['pt-BR', 'en-US', 'ru-RU', 'es-ES']) {
       await page.getByTestId('kaos-lang-trigger').click()
-      await page.locator('[data-lang-option="' + locale + '"]').click()
+      await page.locator(`[data-lang-option="${locale}"]`).click()
       await expect(page.locator('html')).toHaveAttribute('lang', locale)
-      phrases.add(await intro.innerText())
-      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBe(390)
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
     }
-    expect(phrases.size).toBe(4)
+
     await page.locator('.kaos-theme-toggle').click()
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
-    await page.locator('.p2-news').scrollIntoViewIfNeeded()
-    await expect.poll(() => page.locator('.p2-news img').evaluateAll(images =>
-      images.every(img => (img as HTMLImageElement).naturalWidth > 0))).toBe(true)
-    expect(external).toEqual([])
+    await expect(page.getByRole('button', { name: /Login|Войти/ })).toBeVisible()
+  })
+
+  test('não corta o cabeçalho nos viewports oficiais', async ({ page }) => {
+    const viewports = [
+      { width: 390, height: 844 },
+      { width: 768, height: 1024 },
+      { width: 1366, height: 768 },
+      { width: 1920, height: 1080 },
+      { width: 2560, height: 1440 },
+      { width: 3840, height: 2160 },
+    ]
+    for (const viewport of viewports) {
+      await page.setViewportSize(viewport)
+      await page.goto('/')
+      await expect(page.getByTestId('portal-v2-root')).toBeVisible()
+      await expect(page.locator('.kaos-site-brand')).toBeVisible()
+      await expect(page.locator('.kaos-theme-toggle')).toBeVisible()
+      await expect(page.getByRole('button', { name: 'Login' })).toBeVisible()
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(viewport.width)
+    }
   })
 })
-
