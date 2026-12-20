@@ -5,6 +5,9 @@ type Text = Record<ShortLang, string>
 const l = (pt: string, en: string, ru: string, es: string): Text => ({ pt, en, ru, es })
 const fixed = (name: string) => l(name, name, name, name)
 export const brand: { logo?: string; video?: string; poster?: string; hero: string } = {
+  logo: '/assets/brand/png/kaos-logo-full-gold-on-black-512.png',
+  video: '/assets/media/kaos-wiki-portal-trailer.mp4',
+  poster: '/assets/media/kaos-wiki-portal-poster.jpg',
   hero: '/assets/hero-banners/hero-skills-ivory-c6.webp',
 }
 export const copy = {

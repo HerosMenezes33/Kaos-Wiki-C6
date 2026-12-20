@@ -49,6 +49,8 @@ export interface GlobalContextualHeroHeaderProps {
   scrimOpacity?: number
   metaIndicatorsSlot?: ReactNode
   rightPanelSlot?: ReactNode
+  /** Order 11 (V15): compact toolbar variant — no background art, eyebrow/description hidden, title kept for a11y only. */
+  compact?: boolean
 }
 
 /**
@@ -87,6 +89,7 @@ export function GlobalContextualHeroHeader({
   scrimOpacity = 0.72,
   metaIndicatorsSlot,
   rightPanelSlot,
+  compact = false,
 }: GlobalContextualHeroHeaderProps) {
   const [internalQuery, setInternalQuery] = useState('')
   const [globalHits, setGlobalHits] = useState<GlobalHeroHit[]>([])
@@ -221,24 +224,27 @@ export function GlobalContextualHeroHeader({
 
   return (
     <section
-      className={`portal-hero kaos-contextual-hero ${rightPanelSlot ? 'has-right-panel' : ''}`}
+      className={`portal-hero kaos-contextual-hero ${rightPanelSlot ? 'has-right-panel' : ''}${compact ? ' is-compact' : ''}`}
       aria-label={ariaLabel}
+      data-hero-variant={compact ? 'compact' : 'default'}
     >
-      <div className="portal-hero-bg-clip" aria-hidden="true">
-        <img
-          src={backgroundSrc}
-          alt=""
-          aria-hidden="true"
-          className="portal-hero-art"
-          style={{ objectPosition: backgroundPosition }}
-        />
-        <div className="portal-hero-scrim" aria-hidden="true" style={{ opacity: scrimOpacity }} />
-      </div>
+      {!compact && (
+        <div className="portal-hero-bg-clip" aria-hidden="true">
+          <img
+            src={backgroundSrc}
+            alt=""
+            aria-hidden="true"
+            className="portal-hero-art"
+            style={{ objectPosition: backgroundPosition }}
+          />
+          <div className="portal-hero-scrim" aria-hidden="true" style={{ opacity: scrimOpacity }} />
+        </div>
+      )}
       <div className={rightPanelSlot ? 'kaos-hero-split' : ''}>
         <div className="portal-hero-content">
-          <span className="kaos-badge">{eyebrow}</span>
-          <Title className="portal-hero-title">{title}</Title>
-          <p className="portal-hero-subtitle">{description}</p>
+          {!compact && <span className="kaos-badge">{eyebrow}</span>}
+          <Title className={compact ? 'portal-hero-title sr-only' : 'portal-hero-title'}>{title}</Title>
+          {!compact && <p className="portal-hero-subtitle">{description}</p>}
 
           <div className="portal-search-anchor" ref={searchAnchorRef}>
             <form

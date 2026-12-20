@@ -119,24 +119,6 @@ html[data-theme='light'] .ph2-badge.is-sync {
   gap: 8px;
 }
 
-.ph2-topbar-controls .detail-action {
-  width: auto;
-  white-space: nowrap;
-  padding: 7px 12px;
-  font-size: 13px;
-}
-
-html[data-theme='light'] .ph2-shell .link-chip {
-  color: #7c5809;
-  border-color: rgba(168, 126, 36, 0.38);
-  background: rgba(168, 126, 36, 0.08);
-}
-
-html[data-theme='light'] .ph2-shell .link-chip:hover {
-  background: rgba(168, 126, 36, 0.16);
-  color: #5c3f05;
-}
-
 .ph2-select {
   padding: 7px 10px;
   border-radius: 8px;

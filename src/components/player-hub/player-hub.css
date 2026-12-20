@@ -1,0 +1,494 @@
+/* ============================================================================
+ * KAOS ATLAS — CENTRAL DO JOGADOR (PLAYER HUB) · MEDIEVAL RETRO RPG STANDARD
+ * Dark theme (default) + High-contrast Light theme · 1920/2560/3840 + Mobile
+ * ============================================================================ */
+
+.khub-section {
+  --khub-bg: #0a0f18;
+  --khub-card-bg: linear-gradient(180deg, #131a27 0%, #0d131e 100%);
+  --khub-card-border: rgba(206, 168, 97, 0.36);
+  --khub-card-border-hover: rgba(226, 189, 114, 0.72);
+  --khub-gold: #dfc07a;
+  --khub-gold-muted: #b69454;
+  --khub-title: #f6ebd1;
+  --khub-sub: #a9b8ce;
+  --khub-tile-bg: linear-gradient(180deg, rgba(22, 31, 46, 0.92) 0%, rgba(13, 19, 30, 0.96) 100%);
+  --khub-tile-border: rgba(164, 140, 96, 0.22);
+  --khub-tile-border-hover: rgba(226, 189, 114, 0.72);
+  --khub-tile-socket-bg: radial-gradient(circle at 50% 35%, rgba(36, 48, 68, 0.9), rgba(10, 14, 22, 0.98));
+  --khub-tile-label: #e4ebf6;
+  --khub-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 232, 180, 0.12);
+
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 28px 22px 30px;
+  border: 1px solid rgba(206, 168, 97, 0.26);
+  background: var(--khub-bg);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+}
+
+html[data-theme='light'] .khub-section {
+  --khub-bg: #eef2f8;
+  --khub-card-bg: linear-gradient(180deg, #ffffff 0%, #f5f7fc 100%);
+  --khub-card-border: rgba(154, 114, 42, 0.34);
+  --khub-card-border-hover: rgba(154, 114, 42, 0.72);
+  --khub-gold: #8d6319;
+  --khub-gold-muted: #7a581d;
+  --khub-title: #172030;
+  --khub-sub: #475973;
+  --khub-tile-bg: linear-gradient(180deg, #fafbfe 0%, #eef2f8 100%);
+  --khub-tile-border: rgba(135, 108, 62, 0.22);
+  --khub-tile-border-hover: rgba(154, 114, 42, 0.68);
+  --khub-tile-socket-bg: radial-gradient(circle at 50% 35%, #232f44, #111826);
+  --khub-tile-label: #182334;
+  --khub-shadow: 0 10px 26px rgba(18, 28, 45, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* ── Immersive Section Background ── */
+.khub-bg-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.khub-bg-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 35%;
+  opacity: 0.16;
+  filter: saturate(0.75) contrast(1.05);
+}
+
+html[data-theme='light'] .khub-bg-image {
+  opacity: 0.07;
+}
+
+.khub-bg-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 75% 40% at 50% 0%, rgba(217, 182, 107, 0.12), transparent 65%),
+    linear-gradient(180deg, rgba(10, 15, 24, 0.88) 0%, rgba(10, 15, 24, 0.78) 50%, rgba(10, 15, 24, 0.94) 100%);
+}
+
+html[data-theme='light'] .khub-bg-vignette {
+  background:
+    radial-gradient(ellipse 75% 40% at 50% 0%, rgba(185, 138, 56, 0.11), transparent 65%),
+    linear-gradient(180deg, rgba(242, 245, 250, 0.88) 0%, rgba(238, 242, 248, 0.84) 100%);
+}
+
+.khub-bg-ornament-top,
+.khub-bg-ornament-bottom {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(217, 182, 107, 0.45), transparent);
+}
+.khub-bg-ornament-top { top: 0; }
+.khub-bg-ornament-bottom { bottom: 0; }
+
+/* ── Content Container ── */
+.khub-inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Centered Section Header ── */
+.khub-header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.khub-eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--khub-gold);
+  margin-bottom: 4px;
+}
+
+.khub-title {
+  margin: 0;
+  font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
+  font-size: clamp(1.55rem, 2.2vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--khub-title);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme='light'] .khub-title {
+  text-shadow: none;
+}
+
+.khub-subtitle {
+  margin: 6px auto 0;
+  max-width: 680px;
+  font-size: 13.5px;
+  color: var(--khub-sub);
+}
+
+/* ── Ornate Gold Divider ── */
+.khub-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 8px auto 6px;
+  max-width: 340px;
+  color: var(--khub-gold);
+}
+
+.khub-divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--khub-gold-muted), transparent);
+}
+
+.khub-divider-emblem {
+  flex-shrink: 0;
+}
+
+/* ── 3 × 2 Category Grid (Desktop) ── */
+.khub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+/* ── Medieval Gold Framed Category Card ── */
+.khub-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  background: var(--khub-card-bg);
+  border: 1px solid var(--khub-card-border);
+  box-shadow: var(--khub-shadow);
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.khub-card:hover {
+  border-color: var(--khub-card-border-hover);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.52),
+    0 0 0 1px rgba(226, 189, 114, 0.2),
+    inset 0 1px 0 rgba(255, 232, 180, 0.2);
+}
+
+/* Subtle metallic corner brackets */
+.khub-corner {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  pointer-events: none;
+  z-index: 4;
+  border-color: var(--khub-gold);
+  opacity: 0.72;
+}
+.khub-corner.is-tl { top: 4px; left: 4px; border-top: 2px solid; border-left: 2px solid; border-top-left-radius: 3px; }
+.khub-corner.is-tr { top: 4px; right: 4px; border-top: 2px solid; border-right: 2px solid; border-top-right-radius: 3px; }
+.khub-corner.is-bl { bottom: 4px; left: 4px; border-bottom: 2px solid; border-left: 2px solid; border-bottom-left-radius: 3px; }
+.khub-corner.is-br { bottom: 4px; right: 4px; border-bottom: 2px solid; border-right: 2px solid; border-bottom-right-radius: 3px; }
+
+/* ── Illustrated Category Header ── */
+.khub-cat-header {
+  position: relative;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  overflow: hidden;
+  background: #0c121e;
+}
+
+.khub-cat-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.06) saturate(1.04);
+  transition: transform 0.35s ease;
+}
+
+.khub-card:hover .khub-cat-art {
+  transform: scale(1.03);
+}
+
+.khub-cat-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(9, 13, 22, 0.95) 0%, rgba(9, 13, 22, 0.84) 46%, rgba(9, 13, 22, 0.22) 100%),
+    linear-gradient(180deg, rgba(9, 13, 22, 0.12) 0%, rgba(9, 13, 22, 0.58) 100%);
+}
+
+.khub-cat-header-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  max-width: 78%;
+}
+
+.khub-cat-emblem {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(145deg, rgba(28, 39, 58, 0.94), rgba(11, 16, 26, 0.98));
+  border: 1px solid rgba(217, 182, 107, 0.62);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 232, 180, 0.25);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.khub-cat-emblem img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
+}
+
+.khub-cat-titles {
+  min-width: 0;
+}
+
+.khub-cat-title {
+  margin: 0;
+  font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f4d892;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+  line-height: 1.18;
+}
+
+.khub-cat-sub {
+  margin: 3px 0 0;
+  font-size: 11.5px;
+  color: #cdd8ea;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+  line-height: 1.28;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ── Gold Separator Between Header & Tile Grid ── */
+.khub-card-sep {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(217, 182, 107, 0.15), rgba(217, 182, 107, 0.58), rgba(217, 182, 107, 0.15));
+}
+
+/* ── 4 × 2 Navigation Tile Grid ── */
+.khub-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px;
+  flex: 1;
+}
+
+.khub-tile-cell {
+  display: flex;
+}
+
+.khub-tile {
+  width: 100%;
+  min-height: 92px;
+  padding: 10px 6px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--khub-tile-border);
+  background: var(--khub-tile-bg);
+  color: var(--khub-tile-label);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+  text-align: center;
+  font-family: inherit;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.khub-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--khub-tile-border-hover);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.34), 0 0 12px rgba(217, 182, 107, 0.16);
+}
+
+.khub-tile:focus-visible {
+  outline: 2px solid var(--khub-gold);
+  outline-offset: 2px;
+}
+
+.khub-tile:active {
+  transform: translateY(0);
+}
+
+.khub-tile-socket {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: var(--khub-tile-socket-bg);
+  border: 1px solid rgba(206, 168, 97, 0.34);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 232, 180, 0.1);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: border-color 0.16s ease, filter 0.16s ease;
+}
+
+.khub-tile:hover .khub-tile-socket {
+  border-color: rgba(236, 198, 122, 0.85);
+  filter: brightness(1.1);
+}
+
+.khub-tile-icon-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+
+.khub-tile-label {
+  font-size: 10.75px;
+  font-weight: 600;
+  line-height: 1.22;
+  color: var(--khub-tile-label);
+  word-break: normal;
+  overflow-wrap: break-word;
+  hyphens: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ── Discreet Artistic Composition Slot (for 6-item Economy & Knowledge) ── */
+.khub-accent-slot {
+  grid-column: span 2;
+  position: relative;
+  min-height: 92px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--khub-tile-border);
+  background: #0c121e;
+  display: flex;
+  align-items: flex-end;
+  padding: 8px 10px;
+}
+
+.khub-accent-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.72;
+  filter: saturate(0.92) contrast(1.05);
+}
+
+.khub-accent-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 14, 22, 0.18) 0%, rgba(10, 14, 22, 0.86) 100%);
+}
+
+.khub-accent-meta {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.khub-accent-badge {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f0d084;
+}
+
+.khub-accent-caption {
+  font-size: 11px;
+  font-weight: 600;
+  color: #e4ecf8;
+  line-height: 1.2;
+}
+
+/* ── Responsive Breakpoints (FHD / 2K / 4K / Tablet / Mobile) ── */
+@media (min-width: 2200px) {
+  .khub-tile-socket {
+    width: 54px;
+    height: 54px;
+  }
+  .khub-tile-icon-img {
+    width: 46px;
+    height: 46px;
+  }
+  .khub-tile-label {
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .khub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .khub-section {
+    padding: 20px 12px 22px;
+  }
+  .khub-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .khub-tile-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    padding: 10px;
+  }
+  .khub-accent-slot {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .khub-tile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .khub-card,
+  .khub-cat-art,
+  .khub-tile,
+  .khub-tile-socket {
+    transition: none;
+  }
+  .khub-card:hover .khub-cat-art,
+  .khub-tile:hover {
+    transform: none;
+  }
+}

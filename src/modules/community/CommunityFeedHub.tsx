@@ -9,23 +9,13 @@ import {
   GlobalTextarea,
 } from '../../components/forms'
 import type { GoogleUserProfile } from '../../lib/googleAuth'
+import { fetchOfficialPublicFeed, type OfficialFeedPost } from '../../lib/publicFeedClient'
 
 interface CommunityFeedHubProps {
   initialKind?: string
   googleUser?: GoogleUserProfile | null
   onRequestGoogleAuth?: (actionLabel: string) => void
   onNavigate?: (to: string) => void
-}
-
-interface PublicFeedItem {
-  id: number
-  slug: string
-  kind: 'news' | 'patch-note' | 'update' | 'guide'
-  title: string
-  summary: string
-  body: string
-  published_at: string | null
-  updated_at: string
 }
 
 interface ApprovedContribution {
@@ -55,12 +45,16 @@ const KIND_LABELS: Record<string, string> = {
 }
 
 export function CommunityFeedHub({ initialKind = '', googleUser = null, onRequestGoogleAuth, onNavigate }: CommunityFeedHubProps) {
-  const [feed, setFeed] = useState<PublicFeedItem[]>([])
+  const [feed, setFeed] = useState<OfficialFeedPost[]>([])
   const [contributions, setContributions] = useState<ApprovedContribution[]>([])
   const [filterKind, setFilterKind] = useState(['news', 'patch-note', 'update', 'guide'].includes(initialKind) ? initialKind : '')
   const [searchQuery, setSearchQuery] = useState('')
   const [contribModalOpen, setContribModalOpen] = useState(false)
   const [loading, setLoading] = useState(true)
+  const [focusedSlug, setFocusedSlug] = useState<string>(() => {
+    if (typeof window === 'undefined') return ''
+    return new URLSearchParams(window.location.search).get('post')?.trim() || ''
+  })
 
   // Public contribution form (always enters moderation queue)
   const [kind, setKind] = useState('screenshot')
@@ -77,14 +71,11 @@ export function CommunityFeedHub({ initialKind = '', googleUser = null, onReques
   const loadData = useCallback(async () => {
     setLoading(true)
     try {
-      const [feedResp, contribResp] = await Promise.all([
-        fetch(filterKind ? `/api/v1/public/feed?kind=${encodeURIComponent(filterKind)}` : '/api/v1/public/feed'),
-        fetch('/api/v1/public/contributions'),
+      const [feedItems, contribResp] = await Promise.all([
+        fetchOfficialPublicFeed({ kind: filterKind || undefined }),
+        fetch('/api/v1/public/contributions', { cache: 'no-store' }),
       ])
-      if (feedResp.ok) {
-        const json = (await feedResp.json()) as { items?: PublicFeedItem[] }
-        setFeed(json.items ?? [])
-      }
+      setFeed(feedItems)
       if (contribResp.ok) {
         const json = (await contribResp.json()) as { items?: ApprovedContribution[] }
         setContributions(json.items ?? [])
@@ -99,6 +90,22 @@ export function CommunityFeedHub({ initialKind = '', googleUser = null, onReques
   useEffect(() => {
     void loadData()
   }, [loadData])
+
+  useEffect(() => {
+    if (!focusedSlug || loading) return
+    const target = document.getElementById(`feed-post-${focusedSlug}`)
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    }
+  }, [focusedSlug, loading, feed])
+
+  useEffect(() => {
+    const syncSlug = () => {
+      setFocusedSlug(new URLSearchParams(window.location.search).get('post')?.trim() || '')
+    }
+    window.addEventListener('popstate', syncSlug)
+    return () => window.removeEventListener('popstate', syncSlug)
+  }, [])
 
   const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0]
@@ -247,17 +254,34 @@ export function CommunityFeedHub({ initialKind = '', googleUser = null, onReques
             <p className="muted">Nenhuma publicação aprovada corresponde ao filtro atual.</p>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              {filteredFeed.map((post) => (
-                <article key={post.id} className="kaos-community-feed-item">
-                  <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
-                    <span className="kaos-badge">{KIND_LABELS[post.kind] ?? post.kind}</span>
-                    <small className="muted">{(post.published_at ?? post.updated_at).slice(0, 10)}</small>
-                  </div>
-                  <h4 style={{ margin: '2px 0' }}>{post.title}</h4>
-                  {post.summary && <p style={{ margin: 0, color: 'var(--text-secondary)' }}>{post.summary}</p>}
-                  {post.body && <p style={{ margin: 0, whiteSpace: 'pre-line', fontSize: '0.88rem' }}>{post.body}</p>}
-                </article>
-              ))}
+              {filteredFeed.map((post) => {
+                const isFocused = Boolean(focusedSlug && post.slug === focusedSlug)
+                return (
+                  <article
+                    key={post.id}
+                    id={`feed-post-${post.slug}`}
+                    data-post-slug={post.slug}
+                    className={`kaos-community-feed-item ${isFocused ? 'is-focused' : ''}`}
+                    style={isFocused ? { borderColor: 'rgba(230, 194, 122, 0.85)', boxShadow: '0 0 0 1px rgba(230, 194, 122, 0.45)' } : undefined}
+                  >
+                    {post.cover_image && (
+                      <img
+                        src={post.cover_image}
+                        alt={post.title}
+                        loading="lazy"
+                        style={{ width: '100%', maxHeight: 200, objectFit: 'cover', borderRadius: 8, marginBottom: 8 }}
+                      />
+                    )}
+                    <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
+                      <span className="kaos-badge">{KIND_LABELS[post.kind] ?? post.kind}</span>
+                      <small className="muted">{(post.published_at ?? post.updated_at).slice(0, 10)}</small>
+                    </div>
+                    <h4 style={{ margin: '2px 0' }}>{post.title}</h4>
+                    {post.summary && <p style={{ margin: 0, color: 'var(--text-secondary)' }}>{post.summary}</p>}
+                    {post.body && <p style={{ margin: 0, whiteSpace: 'pre-line', fontSize: '0.88rem' }}>{post.body}</p>}
+                  </article>
+                )
+              })}
             </div>
           )}
         </section>

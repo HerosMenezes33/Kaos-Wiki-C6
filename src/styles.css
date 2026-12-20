@@ -2567,6 +2567,9 @@
     background: rgba(10, 15, 23, 0.85);
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
     gap: 8px;
   }
 
@@ -4300,6 +4303,15 @@
   .sim-base-cell strong {
     font-size: 14px;
     color: #f4d692;
+  }
+
+  @media (max-width: 640px) {
+    .sim-bars-row {
+      grid-template-columns: 1fr;
+    }
+    .sim-base-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {

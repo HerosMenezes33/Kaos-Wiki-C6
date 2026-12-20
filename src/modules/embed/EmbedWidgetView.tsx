@@ -279,10 +279,23 @@ export function EmbedWidgetView({ entityType, entityOrShareId }: EmbedWidgetView
             </div>
           )}
 
-          {/* Interactive 3D Model Embed */}
+          {/* Interactive 3D Model Embed (item) */}
           {interactive && effectiveType === 'model' && /^\d+$/.test(entityOrShareId) && (
             <Suspense fallback={<p className="window-note">{t.loading3d}</p>}>
               <L2ModelViewer3D mode="item" itemId={Number(entityOrShareId)} height={260} />
+            </Suspense>
+          )}
+
+          {/* Interactive 3D Character Embed (character) */}
+          {interactive && effectiveType === 'character' && (
+            <Suspense fallback={<p className="window-note">{t.loading3d}</p>}>
+              <L2ModelViewer3D
+                mode="character"
+                raceKey={entityOrShareId}
+                armorIds={qs.get('armorIds')?.split(',').filter(Boolean).map(Number) ?? undefined}
+                weaponId={qs.get('weaponId') ? Number(qs.get('weaponId')) : undefined}
+                height={260}
+              />
             </Suspense>
           )}
         </div>

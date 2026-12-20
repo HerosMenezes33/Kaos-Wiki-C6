@@ -3,7 +3,14 @@ import type { KnowledgePillarConfig } from './knowledgeTypes'
 export const SEVEN_SIGNS_DATA: KnowledgePillarConfig = {
   id: 'seven-signs',
   route: '/seven-signs',
-  heroImage: '/assets/hero-banners/hero-seven-signs-c6.webp',
+  heroImage: '/assets/knowledge-banners/v15/hero-seven-signs.webp?v=o16',
+  heroFocus: 'center 45%',
+  heroTagline: {
+    pt: 'Escolha entre Dawn e Dusk, dispute os Selos de Aden e domine as Catacumbas e Necrópoles.',
+    en: 'Choose Dawn or Dusk, fight for the Seals of Aden and master the Catacombs and Necropolises.',
+    ru: 'Выберите Рассвет или Закат, сражайтесь за Печати Адена и покорите Катакомбы и Некрополи.',
+    es: 'Elige Dawn o Dusk, disputa los Sellos de Aden y domina las Catacumbas y Necrópolis.',
+  },
   heroAlt: {
     pt: 'Seven Signs — Catacumbas e Necrópoles Interlude C6',
     en: 'Seven Signs — Interlude C6 Catacombs & Necropolises',
@@ -38,6 +45,22 @@ export const SEVEN_SIGNS_DATA: KnowledgePillarConfig = {
   sections: [
     {
       id: 'cycle-factions',
+      banners: [
+        {
+          id: 'ss-dawn-dusk',
+          image: '/assets/knowledge-banners/v15/sec-ss-dawn-dusk.webp?v=o16',
+          focus: 'center 30%',
+          icons: ['etc_ssq_i00.png'],
+          title: { pt: 'Dawn & Dusk', en: 'Dawn & Dusk', ru: 'Рассвет и Закат', es: 'Dawn & Dusk' },
+          description: {
+            pt: 'Ciclos de 14 dias, Lords of Dawn vs. Revolutionaries of Dusk e a disputa pelos Selos.',
+            en: '14-day cycles, Lords of Dawn vs. Revolutionaries of Dusk and the battle for the Seals.',
+            ru: '14-дневные циклы, Lords of Dawn против Revolutionaries of Dusk и борьба за Печати.',
+            es: 'Ciclos de 14 días, Lords of Dawn vs. Revolutionaries of Dusk y la disputa por los Sellos.',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-ss-dawn-dusk.webp?v=v13',
       title: {
         pt: 'Ciclos & Facções (Dawn vs. Dusk)',
         en: 'Cycles & Factions (Dawn vs. Dusk)',
@@ -79,6 +102,22 @@ export const SEVEN_SIGNS_DATA: KnowledgePillarConfig = {
     },
     {
       id: 'seals-stones',
+      banners: [
+        {
+          id: 'ss-seals-stones',
+          image: '/assets/knowledge-banners/v15/sec-ss-seals-stones.webp?v=o17',
+          focus: 'center 50%',
+          icons: ['etc_water_rune_i00.png', 'etc_crystal_green_i00.png', 'etc_fire_rune_i00.png'],
+          title: { pt: 'Seals & Seal Stones', en: 'Seals & Seal Stones', ru: 'Печати и Seal Stones', es: 'Sellos & Seal Stones' },
+          description: {
+            pt: 'Os 3 Selos de Aden, Seal Stones (Blue, Green, Red) e conversão em Ancient Adena (3:5:10).',
+            en: 'The 3 Seals of Aden, Seal Stones (Blue, Green, Red) and Ancient Adena conversion (3:5:10).',
+            ru: '3 Печати Адена, Seal Stones (Blue, Green, Red) и обмен на Ancient Adena (3:5:10).',
+            es: 'Los 3 Sellos de Aden, Seal Stones (Blue, Green, Red) y conversión a Ancient Adena (3:5:10).',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-ss-seals-stones.webp?v=v13',
       title: {
         pt: 'Os 3 Selos, Seal Stones & Ancient Adena',
         en: 'The 3 Seals, Seal Stones & Ancient Adena',
@@ -127,6 +166,21 @@ export const SEVEN_SIGNS_DATA: KnowledgePillarConfig = {
     },
     {
       id: 'catacombs-necropolises',
+      banners: [
+        {
+          id: 'ss-catacombs',
+          image: '/assets/knowledge-banners/v15/sec-ss-catacombs.webp?v=o17',
+          focus: 'center 45%',
+          title: { pt: 'Catacumbas & Necrópoles', en: 'Catacombs & Necropolises', ru: 'Катакомбы и Некрополи', es: 'Catacumbas & Necrópolis' },
+          description: {
+            pt: 'As 6 Catacumbas e 8 Necrópoles subterrâneas do Interlude C6 por faixa de nível.',
+            en: 'All 6 Catacombs and 8 underground Necropolises of Interlude C6 by level range.',
+            ru: 'Все 6 Катакомб и 8 Некрополей Interlude C6 по уровням.',
+            es: 'Las 6 Catacumbas y 8 Necrópolis subterráneas de Interlude C6 por rango de nivel.',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-ss-catacombs.webp?v=v13',
       title: {
         pt: 'Catacumbas (6) & Necrópoles (8) — Guia de Níveis C6',
         en: 'Catacombs (6) & Necropolises (8) — C6 Level Guide',
@@ -150,12 +204,12 @@ export const SEVEN_SIGNS_DATA: KnowledgePillarConfig = {
             es: ['Catacumba', 'Nivel C6', 'Ciudad Cercana', 'Acceso'],
           },
           rows: [
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Catacomb of the Heretics', '30 – 40', 'Town of Dion', 'Execution Grounds (leste)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Catacomb of the Branded', '40 – 50', 'Town of Giran', 'Giran Harbor (norte)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Catacomb of the Apostate', '50 – 60', 'Town of Oren', 'Plains of the Lizardmen'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Catacomb of the Witch', '60 – 70', 'Hunters Village', 'Forest of Mirrors'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Catacomb of Dark Omens', '70 – 78', 'Dark Elven Village', 'Dark Forest (norte)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Catacomb of the Forbidden Path', '70 – 78', 'Town of Aden', 'Cemetery / Forsaken Plains'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Catacomb of the Heretics', '30 – 40', 'Town of Dion', 'Execution Grounds (leste)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Catacomb of the Branded', '40 – 50', 'Town of Giran', 'Giran Harbor (norte)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Catacomb of the Apostate', '50 – 60', 'Town of Oren', 'Plains of the Lizardmen'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Catacomb of the Witch', '60 – 70', 'Hunters Village', 'Forest of Mirrors'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Catacomb of Dark Omens', '70 – 78', 'Dark Elven Village', 'Dark Forest (norte)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Catacomb of the Forbidden Path', '70 – 78', 'Town of Aden', 'Cemetery / Forsaken Plains'], route: '/map' },
           ],
         },
         {
@@ -168,20 +222,36 @@ export const SEVEN_SIGNS_DATA: KnowledgePillarConfig = {
             es: ['Necrópolis', 'Nivel C6', 'Ciudad Cercana', 'Referencia'],
           },
           rows: [
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Necropolis of Sacrifice', '20 – 30', 'Gludin Village', 'Southern Coast (sul)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Pilgrim’s Necropolis', '30 – 40', 'Town of Dion', 'Fortress of Resistance (norte)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Necropolis of Worship', '40 – 50', 'Heine', 'Alligator Island (noroeste)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Patriot’s Necropolis', '50 – 60', 'Town of Gludio', 'Gludio Castle (nordeste)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Necropolis of Devotion', '60 – 70', 'Town of Oren', 'Dragon Valley (oeste)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Necropolis of Martyrdom', '60 – 70', 'Town of Giran', 'Giran Castle (leste)'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Saint’s Necropolis', '70 – 78', 'Heine', 'Field of Whispers'], route: '/map' },
-            { iconId: 1665, iconKey: 'etc_map_i00.png', cells: ['Disciple’s Necropolis', '70 – 78+', 'Town of Aden', 'Devastated Castle · Bosses Anakim/Lilith'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Necropolis of Sacrifice', '20 – 30', 'Gludin Village', 'Southern Coast (sul)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Pilgrim’s Necropolis', '30 – 40', 'Town of Dion', 'Fortress of Resistance (norte)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Necropolis of Worship', '40 – 50', 'Heine', 'Alligator Island (noroeste)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Patriot’s Necropolis', '50 – 60', 'Town of Gludio', 'Gludio Castle (nordeste)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Necropolis of Devotion', '60 – 70', 'Town of Oren', 'Dragon Valley (oeste)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Necropolis of Martyrdom', '60 – 70', 'Town of Giran', 'Giran Castle (leste)'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Saint’s Necropolis', '70 – 78', 'Heine', 'Field of Whispers'], route: '/map' },
+            { iconId: 1665, iconKey: 'etc_map_yellow_i00.png', cells: ['Disciple’s Necropolis', '70 – 78+', 'Town of Aden', 'Devastated Castle · Bosses Anakim/Lilith'], route: '/map' },
           ],
         },
       ],
     },
     {
       id: 'mammon-npcs',
+      banners: [
+        {
+          id: 'ss-mammons',
+          image: '/assets/knowledge-banners/v15/sec-ss-mammons.webp?v=o17',
+          focus: 'center 50%',
+          icons: ['etc_ancient_adena_i00.png'],
+          title: { pt: 'Merchant & Blacksmith of Mammon', en: 'Merchant & Blacksmith of Mammon', ru: 'Merchant и Blacksmith of Mammon', es: 'Merchant & Blacksmith of Mammon' },
+          description: {
+            pt: 'Unseal A/S-Grade, upgrade e troca de armas e itens exclusivos em Ancient Adena.',
+            en: 'A/S-Grade unsealing, weapon upgrade/exchange and exclusive Ancient Adena items.',
+            ru: 'Распечатывание A/S, улучшение и обмен оружия, товары за Ancient Adena.',
+            es: 'Unseal A/S-Grade, mejora e intercambio de armas e ítems exclusivos por Ancient Adena.',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-ss-mammons.webp?v=v13',
       title: {
         pt: 'Merchant of Mammon & Blacksmith of Mammon',
         en: 'Merchant of Mammon & Blacksmith of Mammon',

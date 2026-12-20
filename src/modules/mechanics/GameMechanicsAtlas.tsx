@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
+import { KaosStickyFilterBar } from '../../components/tables/KaosStickyFilterBar'
 import { ItemRecipeIcons } from '../../components/tables/KaosItemTableKit'
 import { GradeBadge, ItemIcon, RichAttributeText } from '../../components/visual/KaosVisualKit'
 import mechanicsJson from '../../data/mechanics.json'
@@ -12,6 +13,14 @@ import { resolveShortLang, type ShortLang } from '../../lib/heroAndPortalI18n'
 import { useI18n } from '../../lib/i18nContext'
 import { calcCombatShotsC6, calcEnchantC6, calcPartyExpC6, type EnchantItemType, type ShotMode } from '../../lib/mechanicsMath'
 import { buildRoute } from '../../lib/router'
+import '../knowledge/knowledge-pillar.css'
+
+const MECHANICS_THEMATIC_BANNERS = [
+  { id: 'enchant', query: 'enchant', img: '/assets/knowledge-banners/sec-mech-enchant.webp?v=v13', alt: 'Enchant System Interlude C6' },
+  { id: 'augmentation', query: 'augment', img: '/assets/knowledge-banners/sec-mech-augmentation.webp?v=v13', alt: 'Augmentation Interlude C6' },
+  { id: 'craft', query: 'craft', img: '/assets/knowledge-banners/sec-mech-craft.webp?v=v13', alt: 'Craft & Recipes Interlude C6' },
+  { id: 'combat', query: 'pvp', img: '/assets/knowledge-banners/sec-mech-combat.webp?v=v13', alt: 'Combat System Interlude C6' },
+] as const
 
 interface RichCellEntity {
   kind: 'item' | 'npc'
@@ -657,6 +666,40 @@ export function GameMechanicsAtlas({ selectedSlug, onNavigate }: GameMechanicsAt
 
   return (
     <div className="kaos-editorial-shell" id="catalogo">
+      {!activeArticle && (
+        <section className="kp-mech-editorial-top" aria-label="KAOS Wiki — Game Mechanics">
+          <nav className="kp-pillar-switcher" aria-label="Conhecimento de Aden">
+            <button type="button" className="kp-tab" onClick={() => onNavigate('/seven-signs')}>Seven Signs</button>
+            <button type="button" className="kp-tab" onClick={() => onNavigate('/olympiad')}>Olympiad &amp; Hero</button>
+            <button type="button" className="kp-tab" onClick={() => onNavigate('/clan-hall')}>Clan &amp; Clan Hall</button>
+            <button type="button" className="kp-tab is-active" aria-current="page" onClick={() => onNavigate('/mechanics')}>Mecânicas C6</button>
+          </nav>
+        </section>
+      )}
+
+      {!activeArticle && (
+        <KaosStickyFilterBar ariaLabel="Temas de Mecânicas Interlude C6" className="kp-mech-sticky-bar" testId="mechanics-sticky-banners">
+          <div className="kp-mech-banners-grid" role="group" aria-label="Temas de Mecânicas Interlude C6">
+            {MECHANICS_THEMATIC_BANNERS.map((b) => (
+              <button
+                key={b.id}
+                type="button"
+                className={`kp-mech-banner-btn ${query.toLowerCase() === b.query ? 'is-active' : ''}`}
+                aria-pressed={query.toLowerCase() === b.query}
+                onClick={() => {
+                  setQuery((prev) => (prev.toLowerCase() === b.query ? '' : b.query))
+                  setTopicFilter('')
+                  setShowCalculators(false)
+                  setPage(1)
+                }}
+              >
+                <img src={b.img} alt={b.alt} decoding="async" />
+              </button>
+            ))}
+          </div>
+        </KaosStickyFilterBar>
+      )}
+
       {/* Barra Editorial de Filtros & Navegação */}
       <form className="toolbar kaos-ed-toolbar" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="search-field">

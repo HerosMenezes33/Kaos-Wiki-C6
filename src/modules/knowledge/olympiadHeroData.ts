@@ -3,7 +3,14 @@ import type { KnowledgePillarConfig } from './knowledgeTypes'
 export const OLYMPIAD_HERO_DATA: KnowledgePillarConfig = {
   id: 'olympiad',
   route: '/olympiad',
-  heroImage: '/assets/hero-banners/hero-olympiad-c6.webp',
+  heroImage: '/assets/knowledge-banners/v15/hero-olympiad.webp?v=o16',
+  heroFocus: 'center 40%',
+  heroTagline: {
+    pt: 'Conquiste a Noblesse, enfrente a Grand Olympiad e erga-se como Hero de Aden.',
+    en: 'Earn Noblesse, face the Grand Olympiad and rise as a Hero of Aden.',
+    ru: 'Получите Noblesse, пройдите Великую Олимпиаду и станьте Героем Адена.',
+    es: 'Obtén la Noblesse, enfrenta la Gran Olimpiada y álzate como Hero de Aden.',
+  },
   heroAlt: {
     pt: 'Olympiad & Hero — Arena da Grande Olimpíada Interlude C6',
     en: 'Olympiad & Hero — Interlude C6 Grand Olympiad Arena',
@@ -38,6 +45,21 @@ export const OLYMPIAD_HERO_DATA: KnowledgePillarConfig = {
   sections: [
     {
       id: 'rules-periods',
+      banners: [
+        {
+          id: 'oly-olympiad',
+          image: '/assets/knowledge-banners/v15/sec-oly-arena.webp?v=o16',
+          focus: 'center 32%',
+          title: { pt: 'Grand Olympiad', en: 'Grand Olympiad', ru: 'Великая Олимпиада', es: 'Gran Olimpiada' },
+          description: {
+            pt: 'Requisitos, ciclos mensais, combates 1v1 e regras oficiais da arena Interlude C6.',
+            en: 'Requirements, monthly cycles, 1v1 matches and official Interlude C6 arena rules.',
+            ru: 'Требования, ежемесячные циклы, бои 1на1 и правила арены Interlude C6.',
+            es: 'Requisitos, ciclos mensuales, combates 1v1 y reglas oficiales de la arena Interlude C6.',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-oly-arena.webp?v=v13',
       title: {
         pt: 'Requisitos, Períodos & Modalidades',
         en: 'Requirements, Periods & Match Modes',
@@ -79,6 +101,21 @@ export const OLYMPIAD_HERO_DATA: KnowledgePillarConfig = {
     },
     {
       id: 'scoring-rewards',
+      banners: [
+        {
+          id: 'oly-noblesse',
+          image: '/assets/knowledge-banners/v15/sec-oly-noblesse.webp?v=o16',
+          focus: 'center 34%',
+          title: { pt: 'Noblesse', en: 'Noblesse', ru: 'Noblesse', es: 'Noblesse' },
+          description: {
+            pt: 'Pontuação semanal, Noblesse Gate Pass, Wings of Destiny e o Monument of Heroes.',
+            en: 'Weekly scoring, Noblesse Gate Pass, Wings of Destiny and the Monument of Heroes.',
+            ru: 'Еженедельные очки, Noblesse Gate Pass, Wings of Destiny и Monument of Heroes.',
+            es: 'Puntuación semanal, Noblesse Gate Pass, Wings of Destiny y el Monument of Heroes.',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-oly-noblesse.webp?v=v13',
       title: {
         pt: 'Pontuação, Noblesse Gate Pass & Monument of Heroes',
         en: 'Scoring, Noblesse Gate Pass & Monument of Heroes',
@@ -103,7 +140,7 @@ export const OLYMPIAD_HERO_DATA: KnowledgePillarConfig = {
           },
           rows: [
             { iconId: 6651, iconKey: 'etc_nobless_teleport_coupon_i00.png', cells: ['Noblesse Gate Pass', '1.000 Gate Passes por ponto (mín. 9 lutas) · +100.000 bônus Hero', 'Grand Olympiad Manager (Enchants S/A, Secret Books of Giants, BSOE)'] },
-            { iconId: 6842, iconKey: 'accessory_hero_cap_i00.png', cells: ['Wings of Destiny Circlet', 'Exclusivo do Hero ativo durante o mês', 'Monument of Heroes (todas as cidades)'] },
+            { iconId: 6842, iconKey: 'accessary_gold_circlet_i00.png', cells: ['Wings of Destiny Circlet', 'Exclusivo do Hero ativo durante o mês', 'Monument of Heroes (todas as cidades)'] },
             { iconId: 6611, iconKey: 'weapon_the_sword_of_hero_i00.png', cells: ['Infinity Hero Weapon (1 escolha)', 'Não negociável, não encantável, não dropável; dura 1 ciclo', 'Monument of Heroes'] },
             { iconId: 6622, iconKey: 'etc_codex_of_giant_i00.png', cells: ['Secret Book of Giants', 'Comprado com Noblesse Gate Pass para Enchant Skills Lv. 76+', 'Grand Olympiad Manager'] },
           ],
@@ -112,6 +149,34 @@ export const OLYMPIAD_HERO_DATA: KnowledgePillarConfig = {
     },
     {
       id: 'hero-weapons-skills',
+      banners: [
+        {
+          id: 'oly-hero-weapons',
+          image: '/assets/knowledge-banners/v15/sec-oly-hero-weapons.webp?v=o16',
+          focus: 'center 35%',
+          title: { pt: 'Hero Weapons', en: 'Hero Weapons', ru: 'Оружие Героя', es: 'Hero Weapons' },
+          description: {
+            pt: 'As 11 armas Infinity exclusivas dos Heroes de Aden — poder S-Grade+ com SA embutido.',
+            en: 'The 11 Infinity weapons exclusive to the Heroes of Aden — S-Grade+ power with built-in SA.',
+            ru: '11 видов оружия Infinity для Героев Адена — сила S-Grade+ со встроенным SA.',
+            es: 'Las 11 armas Infinity exclusivas de los Heroes de Aden — poder S-Grade+ con SA integrado.',
+          },
+        },
+        {
+          id: 'oly-hero-skills',
+          placement: 'before:hero-skills-table',
+          image: '/assets/knowledge-banners/v15/sec-oly-hero-skills.webp?v=o16',
+          focus: 'center 50%',
+          title: { pt: 'Hero Skills', en: 'Hero Skills', ru: 'Умения Героя', es: 'Hero Skills' },
+          description: {
+            pt: 'As 5 habilidades lendárias concedidas aos Heroes enquanto durar o título.',
+            en: 'The 5 legendary skills granted to Heroes for as long as they hold the title.',
+            ru: '5 легендарных умений, доступных Героям на время титула.',
+            es: 'Las 5 habilidades legendarias otorgadas a los Heroes mientras mantengan el título.',
+          },
+        },
+      ],
+      bannerImage: '/assets/knowledge-banners/sec-oly-hero-weapons.webp?v=v13',
       title: {
         pt: 'Armas Infinity (11) & Habilidades de Hero (5)',
         en: 'Infinity Weapons (11) & Hero Skills (5)',
@@ -170,7 +235,7 @@ export const OLYMPIAD_HERO_DATA: KnowledgePillarConfig = {
   ],
   relatedLinks: [
     { label: { pt: 'Quests de Noblesse', en: 'Noblesse Quests', ru: 'Квесты на Noblesse', es: 'Quests de Noblesse' }, desc: { pt: 'Possessor of a Precious Soul 1–4 + Barakiel', en: 'Possessor of a Precious Soul 1–4 + Barakiel', ru: 'Possessor of a Precious Soul 1–4 + Barakiel', es: 'Possessor of a Precious Soul 1–4 + Barakiel' }, route: '/quests?category=noblesse', iconId: 7694, iconKey: 'accessory_noblesse_tiara_i00.png' },
-    { label: { pt: 'Quests de 3ª Profissão', en: '3rd Class Quests', ru: 'Квесты на 3-ю профу', es: 'Quests de 3ª Profesión' }, desc: { pt: 'Todas as 31 sagas de nível 76', en: 'All 31 Level 76 class sagas', ru: 'Все 31 квест 76 уровня', es: 'Todas las 31 sagas de nivel 76' }, route: '/quests?category=class-3', iconId: 5011, iconKey: 'etc_star_of_destiny_i00.png' },
+    { label: { pt: 'Quests de 3ª Profissão', en: '3rd Class Quests', ru: 'Квесты на 3-ю профу', es: 'Quests de 3ª Profesión' }, desc: { pt: 'Todas as 31 sagas de nível 76', en: 'All 31 Level 76 class sagas', ru: 'Все 31 квест 76 уровня', es: 'Todas las 31 sagas de nivel 76' }, route: '/quests?category=class-3', iconId: 5011, iconKey: 'etc_badge_gold_i00.png' },
     { label: { pt: 'SA-Buffs para Olimpíada', en: 'Olympiad SA-Buff Weapons', ru: 'SA-баффы для Олимпиады', es: 'Armas SA-Buff para Olimpiada' }, desc: { pt: 'Mental Shield, Blessed Body, Focus & Regeneration', en: 'Mental Shield, Blessed Body, Focus & Regen', ru: 'Mental Shield, Blessed Body, Focus', es: 'Mental Shield, Blessed Body y Focus' }, route: '/mechanics/olymp-sa-buff', iconId: 5908, iconKey: 'etc_crystal_red_i00.png' },
     { label: { pt: 'Guia Hero Weapons & Skills', en: 'Hero Weapons & Skills Guide', ru: 'Гайд по Hero оружию и скиллам', es: 'Guía Hero Weapons y Skills' }, desc: { pt: 'Artigos editoriais em Mecânicas', en: 'Editorial articles in Mechanics', ru: 'Статьи в разделе Механики', es: 'Artículos editoriales en Mecánicas' }, route: '/mechanics/hero-weapons', iconId: 6611, iconKey: 'weapon_the_sword_of_hero_i00.png' },
   ],

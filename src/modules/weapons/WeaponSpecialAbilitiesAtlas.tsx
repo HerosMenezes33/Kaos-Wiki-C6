@@ -46,13 +46,14 @@ const WSA_COPY: Record<
     onlyCraftable: string
     clearFilters: string
     close: string
+    totalWeapons: string
     groupLabels: Record<WeaponSaRecord['weaponType'], string>
   }
 > = {
   pt: {
     desc: 'Consulte todas as habilidades especiais (SA) de armas do Interlude C6 agrupadas por categoria e Grade, com colunas semânticas de Soul Crystal (Red, Green, Blue), Crystal Stage, Gemstones e receitas verificadas.',
     search: 'Buscar arma, SA, cor ou Stage (ex: Acumen, Focus, Arcana Mace, Haste, Stage 13)...',
-    clear: 'Limpar',
+    clear: 'Limpar filtros',
     weaponsLabel: 'armas C6',
     variantsLabel: 'variantes SA',
     recipesLabel: 'recipes vinculados',
@@ -71,6 +72,7 @@ const WSA_COPY: Record<
     onlyCraftable: 'Com Recipe',
     clearFilters: 'Limpar filtros',
     close: 'Fechar',
+    totalWeapons: '161/161 armas',
     groupLabels: {
       SWORD: 'Swords',
       BIGSWORD: '2H Swords',
@@ -105,6 +107,7 @@ const WSA_COPY: Record<
     onlyCraftable: 'With Recipe',
     clearFilters: 'Clear filters',
     close: 'Close',
+    totalWeapons: '161/161 weapons',
     groupLabels: {
       SWORD: 'Swords',
       BIGSWORD: '2H Swords',
@@ -139,6 +142,7 @@ const WSA_COPY: Record<
     onlyCraftable: 'С рецептом',
     clearFilters: 'Сбросить фильтры',
     close: 'Закрыть',
+    totalWeapons: '161/161 оружия',
     groupLabels: {
       SWORD: 'Мечи 1H',
       BIGSWORD: 'Мечи 2H',
@@ -173,6 +177,7 @@ const WSA_COPY: Record<
     onlyCraftable: 'Con Receta',
     clearFilters: 'Limpiar filtros',
     close: 'Cerrar',
+    totalWeapons: '161/161 armas',
     groupLabels: {
       SWORD: 'Espadas 1M',
       BIGSWORD: 'Espadas 2M',
@@ -374,7 +379,7 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
         <h1 className="sr-only">WEAPON SPECIAL ABILITIES — LINEAGE II INTERLUDE C6</h1>
         <div
           className="kaos-scenic-hero-bg is-special-abilities-c6"
-          style={{ backgroundImage: "url('/assets/hero-banners/hero-special-abilities-c6-4k.webp')" }}
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-special-abilities-c6-4k.webp?v=kaosii2')" }}
           role="img"
           aria-label="Special Abilities — Interlude C6 (Giran Panorama)"
         />
@@ -383,7 +388,7 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
 
       <KaosContentContainer id="catalogo" data-testid="wsa-global-container">
         <KaosContentSection flush>
-          <section className="kaos-sets-catalog kaos-catalog-panel" aria-label="Tabela Interativa de Weapon Special Abilities C6">
+          <section className="kaos-sets-catalog kaos-catalog-panel kaos-sets-cat-panel" aria-label="Tabela Interativa de Weapon Special Abilities C6">
         <KaosStickyFilterBar ariaLabel={wCopy.catHead} testId="wsa-sticky-filter-bar">
           <VisualCategoryFilterStrip
             options={[
@@ -435,7 +440,12 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
           allOptionLabel={resolveShortLang(locale) === 'en' ? 'All' : resolveShortLang(locale) === 'ru' ? 'Все' : 'Todas'}
           allOptionCount={bundle.weapons.length}
           iconSize={22}
+          className="kaos-sets-grades-panel"
         />
+
+        <div className="kaos-wsa-total" data-testid="wsa-total-count" aria-live="polite">
+          {wCopy.totalWeapons}
+        </div>
 
         <FilterPaginationBar
           title={wCopy.tableTitle}
@@ -448,6 +458,7 @@ export function WeaponSpecialAbilitiesAtlas({ onNavigate }: WeaponSpecialAbiliti
           searchPlaceholder={wCopy.search}
           clearLabel={wCopy.clear}
           locale={locale}
+          searchInputId="kaos-wsa-hero-search"
           pagination={{
             page: safePage,
             totalPages,

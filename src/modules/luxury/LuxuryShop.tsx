@@ -694,7 +694,7 @@ export function LuxuryShop({ onNavigate }: LuxuryShopProps) {
         <h1 className="sr-only">LUXURY SHOP — GIRAN CASTLE TOWN</h1>
         <div
           className="kaos-scenic-hero-bg is-luxury-c6"
-          style={{ backgroundImage: "url('/assets/hero-banners/hero-luxury-shop-c6-v2-4k.webp')" }}
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-luxury-shop-c6-v2-4k.webp?v=kaosii2')" }}
           role="img"
           aria-label="Luxury Shop — Interlude C6 Panorama"
         />
