@@ -51,3 +51,10 @@ uploads/
 # Local scratch & backup files
 *.bak
 /Kaos-Atlas.md
+
+# Certification runtime state & private evidence (never commit private audit artifacts)
+artifacts/release-audit/
+artifacts/oauth-migration/screenshots/
+.agents/skills/kaos-production-certification/checkpoints/
+.agents/skills/kaos-production-certification/reports/
+.agents/skills/kaos-production-certification/evidence/

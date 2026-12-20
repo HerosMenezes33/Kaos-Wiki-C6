@@ -1,0 +1,50 @@
+{
+  "skill": "kaos-production-certification",
+  "version": "2.0.0",
+  "projectRoot": "D:/Projetos/KAOS-Atlas",
+  "obsidianRoot": "D:/Obsidian/Kaos/KAOS-Atlas",
+  "outputDir": "artifacts/release-audit",
+  "authReportPath": "artifacts/oauth-migration/ANTIGRAVITY-AUTH-CERTIFICATION.md",
+  "environments": {
+    "local": "http://localhost:4173",
+    "localAdmin": "http://localhost:4174",
+    "production": "https://wiki.kaoshub.com.br",
+    "technicalVercel": "https://kaos-wiki-c6.vercel.app"
+  },
+  "reservedDomains": [
+    "kaoshub.com.br",
+    "www.kaoshub.com.br"
+  ],
+  "protectedExternalProjects": [
+    "bet-007",
+    "bet-007-adm",
+    "kaos-bet-db",
+    "kaoshub-redirects",
+    "discord.kaoshub.com.br"
+  ],
+  "neonDatabaseName": "neon-emerald-mirror",
+  "languages": ["pt", "en", "ru", "es"],
+  "viewports": [
+    { "name": "mobile-360", "width": 360, "height": 800, "deviceType": "mobile-emulated" },
+    { "name": "mobile-390", "width": 390, "height": 844, "deviceType": "mobile-emulated" },
+    { "name": "tablet-768", "width": 768, "height": 1024, "deviceType": "tablet-emulated" },
+    { "name": "tablet-1024", "width": 1024, "height": 768, "deviceType": "tablet-emulated" },
+    { "name": "laptop-1366", "width": 1366, "height": 768, "deviceType": "desktop" },
+    { "name": "desktop-1920", "width": 1920, "height": 1080, "deviceType": "desktop" },
+    { "name": "qhd-2560", "width": 2560, "height": 1440, "deviceType": "desktop" },
+    { "name": "uhd-3840", "width": 3840, "height": 2160, "deviceType": "desktop" }
+  ],
+  "performanceTargets": {
+    "lighthousePerformance": 90,
+    "lighthouseAccessibility": 95,
+    "lighthouseBestPractices": 95,
+    "lighthouseSeo": 95,
+    "lcpMs": 2500,
+    "cls": 0.1,
+    "inpMs": 200
+  },
+  "parallelism": {
+    "maxBrowserWorkers": 2,
+    "retryLimit": 2
+  }
+}

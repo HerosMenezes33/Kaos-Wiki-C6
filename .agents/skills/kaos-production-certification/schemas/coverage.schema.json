@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KAOS Atlas Audit Coverage",
+  "type": "object",
+  "required": ["generatedAt", "verdict", "overall", "byCategory", "blockers", "findings"],
+  "properties": {
+    "generatedAt": { "type": "string" },
+    "verdict": { "type": "string", "enum": ["APPROVED", "BLOCKED"] },
+    "overall": {
+      "type": "object",
+      "required": ["inventoried", "applicable", "tested", "passed", "failed", "blocked", "notTested", "coveragePct", "passPct"]
+    },
+    "byCategory": { "type": "object" },
+    "blockers": { "type": "array" },
+    "findings": { "type": "array" }
+  }
+}

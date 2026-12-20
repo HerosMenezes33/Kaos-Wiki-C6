@@ -1,0 +1,36 @@
+{
+  "sourceMap": "public/assets/maps/aden-interlude.jpg",
+  "sourceLogo": "public/assets/brand/kaos-wiki/originals/kaos-wiki-logo-official-source.png",
+  "assets": [
+    {
+      "file": "/assets/brand/kaos-wiki/institutional/kaos-wiki-share-card-1600x360.webp",
+      "size": "1600x360",
+      "bytes": 84724,
+      "sha256": "6a562dc85fe399108f808633941302d95389dae21dda54920d6a393ea5a7bb08"
+    },
+    {
+      "file": "/assets/brand/kaos-wiki/institutional/kaos-wiki-share-og-1200x630.png",
+      "size": "1200x630",
+      "bytes": 990843,
+      "sha256": "fbdf2f4ce89ed9f5a62b9b3c7e8699f221d71386870312077ffae9f29af01dee"
+    },
+    {
+      "file": "/assets/brand/kaos-wiki/institutional/kaos-wiki-share-og-1200x630.webp",
+      "size": "1200x630",
+      "bytes": 124892,
+      "sha256": "50e3523ae621b217e40d8191bc354e7b657491326b2a15017befc9fba269941a"
+    },
+    {
+      "file": "/assets/brand/kaos-wiki/institutional/kaos-wiki-share-4k-3840x2160.webp",
+      "size": "3840x2160",
+      "bytes": 690080,
+      "sha256": "3d4f6bc557d669d63cde75996457999b0a2ae0d2b8ec4721801336be409cd739"
+    },
+    {
+      "file": "/assets/brand/kaos-wiki/institutional/kaos-wiki-share-4k-3840x2160.png",
+      "size": "3840x2160",
+      "bytes": 9497787,
+      "sha256": "b17254c77147e305260ecb5356ef49200107a41263ddd86356bdf8a9940ededa"
+    }
+  ]
+}

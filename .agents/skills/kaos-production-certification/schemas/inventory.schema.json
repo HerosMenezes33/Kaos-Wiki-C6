@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KAOS Atlas Master Inventory",
+  "type": "object",
+  "required": ["generatedAt", "version", "commit", "summary", "items"],
+  "properties": {
+    "generatedAt": { "type": "string" },
+    "version": { "type": "string" },
+    "commit": { "type": "string" },
+    "summary": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "label", "source", "applicable", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "category": { "type": "string" },
+          "label": { "type": "string" },
+          "source": { "type": "string" },
+          "applicable": { "type": "boolean" },
+          "status": {
+            "type": "string",
+            "enum": ["PENDING", "NOT TESTED", "BLOCKED", "FAIL", "RETESTING", "FIXED", "PASS"]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kaos-master-production-certification",
+  "version": "2.0.0",
+  "checkpointFile": ".agents/skills/kaos-production-certification/checkpoints/state.json",
+  "stages": [
+    { "id": "inventory", "script": "01-inventory.mjs", "outputs": ["artifacts/release-audit/MASTER-INVENTORY.json"] },
+    { "id": "data-quests-i18n", "script": "02-audit-data-quests-i18n.mjs", "outputs": ["artifacts/release-audit/evidence/data-quests-i18n.json"] },
+    { "id": "images-assets", "script": "03-audit-images-assets.mjs", "outputs": ["artifacts/release-audit/evidence/images-assets.json"] },
+    { "id": "browser-a11y-seo", "script": "04-audit-browser-e2e.mjs", "outputs": ["artifacts/release-audit/evidence/browser-a11y-seo.json"] },
+    { "id": "security-auth-infra-db-forms", "script": "05-audit-security-auth-infra.mjs", "outputs": ["artifacts/release-audit/evidence/security-auth-infra.json"] },
+    { "id": "performance", "script": "06-audit-performance.mjs", "outputs": ["artifacts/release-audit/evidence/performance.json"] },
+    { "id": "certify", "script": "07-build-reports-and-dashboard.mjs", "outputs": ["artifacts/release-audit/RELEASE-CERTIFICATION.md", "artifacts/release-audit/dashboard.html", "artifacts/release-audit/AUDIT-COVERAGE.json"] }
+  ]
+}
