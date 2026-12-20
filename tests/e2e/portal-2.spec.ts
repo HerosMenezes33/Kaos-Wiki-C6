@@ -1,3 +1,4 @@
+import { revealGlobalNavigation } from './navigation-helpers'
 import { expect, test } from '@playwright/test'
 
 test.describe('Portal oficial e navegação global', () => {
@@ -26,9 +27,11 @@ test.describe('Portal oficial e navegação global', () => {
 
   test('mantém um único dropdown e fecha por ESC, clique externo e seleção', async ({ page }) => {
     await page.goto('/')
-    const mobileToggle = page.locator('.kaos-mobile-nav-toggle')
+    const header = page.locator('[data-global-navigation="v2"]')
+    await expect(header).toBeVisible()
+    const mobileToggle = header.locator('.kaos-mobile-nav-toggle')
     const isMobile = await mobileToggle.isVisible()
-    if (isMobile) await mobileToggle.click()
+    await revealGlobalNavigation(page)
     const nav = page.locator('#kaos-global-navigation')
     const wiki = nav.getByRole('button', { name: /Wiki/ })
     const tools = nav.getByRole('button', { name: /Ferramentas/ })
@@ -42,12 +45,12 @@ test.describe('Portal oficial e navegação global', () => {
     await expect(page.locator('.kaos-dropdown-menu')).toHaveCount(0)
     if (!isMobile) await expect(tools).toBeFocused()
 
-    if (isMobile) await mobileToggle.click()
+    await revealGlobalNavigation(page)
     await wiki.click()
     if (isMobile) await mobileToggle.click()
     else await page.locator('main').click({ position: { x: 10, y: 10 } })
     await expect(page.locator('.kaos-dropdown-menu')).toHaveCount(0)
-    if (isMobile) await mobileToggle.click()
+    await revealGlobalNavigation(page)
     await tools.click()
     await page.getByRole('menuitem', { name: /Recipes Crafter/ }).click()
     await expect(page).toHaveURL(/\/side$/)
