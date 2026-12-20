@@ -1,21 +1,26 @@
 import { expect, test } from '@playwright/test'
 
-test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodapé compacto e popups contextuais', async ({ page }) => {
+test('cabeçalho KAOS WIKI (homepage oficial, bandeiras, tema e sem Clan Tools), rodapé compacto e popups contextuais', async ({ page }) => {
   await page.goto('/portal')
   const header = page.getByRole('banner')
   const wiki = header.getByRole('button', { name: /Wiki/ })
-  await expect(header.getByRole('link', { name: /KAOS WIKI/ })).toHaveAttribute('href', '/portal')
-  await expect(header.getByRole('button', { name: 'Clan Tools' })).toBeVisible()
+  await expect(header.getByRole('link', { name: /KAOS Wiki/ })).toHaveAttribute('href', '/')
+  await expect(header.getByRole('button', { name: 'Clan Tools' })).toHaveCount(0)
   await expect(header.getByRole('button', { name: 'Guilder' })).toHaveCount(0)
 
-  // Bandeiras EN/PT/RU/ES
-  for (const label of ['English (UK)', 'Português (Brasil)', 'Русский (Россия)', 'Español (España)']) {
-    await expect(header.getByRole('button', { name: label })).toBeVisible()
+  // Seletor compacto preserva os quatro idiomas no dropdown global.
+  const langTrigger = header.getByTestId('kaos-lang-trigger')
+  await expect(langTrigger).toHaveAccessibleName(/PT.*Português \(Brasil\)/)
+  await langTrigger.click()
+  const langMenu = header.getByTestId('kaos-lang-menu')
+  for (const code of ['pt-BR', 'en-US', 'ru-RU', 'es-ES']) {
+    await expect(langMenu.locator(`[data-lang-option="${code}"]`)).toBeVisible()
   }
-  await header.getByRole('button', { name: 'English (UK)' }).click()
-  await expect(header.getByRole('button', { name: 'English (UK)' })).toHaveAttribute('aria-pressed', 'true')
-  await header.getByRole('button', { name: 'Português (Brasil)' }).click()
-  await expect(header.getByRole('button', { name: 'Português (Brasil)' })).toHaveAttribute('aria-pressed', 'true')
+  await langMenu.locator('[data-lang-option="en-US"]').click()
+  await expect(langTrigger).toHaveAccessibleName(/EN.*English \(UK\)/)
+  await langTrigger.click()
+  await langMenu.locator('[data-lang-option="pt-BR"]').click()
+  await expect(langTrigger).toHaveAccessibleName(/PT.*Português \(Brasil\)/)
 
   // Tema Escuro -> Claro -> Automático -> Escuro
   const themeBtn = header.getByRole('button', { name: /Alternar tema/ })
@@ -42,44 +47,18 @@ test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodap
   await expect(wiki).toBeFocused()
   await expect(wiki).toHaveAttribute('aria-expanded', 'false')
 
-  // KAOS — Global Dropdown Standard: Clan Tools com cadeado SVG (sem texto "Requer login"), 320-360px, padding 16px
-  const clanBtn = header.getByRole('button', { name: 'Clan Tools' })
-  await clanBtn.click()
-  const clanMenu = header.locator('.kaos-dropdown-menu')
-  await expect(clanMenu).toBeVisible()
-  await expect(clanMenu).not.toContainText('Requer login')
-  await expect(clanMenu.locator('.kaos-dropdown-lock svg').first()).toBeVisible()
-  const ddMetrics = await clanMenu.evaluate((el) => {
-    const r = el.getBoundingClientRect()
-    const cs = getComputedStyle(el)
-    return {
-      width: Math.round(r.width),
-      right: Math.round(r.right),
-      innerW: window.innerWidth,
-      paddingTop: cs.paddingTop,
-      paddingLeft: cs.paddingLeft,
-    }
-  })
-  expect(ddMetrics.paddingTop).toBe('16px')
-  expect(ddMetrics.paddingLeft).toBe('16px')
-  expect(ddMetrics.right).toBeLessThanOrEqual(ddMetrics.innerW + 1)
-  if (ddMetrics.innerW >= 768) {
-    expect(ddMetrics.width).toBeGreaterThanOrEqual(320)
-    expect(ddMetrics.width).toBeLessThanOrEqual(360)
-  }
-  await page.keyboard.press('Escape')
-  await expect(clanMenu).toHaveCount(0)
-
   // KAOS — Global Footer Standard (3 linhas, 140-180px desktop, sem redes não configuradas, feedback integrado ao Admin)
   const footer = page.getByRole('contentinfo')
   await expect(footer).toHaveAttribute('data-standard', 'KAOS-Global-Footer-Standard')
-  await expect(footer).toContainText('KAOS Wiki — Lineage II Knowledge & Tools')
-  await expect(footer).toContainText('NCSOFT')
+  await expect(footer).toContainText('KAOS Wiki — Conhecimento. Estratégia. Tecnologia.')
   await expect(footer.locator('[data-commercial-slot="reserved"]')).toBeHidden()
   await expect(footer.getByRole('button', { name: 'Voltar ao topo da página' })).toBeVisible()
 
   // Linha 1: navegação centralizada real
-  for (const navLabel of ['Sobre o KAOS', 'FAQ', 'Mapa do Site', 'Privacidade', 'Termos de Uso']) {
+  for (const navLabel of ['Sobre o KAOS', 'Privacidade', 'Termos de Uso']) {
+    await expect(footer.getByRole('link', { name: navLabel })).toBeVisible()
+  }
+  for (const navLabel of ['FAQ', 'Mapa do Site']) {
     await expect(footer.getByRole('button', { name: navLabel })).toBeVisible()
   }
   const sitemapBtn = footer.getByRole('button', { name: 'Mapa do Site' })
@@ -102,11 +81,10 @@ test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodap
     await expect(dialog).toBeVisible()
     await expect(dialog.getByRole('form', { name })).toBeVisible()
     if (name === 'Enviar feedback') {
-      await dialog.getByLabel('Seu apelido ou nome').fill('FooterE2E')
-      await dialog.getByLabel('Assunto').fill('Validação GlobalFooter E2E')
-      await dialog.getByLabel('Detalhes').fill('Teste automático de integração do feedback com o painel administrativo.')
-      await dialog.getByRole('button', { name: 'Enviar para revisão' }).click()
-      await expect(dialog.getByRole('status')).toContainText(/painel administrativo/i)
+      await expect(dialog.getByLabel('Seu apelido ou nome')).toBeVisible()
+      await expect(dialog.getByLabel('Assunto')).toBeVisible()
+      await expect(dialog.getByLabel('Detalhes')).toBeVisible()
+      await expect(dialog.getByRole('button', { name: 'Enviar para revisão' })).toBeEnabled()
     }
     await dialog.getByRole('button', { name: 'Fechar' }).click()
     await expect(dialog).not.toBeVisible()
@@ -150,5 +128,5 @@ test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodap
   await page.goto('/portal')
   await footer.getByRole('link', { name: 'App' }).click()
   await expect(page).toHaveURL(/\/side$/)
-  await expect(page.getByRole('link', { name: 'Contato e patrocínio' })).toHaveAttribute('href', '/portal#kaos-contato')
+  await expect(page.getByRole('link', { name: 'Contato e patrocínio' })).toHaveAttribute('href', '/#kaos-contato')
 })

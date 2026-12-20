@@ -137,7 +137,28 @@ export function GlobalNavigationHeader({
           navigate('/')
         }}
       >
-        <span className="kaos-site-mark" aria-hidden="true">K</span>
+        <span
+          className="kaos-site-mark"
+          aria-hidden="true"
+          style={{
+            background: 'transparent',
+            border: 'none',
+            boxShadow: 'none',
+            width: 38,
+            height: 38,
+            padding: 0,
+          }}
+        >
+          <img
+            src="/assets/brand/kaos-wiki/logos/kaos-ii-logo-128.webp?v=kaosii2"
+            alt=""
+            width={38}
+            height={38}
+            loading="eager"
+            decoding="async"
+            style={{ width: 38, height: 38, objectFit: 'contain', display: 'block', filter: 'drop-shadow(0 2px 5px rgba(0,0,0,0.6))' }}
+          />
+        </span>
         <span className="kaos-site-brand-label"><strong>KAOS WIKI</strong><small>LINEAGE II — INTERLUDE C6</small></span>
       </a>
 

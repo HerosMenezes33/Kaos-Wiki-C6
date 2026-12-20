@@ -199,14 +199,6 @@ export const GLOBAL_NAVIGATION: GlobalNavigationGroupConfig[] = [
     label: copy('Comunidade', 'Community', 'Сообщество', 'Comunidad'),
     items: [
       {
-        id: 'community-feed',
-        href: '/community',
-        icon: 'community',
-        label: copy('Feed & Novidades', 'Feed & News', 'Лента и новости', 'Feed y novedades'),
-        description: copy('Atualizações, Patch Notes e contribuições.', 'Updates, Patch Notes and contributions.', 'Обновления, Patch Notes и материалы.', 'Actualizaciones, Patch Notes y contribuciones.'),
-        activeModules: ['community'],
-      },
-      {
         id: 'servers',
         href: '/servers',
         icon: 'servers',

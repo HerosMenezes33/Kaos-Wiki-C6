@@ -1,0 +1,124 @@
+/* ============================================================================
+ * KAOS ADMIN CONTROL CENTER V2 — DESIGN TOKENS
+ * Isolated Admin Design System (Dark default + High-Contrast Light theme)
+ * ============================================================================ */
+
+:root,
+html[data-admin-theme='dark'] {
+  --adm-bg: #0b1018;
+  --adm-bg-elevated: #0e1522;
+  --adm-surface: #121b29;
+  --adm-surface-2: #172336;
+  --adm-surface-hover: #1d2c44;
+  --adm-input-bg: #0c121d;
+  --adm-border: #253347;
+  --adm-border-strong: #344966;
+
+  --adm-text: #eaf1fb;
+  --adm-text-secondary: #b6c6dc;
+  --adm-muted: #7f95b2;
+
+  --adm-accent: #4b8fe2;
+  --adm-accent-hover: #63a2ef;
+  --adm-accent-soft: rgba(75, 143, 226, 0.14);
+  --adm-accent-border: rgba(75, 143, 226, 0.42);
+
+  --adm-gold: #d9b66b;
+  --adm-gold-hover: #e5c781;
+  --adm-gold-soft: rgba(217, 182, 107, 0.14);
+  --adm-gold-ink: #120e07;
+
+  /* Operational semantic states (8 NOC states) */
+  --adm-ok: #38c172;
+  --adm-ok-soft: rgba(56, 193, 114, 0.15);
+  --adm-ok-border: rgba(56, 193, 114, 0.42);
+
+  --adm-info: #4b8fe2;
+  --adm-info-soft: rgba(75, 143, 226, 0.16);
+  --adm-info-border: rgba(75, 143, 226, 0.44);
+
+  --adm-warn: #e5a93c;
+  --adm-warn-soft: rgba(229, 169, 60, 0.16);
+  --adm-warn-border: rgba(229, 169, 60, 0.44);
+
+  --adm-danger: #e55965;
+  --adm-danger-soft: rgba(229, 89, 101, 0.16);
+  --adm-danger-border: rgba(229, 89, 101, 0.45);
+
+  --adm-purple: #9b7bf2;
+  --adm-purple-soft: rgba(155, 123, 242, 0.16);
+  --adm-purple-border: rgba(155, 123, 242, 0.44);
+
+  --adm-neutral-soft: rgba(127, 149, 178, 0.14);
+  --adm-neutral-border: rgba(127, 149, 178, 0.34);
+
+  --adm-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --adm-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.42);
+  --adm-shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.58);
+
+  --adm-radius-sm: 6px;
+  --adm-radius: 10px;
+  --adm-radius-lg: 14px;
+  --adm-sidebar-w: 264px;
+  --adm-sidebar-collapsed-w: 72px;
+  --adm-topbar-h: 60px;
+
+  --adm-font: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --adm-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  color-scheme: dark;
+}
+
+html[data-admin-theme='light'] {
+  --adm-bg: #f3f6fb;
+  --adm-bg-elevated: #e9eff8;
+  --adm-surface: #ffffff;
+  --adm-surface-2: #f7f9fd;
+  --adm-surface-hover: #edf3fc;
+  --adm-input-bg: #ffffff;
+  --adm-border: #d4dfee;
+  --adm-border-strong: #b6c7de;
+
+  --adm-text: #0f1b2d;
+  --adm-text-secondary: #334863;
+  --adm-muted: #5a708c;
+
+  --adm-accent: #2563b8;
+  --adm-accent-hover: #1d4f94;
+  --adm-accent-soft: rgba(37, 99, 184, 0.11);
+  --adm-accent-border: rgba(37, 99, 184, 0.36);
+
+  --adm-gold: #9a7024;
+  --adm-gold-hover: #815c1b;
+  --adm-gold-soft: rgba(154, 112, 36, 0.11);
+  --adm-gold-ink: #ffffff;
+
+  --adm-ok: #1a8a4b;
+  --adm-ok-soft: rgba(26, 138, 75, 0.12);
+  --adm-ok-border: rgba(26, 138, 75, 0.36);
+
+  --adm-info: #2563b8;
+  --adm-info-soft: rgba(37, 99, 184, 0.11);
+  --adm-info-border: rgba(37, 99, 184, 0.36);
+
+  --adm-warn: #b4730c;
+  --adm-warn-soft: rgba(180, 115, 12, 0.12);
+  --adm-warn-border: rgba(180, 115, 12, 0.36);
+
+  --adm-danger: #c6303e;
+  --adm-danger-soft: rgba(198, 48, 62, 0.11);
+  --adm-danger-border: rgba(198, 48, 62, 0.36);
+
+  --adm-purple: #6e48c7;
+  --adm-purple-soft: rgba(110, 72, 199, 0.11);
+  --adm-purple-border: rgba(110, 72, 199, 0.36);
+
+  --adm-neutral-soft: rgba(90, 112, 140, 0.11);
+  --adm-neutral-border: rgba(90, 112, 140, 0.3);
+
+  --adm-shadow-sm: 0 2px 6px rgba(15, 27, 45, 0.06);
+  --adm-shadow-md: 0 10px 28px rgba(15, 27, 45, 0.1);
+  --adm-shadow-lg: 0 20px 52px rgba(15, 27, 45, 0.16);
+
+  color-scheme: light;
+}

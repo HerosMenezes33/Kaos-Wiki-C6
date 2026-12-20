@@ -1,9 +1,13 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it } from 'vitest'
 import App from './App'
 
 describe('KAOS Atlas', () => {
+  beforeEach(() => {
+    window.history.replaceState(null, '', '/side')
+  })
+
   it('busca e abre o plano de coleta', async () => {
     const user = userEvent.setup()
     render(<App />)
@@ -48,12 +52,11 @@ describe('KAOS Atlas', () => {
 
   it('navega entre módulos pelo cabeçalho por intenção e retorna ao Recipe Atlas', async () => {
     const user = userEvent.setup()
-    window.history.replaceState(null, '', '/')
     render(<App />)
     await user.click(screen.getByRole('link', { name: 'Quests' }))
     expect(await screen.findByRole('heading', { name: /Quests Interlude C6/i }, { timeout: 8000 })).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /Ferramentas/ }))
-    await user.click(screen.getByRole('menuitem', { name: /Teleport · Soul Crystal · Market/ }))
+    await user.click(screen.getByRole('menuitem', { name: /Soul Crystal & Market/ }))
     expect(await screen.findByRole('heading', { name: 'Selecione o Item para Craft' }, { timeout: 8000 })).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /Ferramentas/ }))
     await user.click(screen.getByRole('menuitem', { name: /Recipes Crafter/ }))

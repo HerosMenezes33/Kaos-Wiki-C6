@@ -260,7 +260,7 @@ export function ArmorSetsAtlas({ selectedSlug, onNavigate }: ArmorSetsAtlasProps
         <h1 className="sr-only">{copy.title}</h1>
         <div
           className="kaos-scenic-hero-bg is-armor-sets-c6"
-          style={{ backgroundImage: "url('/assets/hero-banners/hero-armor-sets-c6-4k.webp')" }}
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-armor-sets-c6-4k.webp?v=kaosii2')" }}
           role="img"
           aria-label="Armor Sets & Boss Jewelry — Interlude C6 (Original Art Inspired by Giran Forge)"
         />

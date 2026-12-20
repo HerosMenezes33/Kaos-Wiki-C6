@@ -1,7 +1,8 @@
 import { ItemIcon } from '../../components/visual/KaosVisualKit'
 import { resolveShortLang, type ShortLang } from '../../lib/heroAndPortalI18n'
 import { useI18n } from '../../lib/i18nContext'
-import type { KnowledgePillarConfig } from './knowledgeTypes'
+import { KaosBrandOverlay, KnowledgeSectionBanner } from './KnowledgeSectionBanner'
+import type { KnowledgePillarConfig, PillarSection, SectionBannerSpec } from './knowledgeTypes'
 import './knowledge-pillar.css'
 
 interface Props {
@@ -65,25 +66,47 @@ export function KnowledgePillarPage({ config, onNavigate }: Props) {
   const { locale } = useI18n()
   const lang = resolveShortLang(locale)
   const ui = UI_COPY[lang]
+  const heroBranded = config.heroBranded === true
+
+  const bannersAt = (sec: PillarSection, place: SectionBannerSpec['placement']) =>
+    (sec.banners ?? [])
+      .filter((b) => (b.placement ?? 'top') === place)
+      .map((b) => <KnowledgeSectionBanner key={b.id} spec={b} lang={lang} />)
 
   return (
     <article className="kp-page" data-testid={`knowledge-pillar-${config.id}`}>
-      <header className="kp-hero">
-        <img
-          src={config.heroImage}
-          alt={config.heroAlt[lang]}
-          className="kp-hero-img"
-        />
-        <div className="kp-hero-scrim" aria-hidden="true" />
-        <div className="kp-hero-inner">
+      <header className={heroBranded ? 'kp-hero is-branded' : 'kp-hero'}>
+        <div className="kp-hero-art-frame">
+          <img
+            src={config.heroImage}
+            alt={heroBranded ? config.heroAlt[lang] : ''}
+            aria-hidden={heroBranded ? undefined : true}
+            className="kp-hero-img"
+            style={config.heroFocus ? { objectPosition: config.heroFocus } : undefined}
+          />
+          {!heroBranded && <div className="kp-hero-scrim" aria-hidden="true" />}
+          <div className="kp-hero-art-fade" aria-hidden="true" />
+          {!heroBranded && (
+            <div className="kp-hero-overlay">
+              <KaosBrandOverlay
+                title={config.title[lang]}
+                description={config.heroTagline?.[lang]}
+                headingLevel={1}
+                size="hero"
+              />
+            </div>
+          )}
+        </div>
+        <div className="kp-hero-dock">
           <div className="kp-breadcrumb">
             <button type="button" className="kp-back-btn" onClick={() => onNavigate('/')}>
               {ui.backPortal}
             </button>
             <span className="kp-chronicle-pill">{config.chronicleTag}</span>
+            <span className="kp-eyebrow-inline">{config.eyebrow[lang]}</span>
           </div>
-          <span className="kp-eyebrow">{config.eyebrow[lang]}</span>
-          <h1 className="kp-title">{config.title[lang]}</h1>
+          {heroBranded && <h1 className="kp-sr-only">{config.title[lang]}</h1>}
+          {/* (O16) H1 is rendered visibly in the hero overlay; only branded legacy heroes need the sr-only H1. */}
           <p className="kp-subtitle">{config.subtitle[lang]}</p>
 
           <div className="kp-stats-row">
@@ -132,20 +155,37 @@ export function KnowledgePillarPage({ config, onNavigate }: Props) {
         <div className="kp-main">
           {config.sections.map((sec) => (
             <section key={sec.id} id={sec.id} className="kp-section">
-              <h2 className="kp-section-title">{sec.title[lang]}</h2>
-              <p className="kp-section-summary">{sec.summary[lang]}</p>
-
-              {sec.bullets && (
-                <ul className="kp-bullets">
-                  {sec.bullets[lang].map((b, i) => (
-                    <li key={i}>{b}</li>
-                  ))}
-                </ul>
+              {sec.bannerImage && !sec.banners && (
+                <figure className="kp-section-banner">
+                  <img
+                    src={sec.bannerImage}
+                    alt={sec.title[lang]}
+                    className="kp-section-banner-img"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
               )}
+              {sec.banners && <div className="kp-sbanner-top">{bannersAt(sec, 'top')}</div>}
+              <div className="kp-section-body">
+                <h2 className="kp-section-title">{sec.title[lang]}</h2>
+                <p className="kp-section-summary">{sec.summary[lang]}</p>
+                {bannersAt(sec, 'after-summary')}
+
+                {sec.bullets && (
+                  <ul className="kp-bullets kp-bullets-grid">
+                    {sec.bullets[lang].map((b, i) => (
+                      <li key={i}>{b}</li>
+                    ))}
+                  </ul>
+                )}
+                {bannersAt(sec, 'after-bullets')}
 
               {sec.tables &&
                 sec.tables.map((tbl) => (
-                  <div key={tbl.id} className="kp-table-wrap">
+                  <div key={tbl.id} className="kp-table-block">
+                  {bannersAt(sec, `before:${tbl.id}`)}
+                  <div className="kp-table-wrap">
                     <h3 className="kp-table-title">{tbl.title[lang]}</h3>
                     <div className="kp-table-scroll">
                       <table className="kp-table">
@@ -181,7 +221,10 @@ export function KnowledgePillarPage({ config, onNavigate }: Props) {
                       </table>
                     </div>
                   </div>
+                  {bannersAt(sec, `after:${tbl.id}`)}
+                  </div>
                 ))}
+              </div>
             </section>
           ))}
 

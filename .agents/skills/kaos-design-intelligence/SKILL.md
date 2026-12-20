@@ -78,3 +78,24 @@ node D:\Projetos\Skills\KAOS-Design-Intelligence\tests\validate-skill.mjs
   4. **Quests Normais (`normal`):** `/assets/quests/contract-scroll.png?v=ref3` (207 quests).
 - **Legenda superior interativa (4 idiomas PT/EN/ES/RU):** funciona como filtro clicável independente dos 10 cards de categoria detalhada, preservando `LocationBackdrop` (ADR-043) e estado vazio limpo sem scrollbar.
 - **Elegibilidade tipada (`parseRaceEligibility` / `matchesRaceFilter`):** distingue explicitamente `universal`, `specific` e `unknown` para raça e classe; universais aparecem nos 5 filtros de raça e `unknown` nunca vaza para filtros específicos.
+
+
+---
+
+## Regra Permanente — Distinção de Ativos Visuais & Rejeição de Renderizações Técnicas (2026-12-19)
+
+Em integração com `kaos-visual-fidelity`, toda avaliação visual no KAOS Atlas deve distinguir:
+1. **Referência visual** (estudo de direção artística / screenshots originais — não usar como banner final).
+2. **Renderização técnica** (modelos 3D em T-pose, poses rígidas ou viewport bruto — **proibida aprovação automática como arte promocional**).
+3. **Arte promocional final** (composição cinematográfica completa, personagens em poses naturais, iluminação ambiental integrada, profundidade de campo e coerência estrita Interlude C6).
+
+**Critérios de rejeição obrigatória:** T-pose ou poses rígidas, personagens repetidos entre banners, baixa resolução/borrão, screenshots brutos como arte final, fantasia medieval genérica, cartoon, crônicas posteriores ao Interlude C6 ou aplicação simples de filtros.
+
+
+---
+
+## Regra Permanente de Unificação Estrutural (Portal & Páginas Principais)
+
+- Toda página principal do KAOS Atlas (incluindo `/portal-2`, `/encyclopedia`, `/quests`, `/sets`, `/skills`, `/special-abilities`, `/luxury`) **DEVE** reutilizar o mecanismo compartilhado `.kaos-scenic-hero` (`.kaos-scenic-hero-bg` + `.kaos-scenic-hero-fade`), `<KaosContentContainer>` e `<KaosContentSection>`.
+- **Proibido** criar backgrounds `position: fixed` exclusivos ou seções soltas flutuando fora do `KaosContentContainer`, pois isso quebra a continuidade visual e interfere no stacking/aparência do `GlobalFooter`.
+- Imagens temáticas de fundo podem ser exclusivas da rota, mas o mecanismo de exibição, rolagem, transparência e degradê deve ser 100% compartilhado.

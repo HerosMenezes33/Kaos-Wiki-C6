@@ -760,7 +760,7 @@ export function AboutInstitutionalPage({ initialSection, onNavigate }: AboutInst
             <span className="eyebrow">{copy.shareEyebrow}</span>
             <h3 className="kaos-about-gold-title" style={{ fontSize: '1.25rem' }}>{copy.shareTitle}</h3>
             <div className="kaos-about-share-card">
-              <img src="/assets/hero-banners/hero-encyclopedia-equip.webp" alt="KAOS Wiki — Interlude C6" />
+              <img src="/assets/brand/kaos-wiki/institutional/kaos-wiki-share-card-1600x360.webp?v=inst1" alt="KAOS Wiki — Lineage II Interlude C6 | Knowledge. Strategy. Technology." />
               <div className="kaos-about-share-card-body">
                 <span className="eyebrow">KAOS WIKI · INTERLUDE C6</span>
                 <strong>KAOS Wiki — Knowledge. Strategy. Technology.</strong>

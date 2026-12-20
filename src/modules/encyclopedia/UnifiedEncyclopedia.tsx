@@ -1451,7 +1451,7 @@ export function UnifiedEncyclopedia({
         <h1 className="sr-only">{copy.title}</h1>
         <div
           className="kaos-scenic-hero-bg is-encyclopedia-c6"
-          style={{ backgroundImage: "url('/assets/hero-banners/hero-encyclopedia-c6-v2-4k.webp')" }}
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-encyclopedia-c6-v2-4k.webp?v=kaosii2')" }}
           role="img"
           aria-label="Encyclopedia — Interlude C6 Panorama"
         />
@@ -1728,6 +1728,7 @@ export function UnifiedEncyclopedia({
           searchPlaceholder={`${copy.searchPlaceholder.split('(')[0].trim()} (${activeNavMeta.sel.label[lang]})…`}
           clearLabel={copy.clear}
           locale={locale}
+          searchInputId="kaos-enc-hero-search"
           rightExtra={
             <>
               {tab === 'weapons' && (

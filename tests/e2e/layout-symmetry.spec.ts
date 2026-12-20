@@ -96,10 +96,10 @@ test.describe('KAOS Global Layout & Visual Hierarchy Standard (Hero 95% / Main 1
       }
     }
 
-    // Validar clique direto no texto "Wiki" levando à homepage (/portal)
+    // Validar clique direto no texto "Wiki" levando à homepage oficial (/)
     await page.goto('/luxury', { waitUntil: 'networkidle' })
     await page.locator('header.kaos-site-header a.kaos-wiki-home-link').click()
-    await expect(page).toHaveURL(/\/portal$/)
+    await expect(page).toHaveURL(/^http:\/\/127\.0\.0\.1:4173\/$/)
 
     // Validar autenticação contextual preservada ao tentar comentar como visitante em /community
     await page.goto('/community', { waitUntil: 'networkidle' })

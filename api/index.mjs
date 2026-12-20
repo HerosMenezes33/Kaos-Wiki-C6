@@ -8,9 +8,11 @@ import { handleKaosApiV1 } from '../server/kaos-api-v1.mjs'
 import { handleModels3dRequest } from '../server/models-3d-router.mjs'
 import { createFormsRouter } from '../server/forms-router.mjs'
 import { createNeonIdentityHandler } from '../server/neon-identity-engine.mjs'
+import { createPlayerHubHandler } from '../server/player-hub-engine.mjs'
 
 const handleOperationalForms = createFormsRouter()
 const handleNeonIdentity = createNeonIdentityHandler()
+const handlePlayerHub = createPlayerHubHandler()
 
 function sendJson(res, status, payload, cacheControl = 'no-store') {
   res.writeHead(status, {
@@ -66,6 +68,17 @@ export default async function handler(req, res) {
   // 3. Official OAuth 2.0 (Google OIDC + Discord OAuth2) backed by Neon PostgreSQL
   if (pathname.startsWith('/api/auth/')) {
     const handled = await handleNeonIdentity(req, res, pathname, urlObj)
+    if (handled) return
+  }
+
+  // 3b. Player Hub 2.0 Persistent User, Character, Craft, Inventory, Quests, Goals, Clans & CPs (Neon)
+  if (
+    pathname.startsWith('/api/v1/player-hub') ||
+    pathname.startsWith('/api/v1/clans') ||
+    pathname === '/api/v1/user/favorites' ||
+    pathname === '/api/v1/user/history'
+  ) {
+    const handled = await handlePlayerHub(req, res, pathname, urlObj)
     if (handled) return
   }
   if (pathname === '/api/v1/public/supporters') {

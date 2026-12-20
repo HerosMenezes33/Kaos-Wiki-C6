@@ -960,7 +960,7 @@ export const LUXURY_SHOP_SHOWCASE_ITEMS: ContextualShowcaseItem[] = [
       ru: 'Лучшие повторяемые квесты Interlude C6 для быстрого фарма адены на покупки в Luxury Shop.',
       es: 'Explora las mejores quests repetibles C6 para farmear Adena y financiar tus compras en Luxury Shop.',
     },
-    backgroundSrc: '/assets/portal-covers/cover-quests.webp',
+    backgroundSrc: '/assets/portal-covers/cover-quests.webp?v=v13',
     backgroundPosition: 'center 24%',
     resources: [
       { canonicalId: 57, name: 'Adena', iconKey: 'etc_adena_i00.png' },

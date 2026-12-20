@@ -1,0 +1,409 @@
+/* KAOS Atlas — Player Hub 2.0 (Authenticated Area · Retro RPG Compact UI) */
+
+.ph2-shell {
+  max-width: var(--kaos-container-max, 1340px);
+  margin: 12px auto 32px;
+  padding: 0 var(--kaos-gutter, 18px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ph2-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(16, 22, 34, 0.96), rgba(22, 30, 46, 0.92));
+  border: 1px solid rgba(224, 184, 90, 0.28);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.26);
+}
+
+html[data-theme='light'] .ph2-topbar {
+  background: linear-gradient(135deg, #ffffff, #f4f6fb);
+  border-color: rgba(168, 126, 36, 0.32);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+}
+
+.ph2-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.ph2-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgba(224, 184, 90, 0.45);
+  background: rgba(224, 184, 90, 0.12);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #e0b85a;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.ph2-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ph2-identity-meta h1 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.2;
+  color: #f3f6fb;
+}
+
+html[data-theme='light'] .ph2-identity-meta h1 {
+  color: #111827;
+}
+
+.ph2-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.ph2-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: rgba(224, 184, 90, 0.14);
+  color: #e6c675;
+  border: 1px solid rgba(224, 184, 90, 0.28);
+}
+
+.ph2-badge.is-sync {
+  background: rgba(46, 160, 67, 0.16);
+  color: #7ee787;
+  border-color: rgba(46, 160, 67, 0.35);
+}
+
+.ph2-badge.is-warn {
+  background: rgba(210, 153, 34, 0.16);
+  color: #f2cc60;
+  border-color: rgba(210, 153, 34, 0.35);
+}
+
+html[data-theme='light'] .ph2-badge {
+  background: rgba(168, 126, 36, 0.12);
+  color: #7c5809;
+  border-color: rgba(168, 126, 36, 0.28);
+}
+
+html[data-theme='light'] .ph2-badge.is-sync {
+  background: rgba(22, 163, 74, 0.12);
+  color: #166534;
+  border-color: rgba(22, 163, 74, 0.3);
+}
+
+.ph2-topbar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ph2-select {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(10, 14, 23, 0.85);
+  color: #e6edf3;
+  font-size: 13px;
+}
+
+html[data-theme='light'] .ph2-select {
+  background: #ffffff;
+  color: #111827;
+  border-color: #cbd5e1;
+}
+
+.ph2-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 10px;
+  background: rgba(13, 18, 29, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+html[data-theme='light'] .ph2-tabs {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.ph2-tab {
+  padding: 7px 13px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #9fb0c7;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.ph2-tab:hover {
+  color: #f3f6fb;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ph2-tab.is-active {
+  background: rgba(224, 184, 90, 0.16);
+  color: #f3d485;
+  border-color: rgba(224, 184, 90, 0.4);
+}
+
+html[data-theme='light'] .ph2-tab {
+  color: #475569;
+}
+
+html[data-theme='light'] .ph2-tab.is-active {
+  background: #ffffff;
+  color: #7c5809;
+  border-color: rgba(168, 126, 36, 0.42);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.ph2-banner-migrate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(210, 153, 34, 0.12);
+  border: 1px solid rgba(224, 184, 90, 0.42);
+  font-size: 13px;
+}
+
+.ph2-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+  gap: 14px;
+}
+
+.ph2-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  gap: 14px;
+}
+
+.ph2-card {
+  background: rgba(15, 20, 31, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+html[data-theme='light'] .ph2-card {
+  background: #ffffff;
+  border-color: #dbe3ee;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.ph2-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ph2-card-head h2,
+.ph2-card-head h3 {
+  margin: 2px 0 0;
+  font-size: 1rem;
+  color: #f0f6fc;
+}
+
+html[data-theme='light'] .ph2-card-head h2,
+html[data-theme='light'] .ph2-card-head h3 {
+  color: #0f172a;
+}
+
+.ph2-eyebrow {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #d6b25e;
+}
+
+html[data-theme='light'] .ph2-eyebrow {
+  color: #8f650b;
+}
+
+.ph2-empty {
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px dashed rgba(148, 163, 184, 0.28);
+  background: rgba(255, 255, 255, 0.02);
+  font-size: 13px;
+  color: #9fb0c7;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+html[data-theme='light'] .ph2-empty {
+  background: #f8fafc;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+
+.ph2-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.ph2-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  color: #c2d0e2;
+}
+
+html[data-theme='light'] .ph2-field {
+  color: #334155;
+}
+
+.ph2-field input,
+.ph2-field select,
+.ph2-field textarea {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(9, 13, 22, 0.85);
+  color: #f0f6fc;
+  font-size: 13px;
+}
+
+html[data-theme='light'] .ph2-field input,
+html[data-theme='light'] .ph2-field select,
+html[data-theme='light'] .ph2-field textarea {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+.ph2-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ph2-list-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  font-size: 13px;
+}
+
+html[data-theme='light'] .ph2-list-item {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.ph2-item-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.ph2-l2-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  border: 1px solid rgba(224, 184, 90, 0.3);
+  background: #0b0f18;
+  flex-shrink: 0;
+}
+
+.ph2-progress-bar {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.2);
+  overflow: hidden;
+}
+
+.ph2-progress-bar > span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #c99736, #f0c96d);
+}
+
+.ph2-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.ph2-status-bar {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  background: rgba(46, 160, 67, 0.14);
+  border: 1px solid rgba(46, 160, 67, 0.35);
+  color: #7ee787;
+}
+
+.ph2-status-bar.is-error {
+  background: rgba(248, 81, 73, 0.14);
+  border-color: rgba(248, 81, 73, 0.38);
+  color: #ff9492;
+}
+
+html[data-theme='light'] .ph2-status-bar {
+  color: #166534;
+}
+
+html[data-theme='light'] .ph2-status-bar.is-error {
+  color: #991b1b;
+}
+
+@media (max-width: 720px) {
+  .ph2-shell {
+    padding: 0 10px;
+  }
+  .ph2-topbar {
+    padding: 12px;
+  }
+}

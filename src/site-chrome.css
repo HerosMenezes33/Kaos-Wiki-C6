@@ -16399,3 +16399,122 @@ html[data-theme='light'] .kaos-enc-page.is-scenic-hero .kaos-enc-nav-desc {
     padding: 6px 10px;
   }
 }
+
+
+/* === KAOS Global Footer — Orders 08 & 09 (Institutional Banner + Official KAOS + II Bottom Icon) === */
+.kaos-footer-top-band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.kaos-footer-inst-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 390px;
+  max-width: 100%;
+  min-height: 82px;
+  border-radius: 11px;
+  overflow: hidden;
+  border: 1px solid rgba(214, 173, 96, 0.34);
+  background: #0a0e17;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.kaos-footer-inst-banner:hover {
+  border-color: rgba(234, 198, 114, 0.72);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+}
+
+.kaos-footer-inst-banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.kaos-footer-inst-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8, 11, 18, 0.94) 0%, rgba(8, 11, 18, 0.80) 56%, rgba(8, 11, 18, 0.28) 100%);
+}
+
+.kaos-footer-inst-banner-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 15px;
+}
+
+.kaos-footer-inst-banner-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.75));
+}
+
+.kaos-footer-inst-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.kaos-footer-inst-banner-kicker {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e4bc67;
+}
+
+.kaos-footer-inst-banner-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 16px;
+  line-height: 1.12;
+  letter-spacing: 0.05em;
+  color: #f6e7c1;
+}
+
+.kaos-footer-inst-banner-sub {
+  font-size: 11.5px;
+  color: #d6deeb;
+  line-height: 1.25;
+}
+
+.kaos-footer-brand-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kaos-footer-brand-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+  vertical-align: middle;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+}
+
+@media (max-width: 820px) {
+  .kaos-footer-top-band {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .kaos-footer-inst-banner {
+    width: 100%;
+  }
+}

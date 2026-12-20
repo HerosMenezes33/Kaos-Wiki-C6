@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
 import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
 import { ContextualQuestMapPanel } from '../../components/map/ContextualQuestMapPanel'
+import { PlayerPlanActionButton } from '../../components/PlayerPlanActionButton'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import { GlobalImageLightbox, type LightboxImageItem } from '../../components/visual/GlobalImageLightbox'
 import { QuestImageGallery } from '../../components/visual/QuestImageGallery'
@@ -1056,6 +1057,27 @@ export function QuestAtlas({ selectedSlug, onNavigate }: QuestAtlasProps) {
                 ],
               }}
             />
+            <PlayerPlanActionButton
+              compact
+              className="link-chip"
+              label="+ Player Hub"
+              action={{
+                kind: 'quest',
+                questSlug: detail.slug,
+                questTitle: detail.nameEn,
+              }}
+            />
+            <PlayerPlanActionButton
+              compact
+              className="link-chip"
+              label="★ Favoritar"
+              action={{
+                kind: 'favorite',
+                entityType: 'quest',
+                entityId: detail.slug,
+                label: detail.nameEn,
+              }}
+            />
             <span className={`detail-status ${questPct === 100 ? 'done' : ''}`} data-testid="quest-detail-progress">
               <span className="status-dot" aria-hidden="true" />
               {questPct}% ({completedStepsCount}/{detail.steps.length})
@@ -1982,7 +2004,7 @@ export function QuestAtlas({ selectedSlug, onNavigate }: QuestAtlasProps) {
         <h1 className="sr-only">{heroCopy.title}</h1>
         <div
           className="kaos-scenic-hero-bg is-quests-c6"
-          style={{ backgroundImage: "url('/assets/hero-banners/hero-quests-c6-4k.webp')" }}
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-quests-c6-4k.webp?v=kaosii2')" }}
           role="img"
           aria-label="Quests — Interlude C6 Panorama"
         />

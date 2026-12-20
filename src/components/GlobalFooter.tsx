@@ -527,8 +527,50 @@ export function GlobalFooter({ onNavigate }: { onNavigate: (href: string) => voi
   return (
     <footer className="kaos-site-footer" id="kaos-contato" data-standard="KAOS-Global-Footer-Standard">
       <div className="kaos-footer-inner">
-        {/* Linha 1 — Navegação institucional centralizada */}
-        <nav className="kaos-footer-row-nav" aria-label={copy.navAria}>
+        {/* Linha 1 — Banner institucional compacto (esquerda, Ordem 08) + Navegação institucional */}
+        <div className="kaos-footer-top-band">
+          <a
+            href="/"
+            className="kaos-footer-inst-banner"
+            data-testid="kaos-footer-inst-banner"
+            onClick={(e) => internalLink(e, '/')}
+            aria-label="KAOS WIKI — Interlude C6"
+          >
+            <img
+              src="/assets/brand/kaos-wiki/footer-institutional-banner-c6.webp?v=o16"
+              alt=""
+              className="kaos-footer-inst-banner-bg"
+              loading="lazy"
+              decoding="async"
+            />
+            <div className="kaos-footer-inst-banner-scrim" aria-hidden="true" />
+            <div className="kaos-footer-inst-banner-content">
+              <img
+                src="/assets/brand/kaos-wiki/logos/kaos-ii-logo-128.webp?v=kaosii2"
+                alt="KAOS Wiki"
+                className="kaos-footer-inst-banner-logo"
+                width={48}
+                height={48}
+                loading="lazy"
+                decoding="async"
+              />
+              <div className="kaos-footer-inst-banner-text">
+                <span className="kaos-footer-inst-banner-kicker">INTERLUDE C6</span>
+                <strong className="kaos-footer-inst-banner-title">KAOS WIKI</strong>
+                <span className="kaos-footer-inst-banner-sub">
+                  {lang === 'en'
+                    ? 'Knowledge. Strategy. Technology.'
+                    : lang === 'ru'
+                      ? 'Знания. Стратегия. Технологии.'
+                      : lang === 'es'
+                        ? 'Conocimiento. Estrategia. Tecnología.'
+                        : 'Conhecimento. Estratégia. Tecnologia.'}
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <nav className="kaos-footer-row-nav" aria-label={copy.navAria}>
           <a href="/sobre" className="kaos-footer-nav-link" onClick={(e) => internalLink(e, '/sobre')}>
             {copy.about}
           </a>
@@ -557,6 +599,7 @@ export function GlobalFooter({ onNavigate }: { onNavigate: (href: string) => voi
             {copy.ecoBlog}
           </a>
         </nav>
+        </div>
 
         {/* Linha 2 — Comunicação (Esquerda: Redes configuradas | Direita: Contato, Feedback, Reportar erro) */}
         <div className="kaos-footer-row-comm">
@@ -614,7 +657,19 @@ export function GlobalFooter({ onNavigate }: { onNavigate: (href: string) => voi
         <div className="kaos-footer-row-inst">
           <div className="kaos-footer-inst-main">
             <div className="kaos-footer-inst-top">
-              <strong className="kaos-footer-brand-line">{copy.brandLine}</strong>
+              <strong className="kaos-footer-brand-line" data-testid="kaos-footer-brand-line">
+                <img
+                  src="/assets/brand/kaos-wiki/logos/kaos-ii-logo-128.webp?v=kaosii2"
+                  alt=""
+                  aria-hidden="true"
+                  className="kaos-footer-brand-icon"
+                  width={22}
+                  height={22}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span>{copy.brandLine}</span>
+              </strong>
               <span className="kaos-footer-eco">
                 <a href="/wiki" onClick={(e) => internalLink(e, '/wiki')}>{copy.ecoWiki}</a>
                 <span aria-hidden="true">•</span>

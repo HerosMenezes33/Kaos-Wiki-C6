@@ -2,6 +2,10 @@ import { getLocalizedModuleHero } from '../lib/heroAndPortalI18n'
 import { useI18n } from '../lib/i18nContext'
 import type { ModuleId } from '../lib/router'
 import { GlobalContextualHeroHeader } from './GlobalContextualHeroHeader'
+import './atlas-hero-compact.css'
+
+/** Order 11 (V15): modules whose art hero was removed — only search + quick links remain in a compact bar. */
+const COMPACT_HERO_MODULES = new Set<string>(['mechanics'])
 
 interface AtlasHeroHeaderProps {
   moduleId: ModuleId | 'not-found'
@@ -41,9 +45,10 @@ export function AtlasHeroHeader({ moduleId, onNavigate }: AtlasHeroHeaderProps) 
   const cfg = getLocalizedModuleHero(moduleId, locale)
   if (!cfg) return null
   const media = MODULE_HERO_MEDIA[moduleId]
+  const compact = COMPACT_HERO_MODULES.has(moduleId)
 
   return (
-    <div className="kaos-hero-outer">
+    <div className={compact ? 'kaos-hero-outer kaos-hero-outer--compact' : 'kaos-hero-outer'}>
       <GlobalContextualHeroHeader
         ariaLabel={cfg.title}
         eyebrow={cfg.eyebrow}
@@ -61,6 +66,7 @@ export function AtlasHeroHeader({ moduleId, onNavigate }: AtlasHeroHeaderProps) 
         backgroundSrc={media?.src ?? '/assets/hero-banners/hero-encyclopedia-equip.webp'}
         backgroundPosition={media?.pos ?? 'center 28%'}
         scrimOpacity={media?.scrim ?? 0.72}
+        compact={compact}
       />
     </div>
   )

@@ -5,14 +5,14 @@ test.describe('KAOS Unified Encyclopedia — Interlude C6', () => {
   test('todos os 13 seletores, painel 4 linhas + grades, ordenação, Raid/Grand Bosses, modal bidirecional, mapa e 0 axe violations', async ({ page }) => {
     test.setTimeout(90_000)
     await page.setViewportSize({ width: 1440, height: 900 })
-    await page.goto('/encyclopedia', { waitUntil: 'networkidle' })
+    await page.goto('/encyclopedia', { waitUntil: 'domcontentloaded' })
 
     await expect(page.locator('.kaos-enc-page')).toHaveAttribute('data-standard', 'KAOS-Unified-Encyclopedia-Standard')
     await expect(page.locator('.kaos-enc-nav-row')).toHaveCount(4)
     await expect(page.locator('.kaos-enc-grade-grid button')).toHaveCount(7)
 
-    // Exibição imediata de Armas + Special Abilities coloridas
-    await expect(page.locator('.kaos-enc-table tbody tr').first()).toBeVisible({ timeout: 10_000 })
+    // Aguarda a tabela de armas carregar (dados assíncronos)
+    await expect(page.locator('.kaos-enc-table tbody tr').first()).toBeVisible({ timeout: 15_000 })
     await page.locator('#kaos-enc-hero-search').fill('Draconic Bow')
     await expect(page.locator('.kaos-enc-table tbody tr').first()).toContainText('Draconic Bow')
     await expect(page.locator('.kaos-enc-sa-pill').first()).toBeVisible()

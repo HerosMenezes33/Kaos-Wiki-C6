@@ -26,7 +26,7 @@ export interface PortalCardSemanticVisual {
 export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
   // Quests: capa temática (personagem interagindo com NPC) + entidades C6 preservadas para a Wiki
   quests: {
-    art: '/assets/portal-covers/cover-quests.webp',
+    art: '/assets/portal-covers/cover-quests.webp?v=v13',
     artPosition: 'center 20%',
     entities: [
       { entityKind: 'item', canonicalId: 4639, iconKey: 'etc_crystal_red_i00', label: 'Red Soul Crystal - Stage 10 (#350)' },
@@ -39,7 +39,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Monstros: capa temática (criaturas originais do Interlude) + retratos preservados para a Wiki
   monsters: {
-    art: '/assets/portal-covers/cover-monsters.webp',
+    art: '/assets/portal-covers/cover-monsters.webp?v=v13',
     artPosition: 'center 32%',
     entities: [
       { entityKind: 'monster', canonicalId: 22111, label: 'Spiked Stakato Sorcerer (Nv.75)' },
@@ -51,7 +51,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Armor Sets: capa temática (personagens vestindo conjuntos completos) + conjunto C6 coerente para a Wiki
   sets: {
-    art: '/assets/portal-covers/cover-sets.webp',
+    art: '/assets/portal-covers/cover-sets.webp?v=v13',
     artPosition: 'center 18%',
     entities: [
       { entityKind: 'armor-piece', canonicalId: 6378, iconKey: 'armor_helmet_i00', label: 'Imperial Crusader Helmet' },
@@ -65,7 +65,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Game Mechanics: capa temática (cena de combate ou aprimoramento) + entidades preservadas para a Wiki
   mechanics: {
-    art: '/assets/portal-covers/cover-mechanics.webp',
+    art: '/assets/portal-covers/cover-mechanics.webp?v=v13',
     artPosition: 'center 52%',
     entities: [
       { entityKind: 'item', canonicalId: 959, iconKey: 'etc_scroll_of_enchant_weapon_i05', label: 'Scroll: Enchant Weapon (S)' },
@@ -78,7 +78,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Items: capa temática (exposição de equipamentos originais) + representantes preservados para a Wiki
   items: {
-    art: '/assets/portal-covers/cover-items.webp',
+    art: '/assets/portal-covers/cover-items.webp?v=v13',
     artPosition: 'center 24%',
     entities: [
       { entityKind: 'item', canonicalId: 6579, iconKey: 'weapon_arcana_mace_i00', label: 'Arcana Mace (Arma S)' },
@@ -91,7 +91,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Skills & Classes: capa temática (personagens utilizando habilidades) + skills preservadas para a Wiki
   professions: {
-    art: '/assets/portal-covers/cover-skills.webp',
+    art: '/assets/portal-covers/cover-skills.webp?v=v13',
     artPosition: 'center 18%',
     entities: [
       { entityKind: 'skill', canonicalId: 28, iconKey: 'skill0028', label: 'Aggression (Tank)' },
@@ -104,7 +104,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Craft Workshop: capa temática (Warsmith trabalhando na forja) + cadeia preservada para a Wiki
   workshop: {
-    art: '/assets/portal-covers/cover-workshop.webp',
+    art: '/assets/portal-covers/cover-workshop.webp?v=v13',
     artPosition: 'center 24%',
     entities: [
       { entityKind: 'skill', canonicalId: 172, iconKey: 'skill0172', label: 'Create Item (Warsmith)' },
@@ -117,7 +117,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Character Simulator: capa temática (personagem equipado e janela de atributos)
   simulator: {
-    art: '/assets/portal-covers/cover-simulator.webp',
+    art: '/assets/portal-covers/cover-simulator.webp?v=v13',
     artPosition: 'center 16%',
     entities: [
       { entityKind: 'item', canonicalId: 6579, iconKey: 'weapon_arcana_mace_i00', label: 'Arcana Mace (S)' },
@@ -130,7 +130,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Subclass: capa temática (Cabrio e Tower of Insolence) + marcos preservados para a Wiki
   subclass: {
-    art: '/assets/portal-covers/cover-subclass.webp',
+    art: '/assets/portal-covers/cover-subclass.webp?v=v13',
     artPosition: 'center 22%',
     entities: [
       { entityKind: 'item', canonicalId: 4666, iconKey: 'etc_bead_white_i00', label: "Reiria's Soul Orb (Cabrio)" },
@@ -143,7 +143,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Noblesse: capa temática (Barakiel e Valley of Saints) + elementos preservados para a Wiki
   noblesse: {
-    art: '/assets/portal-covers/cover-noblesse.webp',
+    art: '/assets/portal-covers/cover-noblesse.webp?v=v13',
     artPosition: 'center 20%',
     entities: [
       { entityKind: 'item', canonicalId: 7678, iconKey: 'etc_letter_envelope_i00', label: "Caradine's Letter" },
@@ -162,7 +162,7 @@ export const PORTAL_SEMANTIC_MEDIA: Record<string, PortalCardSemanticVisual> = {
 
   // Servidores / Comunidade: capa temática (comunidade reunida em Giran)
   servers: {
-    art: '/assets/portal-covers/cover-servers.webp',
+    art: '/assets/portal-covers/cover-servers.webp?v=v13',
     artPosition: 'center 22%',
     entities: [
       { entityKind: 'skill', canonicalId: 391, iconKey: 'skill0391', label: 'Clan Imperium' },

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
+import { PlayerPlanActionButton } from '../../components/PlayerPlanActionButton'
 import { KaosItemCell, KaosItemTable } from '../../components/tables/KaosItemTableKit'
 import {
   EquipmentSlot,
@@ -11,7 +12,8 @@ import {
   type PieceOwnershipState,
   type StatComparisonRow,
 } from '../../components/visual/KaosVisualKit'
-import { loadCompanionState, saveCompanionState } from '../../lib/companionStorage'
+import { useKaosIdentity } from '../../lib/identityContext'
+import { fetchPlayerHubState, updatePlayerCharacter } from '../../lib/playerHubClient'
 import { calcArmorEnchantBonus } from '../../lib/formulaEngine'
 import { buildRoute } from '../../lib/router'
 import { useToast } from '../../lib/toastContext'
@@ -53,6 +55,8 @@ export function ArmorSetDetailView({
   onNavigate,
 }: ArmorSetDetailViewProps) {
   const { pushToast } = useToast()
+  const { user, requestAuth } = useKaosIdentity()
+  const [savingCompanion, setSavingCompanion] = useState(false)
   const [tab, setTab] = useState<SetDetailTab>(initialTab)
   const [viewSealed, setViewSealed] = useState<'unsealed' | 'sealed'>('unsealed')
   const [targetEnchant, setTargetEnchant] = useState<number>(6)
@@ -273,34 +277,39 @@ export function ArmorSetDetailView({
     ]
   }, [baseArmorPDef, compareBasePDef, totalWeight, compareWeight, set, compareTarget, copy])
 
-  const assignToCompanion = (kind: 'current' | 'desired') => {
-    const state = loadCompanionState()
-    const active = state.characters.find((c) => c.id === state.activeCharacterId)
-    if (!active) {
-      pushToast('Cadastre um personagem no Player Hub para salvar seu Set Atual ou Set Desejado.', {
-        tone: 'info',
-        actionLabel: 'Abrir Player Hub',
-        route: '/companion',
-      })
+  const assignToCompanion = async (kind: 'current' | 'desired') => {
+    if (!user) {
+      requestAuth(`vincular ${set.nameEn} ao seu personagem no Player Hub`)
       return
     }
-    const updated = {
-      ...state,
-      characters: state.characters.map((c) =>
-        c.id === active.id
-          ? {
-              ...c,
-              ...(kind === 'current' ? { currentArmorSetSlug: set.slug } : { desiredArmorSetSlug: set.slug }),
-            }
-          : c,
-      ),
+    setSavingCompanion(true)
+    try {
+      const state = await fetchPlayerHubState()
+      const active = state.characters.find((c) => c.id === state.profile.activeCharacterId) ?? state.characters[0]
+      if (!active) {
+        pushToast('Cadastre seu primeiro personagem no Player Hub para vincular este Armor Set.', {
+          tone: 'info',
+          actionLabel: 'Abrir Player Hub',
+          route: '/companion',
+        })
+        return
+      }
+      await updatePlayerCharacter(active.id, {
+        equipment: {
+          ...active.equipment,
+          ...(kind === 'current' ? { currentSetSlug: set.slug } : { desiredSetSlug: set.slug }),
+        },
+      })
+      pushToast(`${set.nameEn} salvo no servidor como ${kind === 'current' ? 'Set Atual' : 'Set Desejado'} de ${active.name}.`, {
+        tone: 'success',
+        actionLabel: 'Player Hub',
+        route: '/companion',
+      })
+    } catch (err) {
+      pushToast(err instanceof Error ? err.message : 'Não foi possível salvar no Player Hub.', { tone: 'warning' })
+    } finally {
+      setSavingCompanion(false)
     }
-    saveCompanionState(updated)
-    pushToast(`${set.nameEn} vinculado a ${active.name} no Player Hub.`, {
-      tone: 'success',
-      actionLabel: 'Player Hub',
-      route: '/companion',
-    })
   }
 
   const handleDiscordShare = () => {
@@ -323,12 +332,22 @@ export function ArmorSetDetailView({
           <button type="button" className="kaos-set-btn is-primary" onClick={() => onNavigate(`/simulator?set=${set.slug}`)}>
             {copy.openSimulator}
           </button>
-          <button type="button" className="kaos-set-btn" onClick={() => assignToCompanion('current')}>
+          <button type="button" className="kaos-set-btn" disabled={savingCompanion} onClick={() => void assignToCompanion('current')}>
             {copy.setCurrent}
           </button>
-          <button type="button" className="kaos-set-btn" onClick={() => assignToCompanion('desired')}>
+          <button type="button" className="kaos-set-btn" disabled={savingCompanion} onClick={() => void assignToCompanion('desired')}>
             {copy.setDesired}
           </button>
+          <PlayerPlanActionButton
+            className="kaos-set-btn"
+            label="★ Favoritar"
+            action={{
+              kind: 'favorite',
+              entityType: 'set',
+              entityId: set.slug,
+              label: set.nameEn,
+            }}
+          />
           <button type="button" className="kaos-set-btn" onClick={handleDiscordShare}>
             {copy.shareDiscord}
           </button>

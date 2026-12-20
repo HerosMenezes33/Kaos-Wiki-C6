@@ -1,0 +1,309 @@
+{
+  "engine": "KAOS Visual Identity Engine",
+  "version": "1.0.0",
+  "generated_at": "2026-12-20T01:16:51.785355+00:00",
+  "rules": {
+    "logo_fixed": true,
+    "composition_adaptive": true,
+    "originals_preserved": true,
+    "dynamic_html_css_preferred_for_i18n": true
+  },
+  "official_logo": {
+    "source": "public/assets/brand/kaos-wiki/originals/kaos-wiki-logo-official-source.png",
+    "source_sha256": "D66B99A13B638974932DA5FC05082960D5BBD9EE7938142C9EF342EF71C7E3C5",
+    "dimensions": [
+      1278,
+      1230
+    ],
+    "mode": "RGBA",
+    "has_true_transparency": true,
+    "logos": {
+      "kaos-ii-logo-master": {
+        "png": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-master.png",
+        "webp": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-master.webp",
+        "size": [
+          1278,
+          1230
+        ],
+        "sha256_png": "4D7B6AAA9E5B66560A464EBBCB6FBAB3DDC9107D34BFFFB5C98C7099DD5014CA"
+      },
+      "kaos-ii-logo-512": {
+        "png": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-512.png",
+        "webp": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-512.webp",
+        "size": [
+          512,
+          493
+        ],
+        "sha256_png": "EF4D72A1785CA706BF0DB1FB48DA431C369D06FA27B099DF40D0441817153534"
+      },
+      "kaos-ii-logo-256": {
+        "png": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-256.png",
+        "webp": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-256.webp",
+        "size": [
+          256,
+          246
+        ],
+        "sha256_png": "BA81B773BE2D4E97CDBC134794D919E9BD3221151CF4886245BDBC51D73F6E0C"
+      },
+      "kaos-ii-logo-128": {
+        "png": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-128.png",
+        "webp": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-128.webp",
+        "size": [
+          128,
+          123
+        ],
+        "sha256_png": "87CA3311F1B171C26B960F1B3D8D68BE7C19E7C7D722349731054A1B0E8F906E"
+      },
+      "kaos-ii-logo-64": {
+        "png": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-64.png",
+        "webp": "/assets/brand/kaos-wiki/logos/kaos-ii-logo-64.webp",
+        "size": [
+          64,
+          62
+        ],
+        "sha256_png": "87CF0B9F6EAEA96262A9A0ACB7677F5C774C073EB333E06C945C122E9B5F2719"
+      }
+    },
+    "watermarks": {
+      "wm-gold": {
+        "png": "/assets/brand/kaos-wiki/watermarks/wm-gold.png",
+        "webp": "/assets/brand/kaos-wiki/watermarks/wm-gold.webp",
+        "size": [
+          256,
+          246
+        ],
+        "sha256_png": "BA81B773BE2D4E97CDBC134794D919E9BD3221151CF4886245BDBC51D73F6E0C"
+      },
+      "wm-translucent": {
+        "png": "/assets/brand/kaos-wiki/watermarks/wm-translucent.png",
+        "webp": "/assets/brand/kaos-wiki/watermarks/wm-translucent.webp",
+        "size": [
+          256,
+          246
+        ],
+        "sha256_png": "437349C9C7C0155D371273F9F0B681525B7710FBFF8BFCB39541C73623C375B8"
+      },
+      "wm-mono-light": {
+        "png": "/assets/brand/kaos-wiki/watermarks/wm-mono-light.png",
+        "webp": "/assets/brand/kaos-wiki/watermarks/wm-mono-light.webp",
+        "size": [
+          256,
+          246
+        ],
+        "sha256_png": "350DBA772A96B0390C6596513DF94BD2181D7799A1AF262188DE2F0038BA131B"
+      },
+      "wm-mono-dark": {
+        "png": "/assets/brand/kaos-wiki/watermarks/wm-mono-dark.png",
+        "webp": "/assets/brand/kaos-wiki/watermarks/wm-mono-dark.webp",
+        "size": [
+          256,
+          246
+        ],
+        "sha256_png": "6FDDAB18D07CEE20D7FBF854F5E7C1AEB493EF05C87B8982DCBF5BB783D23ED8"
+      },
+      "wm-compact": {
+        "png": "/assets/brand/kaos-wiki/watermarks/wm-compact.png",
+        "webp": "/assets/brand/kaos-wiki/watermarks/wm-compact.webp",
+        "size": [
+          96,
+          92
+        ],
+        "sha256_png": "D2D08F9B5B546212B4433F479DE38EF096B4976EAF80E904D6D259C4B417AEE4"
+      },
+      "wm-horizontal": {
+        "png": "/assets/brand/kaos-wiki/watermarks/wm-horizontal.png",
+        "webp": "/assets/brand/kaos-wiki/watermarks/wm-horizontal.webp",
+        "size": [
+          420,
+          96
+        ],
+        "sha256_png": "9F782E4803F7B2E91F5DD4663E51243C63A8AD80598C0E60596712E5F22E73BE"
+      }
+    },
+    "favicons": {
+      "favicon-16x16.png": "/assets/brand/kaos-wiki/favicons/favicon-16x16.png",
+      "favicon-32x32.png": "/assets/brand/kaos-wiki/favicons/favicon-32x32.png",
+      "apple-touch-icon.png": "/assets/brand/kaos-wiki/favicons/apple-touch-icon.png",
+      "icon-192.png": "/assets/brand/kaos-wiki/favicons/icon-192.png",
+      "icon-512.png": "/assets/brand/kaos-wiki/favicons/icon-512.png",
+      "favicon.ico": "/assets/brand/kaos-wiki/favicons/favicon.ico"
+    }
+  },
+  "global_inventory": {
+    "generated_at": "2026-12-20T01:16:47.518370+00:00",
+    "assets_root": "D:\\Projetos\\KAOS-Atlas\\public\\assets",
+    "total_images_audited": 7479,
+    "total_size_mb": 144.36,
+    "counts_by_category": {
+      "general-media": 1832,
+      "brand-system": 43,
+      "monster-or-boss": 306,
+      "original-game-icon": 4209,
+      "page-background": 33,
+      "city-or-dungeon": 37,
+      "map": 1,
+      "article-cover": 83,
+      "quest-step-image": 875,
+      "category-card": 22,
+      "portal-card-or-banner": 38
+    },
+    "samples_by_category": {
+      "general-media": [
+        "3d-pilot/textures/lineageweaponstex-angel_slayer_t00_wp_ori.webp",
+        "3d-pilot/textures/lineageweaponstex-arcana_mace_t00_wp_ori.webp",
+        "3d-pilot/textures/lineageweaponstex-basalt_battlehammer_t00_wp.webp",
+        "3d-pilot/textures/lineageweaponstex-demon_splinter_t00_wp_ori.webp",
+        "3d-pilot/textures/lineageweaponstex-draconic_bow_t00_wp_ori.webp"
+      ],
+      "brand-system": [
+        "brand/kaos-wiki/compositions/before-small-corner-classes-skills.webp",
+        "brand/kaos-wiki/compositions/before-v11-translucent-classes-skills.webp",
+        "brand/kaos-wiki/compositions/portal2-flag-crest-zoom-after.png",
+        "brand/kaos-wiki/compositions/sample-armor-sets-banner.webp",
+        "brand/kaos-wiki/compositions/sample-city-giran.webp"
+      ],
+      "monster-or-boss": [
+        "creatures/12775.webp",
+        "creatures/12776.webp",
+        "creatures/12778.webp",
+        "creatures/12779.webp",
+        "creatures/13016.webp"
+      ],
+      "original-game-icon": [
+        "grades/grade-a.png",
+        "grades/grade-b.png",
+        "grades/grade-c.png",
+        "grades/grade-d.png",
+        "grades/grade-ng.png"
+      ],
+      "page-background": [
+        "hero-banners/hero-armor-sets-c6-4k.webp",
+        "hero-banners/hero-clan-hall-c6.webp",
+        "hero-banners/hero-clan.webp",
+        "hero-banners/hero-community.webp",
+        "hero-banners/hero-companion.webp"
+      ],
+      "city-or-dungeon": [
+        "locations/c6/bee-hive.webp",
+        "locations/c6/breka-s-stronghold.webp",
+        "locations/c6/cruma-marshlands.webp",
+        "locations/c6/cruma-tower.webp",
+        "locations/c6/dark-elven-village.webp"
+      ],
+      "map": [
+        "maps/aden-interlude.jpg"
+      ],
+      "article-cover": [
+        "mechanics-covers/adventurer-guid-55d093c8.jpg",
+        "mechanics-covers/all-sets-intelude-296393ef.jpg",
+        "mechanics-covers/alpen-cougar-o-21503-ddc33f5e.webp",
+        "mechanics-covers/ancient-adena-gajd-9d1f524c.webp",
+        "mechanics-covers/base-stats-249d6854.jpg"
+      ],
+      "quest-step-image": [
+        "mechanics-media/13-4a66b34cbd.jpg",
+        "mechanics-media/1c63809d8270636e8f0a738490e522c8-8dc8f35326.jpg",
+        "mechanics-media/211006-l2-news-header-sneakpeek_aden-0fe8c37989.jpg",
+        "mechanics-media/264_dop_1774-6eebb28267.jpg",
+        "mechanics-media/6uuzwvfmx6i-1000x333-8a595a573b.jpg"
+      ],
+      "category-card": [
+        "portal-covers/cover-items.jpg",
+        "portal-covers/cover-items.webp",
+        "portal-covers/cover-mechanics.jpg",
+        "portal-covers/cover-mechanics.webp",
+        "portal-covers/cover-monsters.jpg"
+      ],
+      "portal-card-or-banner": [
+        "portal2/ad-slot-bg-01.webp",
+        "portal2/ad-slot-bg-02.webp",
+        "portal2/augmentation.jpg",
+        "portal2/bg-portal2-aden-c6.webp",
+        "portal2/central-head-char-c6.webp"
+      ]
+    },
+    "original_preservation_policy": "100% non-destructive — zero originals overwritten"
+  },
+  "representative_compositions": [
+    {
+      "source": "public/assets/hero-banners/hero-skills-ivory-c6.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-classes-skills-banner.webp",
+      "mode": "hero-right-solid",
+      "dimensions": [
+        2000,
+        666
+      ],
+      "sha256": "AA10747C14B54B2A380C6D5FA63D0BEA5890D4F128F14BE73ADDB92A29B1FA11"
+    },
+    {
+      "source": "public/assets/hero-banners/hero-quests-c6-4k.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-quests-banner.webp",
+      "mode": "hero-right-solid",
+      "dimensions": [
+        3840,
+        1280
+      ],
+      "sha256": "909E5C404E3AF3EAA1141910CE9C1666598D67AE57FCEE9391346A880456A4A6"
+    },
+    {
+      "source": "public/assets/hero-banners/hero-armor-sets-c6-4k.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-armor-sets-banner.webp",
+      "mode": "hero-right-solid",
+      "dimensions": [
+        3840,
+        1280
+      ],
+      "sha256": "4420063375B990C957681F989D054664620B80B8CA7A6569E65C6AD69D7F9631"
+    },
+    {
+      "source": "public/assets/hero-banners/hero-special-abilities-c6-4k.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-special-abilities-banner.webp",
+      "mode": "hero-right-solid",
+      "dimensions": [
+        3840,
+        1280
+      ],
+      "sha256": "BB18034C2E7AB91D7BE4DEA20F219B17DA93B0F7FBA3447C23244FD3EF2ED1E0"
+    },
+    {
+      "source": "public/assets/hero-banners/hero-luxury-shop-c6-v2-4k.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-luxury-banner.webp",
+      "mode": "hero-right-solid",
+      "dimensions": [
+        3840,
+        1280
+      ],
+      "sha256": "32A8D77D214141DD6BFF7D2CAA848D6494477A2885C239814DB3BD2A5FCEDEE9"
+    },
+    {
+      "source": "public/assets/hero-banners/hero-encyclopedia-c6-v2-4k.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-encyclopedia-banner.webp",
+      "mode": "hero-right-solid",
+      "dimensions": [
+        3840,
+        1280
+      ],
+      "sha256": "1BA8193DE81D8A8222FAA369A2735784796B4CD0C9143A55EC81B5AE819898DB"
+    },
+    {
+      "source": "public/assets/locations/c6/giran-castle-town.webp",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-city-giran.webp",
+      "mode": "environmental",
+      "dimensions": [
+        1280,
+        576
+      ],
+      "sha256": "CE254ADBAA84D8B0C27ACADE7449FF41309552A80DFFF66AC91EE456D75E8416"
+    },
+    {
+      "source": "public/assets/mechanics-media/dusk-priestess-5f0014a174.jpg",
+      "output": "/assets/brand/kaos-wiki/compositions/sample-quest-internal-watermark.webp",
+      "mode": "watermark-only",
+      "dimensions": [
+        600,
+        375
+      ],
+      "sha256": "F96A168FFFC9651E226D9A986D4F0F121C07FD165830BD9223D0CCA44F4495FD"
+    }
+  ]
+}

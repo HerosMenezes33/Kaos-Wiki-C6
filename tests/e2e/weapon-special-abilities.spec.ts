@@ -44,7 +44,7 @@ test.describe('KAOS — Weapon Special Abilities C6 & Item Relationship Engine',
     // Limpa busca e testa categoria Dual Swords (+4)
     await page.getByRole('button', { name: 'Limpar filtros' }).click()
     await expect(page.getByText('161/161 armas')).toBeVisible()
-    await page.locator('.kaos-sets-cat-panel').getByRole('button', { name: /Dual/ }).click()
+    await page.locator('.kaos-sets-cat-panel').getByRole('button', { name: /Dual/ }).first().click()
     await expect(page.locator('table.kaos-wsa-table')).toContainText('+4 Dual')
 
     // Zero overflow horizontal, zero console errors, zero axe violations

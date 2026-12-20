@@ -9,32 +9,337 @@
   position: relative;
   border-radius: 14px;
   overflow: hidden;
-  border: 1px solid rgba(214, 173, 96, 0.24);
+  border: 1px solid rgba(214, 173, 96, 0.28);
   background: #090d15;
   margin-bottom: 18px;
 }
 
+.kp-hero-art-frame {
+  position: relative;
+  width: 100%;
+  /* O16 (Order 13): full 3:1 frame — art never cropped destructively, generic for any 2400x800 art swap. */
+  aspect-ratio: 3 / 1;
+  max-height: 440px;
+  min-height: 0;
+  overflow: hidden;
+  background: #080b12;
+}
+
 .kp-hero-img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: right center;
-  opacity: 0.85;
+  object-position: center center;
 }
 
 .kp-hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(8, 11, 18, 0.94) 0%, rgba(8, 11, 18, 0.78) 54%, rgba(8, 11, 18, 0.32) 100%);
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(8, 11, 18, 0.86) 0%, rgba(8, 11, 18, 0.62) 30%, rgba(8, 11, 18, 0.18) 58%, rgba(8, 11, 18, 0) 72%),
+    linear-gradient(180deg, rgba(8, 11, 18, 0.25) 0%, rgba(8, 11, 18, 0) 30%);
 }
 
-.kp-hero-inner {
+.kp-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding: clamp(18px, 3.2vw, 48px) clamp(18px, 3.6vw, 56px);
+  max-width: min(860px, 72%);
+}
+
+/* O16 — shared brand overlay (approved v13 look, rendered as localized HTML) */
+.kp-brand-overlay {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.6vw, 24px);
+  min-width: 0;
+}
+
+.kp-brand-logo {
+  flex: 0 0 auto;
+  width: 110px;
+  height: auto;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.75));
+}
+
+.kp-brand-overlay--hero .kp-brand-logo {
+  width: clamp(96px, 10vw, 150px);
+}
+
+.kp-brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.kp-brand-eyebrow {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: #eac672;
+  text-shadow: 0 2px 3px rgba(0, 0, 0, 0.85);
+}
+
+.kp-brand-title {
+  margin: 2px 0 0;
+  font-family: 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: clamp(20px, 2.2vw, 30px);
+  line-height: 1.08;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #f0cf7e;
+  background: linear-gradient(180deg, #fff1c4 0%, #f0cf7e 45%, #b9862f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.9));
+}
+
+.kp-brand-overlay--hero .kp-brand-title {
+  font-size: clamp(26px, 3.6vw, 50px);
+}
+
+.kp-brand-divider {
+  display: block;
+  width: min(260px, 70%);
+  height: 2px;
+  margin: 8px 0 8px;
+  background: linear-gradient(90deg, rgba(218, 174, 82, 0.9), rgba(218, 174, 82, 0));
+}
+
+.kp-brand-desc {
+  margin: 0;
+  max-width: 62ch;
+  font-family: Constantia, Georgia, serif;
+  font-size: clamp(13px, 1.05vw, 16px);
+  line-height: 1.4;
+  color: #f4ecdc;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+}
+
+.kp-brand-overlay--hero .kp-brand-desc {
+  font-size: clamp(14px, 1.25vw, 18px);
+}
+
+.kp-brand-icons {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.kp-brand-icons img {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: 1px solid rgba(214, 173, 96, 0.45);
+  background: rgba(8, 11, 18, 0.7);
+  image-rendering: auto;
+}
+
+/* O16 (Order 03) — intermediate section banners */
+.kp-sbanner-top {
+  margin: -20px -22px 18px;
+}
+
+.kp-sbanner-top:empty {
+  display: none;
+}
+
+.kp-sbanner-top > .kp-sbanner {
+  border-radius: 12px 12px 0 0;
+  border-width: 0 0 1px;
+}
+
+.kp-sbanner-top > .kp-sbanner + .kp-sbanner {
+  border-radius: 0;
+}
+
+.kp-sbanner {
+  position: relative;
+  margin: 16px 0;
+  overflow: hidden;
+  border: 1px solid rgba(214, 173, 96, 0.28);
+  border-radius: 12px;
+  background: #080b12;
+  aspect-ratio: 1600 / 360;
+  min-height: 150px;
+}
+
+.kp-sbanner-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.kp-sbanner-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 78% 50%, rgba(214, 173, 96, 0.18), transparent 60%),
+    linear-gradient(120deg, #0b1020 0%, #121a2e 55%, #1b1408 100%);
+}
+
+.kp-sbanner-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(8, 11, 18, 0.9) 0%, rgba(8, 11, 18, 0.7) 34%, rgba(8, 11, 18, 0.2) 62%, rgba(8, 11, 18, 0) 78%);
+}
+
+.kp-sbanner-caption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 14px clamp(16px, 2.6vw, 34px);
+  max-width: min(760px, 78%);
+}
+
+.kp-sbanner.is-burned {
+  aspect-ratio: 1600 / 360;
+}
+
+@media (max-width: 640px) {
+  .kp-hero-art-frame {
+    aspect-ratio: 16 / 10;
+    max-height: none;
+  }
+  .kp-hero-img {
+    object-position: 30% center;
+  }
+  .kp-hero-overlay {
+    max-width: 100%;
+    padding: 14px 16px;
+    align-items: flex-end;
+  }
+  .kp-hero-scrim {
+    background: linear-gradient(0deg, rgba(8, 11, 18, 0.9) 0%, rgba(8, 11, 18, 0.55) 55%, rgba(8, 11, 18, 0.1) 100%);
+  }
+  .kp-hero.is-branded .kp-hero-art-frame {
+    aspect-ratio: 3 / 1;
+  }
+  .kp-brand-overlay--hero .kp-brand-logo {
+    width: 68px;
+  }
+  .kp-brand-overlay--hero .kp-brand-title {
+    font-size: 22px;
+  }
+  .kp-brand-overlay--hero .kp-brand-desc {
+    font-size: 13px;
+  }
+  .kp-brand-logo {
+    width: 54px;
+  }
+  .kp-brand-eyebrow {
+    font-size: 10px;
+  }
+  .kp-sbanner {
+    aspect-ratio: auto;
+    min-height: 168px;
+  }
+  .kp-sbanner-caption {
+    position: relative;
+    min-height: 168px;
+    max-width: 100%;
+  }
+  .kp-sbanner-scrim {
+    background: linear-gradient(90deg, rgba(8, 11, 18, 0.9) 0%, rgba(8, 11, 18, 0.72) 60%, rgba(8, 11, 18, 0.35) 100%);
+  }
+  .kp-sbanner-top {
+    margin: -16px -16px 16px;
+  }
+}
+
+.kp-hero-art-fade {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 44px;
+  background: linear-gradient(180deg, rgba(9, 13, 21, 0) 0%, #090d15 100%);
+  pointer-events: none;
+}
+
+.kp-hero-dock {
   position: relative;
   z-index: 2;
-  padding: 28px 30px 26px;
-  max-width: 780px;
+  padding: 16px 24px 22px;
+  background: linear-gradient(180deg, #090d15 0%, #0c111d 100%);
+  border-top: 1px solid rgba(214, 173, 96, 0.14);
+}
+
+.kp-eyebrow-inline {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d6ad60;
+  font-weight: 600;
+}
+
+.kp-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.kp-section-banner {
+  margin: -22px -24px 20px;
+  border-bottom: 1px solid rgba(214, 173, 96, 0.25);
+  overflow: hidden;
+  background: #080b12;
+}
+
+.kp-section-banner-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1600 / 360;
+  object-fit: cover;
+}
+
+.kp-section-body {
+  display: block;
+}
+
+.kp-bullets.kp-bullets-grid {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin: 14px 0 18px;
+}
+
+.kp-bullets.kp-bullets-grid li {
+  background: rgba(15, 22, 36, 0.72);
+  border: 1px solid rgba(214, 173, 96, 0.16);
+  border-left: 3px solid rgba(214, 173, 96, 0.65);
+  border-radius: 8px;
+  padding: 10px 13px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #e2e8f0;
+}
+
+@media (max-width: 760px) {
+  .kp-bullets.kp-bullets-grid {
+    grid-template-columns: 1fr;
+  }
+  .kp-section-banner {
+    margin: -16px -16px 16px;
+  }
 }
 
 .kp-breadcrumb {
@@ -392,5 +697,71 @@
   }
   .kp-related-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+
+/* Mechanics Editorial Thematic Banners Grid (V1.3 → O16: sticky main menu, Orders 10/11) */
+.kp-mech-editorial-top {
+  margin-bottom: 10px;
+}
+
+.kp-mech-editorial-top .kp-pillar-switcher {
+  margin-bottom: 0;
+}
+
+.kaos-filter-bar-unified.kp-mech-sticky-bar {
+  padding: 6px;
+  border-color: rgba(214, 173, 96, 0.22);
+}
+
+.kp-mech-banners-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+.kp-mech-banner-btn {
+  display: block;
+  padding: 0;
+  border: 1px solid rgba(214, 173, 96, 0.28);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #080b12;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.kp-mech-banner-btn:hover,
+.kp-mech-banner-btn.is-active {
+  border-color: rgba(234, 198, 114, 0.9);
+  box-shadow: 0 0 0 1px rgba(234, 198, 114, 0.45), 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.kp-mech-banner-btn:focus-visible {
+  outline: 2px solid #eac672;
+  outline-offset: 2px;
+}
+
+.kp-mech-banner-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1600 / 360;
+  object-fit: cover;
+}
+
+html[data-theme='light'] .kaos-filter-bar-unified.kp-mech-sticky-bar {
+  border-color: rgba(168, 132, 62, 0.3);
+}
+
+@media (max-width: 768px) {
+  .kp-mech-banners-grid {
+    display: flex;
+    gap: 6px;
+  }
+  .kp-mech-banner-btn {
+    flex: 0 0 62%;
   }
 }

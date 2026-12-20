@@ -1530,7 +1530,7 @@ export function handleKaosApiV1(req, res, urlObj, sendJson) {
         editorialStatus: quest.editorialStatus ?? 'partial-guide',
         editorialMeta: quest.editorialMeta ?? null,
         reconciliationStatus: quest.reconciliationStatus,
-        divergencesCount: quest.divergences.length,
+        divergencesCount: Array.isArray(quest.divergences) ? quest.divergences.length : 0,
         gaps: quest.gaps,
         sourceUrl: quest.sourceUrl,
       }))

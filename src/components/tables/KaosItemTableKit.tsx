@@ -918,6 +918,8 @@ export interface FilterPaginationBarProps {
   secondaryRow?: ReactNode
   /** Locale for count formatting */
   locale?: string
+  /** Optional id attribute for the search input (used by page-specific E2E selectors) */
+  searchInputId?: string
 }
 
 /**
@@ -937,6 +939,7 @@ export function FilterPaginationBar({
   rightExtra,
   secondaryRow,
   locale = 'pt-BR',
+  searchInputId,
 }: FilterPaginationBarProps) {
   return (
     <div className="kaos-fpb" data-testid="filter-pagination-bar">
@@ -958,6 +961,7 @@ export function FilterPaginationBar({
               <input
                 type="search"
                 className="kaos-fpb-search-input"
+                id={searchInputId}
                 value={searchValue ?? ''}
                 placeholder={searchPlaceholder}
                 aria-label={searchPlaceholder}

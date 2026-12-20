@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-20T01:16:47.518370+00:00",
+  "assets_root": "D:\\Projetos\\KAOS-Atlas\\public\\assets",
+  "total_images_audited": 7479,
+  "total_size_mb": 144.36,
+  "counts_by_category": {
+    "general-media": 1832,
+    "brand-system": 43,
+    "monster-or-boss": 306,
+    "original-game-icon": 4209,
+    "page-background": 33,
+    "city-or-dungeon": 37,
+    "map": 1,
+    "article-cover": 83,
+    "quest-step-image": 875,
+    "category-card": 22,
+    "portal-card-or-banner": 38
+  },
+  "samples_by_category": {
+    "general-media": [
+      "3d-pilot/textures/lineageweaponstex-angel_slayer_t00_wp_ori.webp",
+      "3d-pilot/textures/lineageweaponstex-arcana_mace_t00_wp_ori.webp",
+      "3d-pilot/textures/lineageweaponstex-basalt_battlehammer_t00_wp.webp",
+      "3d-pilot/textures/lineageweaponstex-demon_splinter_t00_wp_ori.webp",
+      "3d-pilot/textures/lineageweaponstex-draconic_bow_t00_wp_ori.webp"
+    ],
+    "brand-system": [
+      "brand/kaos-wiki/compositions/before-small-corner-classes-skills.webp",
+      "brand/kaos-wiki/compositions/before-v11-translucent-classes-skills.webp",
+      "brand/kaos-wiki/compositions/portal2-flag-crest-zoom-after.png",
+      "brand/kaos-wiki/compositions/sample-armor-sets-banner.webp",
+      "brand/kaos-wiki/compositions/sample-city-giran.webp"
+    ],
+    "monster-or-boss": [
+      "creatures/12775.webp",
+      "creatures/12776.webp",
+      "creatures/12778.webp",
+      "creatures/12779.webp",
+      "creatures/13016.webp"
+    ],
+    "original-game-icon": [
+      "grades/grade-a.png",
+      "grades/grade-b.png",
+      "grades/grade-c.png",
+      "grades/grade-d.png",
+      "grades/grade-ng.png"
+    ],
+    "page-background": [
+      "hero-banners/hero-armor-sets-c6-4k.webp",
+      "hero-banners/hero-clan-hall-c6.webp",
+      "hero-banners/hero-clan.webp",
+      "hero-banners/hero-community.webp",
+      "hero-banners/hero-companion.webp"
+    ],
+    "city-or-dungeon": [
+      "locations/c6/bee-hive.webp",
+      "locations/c6/breka-s-stronghold.webp",
+      "locations/c6/cruma-marshlands.webp",
+      "locations/c6/cruma-tower.webp",
+      "locations/c6/dark-elven-village.webp"
+    ],
+    "map": [
+      "maps/aden-interlude.jpg"
+    ],
+    "article-cover": [
+      "mechanics-covers/adventurer-guid-55d093c8.jpg",
+      "mechanics-covers/all-sets-intelude-296393ef.jpg",
+      "mechanics-covers/alpen-cougar-o-21503-ddc33f5e.webp",
+      "mechanics-covers/ancient-adena-gajd-9d1f524c.webp",
+      "mechanics-covers/base-stats-249d6854.jpg"
+    ],
+    "quest-step-image": [
+      "mechanics-media/13-4a66b34cbd.jpg",
+      "mechanics-media/1c63809d8270636e8f0a738490e522c8-8dc8f35326.jpg",
+      "mechanics-media/211006-l2-news-header-sneakpeek_aden-0fe8c37989.jpg",
+      "mechanics-media/264_dop_1774-6eebb28267.jpg",
+      "mechanics-media/6uuzwvfmx6i-1000x333-8a595a573b.jpg"
+    ],
+    "category-card": [
+      "portal-covers/cover-items.jpg",
+      "portal-covers/cover-items.webp",
+      "portal-covers/cover-mechanics.jpg",
+      "portal-covers/cover-mechanics.webp",
+      "portal-covers/cover-monsters.jpg"
+    ],
+    "portal-card-or-banner": [
+      "portal2/ad-slot-bg-01.webp",
+      "portal2/ad-slot-bg-02.webp",
+      "portal2/augmentation.jpg",
+      "portal2/bg-portal2-aden-c6.webp",
+      "portal2/central-head-char-c6.webp"
+    ]
+  },
+  "original_preservation_policy": "100% non-destructive — zero originals overwritten"
+}

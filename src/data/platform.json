@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "chronicle": "Interlude",
-  "generatedAt": "2026-12-19T02:50:04.778Z",
+  "generatedAt": "2026-12-20T08:54:19.822Z",
   "stats": {
     "quests": 265,
     "monsters": 38,
@@ -13,7 +13,7 @@
     "skills": 621,
     "spawnCentroidsCalibrated": 38,
     "maps": 1,
-    "assets": 6459,
+    "assets": 6511,
     "recipeIngredients": 60,
     "monsterDrops": 527,
     "monsterSpoils": 114,

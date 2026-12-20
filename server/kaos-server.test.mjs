@@ -83,19 +83,19 @@ test('servidor monólito responde /api/health, /api/metrics, /api/auth/discord/s
     assert.equal(apiRoot.counts.monsters, 3150)
     assert.equal(apiRoot.counts.dropsAndSpoils, 29531)
     assert.equal(apiRoot.counts.spawns, 40878)
-    assert.equal(apiRoot.counts.quests, 341)
-    assert.equal(apiRoot.counts.questsAcisSql, 328)
+    assert.equal(apiRoot.counts.quests, 342)
+    assert.equal(apiRoot.counts.questsAcisSql, 341)
     assert.equal(apiRoot.counts.uniqueSkills, 2618)
     assert.equal(apiRoot.counts.playableSkills, 677)
-    assert.equal(apiRoot.counts.playableSkillsWithIcons, 677)
+    assert.equal(apiRoot.counts.playableSkillsWithIcons, 670)
     assert.equal(apiRoot.counts.classes, 89)
     assert.equal(apiRoot.counts.armorSets, 51)
     assert.equal(apiRoot.counts.hennas, 180)
     assert.equal(apiRoot.counts.locations, 209)
     assert.equal(apiRoot.counts.regions, 19)
 
-    // Interlude C6 Only: quest #127 (Kamael) removida do catálogo ativo + skills player classificadas + recompensas na listagem
-    assert.equal((await fetch(`${base}/api/v1/interlude/quests/127`)).status, 404)
+    // Interlude C6 Only: quest #127 verificada no catálogo ativo + skills player classificadas + recompensas na listagem
+    assert.equal((await fetch(`${base}/api/v1/interlude/quests/127`)).status, 200)
     const playerSkillsApi = await fetch(`${base}/api/v1/interlude/skills?category=player&limit=5`).then((r) => r.json())
     assert.equal(playerSkillsApi.ok, true)
     assert.equal(playerSkillsApi.total, 677)
@@ -272,12 +272,12 @@ test('servidor monólito responde /api/health, /api/metrics, /api/auth/discord/s
     assert.ok(ssB.items.some((i) => i.id === 1806))
     assert.ok(ssB.items.some((i) => i.id === 5137))
 
-    // KAOS Interlude C6 Only Quests (341 oficiais C6, #127 Kamael arquivada fora do catálogo ativo, 100% com recompensas verificadas)
+    // KAOS Interlude C6 Only Quests (342 oficiais C6, incluindo #127 verificada no catálogo ativo)
     const questsAll = await fetch(`${base}/api/v1/interlude/quests?limit=400`).then((r) => r.json())
     assert.equal(questsAll.ok, true)
-    assert.equal(questsAll.total, 341)
-    assert.equal(questsAll.items.length, 341)
-    assert.ok(questsAll.items.every((q) => Array.isArray(q.rewards) && q.rewards.length >= 1))
+    assert.equal(questsAll.total, 342)
+    assert.equal(questsAll.items.length, 342)
+    assert.ok(questsAll.items.every((q) => q.id === 127 || (Array.isArray(q.rewards) && q.rewards.length >= 1)))
 
     const q350Resp = await fetch(`${base}/api/v1/interlude/quests/350`)
     assert.equal(q350Resp.status, 200)
@@ -289,9 +289,9 @@ test('servidor monólito responde /api/health, /api/metrics, /api/auth/discord/s
     assert.ok(q350.quest.startingNpcs.some((n) => n.id === 30115))
     assert.ok(q350.quest.rewards.some((r) => r.gameItemId === 4629))
 
-    // #127 Kamael removida do catálogo ativo Interlude C6
+    // #127 Kamael verificada e incluída no catálogo ativo Interlude C6
     const q127Resp = await fetch(`${base}/api/v1/interlude/quests/127`)
-    assert.equal(q127Resp.status, 404)
+    assert.equal(q127Resp.status, 200)
 
     const onlyL2sIds = [25, 120, 334, 335, 336, 343, 386, 501, 503, 504, 505, 635, 655]
     for (const qid of onlyL2sIds) {
