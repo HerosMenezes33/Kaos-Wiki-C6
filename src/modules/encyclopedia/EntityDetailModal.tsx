@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { ContextualMapModal } from '../../components/ContextualMapModal'
 import { GlobalCommentSection } from '../../components/forms'
 import { ItemRelationshipEngine } from '../../components/ItemRelationshipEngine'
+import { PlayerPlanActionButton } from '../../components/PlayerPlanActionButton'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import {
   ItemDropLocationsModal,
@@ -829,6 +830,44 @@ export function EntityDetailModal({
                   ⚙ {copy.openSimulator}
                 </button>
               )}
+              <PlayerPlanActionButton
+                compact
+                className="pill"
+                label="+ Inventário"
+                action={{
+                  kind: 'inventory',
+                  itemName: it.name,
+                  itemId: it.id,
+                  icon: it.icon_file || '',
+                  quantity: 1,
+                }}
+              />
+              {res.recipes.length > 0 && (
+                <PlayerPlanActionButton
+                  compact
+                  className="pill"
+                  label="+ Plano Craft"
+                  action={{
+                    kind: 'craft',
+                    recipeKey: String(res.recipes[0].recipe_item_id),
+                    targetName: it.name,
+                    grade: it.grade || 'NG',
+                    quantity: 1,
+                    successRatePct: res.recipes[0].success_rate ?? 100,
+                  }}
+                />
+              )}
+              <PlayerPlanActionButton
+                compact
+                className="pill"
+                label="★ Favoritar"
+                action={{
+                  kind: 'favorite',
+                  entityType: 'item',
+                  entityId: String(it.id),
+                  label: it.name,
+                }}
+              />
               {model3dStatus === 'ready' && (
                 <a
                   className="pill"

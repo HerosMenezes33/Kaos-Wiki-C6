@@ -4,12 +4,27 @@ import { L2EquipmentSlots } from '../../components/native/L2EquipmentSlots'
 import { L2InventoryGrid } from '../../components/native/L2InventoryGrid'
 import { GradeBadge } from '../../components/visual/KaosVisualKit'
 import type { AuthSession } from '../../lib/authRbac'
-import { loadCompanionState, saveCompanionState } from '../../lib/companionStorage'
+import {
+  DEFAULT_COMPANION_STATE,
+  loadCompanionState,
+  saveCompanionState,
+  type CharacterProfile,
+  type PrivateCompanionState,
+} from '../../lib/companionStorage'
+import { useKaosIdentity } from '../../lib/identityContext'
+import {
+  fetchPlayerHubState,
+  subscribePlayerHub,
+  updatePlayerCharacter,
+  upsertPlayerInventory,
+  type PlayerHubServerState,
+} from '../../lib/playerHubClient'
 import {
   calculateCraftPlan,
   loadSmartCraftState,
   registerObtainedMaterial,
   saveSmartCraftState,
+  type SmartCraftState,
 } from '../../lib/smartCraftEngine'
 import { buildSmartFarmRecommendations } from '../../lib/smartFarmEngine'
 import { useToast } from '../../lib/toastContext'
@@ -60,14 +75,91 @@ interface InteractiveWorkspaceProps {
 
 export function InteractiveWorkspace({ session, onNavigate }: InteractiveWorkspaceProps) {
   const { pushToast } = useToast()
+  const { user } = useKaosIdentity()
   const [windows, setWindows] = useState<WorkspaceWindowState[]>(loadWorkspaceWindows)
   const [dockedMode, setDockedMode] = useState(true)
   const [fullscreen, setFullscreen] = useState(false)
-  const [companion, setCompanion] = useState(loadCompanionState)
-  const [craftState, setCraftState] = useState(loadSmartCraftState)
+  const [companion, setCompanion] = useState<PrivateCompanionState>(() => (user ? DEFAULT_COMPANION_STATE : loadCompanionState()))
+  const [craftState, setCraftState] = useState<SmartCraftState>(() =>
+    user
+      ? { schemaVersion: 1, cpStockMode: 'individual', projects: [], inventory: {} }
+      : loadSmartCraftState(),
+  )
   const [selectedMonsterId, setSelectedMonsterId] = useState<number>(allMonsters[0].id)
   const draggingRef = useRef<{ id: WorkspaceWindowId; offsetX: number; offsetY: number } | null>(null)
   const stageRef = useRef<HTMLDivElement>(null)
+
+  const hydrateFromServer = (hub: PlayerHubServerState) => {
+    const mappedChars: CharacterProfile[] = hub.characters.map((ch) => ({
+      id: ch.id,
+      name: ch.name,
+      roleType: ch.roleType,
+      className: ch.className,
+      level: ch.level,
+      subclass: ch.subclass || '',
+      noblesse: ch.noblesse,
+      availability: ch.availability || '',
+      equipment: {
+        currentSetSlug: ch.equipment?.currentSetSlug || '',
+        desiredSetSlug: ch.equipment?.desiredSetSlug || '',
+        currentEnchant: ch.equipment?.currentEnchant ?? 0,
+        desiredEnchant: ch.equipment?.desiredEnchant ?? 6,
+        obtainedPieceIds: ch.equipment?.obtainedPieceIds ?? [],
+        currentWeapon: ch.equipment?.currentWeapon ?? '',
+        desiredWeapon: ch.equipment?.desiredWeapon ?? '',
+      },
+      pendingRecipeKeys: [],
+      pendingQuestSlugs: [],
+      voluntarySurplus: [],
+    }))
+    const active = hub.characters.find((c) => c.id === hub.profile.activeCharacterId) ?? hub.characters[0]
+    setCompanion({
+      ...DEFAULT_COMPANION_STATE,
+      activeCharacterId: active?.id ?? '',
+      characters: mappedChars,
+    })
+    setCraftState({
+      schemaVersion: 1,
+      cpStockMode: 'individual',
+      projects: hub.craftProjects.map((p) => ({
+        id: p.id,
+        recipeKey: p.recipeKey,
+        targetName: p.targetName,
+        grade: p.grade,
+        quantity: p.quantity,
+        yieldPerCraft: p.yieldPerCraft || 1,
+        successRatePct: p.successRatePct,
+        scope: p.scope === 'cp-shared' ? 'cp-shared' : 'individual',
+        ownerName: p.ownerName || active?.name || user?.publicNickname || 'Conta KAOS',
+        reservedMaterials: p.reservedMaterials ?? {},
+        completedCount: p.completedCount ?? 0,
+        attempts: p.attempts ?? [],
+        status: p.status === 'concluido' ? 'concluido' : 'ativo',
+        createdAt: new Date().toISOString(),
+      })),
+      inventory: hub.inventory ?? {},
+    })
+  }
+
+  useEffect(() => {
+    if (!user) return
+    let alive = true
+    const sync = () => {
+      void fetchPlayerHubState()
+        .then((hub) => {
+          if (alive) hydrateFromServer(hub)
+        })
+        .catch(() => {
+          // keep empty state on error rather than leaking localStorage
+        })
+    }
+    sync()
+    const unsub = subscribePlayerHub(sync)
+    return () => {
+      alive = false
+      unsub()
+    }
+  }, [user?.id])
 
   const activeChar = companion.characters.find((c) => c.id === companion.activeCharacterId) ?? companion.characters[0] ?? null
   const activeMonster = allMonsters.find((m) => m.id === selectedMonsterId) ?? allMonsters[0]
@@ -174,9 +266,20 @@ export function InteractiveWorkspace({ session, onNavigate }: InteractiveWorkspa
     }
   }
 
-  const adjustStock = (name: string, delta: number) => {
+  const adjustStock = async (name: string, delta: number) => {
+    if (user) {
+      try {
+        await upsertPlayerInventory({ itemName: name, quantity: delta, mode: 'delta' })
+        const hub = await fetchPlayerHubState()
+        hydrateFromServer(hub)
+        pushToast(`${delta > 0 ? `+${delta}` : delta} ${name} confirmado no inventário do servidor.`)
+      } catch (err) {
+        pushToast(err instanceof Error ? err.message : 'Falha ao atualizar inventário no servidor.', { tone: 'warning' })
+      }
+      return
+    }
     if (delta > 0) {
-      setCraftState(registerObtainedMaterial(craftState, name, delta, activeChar.name))
+      setCraftState(registerObtainedMaterial(craftState, name, delta, activeChar?.name ?? 'Visitante'))
       return
     }
     const next = {
@@ -206,10 +309,25 @@ export function InteractiveWorkspace({ session, onNavigate }: InteractiveWorkspa
           <L2EquipmentSlots
             equipment={activeChar.equipment}
             onChangeEquipment={(patch) => {
+              const nextEquip = { ...activeChar.equipment, ...patch }
+              if (user) {
+                void updatePlayerCharacter(activeChar.id, {
+                  equipment: nextEquip,
+                })
+                  .then(() => fetchPlayerHubState())
+                  .then((hub) => {
+                    hydrateFromServer(hub)
+                    pushToast('Equipamento atualizado no servidor.', { tone: 'success' })
+                  })
+                  .catch((err) => {
+                    pushToast(err instanceof Error ? err.message : 'Falha ao salvar equipamento.', { tone: 'warning' })
+                  })
+                return
+              }
               const next = {
                 ...companion,
                 characters: companion.characters.map((c) =>
-                  c.id === activeChar.id ? { ...c, equipment: { ...c.equipment, ...patch } } : c,
+                  c.id === activeChar.id ? { ...c, equipment: nextEquip } : c,
                 ),
               }
               setCompanion(next)
@@ -220,10 +338,20 @@ export function InteractiveWorkspace({ session, onNavigate }: InteractiveWorkspa
               const cur = new Set(activeChar.equipment.obtainedPieceIds)
               if (cur.has(itemId)) cur.delete(itemId)
               else cur.add(itemId)
+              const nextEquip = { ...activeChar.equipment, obtainedPieceIds: [...cur] }
+              if (user) {
+                void updatePlayerCharacter(activeChar.id, { equipment: nextEquip })
+                  .then(() => fetchPlayerHubState())
+                  .then((hub) => hydrateFromServer(hub))
+                  .catch((err) => {
+                    pushToast(err instanceof Error ? err.message : 'Falha ao atualizar peça.', { tone: 'warning' })
+                  })
+                return
+              }
               const next = {
                 ...companion,
                 characters: companion.characters.map((c) =>
-                  c.id === activeChar.id ? { ...c, equipment: { ...c.equipment, obtainedPieceIds: [...cur] } } : c,
+                  c.id === activeChar.id ? { ...c, equipment: nextEquip } : c,
                 ),
               }
               setCompanion(next)
@@ -276,8 +404,7 @@ export function InteractiveWorkspace({ session, onNavigate }: InteractiveWorkspa
                       type="button"
                       className="pill is-active"
                       onClick={() => {
-                        adjustStock(n.materialName, 5)
-                        pushToast(`+5 ${n.materialName} registrados no inventário.`)
+                        void adjustStock(n.materialName, 5)
                       }}
                     >
                       +5 {n.materialName} ({n.method} {n.verifiedChance})

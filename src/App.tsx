@@ -53,8 +53,7 @@ const KaosAuthModal = lazy(() => import('./components/KaosAuthModal').then((m) =
 const CommunityFeedHub = lazy(() => import('./modules/community/CommunityFeedHub').then((m) => ({ default: m.CommunityFeedHub })))
 const UserProfileHub = lazy(() => import('./modules/profile/UserProfileHub').then((m) => ({ default: m.UserProfileHub })))
 const PortalTwo = lazy(() => import('./modules/portal2/PortalTwo'))
-const ClanManager = lazy(() => import('./modules/clan/ClanManager').then((m) => ({ default: m.ClanManager })))
-const SmartCompanion = lazy(() => import('./modules/companion/SmartCompanion').then((m) => ({ default: m.SmartCompanion })))
+const PlayerHubV2 = lazy(() => import('./modules/companion/PlayerHubV2').then((m) => ({ default: m.PlayerHubV2 })))
 const CraftAtlas = lazy(() => import('./modules/craft/CraftAtlas').then((m) => ({ default: m.CraftAtlas })))
 const UnifiedEncyclopedia = lazy(() => import('./modules/encyclopedia/UnifiedEncyclopedia').then((m) => ({ default: m.UnifiedEncyclopedia })))
 const FarmAtlas = lazy(() => import('./modules/farm/FarmAtlas').then((m) => ({ default: m.FarmAtlas })))
@@ -565,7 +564,11 @@ export default function App() {
         route.module !== 'raids' &&
         route.module !== 'luxury' &&
         route.module !== 'community' &&
-        route.module !== 'search' && (
+        route.module !== 'search' &&
+        route.module !== 'companion' &&
+        route.module !== 'profile' &&
+        route.module !== 'clan' &&
+        route.module !== 'workspace' && (
           <AtlasHeroHeader moduleId={route.module} onNavigate={navigate} />
         )}
 
@@ -877,11 +880,21 @@ export default function App() {
           />
         )}
         {route.module === 'companion' && (
-          <SmartCompanion session={session} activeTabSlug={route.slug} collectedRecipes={collected} onNavigate={navigate} />
+          <PlayerHubV2
+            user={googleUser}
+            initialTab={route.slug}
+            onRequestAuth={openContextualGoogleAuth}
+            onNavigate={navigate}
+          />
         )}
         {route.module === 'workspace' && <InteractiveWorkspace session={session} onNavigate={navigate} />}
         {route.module === 'clan' && (
-          <ClanManager session={session} onRequestAuthModal={() => setAuthModalOpen(true)} onNavigate={navigate} />
+          <PlayerHubV2
+            user={googleUser}
+            initialTab="members"
+            onRequestAuth={openContextualGoogleAuth}
+            onNavigate={navigate}
+          />
         )}
         {route.module === 'about' && (
           <AboutInstitutionalPage initialSection={route.slug} onNavigate={navigate} />

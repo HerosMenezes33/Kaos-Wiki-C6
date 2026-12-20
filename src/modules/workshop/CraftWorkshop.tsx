@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import { PlayerPlanActionButton } from '../../components/PlayerPlanActionButton'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import { GradeBadge, ItemIcon } from '../../components/visual/KaosVisualKit'
 import { KaosItemCell, KaosItemTable } from '../../components/tables/KaosItemTableKit'
@@ -748,6 +749,19 @@ export function CraftWorkshop({ selectedSlug, onNavigate }: CraftWorkshopProps) 
                   <button type="button" className={`pill ${viewMode === 'list' ? 'is-active' : ''}`} onClick={() => setViewMode('list')}>Lista</button>
                   <button type="button" className="pill" onClick={() => onNavigate(`/items/${apiRecipe.recipe.recipe_item_id}`)}>Abrir Receita</button>
                   <button type="button" className="pill" onClick={() => onNavigate(`/graph/recipe:${apiRecipe.recipe.recipe_item_id}`)}>Ver no Grafo</button>
+                  <PlayerPlanActionButton
+                    compact
+                    className="pill is-active"
+                    label="+ Player Hub"
+                    action={{
+                      kind: 'craft',
+                      recipeKey: String(apiRecipe.recipe.recipe_item_id),
+                      targetName: apiRecipe.recipe.product_name,
+                      grade: apiRecipe.recipe.product_grade && apiRecipe.recipe.product_grade !== 'NONE' ? apiRecipe.recipe.product_grade : 'NG',
+                      quantity: apiRecipeQty,
+                      successRatePct: apiRecipe.recipe.success_rate,
+                    }}
+                  />
                 </div>
               </div>
 

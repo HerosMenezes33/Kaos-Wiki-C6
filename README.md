@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://www.kaoshub.com.br" target="_blank" rel="noopener noreferrer">
+  <a href="https://wiki.kaoshub.com.br" target="_blank" rel="noopener noreferrer">
     <img src="https://raw.githubusercontent.com/HerosMenezes33/HerosMenezes33/main/assets/cards/card-kaos-atlas-official.jpg" alt="KAOS ATLAS — Game Knowledge & Tools" width="100%" />
   </a>
 </p>
 
 <h1 align="center">KAOS Atlas · Lineage II Interlude C6</h1>
-<p align="center">Enciclopédia interativa e ferramentas para <b>Lineage II Interlude C6</b> — parte do <b>KAOS HUB · Independent Technology Lab</b> (<a href="https://www.kaoshub.com.br">www.kaoshub.com.br</a>).</p>
+<p align="center">Enciclopédia interativa e ferramentas para <b>Lineage II Interlude C6</b> — publicada em <a href="https://wiki.kaoshub.com.br">wiki.kaoshub.com.br</a> (parte do <b>KAOS HUB · Independent Technology Lab</b>).</p>
 
 <p align="center">
   <a><img src="https://img.shields.io/badge/Lineage_II-Interlude_C6-000000?style=for-the-badge&logo=playstation&logoColor=FFD700" alt="Lineage II Interlude C6"></a>
@@ -119,5 +119,5 @@ Credenciais e arquivos `.env` reais **não** devem ser versionados. Use apenas `
 ---
 
 <p align="center">
-  <b>KAOS Atlas</b> · Lineage II Interlude C6 · Base de conhecimento offline · <a href="https://KaosHub.com.br">KaosHub.com.br</a>
+  <b>KAOS Atlas</b> · Lineage II Interlude C6 · Base de conhecimento oficial · <a href="https://wiki.kaoshub.com.br">wiki.kaoshub.com.br</a>
 </p>

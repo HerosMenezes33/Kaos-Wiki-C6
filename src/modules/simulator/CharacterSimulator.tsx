@@ -9,6 +9,8 @@ import {
 } from '../../components/visual/KaosVisualKit'
 import { L2_CHARACTER_RIGS } from '../../components/visual/L2ModelViewer3D'
 import { loadCompanionState } from '../../lib/companionStorage'
+import { useKaosIdentity } from '../../lib/identityContext'
+import { fetchPlayerHubState } from '../../lib/playerHubClient'
 
 const L2ModelViewer3D = lazy(() =>
   import('../../components/visual/L2ModelViewer3D').then((m) => ({ default: m.L2ModelViewer3D })),
@@ -61,6 +63,7 @@ import {
   type DyeEntry,
   type SpecialAbilityId,
 } from '../../lib/formulaEngine'
+import { PlayerPlanActionButton } from '../../components/PlayerPlanActionButton'
 import { ShareTriggerButton } from '../../components/ShareTriggerButton'
 import { useI18n } from '../../lib/i18nContext'
 import { useToast } from '../../lib/toastContext'
@@ -114,6 +117,7 @@ function loadSavedBuilds(): CharacterBuildInput[] {
 export function CharacterSimulator() {
   const { t } = useI18n()
   const { pushToast } = useToast()
+  const { user, requestAuth } = useKaosIdentity()
   const formulaCfg = useMemo(() => loadFormulaConfigStore().published.modifiers, [])
 
   const [tab, setTab] = useState<'builder' | 'compare' | 'combat' | 'viewer3d'>('builder')
@@ -174,10 +178,43 @@ export function CharacterSimulator() {
     })
   }, [combatTargetKind, buildB, resB, selectedMonster, resA, attackMode, useShots, magicSkillPower, shotsPerAttack, formulaCfg])
 
-  const importFromCompanion = () => {
+  const importFromCompanion = async () => {
+    if (user) {
+      try {
+        const hub = await fetchPlayerHubState()
+        const activeChar = hub.characters.find((c) => c.id === hub.profile.activeCharacterId) ?? hub.characters[0]
+        if (!activeChar) {
+          pushToast('Nenhum personagem cadastrado na sua conta. Crie um personagem no Player Hub.', {
+            tone: 'info',
+            actionLabel: 'Abrir Player Hub',
+            route: '/companion',
+          })
+          return
+        }
+        const matchedTemplate =
+          INTERLUDE_RACE_TEMPLATES.find((tpl) => tpl.classes.some((cl) => cl.toLowerCase() === activeChar.className.toLowerCase())) ??
+          INTERLUDE_RACE_TEMPLATES[0]
+        setBuildA((prev) => ({
+          ...prev,
+          name: `${activeChar.name} (${activeChar.className})`,
+          templateId: matchedTemplate.id,
+          className: activeChar.className,
+          level: activeChar.level,
+          armorEnchant: activeChar.equipment?.currentEnchant ?? 0,
+        }))
+        pushToast(`Personagem "${activeChar.name}" (Nv.${activeChar.level}) importado do servidor (Player Hub).`, { tone: 'success' })
+        return
+      } catch (err) {
+        pushToast(err instanceof Error ? err.message : 'Falha ao carregar personagem do servidor.', { tone: 'warning' })
+        return
+      }
+    }
     const comp = loadCompanionState()
     const activeChar = comp.characters.find((c) => c.id === comp.activeCharacterId) ?? comp.characters[0]
-    if (!activeChar) return
+    if (!activeChar) {
+      requestAuth('importar seu personagem salvo no Player Hub')
+      return
+    }
     const matchedTemplate =
       INTERLUDE_RACE_TEMPLATES.find((tpl) => tpl.classes.some((cl) => cl.toLowerCase() === activeChar.className.toLowerCase())) ??
       INTERLUDE_RACE_TEMPLATES[8] // Dwarf Fighter fallback for Warsmith
@@ -189,7 +226,7 @@ export function CharacterSimulator() {
       level: activeChar.level,
       armorEnchant: activeChar.equipment.currentEnchant,
     }))
-    pushToast(`Personagem "${activeChar.name}" (Nv.${activeChar.level}) importado do Player Hub.`, { tone: 'success' })
+    pushToast(`Rascunho "${activeChar.name}" (Nv.${activeChar.level}) importado localmente.`, { tone: 'info' })
   }
 
   const saveCurrentBuild = () => {
@@ -522,12 +559,23 @@ export function CharacterSimulator() {
             <strong>Fórmulas Determinísticas Interlude C6 (Rastreáveis)</strong>
           </div>
           <div className="companion-banner-actions">
-            <button type="button" className="pill is-active" onClick={importFromCompanion}>
+            <button type="button" className="pill is-active" onClick={() => void importFromCompanion()}>
               Importar Meu Personagem
             </button>
             <button type="button" className="pill" onClick={saveCurrentBuild}>
               Salvar Configuração
             </button>
+            <PlayerPlanActionButton
+              compact
+              className="pill"
+              label="+ Salvar no Player Hub"
+              action={{
+                kind: 'goal',
+                goalType: 'equipment',
+                title: `Build ${buildA.className} (Lv.${buildA.level})`,
+                targetSlug: buildA.armorSetId,
+              }}
+            />
             <ShareTriggerButton
               compact
               context={{

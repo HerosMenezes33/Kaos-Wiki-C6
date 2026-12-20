@@ -10,6 +10,7 @@ import zlib from 'node:zlib'
 import { createApiGateway } from './api-gateway/adapters.mjs'
 import { createAdminRouter } from './admin-engine.mjs'
 import { createIdentityRouter } from './identity-engine.mjs'
+import { createPlayerHubHandler } from './player-hub-engine.mjs'
 import { handleKaosApiV1 } from './kaos-api-v1.mjs'
 import { handleModels3dRequest } from './models-3d-router.mjs'
 import { createShareEmbedRouter } from './share-embed-engine.mjs'
@@ -223,6 +224,7 @@ export function createKaosServer({ mode = 'public' } = {}) {
   adminDb.exec('PRAGMA foreign_keys = ON;')
   const handleAdminAndCommunity = createAdminRouter({ db: adminDb, rootDir: ROOT })
   const handleIdentity = createIdentityRouter({ db: adminDb, getLegacySession: (req) => verifySessionCookie(req) })
+  const handlePlayerHub = createPlayerHubHandler({ db: adminDb })
   const verifyShareAdmin = (req) => {
     const legacy = verifySessionCookie(req)
     if (legacy && legacy.authenticated && legacy.role === 'admin') return legacy
@@ -453,6 +455,11 @@ export function createKaosServer({ mode = 'public' } = {}) {
       pathname.startsWith('/api/v1/user/')
     ) {
       const handled = await handleIdentity(req, res, pathname, urlObj, clientIp)
+      if (handled !== false) return
+    }
+
+    if (pathname.startsWith('/api/v1/player-hub') || pathname.startsWith('/api/v1/clans')) {
+      const handled = await handlePlayerHub(req, res, pathname, urlObj)
       if (handled !== false) return
     }
 

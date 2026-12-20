@@ -1,15 +1,18 @@
 import { useEffect, useMemo, useState } from 'react'
 import { KaosContentContainer, KaosContentSection } from '../../components/layout/KaosContentContainer'
+import { PlayerPlanActionButton } from '../../components/PlayerPlanActionButton'
 import {
-  CategoryFilterCard,
-  type SemanticCategoryTone,
-} from '../../components/tables/KaosItemTableKit'
+  buildSkillsRaceRoute,
+  ClassProgressionStrip,
+  computeRaceCounts,
+  parseRaceFilterFromSearch,
+} from '../../components/progression/ClassProgressionStrip'
+import { RaceSelectionStrip, type RaceFilterId } from '../../components/progression/RaceSelectionStrip'
 import { BuffBar, ItemIcon } from '../../components/visual/KaosVisualKit'
-import { getLocalizedModuleHero, resolveShortLang, type ShortLang } from '../../lib/heroAndPortalI18n'
+import { getLocalizedModuleHero, resolveShortLang } from '../../lib/heroAndPortalI18n'
 import { useI18n } from '../../lib/i18nContext'
 import { ClassDetailView } from './ClassDetailView'
 import { ClassTreeFourBlocks } from './ClassTreeFourBlocks'
-import { RaceSelectionStrip, type RaceFilterId } from './RaceSelectionStrip'
 import {
   fetchApiClasses,
   fetchApiQuests,
@@ -34,89 +37,6 @@ interface SkillAtlasProps {
 }
 
 const PAGE_SIZE = 18
-
-const NOBLESSE_IDS = new Set([241, 242, 246, 247])
-const SUBCLASS_IDS = new Set([234, 235])
-
-const CLASS_QUEST_CARDS: Array<{
-  id: 'class-1' | 'class-2' | 'class-3' | 'noblesse' | 'subclass'
-  row: 'tier' | 'endgame'
-  tone: SemanticCategoryTone
-  stageBadge: string
-  iconId: number
-  iconKey: string
-  artSrc: string
-  artPos: string
-  title: Record<ShortLang, string>
-  desc: Record<ShortLang, string>
-  match: (q: ReconciledQuestSummary) => boolean
-}> = [
-  {
-    id: 'class-1',
-    row: 'tier',
-    tone: 'blue',
-    stageBadge: 'Lv. 18–20',
-    iconId: 7562,
-    iconKey: 'etc_gem_clear_i00.png',
-    artSrc: '/assets/classes/portraits/class-24.webp',
-    artPos: 'center 16%',
-    title: { pt: '1ª Profissão', en: '1st Class', ru: '1-я профа', es: '1.ª Prof.' },
-    desc: { pt: 'Mudança inicial', en: 'First transfer', ru: 'Смена 18–20', es: 'Cambio inicial' },
-    match: (q) => q.family === 'class' && (q.minLevel ?? 0) <= 25,
-  },
-  {
-    id: 'class-2',
-    row: 'tier',
-    tone: 'purple',
-    stageBadge: 'Lv. 35–40',
-    iconId: 3119,
-    iconKey: 'etc_badge_gold_i00.png',
-    artSrc: '/assets/classes/portraits/class-5.webp',
-    artPos: 'center 22%',
-    title: { pt: '2ª Profissão', en: '2nd Class', ru: '2-я профа', es: '2.ª Prof.' },
-    desc: { pt: '3 Marks oficiais', en: '3 Official Marks', ru: '3 марки 35–40', es: '3 Marks C6' },
-    match: (q) => q.family === 'class' && (q.minLevel ?? 0) > 25 && (q.minLevel ?? 0) <= 50,
-  },
-  {
-    id: 'class-3',
-    row: 'tier',
-    tone: 'gold',
-    stageBadge: 'Lv. 76+',
-    iconId: 6622,
-    iconKey: 'etc_codex_of_giant_i00.png',
-    artSrc: '/assets/classes/portraits/class-113.webp',
-    artPos: 'center 18%',
-    title: { pt: '3ª Profissão', en: '3rd Class', ru: '3-я профа', es: '3.ª Prof.' },
-    desc: { pt: 'Saga épica C6', en: 'Epic C6 Saga', ru: 'Сага 76+ ур.', es: 'Saga épica C6' },
-    match: (q) => q.family === 'class' && (q.minLevel ?? 0) >= 70,
-  },
-  {
-    id: 'noblesse',
-    row: 'endgame',
-    tone: 'teal',
-    stageBadge: 'Lv. 50–75+',
-    iconId: 7694,
-    iconKey: 'accessory_noblesse_tiara_i00.png',
-    artSrc: '/assets/portal-covers/cover-noblesse.webp',
-    artPos: 'center 24%',
-    title: { pt: 'Noblesse', en: 'Noblesse', ru: 'Нублес', es: 'Noblesse' },
-    desc: { pt: 'Precious Soul Pt. 1–4 · Barakiel', en: 'Precious Soul Pt. 1–4 · Barakiel', ru: 'Precious Soul 1–4 · Barakiel', es: 'Precious Soul 1–4 · Barakiel' },
-    match: (q) => NOBLESSE_IDS.has(q.id),
-  },
-  {
-    id: 'subclass',
-    row: 'endgame',
-    tone: 'orange',
-    stageBadge: 'Lv. 75+',
-    iconId: 5011,
-    iconKey: 'etc_badge_gold_i00.png',
-    artSrc: '/assets/portal-covers/cover-subclass.webp',
-    artPos: 'center 22%',
-    title: { pt: 'Subclass', en: 'Subclass', ru: 'Сабкласс', es: 'Subclase' },
-    desc: { pt: "Fate's Whisper & Mimir's Elixir", en: "Fate's Whisper & Mimir's Elixir", ru: "Fate's Whisper и Mimir's Elixir", es: "Fate's Whisper y Mimir's Elixir" },
-    match: (q) => SUBCLASS_IDS.has(q.id),
-  },
-]
 
 const SKILL_CATEGORIES: Array<{ id: ApiSkillCategory; label: string }> = [
   { id: 'player', label: 'Jogador (C6)' },
@@ -258,12 +178,23 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
     return () => ctrl.abort()
   }, [selectedSlug])
 
-  const [activeRace, setActiveRace] = useState<RaceFilterId>('Todas')
+  const [activeRace, setActiveRace] = useState<RaceFilterId>(() =>
+    typeof window !== 'undefined' ? parseRaceFilterFromSearch(window.location.search) : 'Todas',
+  )
   const [treeQuery, setTreeQuery] = useState<string>('')
   const [apiClasses, setApiClasses] = useState<ApiClassRow[]>([])
   const [matchedSkillClassIds, setMatchedSkillClassIds] = useState<Set<number>>(new Set())
   const [matchedSkillNamesByClassId, setMatchedSkillNamesByClassId] = useState<Map<number, string[]>>(new Map())
   const [questCatalog, setQuestCatalog] = useState<ReconciledQuestSummary[]>([])
+
+  useEffect(() => {
+    const syncRaceFromUrl = () => {
+      setActiveRace(parseRaceFilterFromSearch(window.location.search))
+    }
+    syncRaceFromUrl()
+    window.addEventListener('popstate', syncRaceFromUrl)
+    return () => window.removeEventListener('popstate', syncRaceFromUrl)
+  }, [])
 
   useEffect(() => {
     const ctrl = new AbortController()
@@ -276,21 +207,7 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
     return () => ctrl.abort()
   }, [])
 
-  const classQuestCounts = useMemo(() => {
-    const out: Record<string, number> = {}
-    for (const def of CLASS_QUEST_CARDS) {
-      out[def.id] = questCatalog.filter((q) => def.match(q)).length
-    }
-    return out
-  }, [questCatalog])
-
-  const raceCounts = useMemo(() => {
-    const out: Record<string, number> = { Todas: apiClasses.length }
-    for (const c of apiClasses) {
-      out[c.race] = (out[c.race] || 0) + 1
-    }
-    return out
-  }, [apiClasses])
+  const raceCounts = useMemo(() => computeRaceCounts(apiClasses), [apiClasses])
 
   // Instant skill-name -> class-ID lookup for the contextual tree search
   useEffect(() => {
@@ -542,7 +459,7 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
         <h1 className="sr-only">{heroCfg?.title ?? 'SKILLS & CLASSES — INTERLUDE C6'}</h1>
         <div
           className="kaos-scenic-hero-bg"
-          style={{ backgroundImage: "url('/assets/hero-banners/hero-skills-ivory-c6.webp?v=c6tower')" }}
+          style={{ backgroundImage: "url('/assets/hero-banners/hero-skills-ivory-c6.webp?v=kaosii2')" }}
           role="img"
           aria-label="Ivory Tower — Skills & Classes Interlude C6"
         />
@@ -552,35 +469,12 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
       {/* KAOS Global Content Container (Raised translucent glass overlapping panoramic Ivory Tower banner) */}
       <KaosContentContainer data-testid="skills-global-container">
         <KaosContentSection>
-          <section
-            className="kaos-cat-cards-section"
-            aria-label={
-              lang === 'en'
-                ? 'Class Evolution Quests'
-                : lang === 'ru'
-                  ? 'Квесты эволюции профессий'
-                  : lang === 'es'
-                    ? 'Quests de Evolución de Clase'
-                    : 'Quests de Evolução de Classe'
-            }
-            data-testid="skills-hero-quests-panel"
-          >
-            <div className="kaos-cat-cards-grid">
-              {CLASS_QUEST_CARDS.map((card) => (
-                <CategoryFilterCard
-                  key={card.id}
-                  id={card.id}
-                  title={card.title[lang]}
-                  description={`${card.desc[lang]} · ${card.stageBadge}`}
-                  count={classQuestCounts[card.id] ?? 0}
-                  tone={card.tone}
-                  iconItemId={card.iconId}
-                  iconKey={card.iconKey}
-                  onClick={() => onNavigate(`/quests?category=${card.id}`)}
-                />
-              ))}
-            </div>
-          </section>
+          <ClassProgressionStrip
+            questCatalog={questCatalog}
+            lang={lang}
+            onNavigate={onNavigate}
+            testId="skills-hero-quests-panel"
+          />
         </KaosContentSection>
 
         <KaosContentSection>
@@ -726,7 +620,12 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
               activeRace={activeRace}
               raceCounts={raceCounts}
               lang={lang}
-              onSelect={(id) => setActiveRace(id)}
+              onSelect={(id) => {
+                setActiveRace(id)
+                if (typeof window !== 'undefined' && window.location.pathname === '/skills') {
+                  window.history.replaceState(null, '', buildSkillsRaceRoute(id))
+                }
+              }}
             />
           </div>
 
@@ -910,9 +809,22 @@ export function SkillAtlas({ selectedSlug, onNavigate }: SkillAtlasProps) {
                       <h2>{selected.name}</h2>
                     </div>
                   </div>
-                  <button type="button" className="pill is-active" onClick={() => onNavigate('/simulator')}>
-                    Testar no Simulador →
-                  </button>
+                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                    <PlayerPlanActionButton
+                      compact
+                      className="pill"
+                      label="+ Planejar Skill"
+                      action={{
+                        kind: 'goal',
+                        goalType: 'skill',
+                        title: `Dominar ${selected.name}`,
+                        targetSlug: selected.slug,
+                      }}
+                    />
+                    <button type="button" className="pill is-active" onClick={() => onNavigate('/simulator')}>
+                      Testar no Simulador →
+                    </button>
+                  </div>
                 </header>
 
                 {(() => {

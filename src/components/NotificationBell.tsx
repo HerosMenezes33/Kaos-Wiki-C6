@@ -1,4 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { useKaosIdentity } from '../lib/identityContext'
+import {
+  fetchPlayerHubState,
+  markServerNotification,
+  subscribePlayerHub,
+  type ServerNotification,
+} from '../lib/playerHubClient'
 import {
   archiveNotification,
   loadNotificationStore,
@@ -9,6 +16,7 @@ import {
   toggleMuteNotificationCategory,
   unarchiveNotification,
   updateNotificationPreferences,
+  type InternalNotification,
   type NotificationCategory,
   type NotificationStoreState,
 } from '../lib/notificationEngine'
@@ -20,7 +28,9 @@ interface NotificationBellProps {
 
 export function NotificationBell({ onNavigate }: NotificationBellProps) {
   const { pushToast } = useToast()
+  const { user } = useKaosIdentity()
   const [store, setStore] = useState<NotificationStoreState>(loadNotificationStore)
+  const [serverNotifications, setServerNotifications] = useState<ServerNotification[]>([])
   const [popoverOpen, setPopoverOpen] = useState(false)
   const [fullCenterOpen, setFullCenterOpen] = useState(false)
   const [activeTab, setActiveTab] = useState<'unread' | 'all' | 'archived' | 'prefs'>('unread')
@@ -31,6 +41,29 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
     const unsub = subscribeNotifications((next) => setStore(next))
     return unsub
   }, [])
+
+  useEffect(() => {
+    if (!user) {
+      setServerNotifications([])
+      return
+    }
+    let alive = true
+    const sync = () => {
+      void fetchPlayerHubState()
+        .then((hub) => {
+          if (alive) setServerNotifications(hub.notifications ?? [])
+        })
+        .catch(() => {
+          // silent fallback
+        })
+    }
+    sync()
+    const unsub = subscribePlayerHub(sync)
+    return () => {
+      alive = false
+      unsub()
+    }
+  }, [user?.id])
 
   useEffect(() => {
     if (!popoverOpen) return
@@ -50,9 +83,28 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
     }
   }, [popoverOpen])
 
-  const unreadItems = useMemo(() => store.inbox.filter((n) => !n.read && !n.archived), [store.inbox])
-  const activeItems = useMemo(() => store.inbox.filter((n) => !n.archived), [store.inbox])
-  const archivedItems = useMemo(() => store.inbox.filter((n) => n.archived), [store.inbox])
+  const unifiedInbox = useMemo<InternalNotification[]>(() => {
+    if (!user) return store.inbox
+    return serverNotifications.map((n) => ({
+      id: n.id,
+      eventId: n.id,
+      type: 'goal_completed',
+      category: (NOTIFICATION_CATEGORIES.some((c) => c.id === n.category) ? n.category : 'sistema') as NotificationCategory,
+      title: n.title,
+      message: n.message,
+      route: n.route || '/companion',
+      privacy: 'private',
+      severity: n.severity === 'important' ? 'important' : n.severity === 'persistent' ? 'persistent' : 'info',
+      timestamp: n.createdAt,
+      read: n.read,
+      archived: n.archived,
+      groupCount: 1,
+    }))
+  }, [user, serverNotifications, store.inbox])
+
+  const unreadItems = useMemo(() => unifiedInbox.filter((n) => !n.read && !n.archived), [unifiedInbox])
+  const activeItems = useMemo(() => unifiedInbox.filter((n) => !n.archived), [unifiedInbox])
+  const archivedItems = useMemo(() => unifiedInbox.filter((n) => n.archived), [unifiedInbox])
 
   const filteredCenterItems = useMemo(() => {
     const source = activeTab === 'unread' ? unreadItems : activeTab === 'archived' ? archivedItems : activeItems
@@ -67,8 +119,44 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
   const categoryLabel = (cat: NotificationCategory) =>
     NOTIFICATION_CATEGORIES.find((c) => c.id === cat)?.label ?? cat
 
-  const handleOpenItem = (id: string, route: string) => {
+  const markRead = (id: string) => {
+    if (user) {
+      void markServerNotification(id, { read: true }).then(() => {
+        setServerNotifications((prev) => prev.map((n) => (n.id === id ? { ...n, read: true } : n)))
+      })
+      return
+    }
     setStore(markNotificationRead(id))
+  }
+
+  const markArchive = (id: string, archived: boolean) => {
+    if (user) {
+      void markServerNotification(id, { archived }).then(() => {
+        setServerNotifications((prev) => prev.map((n) => (n.id === id ? { ...n, archived } : n)))
+      })
+      return
+    }
+    setStore(archived ? archiveNotification(id) : unarchiveNotification(id))
+  }
+
+  const markAllRead = () => {
+    if (user) {
+      void Promise.all(
+        serverNotifications
+          .filter((n) => !n.read && !n.archived)
+          .map((n) => markServerNotification(n.id, { read: true })),
+      ).then(() => {
+        setServerNotifications((prev) => prev.map((n) => (!n.archived ? { ...n, read: true } : n)))
+        pushToast('Todas as notificações foram marcadas como lidas no servidor.', { tone: 'info' })
+      })
+      return
+    }
+    setStore(markAllNotificationsRead())
+    pushToast('Todas as notificações foram marcadas como lidas.', { tone: 'info' })
+  }
+
+  const handleOpenItem = (id: string, route: string) => {
+    markRead(id)
     setPopoverOpen(false)
     setFullCenterOpen(false)
     onNavigate(route)
@@ -104,8 +192,7 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
                   type="button"
                   className="pill"
                   onClick={() => {
-                    setStore(markAllNotificationsRead())
-                    pushToast('Todas as notificações foram marcadas como lidas.', { tone: 'info' })
+                    markAllRead()
                   }}
                 >
                   Ler todas
@@ -165,7 +252,7 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
                   <p className="notif-row-msg">{item.message}</p>
                   <div className="notif-row-actions">
                     {!item.read && (
-                      <button type="button" className="link-chip" onClick={() => setStore(markNotificationRead(item.id))}>
+                      <button type="button" className="link-chip" onClick={() => markRead(item.id)}>
                         Marcar lida
                       </button>
                     )}
@@ -173,7 +260,7 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
                       type="button"
                       className="link-chip"
                       onClick={() => {
-                        setStore(archiveNotification(item.id))
+                        markArchive(item.id, true)
                         pushToast('Notificação arquivada (histórico preservado).', { tone: 'info' })
                       }}
                     >
@@ -341,16 +428,16 @@ export function NotificationBell({ onNavigate }: NotificationBellProps) {
                               Abrir origem →
                             </button>
                             {!item.read && !item.archived && (
-                              <button type="button" className="link-chip" onClick={() => setStore(markNotificationRead(item.id))}>
+                              <button type="button" className="link-chip" onClick={() => markRead(item.id)}>
                                 Marcar lida
                               </button>
                             )}
                             {item.archived ? (
-                              <button type="button" className="link-chip" onClick={() => setStore(unarchiveNotification(item.id))}>
+                              <button type="button" className="link-chip" onClick={() => markArchive(item.id, false)}>
                                 Restaurar
                               </button>
                             ) : (
-                              <button type="button" className="link-chip" onClick={() => setStore(archiveNotification(item.id))}>
+                              <button type="button" className="link-chip" onClick={() => markArchive(item.id, true)}>
                                 Arquivar
                               </button>
                             )}
