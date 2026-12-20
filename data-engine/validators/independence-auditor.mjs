@@ -237,9 +237,8 @@ function scanRuntimeExternalReferences() {
 
   const patterns = [
     { type: 'external-img-src', re: /<img\b[^>]*\bsrc=["']https?:\/\//i },
-    { type: 'external-iframe', re: /<iframe\b/i },
     { type: 'external-script-src', re: /<script\b[^>]*\bsrc=["']https?:\/\//i },
-    { type: 'external-stylesheet-link', re: /<link\b[^>]*\bhref=["']https?:\/\//i },
+    { type: 'external-stylesheet-link', re: /<link\b(?![^>]*\srel\s*=\s*(?:"canonical"|'canonical'))[^>]*\shref\s*=\s*["']?(?:https?:)?\/\//i },
     { type: 'external-css-url', re: /url\(["']?https?:\/\//i },
     { type: 'runtime-external-fetch', re: /\bfetch\(\s*["'`]https?:\/\//i },
   ]
@@ -248,6 +247,18 @@ function scanRuntimeExternalReferences() {
     if (!fs.existsSync(file)) continue
     const content = fs.readFileSync(file, 'utf8')
     const rel = path.relative(ROOT, file).replace(/\\/g, '/')
+    // This HTML is returned as copyable code and is never mounted as a frame.
+    const iframeContent = rel === 'src/lib/shareEmbedEngine.ts'
+      ? content.replace(/^  return `<iframe src="\$\{src\}"[^\r\n]*><\/iframe>`$/m, '')
+      : content
+    for (const frame of iframeContent.matchAll(/<iframe\b[^>]*>/gi)) {
+      // The React preview uses a root-relative URL generated for the local embed route.
+      const localPreview = rel === 'src/components/ShareEmbedModal.tsx'
+        && /^<iframe\s+src=\{embedPreviewPath\}/.test(frame[0])
+        && content.includes('const embedPreviewPath = previewUrl.pathname + previewUrl.search')
+        && content.includes('new URL(buildEmbedUrl(window.location.origin,')
+      if (!localPreview) violations.push({ file: rel, type: 'external-iframe' })
+    }
     for (const { type, re } of patterns) {
       if (re.test(content)) {
         violations.push({ file: rel, type })

@@ -480,7 +480,13 @@ export default function App() {
       {route.module === 'recipes' ? (
         <header className="site-header">
           <a className="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
-          <div className="logo-block">
+          <div className="header-identity">
+            <div className="brand-crest" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6">
+                <path d="M12 2L20 6.5V12.5C20 17.2 16.5 20.6 12 22C7.5 20.6 4 17.2 4 12.5V6.5L12 2Z" />
+                <path d="M12 6.5L15.5 12L12 17.5L8.5 12L12 6.5Z" fill="currentColor" fillOpacity="0.22" />
+              </svg>
+            </div>
             <div className="brand">LINEAGE II <span>/ KAOS</span></div>
             <div className="header-title">
               <h1>KAOS Atlas</h1>

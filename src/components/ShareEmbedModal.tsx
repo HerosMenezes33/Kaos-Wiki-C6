@@ -508,7 +508,8 @@ export function ShareEmbedModal({ open, context, onClose, initialTab = 'link' }:
     origin,
   )
   const gradeHex = `#${resolveGradeColorInt(context.grade).toString(16).padStart(6, '0')}`
-  const embedPreviewUrl = buildEmbedUrl(origin, { ...embedCfg, shareId: snapshot?.shareId })
+  const previewUrl = new URL(buildEmbedUrl(window.location.origin, { ...embedCfg, shareId: snapshot?.shareId }))
+  const embedPreviewPath = previewUrl.pathname + previewUrl.search
   const embedCode = buildEmbedIframeSnippet(origin, { ...embedCfg, shareId: snapshot?.shareId })
 
   const copyText = async (text: string, msg: string) => {
@@ -959,7 +960,7 @@ export function ShareEmbedModal({ open, context, onClose, initialTab = 'link' }:
 
             <div className="kaos-embed-live-preview" style={{ marginTop: 10 }}>
               <iframe
-                src={embedPreviewUrl}
+                src={embedPreviewPath}
                 title={context.title}
                 style={{ width: '100%', height: Math.min(280, embedCfg.height), border: 0, borderRadius: 10 }}
               />

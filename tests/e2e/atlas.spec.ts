@@ -8,7 +8,7 @@ test('rastreador, filtros e persistência funcionam no build de produção', asy
   page.on('request', (request) => {
     if (new URL(request.url()).origin !== appOrigin) externalRequests.push(request.url())
   })
-  await page.goto('/side')
+  await page.goto('/side', { waitUntil: 'domcontentloaded' })
   await expect(page.getByRole('heading', { name: 'KAOS Atlas' })).toBeVisible()
   await expect(page.getByRole('checkbox')).toHaveCount(43)
   await expect(page.getByRole('progressbar', { name: 'Progresso da coleção' })).toHaveAttribute('aria-valuenow', '0')
@@ -30,7 +30,7 @@ test('rastreador, filtros e persistência funcionam no build de produção', asy
   await expect(page.getByText('P.Atk', { exact: true })).toHaveCount(0)
   await expect(page.getByText('M.Atk', { exact: true })).toHaveCount(0)
   await page.getByRole('checkbox', { name: 'Marcar Mithril Alloy' }).check()
-  await page.reload()
+  await page.reload({ waitUntil: 'domcontentloaded' })
   await expect(page.getByRole('checkbox', { name: 'Marcar Mithril Alloy' })).toBeChecked()
   expect(externalRequests).toEqual([])
 })
@@ -73,7 +73,8 @@ test('todas as imagens de monstros carregam localmente', async ({ page }) => {
 test('dashboard exibe os 43 recipes sem rolagem em 1920x1080 em /side', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== 'chromium', 'Medição de referência executada no Chromium desktop')
   await page.setViewportSize({ width: 1920, height: 1080 })
-  await page.goto('/side')
+  await page.goto('/side', { waitUntil: 'domcontentloaded' })
+  await expect(page.getByRole('checkbox')).toHaveCount(43)
   const metrics = await page.evaluate(() => {
     const checkboxes = [...document.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')]
     const map = document.querySelector<HTMLElement>('.atlas-view')?.getBoundingClientRect()
