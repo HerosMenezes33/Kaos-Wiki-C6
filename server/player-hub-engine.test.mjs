@@ -231,6 +231,84 @@ test('Player Hub 2.0: persistência completa, isolamento rigoroso entre 2 usuár
     assert.equal(stateA2.json.quests.length, 1)
     assert.equal(stateA2.json.favorites.length, 1)
     assert.equal(stateA2.json.clans[0].members.length, 2)
+
+    // A notification failure must leave neither a character nor a changed profile.
+    db.exec(`CREATE TRIGGER reject_test_notification BEFORE INSERT ON kaos_player_notifications
+      WHEN NEW.title LIKE '%RollbackProbe%' BEGIN SELECT RAISE(ABORT, 'test notification failure'); END;`)
+    const partial = await api('/api/v1/player-hub/characters', {
+      method: 'POST', cookie: cookieA, body: { name: 'RollbackProbe' },
+    })
+    assert.equal(partial.status, 500)
+    const afterRollback = await api('/api/v1/player-hub/state', { cookie: cookieA })
+    assert.deepEqual(afterRollback.json.characters, stateA2.json.characters)
+    assert.equal(afterRollback.json.profile.activeCharacterId, charId)
+
+    const characterRoute = `/api/v1/player-hub/characters/${charId}`
+    const edits = await Promise.all([
+      api(characterRoute, { method: 'PATCH', cookie: cookieA, body: { equipment: { currentEnchant: 7 } } }),
+      api(characterRoute, { method: 'PATCH', cookie: cookieA, body: { level: 79 } }),
+    ])
+    assert.deepEqual(edits.map(({ status }) => status), [200, 200])
+    const afterEdits = await api('/api/v1/player-hub/state', { cookie: cookieA })
+    assert.equal(afterEdits.json.characters[0].level, 79)
+    assert.equal(afterEdits.json.characters[0].equipment.currentEnchant, 7)
+
+    for (const [route, fields] of [
+      ['active-character', {}],
+      ['quests', { questSlug: 'fixture-quest' }],
+      ['goals', { title: 'Fixture goal' }],
+      ['craft-projects', { recipeKey: 'cokes' }],
+    ]) {
+      const result = await api(`/api/v1/player-hub/${route}`, {
+        method: route === 'active-character' ? 'PUT' : 'POST', cookie: cookieB,
+        body: { characterId: charId, ...fields },
+      })
+      assert.equal(result.status, 404)
+    }
+
+    const repeated = await api('/api/v1/player-hub/migrate-local', {
+      method: 'POST', cookie: cookieB, body: { confirmOwnership: true, inventory: { Coal: 80 } },
+    })
+    assert.equal(repeated.status, 200)
+    assert.equal(repeated.json.imported.inventory, 0)
+    assert.equal(repeated.json.state.inventory.Coal, 80)
+
+    const otherClan = await api('/api/v1/clans', {
+      method: 'POST', cookie: cookieB, body: { name: 'Second clan' },
+    })
+    assert.equal(otherClan.status, 201)
+    const otherParty = await api(`/api/v1/clans/${otherClan.json.clanId}/cps`, {
+      method: 'POST', cookie: cookieB, body: { name: 'Second party' },
+    })
+    assert.equal(otherParty.status, 201)
+    const crossClanInvite = await api(`/api/v1/clans/${clanId}/invites`, {
+      method: 'POST', cookie: cookieA, body: { cpId: otherParty.json.cpId },
+    })
+    assert.equal(crossClanInvite.status, 404)
+    const crossClanAssignment = await api(`/api/v1/clans/${clanId}/members/usr_beta`, {
+      method: 'PATCH', cookie: cookieA, body: { role: 'member', cpId: otherParty.json.cpId },
+    })
+    assert.equal(crossClanAssignment.status, 404)
+    assert.deepEqual(
+      { ...db.prepare('SELECT cp_id, role FROM kaos_clan_members WHERE clan_id = ? AND user_id = ?').get(clanId, 'usr_beta') },
+      { cp_id: cpId, role: 'cp_leader' },
+    )
+
+    const singleInvite = await api(`/api/v1/clans/${clanId}/invites`, {
+      method: 'POST', cookie: cookieA, body: { maxUses: 1 },
+    })
+    assert.equal(singleInvite.status, 201)
+    const attempts = await Promise.all([cookieA, cookieB].map((cookie) =>
+      api('/api/v1/clans/invites/accept', { method: 'POST', cookie, body: { code: singleInvite.json.code } })))
+    assert.deepEqual(attempts.map(({ status }) => status).sort(), [200, 404])
+    assert.equal(db.prepare('SELECT uses_count FROM kaos_clan_invites WHERE code = ?').get(singleInvite.json.code).uses_count, 1)
+
+    const removed = await api(characterRoute, { method: 'DELETE', cookie: cookieA })
+    assert.equal(removed.status, 200)
+    assert.equal(removed.json.state.profile.activeCharacterId, '')
+    assert.equal(removed.json.state.quests.length, 1)
+    assert.equal(db.prepare('SELECT active_character_id FROM kaos_player_profiles WHERE user_id = ?').get('usr_alpha').active_character_id, '')
+
   } finally {
     await new Promise((resolve) => server.close(resolve))
     db.close()

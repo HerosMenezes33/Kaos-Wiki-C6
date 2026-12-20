@@ -224,7 +224,8 @@ export function createKaosServer({ mode = 'public' } = {}) {
   adminDb.exec('PRAGMA foreign_keys = ON;')
   const handleAdminAndCommunity = createAdminRouter({ db: adminDb, rootDir: ROOT })
   const handleIdentity = createIdentityRouter({ db: adminDb, getLegacySession: (req) => verifySessionCookie(req) })
-  const handlePlayerHub = createPlayerHubHandler({ db: adminDb })
+  const playerHubDb = new DatabaseSync(DB_PATH)
+  const handlePlayerHub = createPlayerHubHandler({ db: playerHubDb })
   const verifyShareAdmin = (req) => {
     const legacy = verifySessionCookie(req)
     if (legacy && legacy.authenticated && legacy.role === 'admin') return legacy
@@ -423,7 +424,7 @@ export function createKaosServer({ mode = 'public' } = {}) {
     return sendJson(res, 404, { ok: false, error: 'Retrato de criatura indisponível.' })
   }
 
-  return http.createServer(async (req, res) => {
+  const server = http.createServer(async (req, res) => {
     const urlObj = new URL(req.url ?? '/', 'http://127.0.0.1')
     const pathname = urlObj.pathname
     const clientIp = req.socket.remoteAddress ?? 'local'
@@ -945,6 +946,8 @@ export function createKaosServer({ mode = 'public' } = {}) {
     }
     fs.createReadStream(filePath).pipe(res)
   })
+  server.once('close', () => playerHubDb.close())
+  return server
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

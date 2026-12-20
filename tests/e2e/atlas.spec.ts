@@ -8,7 +8,7 @@ test('rastreador, filtros e persistência funcionam no build de produção', asy
   page.on('request', (request) => {
     if (new URL(request.url()).origin !== appOrigin) externalRequests.push(request.url())
   })
-  await page.goto('/')
+  await page.goto('/side')
   await expect(page.getByRole('heading', { name: 'KAOS Atlas' })).toBeVisible()
   await expect(page.getByRole('checkbox')).toHaveCount(43)
   await expect(page.getByRole('progressbar', { name: 'Progresso da coleção' })).toHaveAttribute('aria-valuenow', '0')
@@ -46,7 +46,7 @@ test('mapa e recursos locais carregam', async ({ page }) => {
   page.on('response', (response) => {
     if (response.status() >= 400) failures.push(`${response.status()} ${response.url()}`)
   })
-  await page.goto('/')
+  await page.goto('/side')
   await expect(page.getByAltText('Mapa mundial de Aden')).toBeVisible()
   await expect(page.getByAltText('Pontos de spawn de Rakeclaw Imp Hunter')).toBeVisible()
   const monster = page.getByAltText('Rakeclaw Imp Hunter', { exact: true })
@@ -70,33 +70,31 @@ test('todas as imagens de monstros carregam localmente', async ({ page }) => {
   expect(failures).toEqual([])
 })
 
-test('dashboard exibe os 43 recipes sem rolagem em 1920x1080 nas rotas / e /side', async ({ page }, testInfo) => {
+test('dashboard exibe os 43 recipes sem rolagem em 1920x1080 em /side', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== 'chromium', 'Medição de referência executada no Chromium desktop')
   await page.setViewportSize({ width: 1920, height: 1080 })
-  for (const routePath of ['/', '/side']) {
-    await page.goto(routePath)
-    const metrics = await page.evaluate(() => {
-      const checkboxes = [...document.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')]
-      const map = document.querySelector<HTMLElement>('.atlas-view')?.getBoundingClientRect()
-      return {
-        count: checkboxes.length,
-        allVisible: checkboxes.every((checkbox) => {
-          const rect = checkbox.getBoundingClientRect()
-          return rect.top >= 0 && rect.bottom <= window.innerHeight && rect.left >= 0 && rect.right <= window.innerWidth
-        }),
-        scrollHeight: document.documentElement.scrollHeight,
-        scrollWidth: document.documentElement.scrollWidth,
-        mapBottom: map?.bottom ?? 0,
-        mapRatio: map ? map.width / map.height : 0,
-      }
-    })
-    expect(metrics.count).toBe(43)
-    expect(metrics.allVisible).toBe(true)
-    expect(metrics.scrollHeight).toBeLessThanOrEqual(1080)
-    expect(metrics.scrollWidth).toBeLessThanOrEqual(1920)
-    expect(metrics.mapBottom).toBeLessThanOrEqual(1080)
-    expect(metrics.mapRatio).toBeCloseTo(692 / 1000, 2)
-  }
+  await page.goto('/side')
+  const metrics = await page.evaluate(() => {
+    const checkboxes = [...document.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')]
+    const map = document.querySelector<HTMLElement>('.atlas-view')?.getBoundingClientRect()
+    return {
+      count: checkboxes.length,
+      allVisible: checkboxes.every((checkbox) => {
+        const rect = checkbox.getBoundingClientRect()
+        return rect.top >= 0 && rect.bottom <= window.innerHeight && rect.left >= 0 && rect.right <= window.innerWidth
+      }),
+      scrollHeight: document.documentElement.scrollHeight,
+      scrollWidth: document.documentElement.scrollWidth,
+      mapBottom: map?.bottom ?? 0,
+      mapRatio: map ? map.width / map.height : 0,
+    }
+  })
+  expect(metrics.count).toBe(43)
+  expect(metrics.allVisible).toBe(true)
+  expect(metrics.scrollHeight).toBeLessThanOrEqual(1080)
+  expect(metrics.scrollWidth).toBeLessThanOrEqual(1920)
+  expect(metrics.mapBottom).toBeLessThanOrEqual(1080)
+  expect(metrics.mapRatio).toBeCloseTo(692 / 1000, 2)
 })
 
 test('portal (/portal), 4 idiomas, Craft Workshop (/workshop), Simulador (/simulator), Sets (/sets) e Companion funcionam sem erros de acessibilidade', async ({ page }) => {
@@ -508,7 +506,7 @@ test('KAOS Interlude C6 Quests Jogáveis (341 oficiais): 5 famílias, #350 refer
 })
 
 test('regressão visual do recipe tracker', async ({ page }) => {
-  await page.goto('/', { waitUntil: 'networkidle' })
+  await page.goto('/side', { waitUntil: 'networkidle' })
   await expect(page.getByLabel('Nível de zoom')).toHaveText('100%')
   await expect
     .poll(
