@@ -19,13 +19,15 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 
 // Safe local-only env loading (.env.local / .env are git-ignored; never overwrites explicit process.env)
-for (const envFile of ['.env.local', '.env']) {
-  const envPath = path.join(ROOT, envFile)
-  if (fs.existsSync(envPath) && typeof process.loadEnvFile === 'function') {
-    try {
-      process.loadEnvFile(envPath)
-    } catch {
-      // Ignore malformed/unreadable optional local env file
+if (process.env.KAOS_LOAD_ENV_FILES !== '0') {
+  for (const envFile of ['.env.local', '.env']) {
+    const envPath = path.join(ROOT, envFile)
+    if (fs.existsSync(envPath) && typeof process.loadEnvFile === 'function') {
+      try {
+        process.loadEnvFile(envPath)
+      } catch {
+        // Ignore malformed/unreadable optional local env file
+      }
     }
   }
 }

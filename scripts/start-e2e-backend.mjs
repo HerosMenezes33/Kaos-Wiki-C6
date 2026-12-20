@@ -15,6 +15,8 @@ try {
       delete process.env[key]
     }
   }
+  process.env.KAOS_LOAD_ENV_FILES = '0'
+  process.env.KAOS_HOSTING_PROFILE = 'playwright'
   process.env.KAOS_DB_PATH = database
   const { createKaosServer } = await import('../server/kaos-server.mjs')
   const server = createKaosServer()
