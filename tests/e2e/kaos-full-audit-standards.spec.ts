@@ -15,6 +15,7 @@ test.describe('KAOS Full Audit & Permanent Standards (Sections 02, 03, 04, 05, 0
     // Switch to EN-US via header flag button (order in menu de idiomas)
     await selectLocale(page, 'en-US')
     await expect(page.locator('html')).toHaveAttribute('lang', 'en-US')
+    await expect(page.locator('.kaos-ed-main')).toHaveAttribute('data-article-locale', 'en')
     const enText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(enText)).toBe(false)
 
@@ -24,12 +25,14 @@ test.describe('KAOS Full Audit & Permanent Standards (Sections 02, 03, 04, 05, 0
     // Switch to RU-RU and confirm authentic Russian content loads
     await selectLocale(page, 'ru-RU')
     await expect(page.locator('html')).toHaveAttribute('lang', 'ru-RU')
+    await expect(page.locator('.kaos-ed-main')).toHaveAttribute('data-article-locale', 'ru')
     const ruText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(ruText)).toBe(true)
 
     // Switch to ES-ES and confirm 0 Cyrillic bleed
     await selectLocale(page, 'es-ES')
     await expect(page.locator('html')).toHaveAttribute('lang', 'es-ES')
+    await expect(page.locator('.kaos-ed-main')).toHaveAttribute('data-article-locale', 'es')
     const esText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(esText)).toBe(false)
 

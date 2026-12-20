@@ -48,6 +48,7 @@ export function AtlasHeroHeader({ moduleId, onNavigate }: AtlasHeroHeaderProps) 
         ariaLabel={cfg.title}
         eyebrow={cfg.eyebrow}
         title={cfg.title}
+        titleAs={moduleId === "craft" || moduleId === "graph" ? "h1" : "h2"}
         description={cfg.description}
         searchPlaceholder={cfg.searchPlaceholder}
         searchInputId="module-hero-search-input"

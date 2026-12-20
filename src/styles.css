@@ -2570,7 +2570,7 @@
     gap: 8px;
   }
 
-  .l2-window-box h3 {
+  .l2-window-box :is(h2, h3) {
     margin: 0;
     font-family: var(--font-display);
     font-size: 15px;
@@ -2698,7 +2698,7 @@
     background: linear-gradient(120deg, rgba(16, 25, 38, 0.96), rgba(11, 16, 24, 0.96));
   }
 
-  .companion-banner h2 {
+  .companion-banner :is(h1, h2) {
     margin: 3px 0 6px;
     font-family: var(--font-display);
     font-size: 20px;

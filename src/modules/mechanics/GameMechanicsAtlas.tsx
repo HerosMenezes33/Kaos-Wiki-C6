@@ -453,23 +453,22 @@ export function GameMechanicsAtlas({ selectedSlug, onNavigate }: GameMechanicsAt
   const { locale } = useI18n()
   const lang = resolveShortLang(locale)
   const ui = MECH_UI_COPY[lang]
-  const [richBySlug, setRichBySlug] = useState<Record<string, RichArticleRecord>>(
-    () => richLocaleCache[lang] ?? richEditorialBySlugDefault,
-  )
+  const [loadedArticles, setLoadedArticles] = useState<{
+    lang: ShortLang
+    bySlug: Record<string, RichArticleRecord>
+  } | null>(null)
+  const localizedArticles = loadedArticles?.lang === lang ? loadedArticles.bySlug : richLocaleCache[lang]
+  const richBySlug = localizedArticles ?? richEditorialBySlugDefault
 
   useEffect(() => {
-    const cached = richLocaleCache[lang]
-    if (cached) {
-      setRichBySlug(cached)
-      return
-    }
+    if (richLocaleCache[lang]) return
     let active = true
     fetch(`/data/mechanics-i18n-${lang}.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((payload: { bySlug?: Record<string, RichArticleRecord> } | null) => {
         if (active && payload?.bySlug) {
           richLocaleCache[lang] = payload.bySlug
-          setRichBySlug(payload.bySlug)
+          setLoadedArticles({ lang, bySlug: payload.bySlug })
         }
       })
       .catch(() => {
@@ -776,7 +775,7 @@ export function GameMechanicsAtlas({ selectedSlug, onNavigate }: GameMechanicsAt
           </div>
 
           <div className="kaos-ed-reader">
-            <article className="kaos-ed-main">
+            <article className="kaos-ed-main" data-article-locale={localizedArticles ? lang : "pt"}>
               {/* Capa & Intro Box (g-intro) */}
               <header className="kaos-ed-article-hero">
                 <img

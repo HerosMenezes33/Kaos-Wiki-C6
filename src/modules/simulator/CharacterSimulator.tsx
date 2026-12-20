@@ -285,7 +285,7 @@ export function CharacterSimulator() {
         <div className="window-head-row">
           <div>
             <span className="eyebrow">{result.profileName} · ENGINE {result.engineVersion}</span>
-            <h3>{title}</h3>
+            <h2>{title}</h2>
           </div>
           <span className="hit-kind" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
             <RaceIcon race={template.raceLabel} size={18} showLabel={false} />
@@ -550,7 +550,7 @@ export function CharacterSimulator() {
       <section className="companion-banner">
         <div>
           <span className="eyebrow">KAOS FORMULA ENGINE ({resA.engineVersion}) · SIMULADOR DE PERSONAGEM &amp; COMBATE C6</span>
-          <h2>{t('simulator.title')}</h2>
+          <h1>{t('simulator.title')}</h1>
           <p>{t('simulator.subtitle')}</p>
         </div>
         <div className="discord-auth-box">
@@ -633,7 +633,7 @@ export function CharacterSimulator() {
             <div className="window-head-row">
               <div>
                 <span className="eyebrow">RASTREABILIDADE DOS CÁLCULOS · FORMULA DISCOVERY</span>
-                <h3>Composição Passo a Passo dos Atributos</h3>
+                <h2>Composição Passo a Passo dos Atributos</h2>
               </div>
               <button type="button" className="pill" onClick={() => setShowBreakdown((v) => !v)}>
                 {showBreakdown ? 'Recolher' : 'Expandir'}
@@ -670,7 +670,7 @@ export function CharacterSimulator() {
       {tab === 'compare' && (
         <>
           <section className="l2-window-box" style={{ marginBottom: 12 }}>
-            <h3>Delta Comparativo (Configuração A → Configuração B)</h3>
+            <h2>Delta Comparativo (Configuração A → Configuração B)</h2>
             <dl className="meta-grid" style={{ gridTemplateColumns: 'repeat(6, 1fr)' }}>
               {[
                 { label: 'HP', a: resA.stats.hp, b: resB.stats.hp },
@@ -704,7 +704,7 @@ export function CharacterSimulator() {
         <div className="companion-grid">
           <section className="l2-window-box">
             <span className="eyebrow">SIMULADOR DE COMBATE PROGRESSIVO · INTERLUDE C6</span>
-            <h3>Configuração de Combate (Atacante: {buildA.name})</h3>
+            <h2>Configuração de Combate (Atacante: {buildA.name})</h2>
 
             <div className="form-grid-2">
               <label className="kaos-field">
@@ -769,7 +769,7 @@ export function CharacterSimulator() {
             <div className="window-head-row">
               <div>
                 <span className="eyebrow">RESULTADO DETERMINÍSTICO · {combatResult.formulaId}</span>
-                <h3>Projeção de Dano & Consumo de Recursos</h3>
+                <h2>Projeção de Dano & Consumo de Recursos</h2>
               </div>
               <span className="hit-kind">{combatResult.status}</span>
             </div>
@@ -798,7 +798,7 @@ export function CharacterSimulator() {
           <div className="window-head-row" style={{ flexWrap: 'wrap', gap: 10 }}>
             <div>
               <span className="eyebrow">L2T-014 · CHARACTER 3D VIEWER · 14 RIGS INTERLUDE C6 OFFLINE</span>
-              <h3>Inspeção 3D de Personagem &amp; Equipamento</h3>
+              <h2>Inspeção 3D de Personagem &amp; Equipamento</h2>
             </div>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
               <label className="kaos-field" style={{ minWidth: 190 }}>

@@ -25,6 +25,7 @@ export interface GlobalContextualHeroHeaderProps {
   ariaLabel: string
   eyebrow: string
   title: string
+  titleAs?: 'h1' | 'h2'
   description: string
   searchPlaceholder: string
   searchInputId: string
@@ -64,6 +65,7 @@ export function GlobalContextualHeroHeader({
   ariaLabel,
   eyebrow,
   title,
+  titleAs: Title = 'h2',
   description,
   searchPlaceholder,
   searchInputId,
@@ -235,7 +237,7 @@ export function GlobalContextualHeroHeader({
       <div className={rightPanelSlot ? 'kaos-hero-split' : ''}>
         <div className="portal-hero-content">
           <span className="kaos-badge">{eyebrow}</span>
-          <h2 className="portal-hero-title">{title}</h2>
+          <Title className="portal-hero-title">{title}</Title>
           <p className="portal-hero-subtitle">{description}</p>
 
           <div className="portal-search-anchor" ref={searchAnchorRef}>

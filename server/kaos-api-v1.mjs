@@ -10,7 +10,6 @@ import { dispatchEncyclopediaApi } from './encyclopedia-api.mjs'
 
 const LOCAL_DB_PATH = path.resolve('database', 'kaos-atlas.sqlite')
 const PUBLIC_DB_PATH = path.resolve('database', 'kaos-public-c6.sqlite')
-const DB_PATH = fs.existsSync(LOCAL_DB_PATH) ? LOCAL_DB_PATH : PUBLIC_DB_PATH
 const REPORTS_DIR = path.resolve('data-engine', 'reports')
 const RECONCILED_QUESTS_PATH = path.resolve('src', 'data', 'quests-reconciled.json')
 
@@ -352,10 +351,26 @@ function getReconciledQuests() {
 }
 
 function getDb() {
-  if (!cachedDb && fs.existsSync(DB_PATH)) {
-    cachedDb = new DatabaseSync(DB_PATH, { readOnly: true })
+  if (cachedDb) return cachedDb
+  for (const file of [LOCAL_DB_PATH, PUBLIC_DB_PATH]) {
+    if (!fs.existsSync(file)) continue
+    let candidate
+    try {
+      candidate = new DatabaseSync(file, { readOnly: true })
+      const tables = candidate.prepare(
+        `SELECT COUNT(*) AS count FROM sqlite_schema WHERE type = 'table'
+         AND name IN ('l2_items', 'l2_npcs', 'l2_drops', 'l2_spawns', 'l2_armor_sets')`,
+      ).get()
+      if (tables.count === 5) {
+        cachedDb = candidate
+        return cachedDb
+      }
+    } catch {
+      // A missing or unreadable local catalog must not prevent serving the public catalog.
+    }
+    candidate?.close()
   }
-  return cachedDb
+  return null
 }
 
 function clampInt(raw, def, min, max) {

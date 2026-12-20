@@ -12,6 +12,7 @@ export interface ServersPortalCopy {
   clear: string
   retry: string
   tabsAria: string
+  quickLinksAria: string
   tabs: Record<ServersPortalTab, string>
   statsServers: string
   statsLaunches: string
@@ -130,6 +131,7 @@ export const SERVERS_PORTAL_COPY: Record<ShortLang, ServersPortalCopy> = {
     clear: 'Limpar',
     retry: 'Tentar novamente',
     tabsAria: 'Navegação do Portal de Servidores e Clãs',
+    quickLinksAria: 'Referências rápidas de Servidores e Clãs',
     tabs: {
       all: 'Todos',
       servers: 'Servidores',
@@ -259,6 +261,7 @@ export const SERVERS_PORTAL_COPY: Record<ShortLang, ServersPortalCopy> = {
     clear: 'Clear',
     retry: 'Retry',
     tabsAria: 'Servers and Clans Portal navigation',
+    quickLinksAria: 'Servers and clans quick links',
     tabs: {
       all: 'All',
       servers: 'Servers',
@@ -384,6 +387,7 @@ export const SERVERS_PORTAL_COPY: Record<ShortLang, ServersPortalCopy> = {
     clear: 'Сброс',
     retry: 'Повторить',
     tabsAria: 'Навигация портала серверов и кланов',
+    quickLinksAria: 'Быстрые ссылки серверов и кланов',
     tabs: {
       all: 'Все',
       servers: 'Серверы',
@@ -509,6 +513,7 @@ export const SERVERS_PORTAL_COPY: Record<ShortLang, ServersPortalCopy> = {
     clear: 'Limpiar',
     retry: 'Reintentar',
     tabsAria: 'Navegación del Portal de Servidores y Clanes',
+    quickLinksAria: 'Enlaces rápidos de servidores y clanes',
     tabs: {
       all: 'Todos',
       servers: 'Servidores',

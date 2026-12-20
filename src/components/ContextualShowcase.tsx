@@ -45,6 +45,7 @@ export interface ContextualShowcaseProps {
   items: ContextualShowcaseItem[]
   onNavigate: (to: string) => void
   heading?: Record<ShortLang, string> | string
+  titleAs?: 'h2' | 'h3'
   ariaLabel?: string
   autoRotateMs?: number
   className?: string
@@ -134,6 +135,7 @@ export function ContextualShowcase({
   items,
   onNavigate,
   heading = DEFAULT_HEADING,
+  titleAs: Title = 'h3',
   ariaLabel,
   autoRotateMs = 12000,
   className = '',
@@ -344,7 +346,7 @@ export function ContextualShowcase({
               {active.npcLabel && <span className="kaos-cxs-npc">{active.npcLabel}</span>}
             </div>
 
-            <h3 className="kaos-cxs-title">{titleText}</h3>
+            <Title className="kaos-cxs-title">{titleText}</Title>
             <p className="kaos-cxs-desc">{descText}</p>
 
             {active.resources && active.resources.length > 0 && (

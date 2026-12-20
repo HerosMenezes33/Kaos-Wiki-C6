@@ -596,6 +596,7 @@ export function ServersDirectory({ selectedSlug, onNavigate }: ServersDirectoryP
   return (
     <div className="kaos-sp-page" id="catalogo" data-testid="supporters-page">
       <GlobalContextualHeroHeader
+        titleAs="h1"
         ariaLabel={copy.title}
         eyebrow={copy.eyebrow}
         title={copy.title}
@@ -614,7 +615,7 @@ export function ServersDirectory({ selectedSlug, onNavigate }: ServersDirectoryP
           { label: copy.tabs.clans, href: '#hall-of-clans' },
           { label: copy.tabs.partnerships, href: '#seja-apoiador' },
         ]}
-        quickLinksAriaLabel={copy.tabsAria}
+        quickLinksAriaLabel={copy.quickLinksAria}
         onNavigate={(to) => {
           if (to === '#servidores-parceiros') setActiveTab('servers')
           else if (to === '#calendario-inauguracoes') setActiveTab('launches')
@@ -630,6 +631,7 @@ export function ServersDirectory({ selectedSlug, onNavigate }: ServersDirectoryP
             items={SERVER_PORTAL_SHOWCASE_ITEMS}
             onNavigate={go}
             heading={copy.showcaseHeading}
+            titleAs="h2"
             autoRotateMs={12000}
             testId="servers-hero-showcase"
           />

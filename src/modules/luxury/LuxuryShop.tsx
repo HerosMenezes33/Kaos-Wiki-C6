@@ -706,7 +706,7 @@ export function LuxuryShop({ onNavigate }: LuxuryShopProps) {
         <KaosContentSection>
           <section className="kaos-luxury-calc-shell" aria-label={copy.calcEyebrow} data-testid="luxury-crystal-calculator">
         <div className="kaos-luxury-calc-topbar">
-          <span className="eyebrow">{copy.calcEyebrow}</span>
+          <h2 className="eyebrow kaos-luxury-calc-title">{copy.calcEyebrow}</h2>
           <div className="kaos-luxury-calc-actions">
             <button type="button" className="pill" onClick={() => setMapOpen(true)}>
               {copy.openMapBtn}

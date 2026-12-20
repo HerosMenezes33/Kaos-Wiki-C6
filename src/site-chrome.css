@@ -6079,6 +6079,12 @@ html[data-theme='light'] .kaos-auth-hierarchy p {
   margin-bottom: 10px;
 }
 
+.kaos-luxury-calc-title {
+  margin: 0;
+  font-family: inherit;
+  line-height: inherit;
+}
+
 .kaos-luxury-calc-actions {
   display: inline-flex;
   align-items: center;
@@ -7464,7 +7470,7 @@ html[data-theme='light'] .kaos-ed-fold-badge {
   color: #34506e;
 }
 
-html[data-theme='light'] .l2-window-box h3,
+html[data-theme='light'] .l2-window-box :is(h2, h3),
 html[data-theme='light'] .kaos-luxury-detail-head h3 {
   color: #102033;
 }
@@ -9390,6 +9396,10 @@ html[data-theme='light'] .kaos-fpb-search-input {
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
+}
+html[data-theme='light'] .kaos-enc-page .kaos-fpb-right > .pill {
+  background: #eef3f9;
+  color: #16293d;
 }
 .kaos-fpb-secondary {
   display: flex;

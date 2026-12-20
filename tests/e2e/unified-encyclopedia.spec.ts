@@ -76,7 +76,8 @@ test.describe('KAOS Unified Encyclopedia — Interlude C6', () => {
     const darkAxe = await new AxeBuilder({ page }).include('.kaos-enc-page').analyze()
     expect(darkAxe.violations).toEqual([])
 
-    await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'))
+    await page.getByRole('banner').locator('button.kaos-theme-toggle').click()
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
     await expect.poll(async () => page.evaluate(() => getComputedStyle(document.querySelector('.kaos-enc-table-wrap')!).backgroundColor)).toBe('rgb(255, 255, 255)')
     const lightAxe = await new AxeBuilder({ page }).include('.kaos-enc-page').analyze()
     expect(lightAxe.violations).toEqual([])
