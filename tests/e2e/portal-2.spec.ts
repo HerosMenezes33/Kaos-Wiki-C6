@@ -21,7 +21,7 @@ test.describe('Portal oficial e navegação global', () => {
     await page.goto('/wiki')
     await expect(page).toHaveURL(/\/wiki$/)
     await expect(page.getByTestId('portal-v2-root')).toHaveCount(0)
-    await expect(page.locator('main')).toBeVisible()
+    await expect(page.getByTestId('portal-scenic-hero')).toBeVisible()
   })
 
   test('mantém um único dropdown e fecha por ESC, clique externo e seleção', async ({ page }) => {

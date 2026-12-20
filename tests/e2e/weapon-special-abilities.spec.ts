@@ -14,9 +14,9 @@ test.describe('KAOS — Weapon Special Abilities C6 & Item Relationship Engine',
     await page.goto('/portal')
     // P0.02: Weapon Special Abilities deve estar no menu Wiki e NÃO duplicado em Conhecimento
     await page.getByRole('banner').getByRole('button', { name: 'Conhecimento' }).click()
-    await expect(page.getByRole('menuitem', { name: /Weapon Special Abilities/ })).toHaveCount(0)
+    await expect(page.getByRole('menuitem', { name: /Special Abilities/ })).toHaveCount(0)
     await page.getByRole('banner').getByRole('button', { name: /Wiki/ }).click()
-    await page.getByRole('menuitem', { name: /Weapon Special Abilities/ }).click()
+    await page.getByRole('menuitem', { name: /Special Abilities/ }).click()
     await expect(page).toHaveURL(/\/special-abilities$/)
     await expect(page.getByRole('heading', { name: 'WEAPON SPECIAL ABILITIES' })).toBeVisible()
     await expect(page.getByText('161/161 armas')).toBeVisible()

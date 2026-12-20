@@ -1,7 +1,8 @@
+import { revealGlobalNavigation, selectLocale } from './navigation-helpers'
 import { expect, test } from '@playwright/test'
 
 test.describe('KAOS P0/P1 Visual & Navigation Standards (Interlude C6)', () => {
-  test('Portal: 12 capas L2Servera (.webp + aden-interlude.jpg) carregadas e menu Wiki com Weapon SA + Itens & Monstros — Enciclopédia C6 sem duplicação', async ({
+  test('Portal: 12 capas L2Servera (.webp + aden-interlude.jpg) carregadas e menu Wiki com Weapon SA + Enciclopédia C6 sem duplicação', async ({
     page,
   }) => {
     test.setTimeout(60_000)
@@ -10,7 +11,7 @@ test.describe('KAOS P0/P1 Visual & Navigation Standards (Interlude C6)', () => {
       if (msg.type() === 'error') consoleErrors.push(msg.text())
     })
 
-    await page.goto('/portal', { waitUntil: 'networkidle' })
+    await page.goto('/wiki', { waitUntil: 'networkidle' })
 
     // P0.01: 12 capas do Portal carregadas (11 .webp do L2Servera + 1 aden-interlude.jpg)
     const coverLocators = page.locator('.portal-cards-grid .portal-card-media img')
@@ -46,27 +47,29 @@ test.describe('KAOS P0/P1 Visual & Navigation Standards (Interlude C6)', () => {
     expect(webpCount).toBe(11)
     expect(mapCount).toBe(1)
 
-    // P0.02 + P0.03: Menu Wiki com Weapon Special Abilities e Itens & Monstros — Enciclopédia C6; zero duplicação em Conhecimento
+    // P0.02 + P0.03: Menu Wiki com Special Abilities e Enciclopédia C6; zero duplicação em Conhecimento
     const header = page.getByRole('banner')
+    await revealGlobalNavigation(page)
     await header.getByRole('button', { name: 'Conhecimento' }).click()
-    await expect(header.getByRole('menuitem', { name: /Weapon Special Abilities/ })).toHaveCount(0)
+    await expect(header.getByRole('menuitem', { name: /Special Abilities/ })).toHaveCount(0)
     await page.keyboard.press('Escape')
 
-    const wikiBtn = header.getByRole('button', { name: /Wiki/ })
+    const wikiBtn = header.getByRole('button', { name: /^(Wiki|Вики)$/ })
     await wikiBtn.click()
-    await expect(header.getByRole('menuitem', { name: /Itens & Monstros — Enciclopédia C6/ })).toBeVisible()
-    await expect(header.getByRole('menuitem', { name: /Weapon Special Abilities/ })).toBeVisible()
+    await expect(header.getByRole('menuitem', { name: /Enciclopédia C6/ })).toBeVisible()
+    await expect(header.getByRole('menuitem', { name: /Special Abilities/ })).toBeVisible()
     await page.keyboard.press('Escape')
 
     // Verifica nomenclatura da Enciclopédia nos 4 idiomas no menu Wiki
     const langCases: Array<{ btn: string; expected: RegExp }> = [
-      { btn: 'English (UK)', expected: /Items & Monsters — Encyclopedia C6/ },
-      { btn: 'Русский (Россия)', expected: /Предметы и Монстры — Энциклопедия C6/ },
-      { btn: 'Español (España)', expected: /Objetos y Monstruos — Enciclopedia C6/ },
-      { btn: 'Português (Brasil)', expected: /Itens & Monstros — Enciclopédia C6/ },
+      { btn: 'English (UK)', expected: /C6 Encyclopedia/ },
+      { btn: 'Русский (Россия)', expected: /Энциклопедия C6/ },
+      { btn: 'Español (España)', expected: /Enciclopedia C6/ },
+      { btn: 'Português (Brasil)', expected: /Enciclopédia C6/ },
     ]
     for (const lc of langCases) {
-      await header.getByRole('button', { name: lc.btn }).click()
+      await selectLocale(page, lc.btn)
+      await revealGlobalNavigation(page)
       await wikiBtn.click()
       await expect(header.getByRole('menuitem', { name: lc.expected })).toBeVisible()
       await page.keyboard.press('Escape')
@@ -85,7 +88,7 @@ test.describe('KAOS P0/P1 Visual & Navigation Standards (Interlude C6)', () => {
     })
 
     await page.goto('/encyclopedia', { waitUntil: 'networkidle' })
-    await expect(page.getByRole('heading', { name: /Itens & Monstros — Enciclopédia C6/ })).toBeVisible()
+    await expect(page.getByRole('heading', { name: /Enciclopédia C6/ })).toBeVisible()
 
     // P0.04: 4 ícones semânticos de categoria carregados (sem cristal de crafting nem Adena)
     const catIcons = await page.locator('.kaos-enc-nav-row .kaos-sets-cat-icon img').evaluateAll((imgs) =>
@@ -131,7 +134,7 @@ test.describe('KAOS P0/P1 Visual & Navigation Standards (Interlude C6)', () => {
     // Troca entre PT / EN / RU / ES e Dark / Light sem erros
     const header = page.getByRole('banner')
     for (const langBtn of ['English (UK)', 'Русский (Россия)', 'Español (España)', 'Português (Brasil)']) {
-      await header.getByRole('button', { name: langBtn }).click()
+      await selectLocale(page, langBtn)
       await expect(page.locator('.kaos-enc-nav-row')).toHaveCount(4)
     }
 
@@ -168,7 +171,7 @@ test.describe('KAOS P0/P1 Visual & Navigation Standards (Interlude C6)', () => {
     const setsCrystalInGradePanel = await page.locator('.kaos-sets-grades-panel img[src*="etc_crystal_"]').count()
     expect(setsCrystalInGradePanel).toBe(0)
 
-    // P0.08 + P0.09: Weapon Special Abilities Grade panel usa GradeBadge + colunas Soul Crystal sem 4662 nem cristais de crafting
+    // P0.08 + P0.09: Special Abilities Grade panel usa GradeBadge + colunas Soul Crystal sem 4662 nem cristais de crafting
     await page.goto('/special-abilities', { waitUntil: 'networkidle' })
     const wsaGradeImgs = await page.locator('.kaos-sets-grades-panel .kaos-grade-badge img.kaos-grade-icon-img').evaluateAll((imgs) =>
       imgs.map((el) => {

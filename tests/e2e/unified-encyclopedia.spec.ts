@@ -13,10 +13,10 @@ test.describe('KAOS Unified Encyclopedia — Interlude C6', () => {
 
     // Exibição imediata de Armas + Special Abilities coloridas
     await expect(page.locator('.kaos-enc-table tbody tr').first()).toBeVisible({ timeout: 10_000 })
-    await page.locator('#kaos-enc-hero-search').fill('Draconic Bow')
+    await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('Draconic Bow')
     await expect(page.locator('.kaos-enc-table tbody tr').first()).toContainText('Draconic Bow')
     await expect(page.locator('.kaos-enc-sa-pill').first()).toBeVisible()
-    await page.locator('#kaos-enc-hero-search').fill('')
+    await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('')
 
     // Ordenação pelo cabeçalho da tabela + filtro por Grade A
     await page.getByRole('button', { name: /A-Grade/ }).click()

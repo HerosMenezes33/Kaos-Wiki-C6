@@ -6,16 +6,11 @@
  * 4 languages (pt-BR, en-US, ru-RU, es-ES), mobile viewport, Video Engine export, and 0 external requests.
  */
 import { expect, test } from '@playwright/test'
-import fs from 'node:fs'
-import path from 'node:path'
-
-const SHOT_DIR = path.resolve(process.cwd(), 'data-engine/reports/gps-visual-audit')
 
 test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
   test('1-15: /map GPS routing, animated curved polyline, playback controls, 7 modes, Terrain & 3D + zero hotlinks', async ({
     page,
-  }) => {
-    fs.mkdirSync(SHOT_DIR, { recursive: true })
+  }, testInfo) => {
     const externalRequests: string[] = []
     const consoleErrors: string[] = []
 
@@ -64,7 +59,7 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     await page.locator('.map-viewport').scrollIntoViewIfNeeded()
     await page.waitForTimeout(300)
     await expect(overlay).toBeVisible()
-    await page.screenshot({ path: path.join(SHOT_DIR, '01-map-2d-gps-giran-dion.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('01-map-2d-gps-giran-dion.png'), fullPage: false })
 
     // Test Talking Island -> Giran in Walk-Only (must honestly show unverified ocean warning!)
     await page.getByTestId('gps-origin-select').selectOption('hub-talking-island')
@@ -79,7 +74,7 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     // Open side-by-side mode comparison table
     await page.getByTestId('gps-compare-toggle').click()
     await expect(page.getByTestId('gps-mode-comparison')).toBeVisible({ timeout: 10000 })
-    await page.screenshot({ path: path.join(SHOT_DIR, '02-map-2d-gk-compare.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('02-map-2d-gk-compare.png'), fullPage: false })
 
     // Switch to Terrain C6 mode (156-tile int16 heightmap Canvas)
     await page.getByTestId('gps-compare-toggle').click() // collapse comparison so viewport is centered
@@ -89,7 +84,7 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     await page.getByTestId('gps-fit-route-btn').click()
     await page.locator('.map-viewport').scrollIntoViewIfNeeded()
     await page.waitForTimeout(300)
-    await page.screenshot({ path: path.join(SHOT_DIR, '03-map-terrain-156tiles.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('03-map-terrain-156tiles.png'), fullPage: false })
 
     // Switch to 3D Explorer mode (renders genuine WebGL 3D terrain OR honest fallback if headless has no WebGL)
     await page.getByTestId('map-view-mode-3d').click()
@@ -98,7 +93,7 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     await expect(explorer3d.or(fallback3d)).toBeVisible({ timeout: 15000 })
     await page.locator('.map-viewport').scrollIntoViewIfNeeded()
     await page.waitForTimeout(450)
-    await page.screenshot({ path: path.join(SHOT_DIR, '04-map-3d-explorer.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('04-map-3d-explorer.png'), fullPage: false })
 
     // Export Video Engine JSON button works without throwing
     await page.getByTestId('gps-export-video-btn').click()
@@ -109,8 +104,7 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
 
   test('16-22: Pilot Quest /quests/deliver-goods Sticky Contextual Map, GPS toggle, waypoint focus & checklist sync', async ({
     page,
-  }) => {
-    fs.mkdirSync(SHOT_DIR, { recursive: true })
+  }, testInfo) => {
     await page.goto('/quests/deliver-goods', { waitUntil: 'networkidle' })
 
     await expect(page.getByTestId('quest-detail-page')).toBeVisible()
@@ -136,7 +130,7 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     await expect(overlay).toBeVisible({ timeout: 15000 })
     await expect(ctxPanel.getByTestId('gps-animated-beacon')).toBeVisible()
     await page.waitForTimeout(350)
-    await page.screenshot({ path: path.join(SHOT_DIR, '05-quest-deliver-goods-gps.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('05-quest-deliver-goods-gps.png'), fullPage: false })
 
     // Check off Step 1 checkbox and confirm progress updates cleanly (1/5 = 20%) without breaking GPS
     const firstCheckbox = page.locator('#quest-step-1 input[type="checkbox"]').first()
@@ -150,13 +144,12 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     await ctxPanel.getByTestId('ctx-map-view-aden').click()
     await page.waitForTimeout(300)
     await ctxPanel.getByTestId('ctx-map-view-2d').click()
-    await page.screenshot({ path: path.join(SHOT_DIR, '06-quest-deliver-goods-2d-pins.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('06-quest-deliver-goods-2d-pins.png'), fullPage: false })
   })
 
   test('23-26: Teleport Planner contextual GPS modal, Light theme, 4 languages & Mobile layout', async ({
     page,
-  }) => {
-    fs.mkdirSync(SHOT_DIR, { recursive: true })
+  }, testInfo) => {
     // Contextual GPS modal inside Teleport Planner
     await page.goto('/craft/teleport', { waitUntil: 'networkidle' })
     await page.getByRole('button', { name: /Visualizar Destino no Mapa/i }).click()
@@ -172,13 +165,13 @@ test.describe('KAOS World & GPS Navigation Engine (E2E)', () => {
     await page.getByTestId('gps-origin-select').selectOption('hub-gludio')
     await page.getByTestId('gps-destination-select').selectOption('hub-aden')
     await expect(page.getByTestId('gps-route-overlay')).toBeVisible({ timeout: 15000 })
-    await page.screenshot({ path: path.join(SHOT_DIR, '07-map-light-theme-gps.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('07-map-light-theme-gps.png'), fullPage: false })
 
     // Mobile viewport check
     await page.setViewportSize({ width: 390, height: 844 })
     await page.waitForTimeout(250)
     await expect(page.getByTestId('kaos-interactive-map')).toBeVisible()
     await expect(page.getByTestId('gps-playback-bar')).toBeVisible()
-    await page.screenshot({ path: path.join(SHOT_DIR, '08-map-mobile-gps.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('08-map-mobile-gps.png'), fullPage: false })
   })
 })

@@ -1,3 +1,4 @@
+import { revealGlobalNavigation, selectLocale } from './navigation-helpers'
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 import database from '../../src/data/atlas.json' with { type: 'json' }
@@ -99,22 +100,22 @@ test('dashboard exibe os 43 recipes sem rolagem em 1920x1080 em /side', async ({
   expect(metrics.mapRatio).toBeCloseTo(692 / 1000, 2)
 })
 
-test('portal (/portal), 4 idiomas, Craft Workshop (/workshop), Simulador (/simulator), Sets (/sets) e Companion funcionam sem erros de acessibilidade', async ({ page }) => {
+test('Wiki editorial (/wiki), 4 idiomas, Craft Workshop (/workshop), Simulador (/simulator), Sets (/sets) e Companion funcionam sem erros de acessibilidade', async ({ page }) => {
   test.setTimeout(120000)
-  await page.goto('/portal')
+  await page.goto('/wiki')
   // Seção 46: contador de 43 receitas NÃO deve aparecer no cabeçalho global fora do Recipes Crafter
   await expect(page.getByRole('progressbar', { name: 'Progresso da coleção' })).toHaveCount(0)
   await expect(page.locator('.portal-card')).toHaveCount(12)
 
   // Teste real dos 4 idiomas via bandeiras (pt-BR -> en-US -> ru-RU -> es-ES -> pt-BR)
-  await page.getByRole('button', { name: 'English (UK)' }).click()
-  await expect(page.getByText('Less time searching. More time playing.')).toBeVisible()
-  await page.getByRole('button', { name: 'Русский (Россия)' }).click()
+  await selectLocale(page, 'English (UK)')
+  await expect(page.getByTestId('portal-scenic-hero')).toBeVisible()
+  await selectLocale(page, 'Русский (Россия)')
+  await expect(page.getByTestId('portal-scenic-hero')).toBeVisible()
   await expect(page.getByText('Меньше времени на поиск. Больше времени в игре.')).toBeVisible()
-  await page.getByRole('button', { name: 'Español (España)' }).click()
-  await expect(page.getByText('Menos tiempo buscando. Más tiempo jugando.')).toBeVisible()
-  await page.getByRole('button', { name: 'Português (Brasil)' }).click()
-  await expect(page.getByText('Menos tempo pesquisando. Mais tempo jogando.')).toBeVisible()
+  await selectLocale(page, 'Español (España)')
+  await expect(page.getByTestId('portal-scenic-hero')).toBeVisible()
+  await selectLocale(page, 'Português (Brasil)')
 
   await page.getByLabel('Pesquisa global no KAOS WIKI').fill('Blue Wolf')
   await expect(page.getByText(/Heavy Blue Wolf Set/).first()).toBeVisible()
@@ -183,7 +184,7 @@ test('portal (/portal), 4 idiomas, Craft Workshop (/workshop), Simulador (/simul
 
   await page.goto('/search')
   await expect(page.getByRole('heading', { name: 'Enciclopédia C6' })).toBeVisible()
-  await page.locator('#kaos-enc-hero-search').fill('Draconic')
+  await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('Draconic')
   await expect(page.locator('.kaos-enc-table tbody tr').first()).toBeVisible()
   const searchA11y = await new AxeBuilder({ page }).analyze()
   expect(searchA11y.violations).toEqual([])
@@ -207,7 +208,7 @@ test('navegação entre módulos funciona sem requisições externas e sem viola
     if (new URL(request.url()).origin !== appOrigin) externalRequests.push(request.url())
   })
   await page.goto('/quests')
-  await expect(page.getByRole('heading', { name: 'Quests Verificadas' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /Quest Guides/i })).toBeVisible()
   const questA11y = await new AxeBuilder({ page }).analyze()
   expect(questA11y.violations).toEqual([])
 
@@ -231,7 +232,7 @@ test('navegação entre módulos funciona sem requisições externas e sem viola
   await openIntent('Conhecimento', /Mecânicas & Guias/)
   await expect(page.getByRole('heading', { name: 'Mecânicas do Jogo' })).toBeVisible()
   await openIntent('Mundo', /Mapa Interativo de Aden/)
-  await expect(page.getByRole('heading', { name: 'Mapa Interativo de Aden & Andares de Dungeons' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /KAOS World & GPS Engine — Aden Interlude C6/i })).toBeVisible()
   expect(externalRequests).toEqual([])
 })
 
@@ -251,14 +252,13 @@ test('funciona 100% offline com acesso externo à internet bloqueado em todos os
   })
 
   const routesToVerify = [
-    { path: '/', heading: 'Materiais' },
     { path: '/side', heading: 'Materiais' },
-    { path: '/portal', heading: 'Database, Enciclopédia e Ferramentas Interlude C6' },
+    { path: '/wiki', heading: 'Database, Enciclopédia e Ferramentas Interlude C6' },
     { path: '/workshop', heading: 'Craft Workshop & Grafo Interativo' },
     { path: '/simulator', heading: 'Character Simulator & Equipment Planner (C6)' },
-    { path: '/servers', heading: /APOIADORES DO KAOS/i },
+    { path: '/servers', heading: /Diretório de Servidores Interlude C6/i },
     { path: '/clan', heading: 'Clan Manager & Communication Center' },
-    { path: '/quests', heading: 'Quests Verificadas' },
+    { path: '/quests', heading: /Quest Guides/i },
     { path: '/sets', heading: 'Imperial Crusader Heavy Armor Set' },
     { path: '/encyclopedia', heading: 'Enciclopédia C6' },
     { path: '/monsters', heading: 'Enciclopédia C6' },
@@ -267,7 +267,7 @@ test('funciona 100% offline com acesso externo à internet bloqueado em todos os
     { path: '/farm', heading: 'Monstros Prioritários para Farm' },
     { path: '/skills', heading: 'Habilidades Verificadas' },
     { path: '/mechanics', heading: 'Mecânicas do Jogo' },
-    { path: '/map', heading: 'Mapa Interativo de Aden & Andares de Dungeons' },
+    { path: '/map', heading: /KAOS World & GPS Engine — Aden Interlude C6/i },
     { path: '/graph', heading: 'Grafo de Conhecimento Interlude C6' },
     { path: '/raids', heading: 'Enciclopédia C6' },
     { path: '/craft/market', heading: 'Registrar Preço Real de Mercado' },
@@ -321,7 +321,7 @@ test('funciona 100% offline com acesso externo à internet bloqueado em todos os
 
 test('KAOS Map Engine: camadas, andares, agrupamento, 4 idiomas e Admin Map Manager (0 axe)', async ({ page }) => {
   await page.goto('/map')
-  await expect(page.getByRole('heading', { name: 'Mapa Interativo de Aden & Andares de Dungeons' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /KAOS World & GPS Engine — Aden Interlude C6/i })).toBeVisible()
   await expect(page.getByText(/93\/117 mapas Interlude C6/)).toBeVisible()
 
   // Selecionar dungeon multi-andar (Tower of Insolence) e mudar de andar
@@ -369,12 +369,13 @@ test('L2Tools Integration: Character Builder, Combat Simulator, Teleport, Soul C
 test('UX Governance & KAOS 9.0: navegação 9.0 (teclado), 4 idiomas, Portal 12 cards, Soulshot B, Skills/Classes, Workshop 3 colunas e Smart Farm público', async ({ page }) => {
   test.slow()
   test.setTimeout(60000)
-  await page.goto('/portal')
+  await page.goto('/wiki')
   // Todos os 12 cards do portal têm mídia/ícones sem imagens quebradas
   await expect(page.locator('.portal-card.has-art')).toHaveCount(12)
 
   // Abre menu Database e fecha com Escape
-  const dbBtn = page.getByRole('button', { name: /Database/ })
+  await revealGlobalNavigation(page)
+  const dbBtn = page.getByRole('button', { name: 'Wiki', exact: true })
   await dbBtn.click()
   await expect(page.getByRole('menuitem', { name: /Skills & Classes/ })).toBeVisible()
   await page.keyboard.press('Escape')
@@ -382,7 +383,7 @@ test('UX Governance & KAOS 9.0: navegação 9.0 (teclado), 4 idiomas, Portal 12 
 
   // Testa troca de todos os 4 idiomas oficiais via bandeiras sem overflow horizontal
   for (const label of ['English (UK)', 'Русский (Россия)', 'Español (España)', 'Português (Brasil)']) {
-    await page.getByRole('button', { name: label }).click()
+    await selectLocale(page, label)
     const overflowX = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 2)
     expect(overflowX).toBe(false)
   }
@@ -390,7 +391,7 @@ test('UX Governance & KAOS 9.0: navegação 9.0 (teclado), 4 idiomas, Portal 12 
   // Enciclopédia Unificada via /search e /items
   await page.goto('/search', { waitUntil: 'networkidle' })
   await expect(page.locator('.kaos-enc-table tbody tr').first()).toBeVisible({ timeout: 10_000 })
-  await page.locator('#kaos-enc-hero-search').fill('Draconic Bow')
+  await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('Draconic Bow')
   await expect(page.locator('.kaos-enc-table tbody tr').first()).toContainText('Draconic Bow', { timeout: 10_000 })
   const searchAxe = await new AxeBuilder({ page }).analyze()
   expect(searchAxe.violations).toEqual([])

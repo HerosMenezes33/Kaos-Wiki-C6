@@ -1,3 +1,4 @@
+import { selectLocale } from './navigation-helpers'
 import { expect, test } from '@playwright/test'
 
 test.describe('KAOS Full Audit & Permanent Standards (Sections 02, 03, 04, 05, 09)', () => {
@@ -11,10 +12,8 @@ test.describe('KAOS Full Audit & Permanent Standards (Sections 02, 03, 04, 05, 0
     const ptText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(ptText)).toBe(false)
 
-    // Switch to EN-US via header flag button (order in HeaderFlags: EN=0, PT=1, RU=2, ES=3)
-    const enBtn = page.locator('.kaos-flag-switcher button').nth(0)
-    await enBtn.click()
-    await page.waitForTimeout(350)
+    // Switch to EN-US via header flag button (order in menu de idiomas)
+    await selectLocale(page, 'en-US')
     await expect(page.locator('html')).toHaveAttribute('lang', 'en-US')
     const enText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(enText)).toBe(false)
@@ -23,23 +22,19 @@ test.describe('KAOS Full Audit & Permanent Standards (Sections 02, 03, 04, 05, 0
     await expect(page.locator('html')).toHaveAttribute('lang', 'en-US')
 
     // Switch to RU-RU and confirm authentic Russian content loads
-    const ruBtn = page.locator('.kaos-flag-switcher button').nth(2)
-    await ruBtn.click()
-    await page.waitForTimeout(450)
+    await selectLocale(page, 'ru-RU')
     await expect(page.locator('html')).toHaveAttribute('lang', 'ru-RU')
     const ruText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(ruText)).toBe(true)
 
     // Switch to ES-ES and confirm 0 Cyrillic bleed
-    const esBtn = page.locator('.kaos-flag-switcher button').nth(3)
-    await esBtn.click()
-    await page.waitForTimeout(450)
+    await selectLocale(page, 'es-ES')
     await expect(page.locator('html')).toHaveAttribute('lang', 'es-ES')
     const esText = await page.locator('.kaos-ed-main').innerText()
     expect(cyrRe.test(esText)).toBe(false)
 
     // Restore PT-BR cleanly
-    await page.locator('.kaos-flag-switcher button').nth(1).click()
+    await selectLocale(page, 'pt-BR')
     await page.waitForTimeout(250)
     await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR')
   })
@@ -88,7 +83,7 @@ test.describe('KAOS Full Audit & Permanent Standards (Sections 02, 03, 04, 05, 0
     await page.waitForTimeout(250)
 
     // Search "Draconic Bow" then switch to Armors -> search MUST clear and Armors MUST load Sealed items
-    const searchInput = page.locator('#kaos-enc-hero-search')
+    const searchInput = page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input')
     await searchInput.fill('Draconic Bow')
     await page.waitForTimeout(350)
     await expect(page.locator('.kaos-enc-table tbody tr').first()).toContainText('Draconic Bow')

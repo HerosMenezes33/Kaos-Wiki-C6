@@ -52,6 +52,7 @@ const CommandPalette = lazy(() => import('./components/CommandPalette').then((m)
 const KaosAuthModal = lazy(() => import('./components/KaosAuthModal').then((m) => ({ default: m.KaosAuthModal })))
 const CommunityFeedHub = lazy(() => import('./modules/community/CommunityFeedHub').then((m) => ({ default: m.CommunityFeedHub })))
 const UserProfileHub = lazy(() => import('./modules/profile/UserProfileHub').then((m) => ({ default: m.UserProfileHub })))
+const PortalHome = lazy(() => import('./modules/portal/PortalHome').then((module) => ({ default: module.PortalHome })))
 const PortalTwo = lazy(() => import('./modules/portal2/PortalTwo'))
 const PlayerHubV2 = lazy(() => import('./modules/companion/PlayerHubV2').then((m) => ({ default: m.PlayerHubV2 })))
 const CraftAtlas = lazy(() => import('./modules/craft/CraftAtlas').then((m) => ({ default: m.CraftAtlas })))
@@ -350,7 +351,7 @@ export default function App() {
   }, [route.module, route.slug])
 
   useEffect(() => {
-    if (route.pathname === '/portal' || route.pathname === '/portal-2' || route.pathname === '/wiki') {
+    if (route.pathname === '/portal' || route.pathname === '/portal-2') {
       navigate('/', { replace: true })
     }
   }, [navigate, route.pathname])
@@ -590,7 +591,8 @@ export default function App() {
             </div>
           }
         >
-        {(route.module === 'portal' || route.module === 'wiki') && (
+        {route.module === 'wiki' && <PortalHome onNavigate={navigate} />}
+        {route.module === 'portal' && (
           <PortalTwo onNavigate={navigate} query={headerSearchQuery} setQuery={setHeaderSearchQuery}
             hits={headerSearchHits} loading={headerSearchLoading} />
         )}

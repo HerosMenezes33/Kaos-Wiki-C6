@@ -1,14 +1,9 @@
 import { expect, test } from '@playwright/test'
-import fs from 'node:fs'
-import path from 'node:path'
-
-const SHOT_DIR = path.resolve(process.cwd(), 'data-engine/reports/class-reqs-audit')
 
 test.describe('Class Detail — 3-Column Compact Layout (Info | Profession Requirements | Strategic Profile C6)', () => {
   test('Gladiator (#2), Warrior (#1), Duelist (#88), Human Fighter (#0), alignment, zero avatar, guide link & Light/Mobile', async ({
     page,
-  }) => {
-    fs.mkdirSync(SHOT_DIR, { recursive: true })
+  }, testInfo) => {
     await page.setViewportSize({ width: 1440, height: 900 })
 
     // 1. Reference class: Gladiator (classId=2)
@@ -54,7 +49,7 @@ test.describe('Class Detail — 3-Column Compact Layout (Info | Profession Requi
 
     await detail.scrollIntoViewIfNeeded()
     await page.waitForTimeout(200)
-    await page.screenshot({ path: path.join(SHOT_DIR, '01-gladiator-dark-desktop.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('01-gladiator-dark-desktop.png'), fullPage: false })
 
     // 2. Guide link navigates to the matching C6 quest guide
     await reqsBox.locator('.kaos-ct-mark-link').first().click()
@@ -68,7 +63,7 @@ test.describe('Class Detail — 3-Column Compact Layout (Info | Profession Requi
     await expect(page.getByTestId('kaos-class-reqs-col')).toHaveCount(0)
     await page.getByTestId('kaos-class-detail-view').scrollIntoViewIfNeeded()
     await page.waitForTimeout(150)
-    await page.screenshot({ path: path.join(SHOT_DIR, '03-human-fighter-2col-no-reqs.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('03-human-fighter-2col-no-reqs.png'), fullPage: false })
 
     // 4. 1st Job (Warrior classId=1): shows Lv. 20+ requirement in center
     await page.goto('/skills?classId=1', { waitUntil: 'networkidle' })
@@ -85,7 +80,7 @@ test.describe('Class Detail — 3-Column Compact Layout (Info | Profession Requi
     })
     await page.getByTestId('kaos-class-detail-view').scrollIntoViewIfNeeded()
     await page.waitForTimeout(200)
-    await page.screenshot({ path: path.join(SHOT_DIR, '02-gladiator-light-desktop.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('02-gladiator-light-desktop.png'), fullPage: false })
 
     await page.setViewportSize({ width: 390, height: 844 })
     await page.waitForTimeout(250)

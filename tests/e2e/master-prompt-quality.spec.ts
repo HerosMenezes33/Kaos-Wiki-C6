@@ -147,7 +147,7 @@ test.describe('Master Prompt Definitive Quality Recovery (C6)', () => {
     test.setTimeout(90_000)
     await page.goto('/encyclopedia', { waitUntil: 'networkidle' })
 
-    const input = page.locator('#kaos-enc-hero-search')
+    const input = page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input')
     for (const q of ['Draconic Bow', 'Angel Slayer', 'Tallum', 'Arcana Mace', '6367']) {
       await input.fill(q)
       await expect

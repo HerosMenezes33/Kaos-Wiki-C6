@@ -1,3 +1,4 @@
+import { revealGlobalNavigation } from './navigation-helpers'
 import { expect, test } from '@playwright/test'
 
 const SYMMETRY_ROUTES = [
@@ -96,10 +97,11 @@ test.describe('KAOS Global Layout & Visual Hierarchy Standard (Hero 95% / Main 1
       }
     }
 
-    // Validar clique direto no texto "Wiki" levando à homepage (/portal)
-    await page.goto('/luxury', { waitUntil: 'networkidle' })
-    await page.locator('header.kaos-site-header a.kaos-wiki-home-link').click()
-    await expect(page).toHaveURL(/\/portal$/)
+    await page.goto('/luxury', { waitUntil: 'domcontentloaded' })
+    await revealGlobalNavigation(page)
+    await page.getByRole('button', { name: 'Wiki', exact: true }).click()
+    await page.getByRole('menuitem', { name: 'Início da Wiki' }).click()
+    await expect(page).toHaveURL(/\/wiki$/)
 
     // Validar autenticação contextual preservada ao tentar comentar como visitante em /community
     await page.goto('/community', { waitUntil: 'networkidle' })

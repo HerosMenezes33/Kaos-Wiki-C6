@@ -1,3 +1,4 @@
+import { selectLocale } from './navigation-helpers'
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
@@ -256,10 +257,10 @@ test.describe('KAOS Visual Hierarchy & Semantic Color Standard (ADR-029)', () =>
       ['RU', 'Гайды по квестам'],
       ['ES', 'Guías de Quests'],
     ] as const) {
-      await page.locator('header.kaos-site-header .kaos-flag-btn', { hasText: btnLabel }).first().click()
+      await selectLocale(page, btnLabel)
       await expect(page.locator('.portal-hero .portal-hero-title')).toContainText(expected)
     }
     // Restore PT default
-    await page.locator('header.kaos-site-header .kaos-flag-btn', { hasText: 'PT' }).first().click()
+    await selectLocale(page, 'PT')
   })
 })

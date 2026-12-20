@@ -28,7 +28,7 @@ test.describe('KAOS Unified Standards — Grades, Item Tables, Encyclopedia C6, 
     await expect(itemsRow.getByRole('button', { name: 'Trocas' })).toHaveCount(0)
 
     // 3. Base weapon unification: searching "Draconic Bow" shows EXACTLY 1 row with 3 interactive SA pills
-    const searchInput = page.locator('#kaos-enc-hero-search')
+    const searchInput = page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input')
     await searchInput.fill('Draconic Bow')
     await page.waitForTimeout(450)
     const draconicRows = page.locator('.kaos-item-table tbody tr')

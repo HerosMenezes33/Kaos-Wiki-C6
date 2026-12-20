@@ -111,7 +111,7 @@ test.describe('KAOS Wiki Consolidated Standards (Sections 02–15 · ADR-028)', 
     await page.goto('/sets', { waitUntil: 'networkidle' })
 
     // Section 08: Official renamed title
-    await expect(page.getByRole('heading', { name: /ARMOR SETS C6 & BOSS JEWELRY/i })).toBeVisible()
+    await expect(page.getByRole('heading', { name: /ARMOR SETS C6 & BOSS JEWELRY/i, level: 1 })).toBeVisible()
 
     // Section 07: 4th category Boss Jewelry with real counter 8
     const bjBtn = page.locator('[data-sets-category="BossJewelry"]')

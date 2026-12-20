@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test'
 
 const externalBaseURL = process.env.KAOS_E2E_BASE_URL
-const baseURL = externalBaseURL || 'http://127.0.0.1:4173'
+const baseURL = externalBaseURL || 'http://127.0.0.1:44211'
 
 export default defineConfig({
   testDir: './tests/e2e',
@@ -13,6 +13,8 @@ export default defineConfig({
   reporter: [['html', { open: 'never' }], ['list']],
   use: {
     baseURL,
+    actionTimeout: 10_000,
+    navigationTimeout: 20_000,
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
   },
@@ -23,8 +25,9 @@ export default defineConfig({
     { name: 'mobile', use: { ...devices['iPhone 13'] } },
   ],
   webServer: externalBaseURL ? undefined : {
-    command: 'npm run preview -- --host 127.0.0.1',
-    url: baseURL,
-    reuseExistingServer: !process.env.CI,
+    command: 'node scripts/start-e2e-backend.mjs',
+    url: `${baseURL}/api/health`,
+    timeout: 90_000,
+    reuseExistingServer: false,
   },
 })

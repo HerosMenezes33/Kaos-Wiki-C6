@@ -1,21 +1,17 @@
+import { revealGlobalNavigation, selectLocale } from './navigation-helpers'
 import { expect, test } from '@playwright/test'
 
-test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodapé compacto e popups contextuais', async ({ page }) => {
+test('cabeçalho KAOS WIKI (bandeiras, tema, sem Clan Tools ou Workspace L2), rodapé compacto e popups contextuais', async ({ page }) => {
   await page.goto('/portal')
   const header = page.getByRole('banner')
   const wiki = header.getByRole('button', { name: /Wiki/ })
-  await expect(header.getByRole('link', { name: /KAOS WIKI/ })).toHaveAttribute('href', '/portal')
-  await expect(header.getByRole('button', { name: 'Clan Tools' })).toBeVisible()
+  await expect(header.getByRole('link', { name: /KAOS WIKI/ })).toHaveAttribute('href', '/')
+  await expect(header.getByRole('button', { name: 'Clan Tools' })).toHaveCount(0)
   await expect(header.getByRole('button', { name: 'Guilder' })).toHaveCount(0)
 
-  // Bandeiras EN/PT/RU/ES
-  for (const label of ['English (UK)', 'Português (Brasil)', 'Русский (Россия)', 'Español (España)']) {
-    await expect(header.getByRole('button', { name: label })).toBeVisible()
+  for (const locale of ['en-US', 'ru-RU', 'es-ES', 'pt-BR']) {
+    await selectLocale(page, locale)
   }
-  await header.getByRole('button', { name: 'English (UK)' }).click()
-  await expect(header.getByRole('button', { name: 'English (UK)' })).toHaveAttribute('aria-pressed', 'true')
-  await header.getByRole('button', { name: 'Português (Brasil)' }).click()
-  await expect(header.getByRole('button', { name: 'Português (Brasil)' })).toHaveAttribute('aria-pressed', 'true')
 
   // Tema Escuro -> Claro -> Automático -> Escuro
   const themeBtn = header.getByRole('button', { name: /Alternar tema/ })
@@ -29,6 +25,7 @@ test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodap
 
   // Menu Ferramentas não exibe Workspace L2
   const tools = header.getByRole('button', { name: 'Ferramentas' })
+  await revealGlobalNavigation(page)
   await tools.click()
   await expect(header.getByRole('menuitem', { name: /Workspace L2/ })).toHaveCount(0)
   await page.keyboard.press('Escape')
@@ -42,14 +39,12 @@ test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodap
   await expect(wiki).toBeFocused()
   await expect(wiki).toHaveAttribute('aria-expanded', 'false')
 
-  // KAOS — Global Dropdown Standard: Clan Tools com cadeado SVG (sem texto "Requer login"), 320-360px, padding 16px
-  const clanBtn = header.getByRole('button', { name: 'Clan Tools' })
-  await clanBtn.click()
-  const clanMenu = header.locator('.kaos-dropdown-menu')
-  await expect(clanMenu).toBeVisible()
-  await expect(clanMenu).not.toContainText('Requer login')
-  await expect(clanMenu.locator('.kaos-dropdown-lock svg').first()).toBeVisible()
-  const ddMetrics = await clanMenu.evaluate((el) => {
+  await revealGlobalNavigation(page)
+  await wiki.click()
+  const wikiMenu = header.locator('.kaos-dropdown-menu')
+  await expect(wikiMenu).toBeVisible()
+  await expect(wikiMenu.getByRole('menuitem', { name: 'Início da Wiki' })).toHaveAttribute('href', '/wiki')
+  const ddMetrics = await wikiMenu.evaluate((el) => {
     const r = el.getBoundingClientRect()
     const cs = getComputedStyle(el)
     return {
@@ -68,7 +63,7 @@ test('cabeçalho KAOS WIKI (bandeiras, tema, Clan Tools sem Workspace L2), rodap
     expect(ddMetrics.width).toBeLessThanOrEqual(360)
   }
   await page.keyboard.press('Escape')
-  await expect(clanMenu).toHaveCount(0)
+  await expect(wikiMenu).toHaveCount(0)
 
   // KAOS — Global Footer Standard (3 linhas, 140-180px desktop, sem redes não configuradas, feedback integrado ao Admin)
   const footer = page.getByRole('contentinfo')

@@ -17,15 +17,11 @@
  */
 import { expect, test } from '@playwright/test'
 import fs from 'node:fs'
-import path from 'node:path'
-
-const AUDIT_DIR = path.resolve(process.cwd(), 'data-engine/reports/quest-refactor-audit')
 
 test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () => {
   test('1. /quests/deliver-goods: 2-column layout, NO Journey Overview, step/NPC focus, GPS toggle, 4 modes, travel details & gallery', async ({
     page,
-  }) => {
-    fs.mkdirSync(AUDIT_DIR, { recursive: true })
+  }, testInfo) => {
     const externalRequests: string[] = []
     const consoleErrors: string[] = []
 
@@ -76,7 +72,7 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
     await expect(ctxPanel.getByTestId('ctx-show-route-toggle')).toHaveAttribute('aria-checked', 'false')
     await expect(ctxPanel.getByTestId('gps-animated-beacon')).toHaveCount(0)
 
-    await page.screenshot({ path: path.join(AUDIT_DIR, '01-deliver-goods-2col-clean.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('01-deliver-goods-2col-clean.png'), fullPage: false })
 
     // Scroll Step 3 into view first so Playwright doesn't auto-scroll during click, then assert app NEVER scrolls!
     const step3Card = page.getByTestId('quest-step-card-3')
@@ -118,7 +114,7 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
     const pAnim = Number(await overlay.getAttribute('data-progress'))
     expect(pAnim).toBeGreaterThan(0)
 
-    await page.screenshot({ path: path.join(AUDIT_DIR, '02-deliver-goods-sticky-gps-and-travel.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('02-deliver-goods-sticky-gps-and-travel.png'), fullPage: false })
 
     // Section 05: "Todos os pontos" frames all quest points cleanly
     await ctxPanel.getByTestId('ctx-focus-all-btn').click()
@@ -132,7 +128,7 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
     await ctxPanel.getByTestId('ctx-map-view-aden').click()
     await page.waitForTimeout(300)
     await expect(ctxPanel.getByTestId('ctx-map-active-npc')).toContainText(/Silvia/i)
-    await page.screenshot({ path: path.join(AUDIT_DIR, '05-deliver-goods-sticky-aden.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('05-deliver-goods-sticky-aden.png'), fullPage: false })
 
     await ctxPanel.getByTestId('ctx-map-view-2d').click()
 
@@ -164,8 +160,7 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
 
   test('2. Multi-NPC quest /quests/to-the-immortal-plateau (#48), Walk/GK/SOE, Light theme, 4 languages & Mobile expandable map', async ({
     page,
-  }) => {
-    fs.mkdirSync(AUDIT_DIR, { recursive: true })
+  }, testInfo) => {
     await page.setViewportSize({ width: 1440, height: 900 })
     await page.goto('/quests/to-the-immortal-plateau', { waitUntil: 'networkidle' })
     await expect(page.getByTestId('quest-detail-page')).toBeVisible()
@@ -194,7 +189,7 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
     await expect(step2Travel).toHaveAttribute('open', '')
 
     await page.waitForTimeout(450)
-    await page.screenshot({ path: path.join(AUDIT_DIR, '06-to-the-immortal-plateau-route.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('06-to-the-immortal-plateau-route.png'), fullPage: false })
 
     // Verify 2D <-> Aden on intercity quest (3D & Terrain removed)
     await ctxPanel.getByTestId('ctx-map-view-aden').click()
@@ -206,7 +201,7 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
       document.documentElement.dataset.theme = 'light'
     })
     await page.waitForTimeout(250)
-    await page.screenshot({ path: path.join(AUDIT_DIR, '07-deliver-goods-light-2col.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('07-deliver-goods-light-2col.png'), fullPage: false })
 
     for (const loc of ['en-US', 'ru-RU', 'es-ES', 'pt-BR']) {
       await page.evaluate((l) => localStorage.setItem('kaos.locale', l), loc)
@@ -225,46 +220,50 @@ test.describe('KAOS Simplified Quest Contextual Map & GPS (Sections 01-15)', () 
     await expect(ctxPanel).toBeVisible()
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     expect(overflow).toBeLessThanOrEqual(4)
-    await page.screenshot({ path: path.join(AUDIT_DIR, '08-deliver-goods-mobile-expandable-map.png'), fullPage: false })
+    await page.screenshot({ path: testInfo.outputPath('08-deliver-goods-mobile-expandable-map.png'), fullPage: false })
   })
 
-  test('3. Record Animated Sticky Contextual Map GPS Demo Video (WebM)', async ({ browser }) => {
-    fs.mkdirSync(AUDIT_DIR, { recursive: true })
-    const videoTmpDir = path.join(AUDIT_DIR, '_video_tmp')
+  test('3. Record Animated Sticky Contextual Map GPS Demo Video (WebM)', async ({ browser, baseURL }, testInfo) => {
+    const videoTmpDir = testInfo.outputPath('_video_tmp')
     fs.mkdirSync(videoTmpDir, { recursive: true })
 
     const context = await browser.newContext({
+      baseURL,
       viewport: { width: 1280, height: 720 },
       recordVideo: { dir: videoTmpDir, size: { width: 1280, height: 720 } },
     })
-    const page = await context.newPage()
-    await page.goto('http://localhost:4173/quests/deliver-goods', { waitUntil: 'networkidle' })
+    let video
+    try {
+      const page = await context.newPage()
+      await page.goto('/quests/deliver-goods', { waitUntil: 'domcontentloaded' })
 
-    const ctxPanel = page.getByTestId('quest-contextual-sticky-map')
-    await expect(ctxPanel).toBeVisible({ timeout: 15000 })
-    await page.locator('#quest-section-steps').scrollIntoViewIfNeeded()
-    await page.waitForTimeout(400)
+      const ctxPanel = page.getByTestId('quest-contextual-sticky-map')
+      await expect(ctxPanel).toBeVisible({ timeout: 15000 })
+      await page.locator('#quest-section-steps').scrollIntoViewIfNeeded()
+      await page.waitForTimeout(400)
 
-    // Focus Step 3 (Silvia), enable route planner CTA & watch beacon glide on sticky map
-    await page.getByTestId('quest-step-card-3').click({ position: { x: 20, y: 120 } })
-    await ctxPanel.getByTestId('ctx-show-route-toggle').click()
-    await expect(ctxPanel.getByTestId('ctx-show-route-toggle')).toHaveAttribute('aria-checked', 'true')
-    await expect(ctxPanel.getByTestId('gps-route-overlay')).toBeVisible({ timeout: 15000 })
-    await ctxPanel.getByTestId('gps-speed-select').selectOption('5')
-    await page.waitForTimeout(2400)
+      // Focus Step 3 (Silvia), enable route planner CTA & watch beacon glide on sticky map
+      await page.getByTestId('quest-step-card-3').click({ position: { x: 20, y: 120 } })
+      await ctxPanel.getByTestId('ctx-show-route-toggle').click()
+      await expect(ctxPanel.getByTestId('ctx-show-route-toggle')).toHaveAttribute('aria-checked', 'true')
+      await expect(ctxPanel.getByTestId('gps-route-overlay')).toBeVisible({ timeout: 15000 })
+      await ctxPanel.getByTestId('gps-speed-select').selectOption('5')
+      await page.waitForTimeout(2400)
 
-    // Switch live to Aden overview mode while preserving route & active NPC!
-    await ctxPanel.getByTestId('ctx-map-view-aden').click()
-    await page.waitForTimeout(1000)
-    await ctxPanel.getByTestId('ctx-map-view-2d').click()
-    await page.waitForTimeout(800)
+      // Switch live to Aden overview mode while preserving route & active NPC!
+      await ctxPanel.getByTestId('ctx-map-view-aden').click()
+      await page.waitForTimeout(1000)
+      await ctxPanel.getByTestId('ctx-map-view-2d').click()
+      await page.waitForTimeout(800)
 
-    const video = page.video()
-    await context.close()
+      video = page.video()
+    } finally {
+      await context.close()
+    }
 
     if (video) {
       const savedPath = await video.path()
-      const finalWebm = path.join(AUDIT_DIR, 'kaos-gps-animated-demo.webm')
+      const finalWebm = testInfo.outputPath('kaos-gps-animated-demo.webm')
       fs.copyFileSync(savedPath, finalWebm)
       expect(fs.statSync(finalWebm).size).toBeGreaterThan(20000)
     }

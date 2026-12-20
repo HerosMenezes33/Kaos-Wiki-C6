@@ -946,7 +946,10 @@ export function createKaosServer({ mode = 'public' } = {}) {
     }
     fs.createReadStream(filePath).pipe(res)
   })
-  server.once('close', () => playerHubDb.close())
+  server.once('close', () => {
+    playerHubDb.close()
+    adminDb.close()
+  })
   return server
 }
 

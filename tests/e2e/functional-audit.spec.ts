@@ -12,7 +12,7 @@ test.describe('Auditoria Funcional Integral — Recipes, Deep-Links e Fluxos Int
     // 1. Enciclopédia C6 (Itens e Materiais -> Recipes) -> busca por ID #6899 -> pop-up da receita -> Planejar Craft -> Grafo
     await page.goto('/encyclopedia')
     await page.getByRole('button', { name: 'Recipes', exact: true }).click()
-    await page.locator('#kaos-enc-hero-search').fill('6899')
+    await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('6899')
     const row = page.locator('.kaos-enc-table tbody tr').filter({ hasText: 'Recipe: Arcana Mace (60%)' })
     await expect(row).toHaveCount(1, { timeout: 8000 })
 
@@ -107,7 +107,7 @@ test.describe('Auditoria Funcional Integral — Recipes, Deep-Links e Fluxos Int
       .toBe(true)
 
     await page.goto('/encyclopedia', { waitUntil: 'networkidle' })
-    await page.locator('#kaos-enc-hero-search').fill('Arcana Mace')
+    await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('Arcana Mace')
     const searchImg = page.locator('.kaos-enc-table tbody tr').filter({ hasText: 'Arcana Mace' }).first().locator('.kaos-item-cell-trigger img').first()
     await expect(searchImg).toBeVisible({ timeout: 8000 })
     const searchSrc = await searchImg.getAttribute('src')
@@ -126,7 +126,7 @@ test.describe('Auditoria Funcional Integral — Recipes, Deep-Links e Fluxos Int
     })
 
     // 1. Portal com contagens dinâmicas da API + 12 cards com capas temáticas (padrão Mapa de Aden, 0 fileiras de ícones)
-    await page.goto('/portal', { waitUntil: 'networkidle' })
+    await page.goto('/wiki', { waitUntil: 'networkidle' })
     await expect(page.locator('main')).toContainText('341 quests C6')
     await expect(page.locator('main')).toContainText('2.044 etapas')
     await expect(page.locator('main')).toContainText('677 skills jogáveis')
@@ -270,7 +270,7 @@ test.describe('Auditoria Funcional Integral — Recipes, Deep-Links e Fluxos Int
 
     // 5. Consistência entre módulos consumidores (Enciclopédia, Knowledge Graph e Portal Quick Search)
     await page.goto('/monsters', { waitUntil: 'networkidle' })
-    await page.locator('#kaos-enc-hero-search').fill('Tracker Skeleton')
+    await page.getByTestId('encyclopedia-global-container').getByTestId('contextual-search-input').fill('Tracker Skeleton')
     const searchMobImg = page.locator('img[src*="/assets/monsters/20035.webp"]').first()
     await expect(searchMobImg).toBeVisible({ timeout: 8000 })
     await expect
@@ -284,7 +284,7 @@ test.describe('Auditoria Funcional Integral — Recipes, Deep-Links e Fluxos Int
       .poll(() => graphMobImg.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0), { timeout: 8000 })
       .toBe(true)
 
-    await page.goto('/portal', { waitUntil: 'networkidle' })
+    await page.goto('/wiki', { waitUntil: 'networkidle' })
     await page.locator('#portal-search-input').fill('Tracker Skeleton')
     const quickHitImg = page.locator('.portal-search-results img[src*="/assets/monsters/20035.webp"]').first()
     await expect(quickHitImg).toBeVisible({ timeout: 8000 })
