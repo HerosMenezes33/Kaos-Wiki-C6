@@ -130,7 +130,11 @@ export function createFormsRouter({ authorizeAdmin = null, store = undefined } =
         const status = error.code === 'spam_detected' ? 400 : 422
         return send(res, status, { ok: false, code: error.code, field: error.field, error: error.message })
       }
-      return send(res, error.status || 400, { ok: false, code: 'submission_failed', error: error.message || 'Falha ao enviar formulário.' })
+      const explicitStatus = Number(error?.status)
+      if (explicitStatus >= 400 && explicitStatus < 500) {
+        return send(res, explicitStatus, { ok: false, code: 'submission_failed', error: error.message || 'Falha ao enviar formulário.' })
+      }
+      return send(res, 503, { ok: false, code: 'service_unavailable', error: 'Serviço de formulários temporariamente indisponível.' })
     }
   }
 
@@ -163,16 +167,24 @@ export function createFormsRouter({ authorizeAdmin = null, store = undefined } =
       return submit(req, res, legacyBody(body), null, context, true)
     }
     if (pathname === '/api/v1/public/contributions' && req.method === 'GET' && formsStore) {
-      const items = await formsStore.publicApproved(60)
-      return send(res, 200, { ok: true, items })
+      try {
+        const items = await formsStore.publicApproved(60)
+        return send(res, 200, { ok: true, items })
+      } catch {
+        return send(res, 503, { ok: false, code: 'contributions_unavailable', error: 'Contribuições temporariamente indisponíveis.' })
+      }
     }
     const publicMediaMatch = pathname.match(/^\/api\/v1\/public\/forms\/media\/([0-9a-f-]+)$/u)
     if (publicMediaMatch && req.method === 'GET') {
       if (!formsStore) return send(res, 503, { ok: false, error: 'Persistência operacional indisponível.' })
-      const media = await formsStore.getCommunityMedia(publicMediaMatch[1], true)
-      if (!media?.media_storage_key) return send(res, 404, { ok: false, error: 'Mídia não encontrada ou não aprovada.' })
-      if (await streamPrivateMedia(media.media_storage_key, media.media_mime, res)) return true
-      return send(res, 503, { ok: false, error: 'Armazenamento de mídia indisponível.' })
+      try {
+        const media = await formsStore.getCommunityMedia(publicMediaMatch[1], true)
+        if (!media?.media_storage_key) return send(res, 404, { ok: false, error: 'Mídia não encontrada ou não aprovada.' })
+        if (await streamPrivateMedia(media.media_storage_key, media.media_mime, res)) return true
+        return send(res, 503, { ok: false, error: 'Armazenamento de mídia indisponível.' })
+      } catch {
+        return send(res, 503, { ok: false, code: 'media_unavailable', error: 'Serviço de mídia temporariamente indisponível.' })
+      }
     }
 
     if (!pathname.startsWith('/api/admin/forms')) return false
@@ -254,7 +266,11 @@ export function createFormsRouter({ authorizeAdmin = null, store = undefined } =
         if (!result) return send(res, 404, { ok: false, error: 'Solicitação não encontrada.' }, true)
         return send(res, 202, { ok: true, queued: true, ...result }, true)
       } catch (error) {
-        return send(res, error.status || 400, { ok: false, error: error.message || 'Resposta não enfileirada.' }, true)
+        const explicitStatus = Number(error?.status)
+        if (explicitStatus >= 400 && explicitStatus < 500) {
+          return send(res, explicitStatus, { ok: false, error: error.message || 'Resposta não enfileirada.' }, true)
+        }
+        return send(res, 503, { ok: false, error: 'Serviço de resposta temporariamente indisponível.' }, true)
       }
     }
 

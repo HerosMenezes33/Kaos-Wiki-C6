@@ -100,3 +100,27 @@ test('capabilities não expõe configuração sensível', async () => {
   assert.equal(payload.persistence, 'neon')
   assert.equal(JSON.stringify(payload).includes('DATABASE_URL'), false)
 })
+
+test('falha interna em GET /api/v1/public/contributions retorna 503 seguro sem vazar detalhes do banco', async () => {
+  const failingStore = {
+    ...mockStore(),
+    async publicApproved() {
+      throw new Error('NeonDbError: relation "community_submissions" does not exist at parse_relation.c')
+    },
+  }
+  const router = createFormsRouter({ store: failingStore })
+  const res = response()
+  await router(
+    request('GET'),
+    res,
+    '/api/v1/public/contributions',
+    new URL('http://localhost/api/v1/public/contributions'),
+    '127.0.0.1',
+  )
+  assert.equal(res.status, 503)
+  const payload = res.json()
+  assert.equal(payload.ok, false)
+  assert.equal(payload.code, 'contributions_unavailable')
+  assert.equal(JSON.stringify(payload).includes('community_submissions'), false)
+  assert.equal(JSON.stringify(payload).includes('NeonDbError'), false)
+})

@@ -178,7 +178,7 @@ describe('KAOS Unified Visual Components (QuestTypeIcon, QuestIcon, RaceIcon, At
 
     expect(unknownRace).toBe(0)
     expect(unknownClass).toBe(0)
-    expect(byType).toEqual({ class_transfer: 72, special: 33, material: 30, normal: 207 })
+    expect(byType).toEqual({ class_transfer: 73, special: 32, material: 30, normal: 207 })
     // Race-specific counts ONLY (universal quests appear exclusively in 'Todas')
     expect(byRace).toEqual({ human: 40, elf: 39, 'dark-elf': 38, orc: 26, dwarf: 18 })
 

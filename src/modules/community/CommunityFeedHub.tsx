@@ -179,6 +179,7 @@ export function CommunityFeedHub({ initialKind = '', googleUser = null, onReques
         ariaLabel="Comunidade & Clãs — KAOS Wiki Interlude C6"
         eyebrow="COMUNIDADE INTERLUDE C6 · PUBLICAÇÕES, CLÃS & CONTRIBUIÇÕES"
         title="COMUNIDADE KAOS WIKI"
+        titleAs="h1"
         description="Notícias oficiais, Patch Notes, contribuições verificadas da comunidade, discussões abertas e integração com Clan Tools."
         searchPlaceholder="Pesquisar notícias, patch notes, contribuições ou autores…"
         searchInputId="kaos-community-hero-search"

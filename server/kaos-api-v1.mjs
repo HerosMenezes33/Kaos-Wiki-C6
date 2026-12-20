@@ -337,13 +337,23 @@ function getReconciledQuests() {
     const stat = fs.statSync(RECONCILED_QUESTS_PATH)
     if (!cachedReconciledQuests || stat.mtimeMs !== cachedReconciledQuestsMtime) {
       const parsed = JSON.parse(fs.readFileSync(RECONCILED_QUESTS_PATH, 'utf8'))
+      const allQuests = parsed.quests || []
+      const activeQuests = allQuests.filter(
+        (q) => q.editorialStatus !== 'archived' && q.guideStatus !== 'local-review-only',
+      )
       const byId = new Map()
       const bySlug = new Map()
-      for (const q of parsed.quests || []) {
+      for (const q of activeQuests) {
         byId.set(Number(q.gameQuestId), q)
         bySlug.set(String(q.slug).toLowerCase(), q)
       }
-      cachedReconciledQuests = { summary: parsed.summary || null, quests: parsed.quests || [], byId, bySlug }
+      cachedReconciledQuests = {
+        summary: parsed.summary || null,
+        quests: activeQuests,
+        allQuests,
+        byId,
+        bySlug,
+      }
       cachedReconciledQuestsMtime = stat.mtimeMs
     }
   }
@@ -1480,8 +1490,13 @@ export function handleKaosApiV1(req, res, urlObj, sendJson) {
       const maxLvl = urlObj.searchParams.get('maxLevel') ? clampInt(urlObj.searchParams.get('maxLevel'), 85, 1, 85) : null
       const qLimit = clampInt(urlObj.searchParams.get('limit'), 50, 1, 400)
       const qLower = q.toLowerCase()
+      const includeArchived =
+        urlObj.searchParams.get('includeArchived') === 'true' ||
+        editorialStatus === 'archived' ||
+        guideStatus === 'local-review-only'
+      const sourceQuests = includeArchived ? (rec.allQuests || rec.quests) : rec.quests
 
-      const filtered = rec.quests.filter((quest) => {
+      const filtered = sourceQuests.filter((quest) => {
         if (family && quest.family !== family) return false
         if (questTypeParam && String(quest.questType || 'normal').toLowerCase() !== questTypeParam) return false
         if (raceParam) {

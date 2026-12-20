@@ -1,5 +1,11 @@
 import crypto from 'node:crypto'
-import { neon } from '@neondatabase/serverless'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { Client, neon } from '@neondatabase/serverless'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const MIGRATIONS_DIR = path.resolve(__dirname, '..', 'database', 'migrations')
 
 const TABLES = Object.freeze({
   contact: 'contact_messages',
@@ -70,7 +76,45 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   const hashKey = secretBuffer('KAOS_FORMS_HASH_KEY') || piiKey
   if (!piiKey || !hashKey) throw new Error('Chaves KAOS_FORMS_PII_KEY e KAOS_FORMS_HASH_KEY são obrigatórias com Neon.')
 
+  let schemaCheckedPromise = null
+
+  async function ensureFormsSchemaOnce() {
+    if (!schemaCheckedPromise) {
+      schemaCheckedPromise = (async () => {
+        const reg = await sql.query("SELECT to_regclass('public.community_submissions') AS tbl")
+        if (reg[0]?.tbl) return
+        const migFile = '001_operational_forms.sql'
+        const migSql = fs.readFileSync(path.join(MIGRATIONS_DIR, migFile), 'utf8')
+        const checksum = crypto.createHash('sha256').update(migSql).digest('hex')
+        const client = new Client({ connectionString, connectionTimeoutMillis: 10000 })
+        await client.connect()
+        try {
+          await client.query('BEGIN')
+          try {
+            await client.query("SELECT pg_advisory_xact_lock(hashtext('kaos-atlas-forms-migrations'))")
+            await client.query(migSql)
+            await client.query(
+              'INSERT INTO kaos_schema_migrations(version, checksum_sha256) VALUES ($1, $2) ON CONFLICT (version) DO NOTHING',
+              [migFile, checksum],
+            )
+            await client.query('COMMIT')
+          } catch (err) {
+            await client.query('ROLLBACK').catch(() => {})
+            throw err
+          }
+        } finally {
+          await client.end().catch(() => {})
+        }
+      })().catch((err) => {
+        schemaCheckedPromise = null
+        throw err
+      })
+    }
+    return schemaCheckedPromise
+  }
+
   async function rateLimit(subject, formType, limit = 6, windowSeconds = 600) {
+    await ensureFormsSchemaOnce()
     const subjectHash = keyedHash(subject, hashKey)
     const windowMs = windowSeconds * 1000
     const windowStart = new Date(Math.floor(Date.now() / windowMs) * windowMs).toISOString()
@@ -87,6 +131,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
 
   async function getIdempotent(key) {
     if (!key) return null
+    await ensureFormsSchemaOnce()
     const rows = await sql.query(
       'SELECT response_json FROM form_idempotency_keys WHERE idempotency_key = $1 AND expires_at > now()',
       [key],
@@ -104,6 +149,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function create(input, context) {
+    await ensureFormsSchemaOnce()
     const table = TABLES[input.type]
     if (!table) throw new Error('Tipo de formulário sem tabela.')
     const emailCiphertext = encryptPii(input.email, piiKey)
@@ -157,6 +203,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function list(type, { status = '', limit = 50, offset = 0, includePii = false } = {}) {
+    await ensureFormsSchemaOnce()
     const table = TABLES[type]
     if (!table) throw new Error('Tipo inválido.')
     const rows = status
@@ -166,6 +213,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function update(type, id, changes, actor, context) {
+    await ensureFormsSchemaOnce()
     const table = TABLES[type]
     if (!table) throw new Error('Tipo inválido.')
     const currentRows = await sql.query(`SELECT id,status,assignee_id FROM ${table} WHERE id::text = $1`, [String(id)])
@@ -182,6 +230,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function metrics() {
+    await ensureFormsSchemaOnce()
     const result = {}
     for (const [type, table] of Object.entries(TABLES)) {
       const rows = await sql.query(`SELECT status, COUNT(*)::int AS count FROM ${table} GROUP BY status`)
@@ -191,6 +240,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function publicApproved(limit = 60) {
+    await ensureFormsSchemaOnce()
     const rows = await sql.query(
       `SELECT id,kind,title,description,entity_ref,author_name,media_storage_key,media_mime,media_size_bytes,moderated_at,created_at
        FROM community_submissions WHERE status='approved' AND archived_at IS NULL
@@ -204,6 +254,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function getCommunityMedia(id, approvedOnly = true) {
+    await ensureFormsSchemaOnce()
     const rows = await sql.query(
       `SELECT media_storage_key,media_mime,status FROM community_submissions
        WHERE id::text=$1 ${approvedOnly ? "AND status='approved' AND archived_at IS NULL" : ''}`,
@@ -213,6 +264,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
   }
 
   async function queueResponse(type, id, response, actor, context) {
+    await ensureFormsSchemaOnce()
     const table = TABLES[type]
     if (!table || type === 'community') throw new Error('Este tipo não possui canal de resposta privado.')
     const rows = await sql.query(`SELECT id,email_ciphertext FROM ${table} WHERE id::text=$1`, [String(id)])
@@ -237,7 +289,7 @@ export function createFormsStore(connectionString = process.env.DATABASE_URL || 
     return { outbox: result[0][0], item: result[1][0] }
   }
 
-  return { rateLimit, getIdempotent, saveIdempotent, create, list, update, metrics, publicApproved, getCommunityMedia, queueResponse, audit, tables: TABLES }
+  return { ensureFormsSchemaOnce, rateLimit, getIdempotent, saveIdempotent, create, list, update, metrics, publicApproved, getCommunityMedia, queueResponse, audit, tables: TABLES }
 }
 
 export const FORM_TABLES = TABLES

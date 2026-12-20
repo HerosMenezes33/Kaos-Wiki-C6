@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { createSupportersRequestHandler } from './supporters-engine.mjs'
 import { createFormsRouter } from './forms-router.mjs'
+import { createPublicFeedStore } from './public-feed-store.mjs'
 
 const ADMIN_COOKIE_NAME = 'kaos_admin_sid'
 const SESSION_TTL_MS = 8 * 60 * 60 * 1000
@@ -511,6 +512,18 @@ export function createAdminRouter({ db, rootDir }) {
     },
   })
   const handleOperationalForms = createFormsRouter({ authorizeAdmin: requireVerifiedAdmin })
+  let neonFeedStore = null
+  try {
+    neonFeedStore = createPublicFeedStore()
+  } catch {
+    neonFeedStore = null
+  }
+  const syncNeonPostBestEffort = (fn) => {
+    if (!neonFeedStore) return
+    Promise.resolve()
+      .then(() => fn(neonFeedStore))
+      .catch(() => {})
+  }
 
   return async function handleAdminAndCommunity(req, res, pathname, url, clientIp) {
     // Neon-backed operational inboxes. If Neon is not configured, the legacy
@@ -1006,6 +1019,20 @@ export function createAdminRouter({ db, rootDir }) {
           )
           .run(slug, kind, title, summary, content, coverImage, status, sess.user.id, publishedAt, now, now)
         const id = Number(info.lastInsertRowid)
+        syncNeonPostBestEffort((feedStore) =>
+          feedStore.upsertFromAdmin({
+            slug,
+            kind,
+            title,
+            summary,
+            body: content,
+            cover_image: coverImage,
+            status,
+            is_test: Boolean(body.is_test),
+            author_id: sess.user.id,
+            published_at: publishedAt,
+          }),
+        )
         logAudit(sess.user, 'cms.post.created', 'cms_post', id, { slug, kind, status }, clientIp)
         return sendAdminJson(res, 201, { ok: true, id, slug, status, cover_image: coverImage })
       } catch (err) {
@@ -1039,6 +1066,20 @@ export function createAdminRouter({ db, rootDir }) {
         db.prepare(
           `UPDATE cms_posts SET kind = ?, title = ?, summary = ?, body = ?, cover_image = ?, status = ?, published_at = ?, updated_at = ? WHERE id = ?`,
         ).run(kind, title, summary, content, coverImage, status, publishedAt, now, id)
+        syncNeonPostBestEffort((feedStore) =>
+          feedStore.upsertFromAdmin({
+            slug: existing.slug,
+            kind,
+            title,
+            summary,
+            body: content,
+            cover_image: coverImage,
+            status,
+            is_test: Boolean(existing.is_test),
+            author_id: existing.author_id ?? sess.user.id,
+            published_at: publishedAt,
+          }),
+        )
         logAudit(sess.user, 'cms.post.updated', 'cms_post', id, { kind, status }, clientIp)
         return sendAdminJson(res, 200, { ok: true, id, status, cover_image: coverImage })
       } catch (err) {
@@ -1050,8 +1091,10 @@ export function createAdminRouter({ db, rootDir }) {
       const sess = requireVerifiedAdmin(req, res, 'cms:write')
       if (!sess) return true
       const id = Number(postIdMatch[1])
+      const existing = db.prepare('SELECT slug FROM cms_posts WHERE id = ?').get(id)
       const info = db.prepare('DELETE FROM cms_posts WHERE id = ?').run(id)
       if (!info.changes) return sendAdminJson(res, 404, { ok: false, error: 'Publicação não encontrada.' })
+      if (existing?.slug) syncNeonPostBestEffort((feedStore) => feedStore.deleteBySlug(existing.slug))
       logAudit(sess.user, 'cms.post.deleted', 'cms_post', id, {}, clientIp)
       return sendAdminJson(res, 200, { ok: true, id, deleted: true })
     }
@@ -1061,6 +1104,7 @@ export function createAdminRouter({ db, rootDir }) {
       const sess = requireVerifiedAdmin(req, res, 'cms:write')
       if (!sess) return true
       const id = Number(postStatusMatch[1])
+      const existing = db.prepare('SELECT slug, published_at FROM cms_posts WHERE id = ?').get(id)
       const body = await readJson(req, 8 * 1024).catch(() => ({}))
       const status = ['draft', 'published', 'archived'].includes(body.status) ? body.status : null
       if (!status) return sendAdminJson(res, 400, { ok: false, error: 'Status inválido.' })
@@ -1068,6 +1112,10 @@ export function createAdminRouter({ db, rootDir }) {
       db.prepare(
         `UPDATE cms_posts SET status = ?, published_at = CASE WHEN ? = 'published' THEN COALESCE(published_at, ?) ELSE published_at END, updated_at = ? WHERE id = ?`,
       ).run(status, status, now, now, id)
+      if (existing?.slug) {
+        const nextPub = status === 'published' ? (existing.published_at || now) : existing.published_at
+        syncNeonPostBestEffort((feedStore) => feedStore.updateStatusBySlug(existing.slug, status, nextPub))
+      }
       logAudit(sess.user, 'cms.post.status', 'cms_post', id, { status }, clientIp)
       return sendAdminJson(res, 200, { ok: true, id, status })
     }
