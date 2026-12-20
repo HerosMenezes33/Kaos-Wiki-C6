@@ -5,6 +5,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { fileURLToPath } from 'node:url'
+import { promisify } from 'node:util'
 import zlib from 'node:zlib'
 import { createApiGateway } from './api-gateway/adapters.mjs'
 import { createAdminRouter } from './admin-engine.mjs'
@@ -15,9 +16,24 @@ import { createShareEmbedRouter } from './share-embed-engine.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
+
+// Safe local-only env loading (.env.local / .env are git-ignored; never overwrites explicit process.env)
+for (const envFile of ['.env.local', '.env']) {
+  const envPath = path.join(ROOT, envFile)
+  if (fs.existsSync(envPath) && typeof process.loadEnvFile === 'function') {
+    try {
+      process.loadEnvFile(envPath)
+    } catch {
+      // Ignore malformed/unreadable optional local env file
+    }
+  }
+}
+
 const DIST_DIR = path.join(ROOT, 'dist')
 const ADMIN_DIST_DIR = path.join(ROOT, 'dist-admin')
-const DB_PATH = path.join(ROOT, 'database', 'kaos-atlas.sqlite')
+const DB_PATH = process.env.KAOS_DB_PATH
+  ? path.resolve(process.env.KAOS_DB_PATH)
+  : path.join(ROOT, 'database', 'kaos-atlas.sqlite')
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -33,6 +49,10 @@ const MIME_TYPES = {
   '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.gif': 'image/gif',
+  '.mp4': 'video/mp4',
+  '.webm': 'video/webm',
+  '.woff2': 'font/woff2',
 }
 
 /**
@@ -125,6 +145,10 @@ function readJsonBody(req, maxBytes = 64 * 1024) {
 }
 
 const COMPRESSIBLE_EXTS = new Set(['.html', '.js', '.css', '.json', '.svg'])
+const brotliCompress = promisify(zlib.brotliCompress)
+const gzip = promisify(zlib.gzip)
+const SQLITE_HEALTH_TTL_MS = 15_000
+let sqliteHealthCache = null
 
 function negotiateEncoding(req) {
   const accept = String(req.headers['accept-encoding'] || '').toLowerCase()
@@ -162,13 +186,29 @@ function sendCompressedBuffer(req, res, status, rawBuf, headers, extraHeaders = 
 }
 
 function checkSqliteHealth() {
+  const now = Date.now()
+  if (sqliteHealthCache && sqliteHealthCache.expiresAt > now) return sqliteHealthCache.value
   if (!fs.existsSync(DB_PATH)) return { exists: false, ok: false, sizeBytes: 0 }
   const sizeBytes = fs.statSync(DB_PATH).size
   const db = new DatabaseSync(DB_PATH, { readOnly: true })
-  const integrity = db.prepare('PRAGMA integrity_check').get()
-  const tables = db.prepare("SELECT count(*) AS c FROM sqlite_master WHERE type='table'").get().c
-  db.close()
-  return { exists: true, ok: integrity.integrity_check === 'ok', tables, sizeBytes }
+  try {
+    // Health probes must stay lightweight. Full integrity_check belongs to the
+    // explicit data/backup quality gates and can monopolize the shared event loop.
+    const quickCheck = db.prepare('PRAGMA quick_check').get()
+    const tables = db.prepare("SELECT count(*) AS c FROM sqlite_master WHERE type='table'").get().c
+    const value = {
+      exists: true,
+      ok: quickCheck.quick_check === 'ok',
+      check: 'quick_check',
+      tables,
+      sizeBytes,
+      checkedAt: new Date(now).toISOString(),
+    }
+    sqliteHealthCache = { value, expiresAt: now + SQLITE_HEALTH_TTL_MS }
+    return value
+  } finally {
+    db.close()
+  }
 }
 
 export function createKaosServer({ mode = 'public' } = {}) {
@@ -180,6 +220,7 @@ export function createKaosServer({ mode = 'public' } = {}) {
   } catch {
     // ignore if readonly
   }
+  adminDb.exec('PRAGMA foreign_keys = ON;')
   const handleAdminAndCommunity = createAdminRouter({ db: adminDb, rootDir: ROOT })
   const handleIdentity = createIdentityRouter({ db: adminDb, getLegacySession: (req) => verifySessionCookie(req) })
   const verifyShareAdmin = (req) => {
@@ -190,9 +231,9 @@ export function createKaosServer({ mode = 'public' } = {}) {
     if (m) {
       const hash = crypto.createHash('sha256').update(decodeURIComponent(m[1])).digest('hex')
       const row = adminDb
-        .prepare(`SELECT id, admin_id FROM admin_sessions WHERE token_hash = ? AND revoked_at IS NULL AND expires_at > ?`)
+        .prepare(`SELECT id, admin_user_id FROM admin_sessions WHERE token_hash = ? AND revoked_at IS NULL AND expires_at > ?`)
         .get(hash, new Date().toISOString())
-      if (row) return { authenticated: true, role: 'admin', adminId: row.admin_id }
+      if (row) return { authenticated: true, role: 'admin', adminId: row.admin_user_id }
     }
     return null
   }
@@ -248,6 +289,7 @@ export function createKaosServer({ mode = 'public' } = {}) {
   const iconNegativeCache = new Set()
   const publicApiCache = new Map()
   const staticCompressedCache = new Map()
+  const staticCompressionInflight = new Map()
   const PUBLIC_API_TTL_MS = 60_000
   const PUBLIC_API_MAX_ENTRIES = 256
   const STATIC_CACHE_MAX_ENTRIES = 80
@@ -259,6 +301,27 @@ export function createKaosServer({ mode = 'public' } = {}) {
       const oldest = map.keys().next().value
       if (oldest !== undefined) map.delete(oldest)
     }
+  }
+
+  async function getStaticCompressedEntry(cacheKey, filePath, quality) {
+    const cached = staticCompressedCache.get(cacheKey)
+    if (cached) return cached
+
+    let pending = staticCompressionInflight.get(cacheKey)
+    if (!pending) {
+      pending = (async () => {
+        const raw = await fs.promises.readFile(filePath)
+        const [br, gzipBuffer] = await Promise.all([
+          brotliCompress(raw, { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: quality } }),
+          gzip(raw, { level: 6 }),
+        ])
+        const entry = { raw, br, gzip: gzipBuffer }
+        setBoundedMap(staticCompressedCache, cacheKey, entry, STATIC_CACHE_MAX_ENTRIES)
+        return entry
+      })().finally(() => staticCompressionInflight.delete(cacheKey))
+      staticCompressionInflight.set(cacheKey, pending)
+    }
+    return pending
   }
 
   async function serveOriginalIcon(rawFile, res) {
@@ -805,7 +868,7 @@ export function createKaosServer({ mode = 'public' } = {}) {
     }
     if (isPublicEmbedRoute) {
       staticHeaders['Content-Security-Policy'] =
-        "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors *;"
+        "default-src 'self'; img-src 'self' data: blob: https://lh3.googleusercontent.com https://cdn.discordapp.com; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors *;"
     } else {
       staticHeaders['X-Frame-Options'] = 'DENY'
     }
@@ -819,15 +882,17 @@ export function createKaosServer({ mode = 'public' } = {}) {
     }
     if (COMPRESSIBLE_EXTS.has(ext) && stat.size >= 1024) {
       const cacheKey = `${filePath}:${etag}`
-      let entry = staticCompressedCache.get(cacheKey)
-      if (!entry) {
-        const raw = fs.readFileSync(filePath)
-        entry = {
-          raw,
-          br: zlib.brotliCompressSync(raw, { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: isHashedAsset ? 6 : 4 } }),
-          gzip: zlib.gzipSync(raw, { level: 6 }),
-        }
-        setBoundedMap(staticCompressedCache, cacheKey, entry, STATIC_CACHE_MAX_ENTRIES)
+      let entry
+      try {
+        entry = await getStaticCompressedEntry(cacheKey, filePath, isHashedAsset ? 6 : 4)
+      } catch {
+        res.writeHead(503, {
+          'Content-Type': 'text/plain; charset=utf-8',
+          'Cache-Control': 'no-store',
+          'Retry-After': '1',
+        })
+        res.end('Recurso temporariamente indisponível.')
+        return
       }
       const enc = negotiateEncoding(req)
       const out = enc === 'br' ? entry.br : enc === 'gzip' ? entry.gzip : entry.raw
@@ -841,8 +906,36 @@ export function createKaosServer({ mode = 'public' } = {}) {
       res.end(out)
       return
     }
+    staticHeaders['Accept-Ranges'] = 'bytes'
+    const rangeHeader = req.headers.range
+    if (rangeHeader && /^bytes=\d*-\d*$/.test(rangeHeader)) {
+      const [startStr, endStr] = rangeHeader.replace(/^bytes=/, '').split('-')
+      const start = startStr === '' ? Math.max(0, stat.size - Number(endStr || 0)) : Number(startStr)
+      const end = endStr === '' ? stat.size - 1 : Math.min(stat.size - 1, Number(endStr))
+      if (Number.isNaN(start) || Number.isNaN(end) || start > end || start >= stat.size) {
+        res.writeHead(416, { 'Content-Range': `bytes */${stat.size}` })
+        res.end()
+        return
+      }
+      const chunkLen = end - start + 1
+      res.writeHead(206, {
+        ...staticHeaders,
+        'Content-Range': `bytes ${start}-${end}/${stat.size}`,
+        'Content-Length': String(chunkLen),
+      })
+      if (req.method === 'HEAD') {
+        res.end()
+        return
+      }
+      fs.createReadStream(filePath, { start, end }).pipe(res)
+      return
+    }
     staticHeaders['Content-Length'] = String(stat.size)
     res.writeHead(200, staticHeaders)
+    if (req.method === 'HEAD') {
+      res.end()
+      return
+    }
     fs.createReadStream(filePath).pipe(res)
   })
 }

@@ -6,6 +6,11 @@
  */
 import { handleKaosApiV1 } from '../server/kaos-api-v1.mjs'
 import { handleModels3dRequest } from '../server/models-3d-router.mjs'
+import { createFormsRouter } from '../server/forms-router.mjs'
+import { createNeonIdentityHandler } from '../server/neon-identity-engine.mjs'
+
+const handleOperationalForms = createFormsRouter()
+const handleNeonIdentity = createNeonIdentityHandler()
 
 function sendJson(res, status, payload, cacheControl = 'no-store') {
   res.writeHead(status, {
@@ -16,8 +21,8 @@ function sendJson(res, status, payload, cacheControl = 'no-store') {
   res.end(JSON.stringify(payload))
 }
 
-export default function handler(req, res) {
-  const host = req.headers?.host || 'kaos-wiki-c6.vercel.app'
+export default async function handler(req, res) {
+  const host = req.headers?.host || 'wiki.kaoshub.com.br'
   const urlObj = new URL(req.url || '/api/health', `https://${host}`)
   const pathname = urlObj.pathname
 
@@ -33,6 +38,13 @@ export default function handler(req, res) {
       ok: false,
       error: 'Área privada de Clan Tools requer autenticação e backend dinâmico dedicado.',
     })
+  }
+
+  // Operational public forms persist in Neon. Administrative form routes remain
+  // isolated from the public host and are served only by the authenticated Admin backend.
+  if (pathname.startsWith('/api/v1/public/forms') || pathname === '/api/v1/public/contributions') {
+    const handled = await handleOperationalForms(req, res, pathname, urlObj)
+    if (handled) return
   }
 
   // 2. Public health & platform status
@@ -51,20 +63,10 @@ export default function handler(req, res) {
     )
   }
 
-  // 3. Honest auth & dynamic community endpoints (never fake private login)
-  if (pathname === '/api/auth/me') {
-    return sendJson(res, 200, { ok: true, authenticated: false, user: null, mode: 'public-readonly' })
-  }
-  if (pathname === '/api/auth/discord/status' || pathname === '/api/auth/google/status') {
-    return sendJson(res, 200, { ok: true, configured: false, mode: 'public-readonly' })
-  }
-  if (pathname === '/api/auth/providers/status') {
-    return sendJson(res, 200, {
-      ok: true,
-      discord: { configured: false },
-      google: { configured: false },
-      mode: 'public-readonly',
-    })
+  // 3. Official OAuth 2.0 (Google OIDC + Discord OAuth2) backed by Neon PostgreSQL
+  if (pathname.startsWith('/api/auth/')) {
+    const handled = await handleNeonIdentity(req, res, pathname, urlObj)
+    if (handled) return
   }
   if (pathname === '/api/v1/public/supporters') {
     return sendJson(
