@@ -8,7 +8,7 @@
     "api/index.mjs": {
       "memory": 1024,
       "maxDuration": 15,
-      "includeFiles": "{database/kaos-public-c6.sqlite,database/public-cache/**,src/data/**,public/assets/3d-pilot/**}"
+      "includeFiles": "{database/kaos-public-c6.sqlite,database/public-cache/**,database/migrations/**,src/data/**,public/assets/3d-pilot/**}"
     }
   },
   "rewrites": [
@@ -29,7 +29,7 @@
       "destination": "/api/index.mjs"
     },
     {
-      "source": "/((?!api/|assets/|data/|favicon\\.ico|robots\\.txt|sitemap\\.xml).*)",
+      "source": "/((?!api/|_vercel/|assets/|data/|favicon\\.ico|robots\\.txt|sitemap\\.xml).*)",
       "destination": "/index.html"
     }
   ],

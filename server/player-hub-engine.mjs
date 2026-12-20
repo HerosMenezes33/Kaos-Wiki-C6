@@ -6,7 +6,13 @@
  * - Supports voluntary explicit migration of local browser draft data (never auto-claims)
  */
 import crypto from 'node:crypto'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { Client, neon } from '@neondatabase/serverless'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const MIGRATIONS_DIR = path.resolve(__dirname, '../database/migrations')
 
 const USER_COOKIE_NAME = 'kaos_user_sid'
 
@@ -97,9 +103,37 @@ function cleanStr(val, max = 120) {
 
 function makeNeonAdapter(connectionString) {
   const sql = neon(connectionString)
+  let schemaCheckedPromise = null
+
+  async function ensureNeonSchemaOnce() {
+    if (!schemaCheckedPromise) {
+      schemaCheckedPromise = (async () => {
+        const rows = await sql.query(
+          "SELECT 1 FROM pg_constraint WHERE conname = 'kaos_profiles_active_character_owner' LIMIT 1",
+        )
+        if (rows.length > 0) return
+        const client = new Client({ connectionString, connectionTimeoutMillis: 10000 })
+        await client.connect()
+        try {
+          const mig003 = fs.readFileSync(path.join(MIGRATIONS_DIR, '003_player_hub_2.sql'), 'utf8')
+          const mig004 = fs.readFileSync(path.join(MIGRATIONS_DIR, '004_player_hub_integrity.sql'), 'utf8')
+          await client.query(mig003)
+          await client.query(mig004)
+        } finally {
+          await client.end().catch(() => {})
+        }
+      })().catch((err) => {
+        schemaCheckedPromise = null
+        throw err
+      })
+    }
+    return schemaCheckedPromise
+  }
+
   const adapter = {
     kind: 'neon-postgres',
     async write(userId, work) {
+      await ensureNeonSchemaOnce()
       const client = new Client({ connectionString, connectionTimeoutMillis: 5000 })
       try {
         await client.connect()
@@ -123,6 +157,7 @@ function makeNeonAdapter(connectionString) {
       }
     },
     async query(pgSql, params = []) {
+      await ensureNeonSchemaOnce()
       return sql.query(pgSql, params)
     },
     async loadAuthUser(req) {

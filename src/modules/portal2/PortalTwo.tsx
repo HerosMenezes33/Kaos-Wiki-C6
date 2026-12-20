@@ -227,6 +227,7 @@ export default function PortalTwo({ onNavigate }: Props) {
       <div className="p2v-surface" aria-hidden="true" />
 
       <div className="p2v-page">
+        <h1 className="sr-only">KAOS WIKI — Lineage II Interlude C6</h1>
         {/* Divisor entre vídeo e seções */}
         <hr className="p2v-divider" aria-hidden="true" />
 

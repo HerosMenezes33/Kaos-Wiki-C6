@@ -130,7 +130,6 @@ export function GlobalNavigationHeader({
       <a
         className="kaos-site-brand"
         href="/"
-        aria-label="KAOS Wiki — Página inicial"
         onClick={(event) => {
           if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
           event.preventDefault()
@@ -139,6 +138,7 @@ export function GlobalNavigationHeader({
       >
         <span className="kaos-site-mark" aria-hidden="true">K</span>
         <span className="kaos-site-brand-label"><strong>KAOS WIKI</strong><small>LINEAGE II — INTERLUDE C6</small></span>
+        <span className="sr-only"> — Página inicial</span>
       </a>
 
       <form

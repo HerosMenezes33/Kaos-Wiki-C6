@@ -37,6 +37,7 @@ test('rastreador, filtros e persistência funcionam no build de produção', asy
 
 test('não apresenta violações automáticas de acessibilidade', async ({ page }) => {
   await page.goto('/')
+  await page.waitForSelector('h1', { state: 'attached' })
   const results = await new AxeBuilder({ page }).analyze()
   expect(results.violations).toEqual([])
 })
