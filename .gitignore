@@ -51,6 +51,3 @@ uploads/
 # Local scratch & backup files
 *.bak
 /Kaos-Atlas.md
-
-.vercel
-.env*

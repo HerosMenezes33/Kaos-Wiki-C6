@@ -475,11 +475,11 @@ export function createNeonIdentityHandler() {
       if (provider === 'google') {
         authRedirect.searchParams.set('nonce', nonce)
         authRedirect.searchParams.set('prompt', 'select_account')
-      } else {
-        authRedirect.searchParams.set('prompt', 'consent')
       }
       authRedirect.searchParams.set('code_challenge', codeChallenge)
       authRedirect.searchParams.set('code_challenge_method', 'S256')
+      // Opportunistic cleanup of expired OAuth states (M-04)
+      await sql.query('DELETE FROM kaos_oauth_states WHERE expires_at < now()').catch(() => {})
 
       res.writeHead(302, {
         Location: authRedirect.toString(),
@@ -688,8 +688,8 @@ export function createNeonIdentityHandler() {
         res.end()
         return true
       } catch (err) {
-        await logAuthEvent(sql, { provider, eventType: 'oauth_error', ip: clientIp, userAgent, metadata: { message: String(err?.message || '') } })
-        return sendJson(res, 401, { ok: false, error: err instanceof Error ? err.message : 'Falha na autenticação OAuth.' })
+        await logAuthEvent(sql, { provider, eventType: 'oauth_error', ip: clientIp, userAgent, metadata: { message: String(err?.message || '').slice(0, 200) } })
+        return sendJson(res, 401, { ok: false, error: 'Não foi possível concluir a autenticação OAuth. Tente novamente.' })
       }
     }
 
@@ -724,8 +724,19 @@ export function createNeonIdentityHandler() {
       }
     }
 
-    // 6. Logout
+    // 6. Logout (with Origin CSRF check)
     if ((pathname === '/api/auth/logout' || pathname === '/api/auth/google/logout') && req.method === 'POST') {
+      const origin = String(req.headers?.origin || '')
+      const host = String(req.headers?.host || '')
+      if (origin && host) {
+        try {
+          if (new URL(origin).host !== host) {
+            return sendJson(res, 403, { ok: false, error: 'Origem cross-site bloqueada pela proteção CSRF.' })
+          }
+        } catch {
+          return sendJson(res, 403, { ok: false, error: 'Cabeçalho Origin inválido.' })
+        }
+      }
       if (dbReady) {
         const sess = await loadUserFromReq(req, sql).catch(() => null)
         if (sess) {

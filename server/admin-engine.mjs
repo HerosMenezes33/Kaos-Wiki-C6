@@ -2,6 +2,7 @@ import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { createSupportersRequestHandler } from './supporters-engine.mjs'
+import { createFormsRouter } from './forms-router.mjs'
 
 const ADMIN_COOKIE_NAME = 'kaos_admin_sid'
 const SESSION_TTL_MS = 8 * 60 * 60 * 1000
@@ -25,6 +26,10 @@ export const ALL_ADMIN_PERMISSIONS = [
   'users:manage',
   'audit:read',
   'settings:write',
+  'forms:read',
+  'forms:manage',
+  'forms:pii',
+  'forms:respond',
 ]
 
 // Base32 RFC 4648 decode for real RFC 6238 TOTP 2FA
@@ -313,6 +318,16 @@ export function ensureAdminSchema(db) {
       updated_at TEXT NOT NULL
     );
   `)
+  try {
+    db.exec(`ALTER TABLE cms_posts ADD COLUMN cover_image TEXT NOT NULL DEFAULT ''`)
+  } catch {
+    // column already exists
+  }
+  try {
+    db.exec(`ALTER TABLE cms_posts ADD COLUMN is_test INTEGER NOT NULL DEFAULT 0`)
+  } catch {
+    // column already exists
+  }
 
   // Safe migration for existing databases missing localhost_only
   const adminUserCols = db.prepare('PRAGMA table_info(admin_users)').all().map((c) => c.name)
@@ -320,18 +335,25 @@ export function ensureAdminSchema(db) {
     db.exec('ALTER TABLE admin_users ADD COLUMN localhost_only INTEGER NOT NULL DEFAULT 0')
   }
 
-  // Seed initial local-eval superadmin ONLY if table is empty and not disabled
+  // Seed initial local-eval superadmin ONLY if table is empty and not disabled.
+  // In production environments, hardcoded defaults are strictly forbidden.
   const count = db.prepare('SELECT COUNT(*) AS c FROM admin_users').get().c
+  const isProdEnv = process.env.NODE_ENV === 'production' || process.env.VERCEL === '1'
   if (count === 0 && process.env.KAOS_DISABLE_ADMIN_BOOTSTRAP !== 'true') {
+    const envPass = String(process.env.KAOS_ADMIN_BOOTSTRAP_PASS || '').trim()
+    const envTotp = String(process.env.KAOS_ADMIN_BOOTSTRAP_TOTP || '').trim()
+    if (isProdEnv && (!envPass || !envTotp)) {
+      throw new Error('KAOS_ADMIN_BOOTSTRAP_PASS e KAOS_ADMIN_BOOTSTRAP_TOTP são obrigatórias em produção.')
+    }
     const now = new Date().toISOString()
     const username = process.env.KAOS_ADMIN_BOOTSTRAP_USER || 'kaos-admin'
-    const password = process.env.KAOS_ADMIN_BOOTSTRAP_PASS || 'KaosAdmin#C6!'
-    const totpSecret = process.env.KAOS_ADMIN_BOOTSTRAP_TOTP || 'JBSWY3DPEHPK3PXP'
+    const password = envPass || 'KaosAdmin#C6!'
+    const totpSecret = envTotp || 'JBSWY3DPEHPK3PXP'
     const { salt, hash } = hashPassword(password)
     db.prepare(
-      `INSERT INTO admin_users (username, display_name, role, permissions_json, password_hash, password_salt, totp_secret, totp_enabled, active, created_at, updated_at)
-       VALUES (?, ?, 'superadmin', ?, ?, ?, ?, 1, 1, ?, ?)`,
-    ).run(username, 'Administrador KAOS', JSON.stringify(ALL_ADMIN_PERMISSIONS), hash, salt, totpSecret, now, now)
+      `INSERT INTO admin_users (username, display_name, role, permissions_json, password_hash, password_salt, totp_secret, totp_enabled, localhost_only, active, created_at, updated_at)
+       VALUES (?, ?, 'superadmin', ?, ?, ?, ?, 1, ?, 1, ?, ?)`,
+    ).run(username, 'Administrador KAOS', JSON.stringify(ALL_ADMIN_PERMISSIONS), hash, salt, totpSecret, isProdEnv ? 0 : 1, now, now)
   }
 
   // Seed default system settings if empty
@@ -488,8 +510,13 @@ export function createAdminRouter({ db, rootDir }) {
       logAudit({ id: actorId, username: actorUsername }, action, targetType, targetId, details, ip)
     },
   })
+  const handleOperationalForms = createFormsRouter({ authorizeAdmin: requireVerifiedAdmin })
 
   return async function handleAdminAndCommunity(req, res, pathname, url, clientIp) {
+    // Neon-backed operational inboxes. If Neon is not configured, the legacy
+    // community route falls through to SQLite while dedicated form routes report 503.
+    if (await handleOperationalForms(req, res, pathname, url, clientIp)) return true
+
     // 0. Supporters, Hall of Clans & Banners (Public Read-Only + Isolated Admin CRUD)
     if (
       pathname.startsWith('/api/v1/supporters') ||
@@ -505,22 +532,24 @@ export function createAdminRouter({ db, rootDir }) {
     // =========================================================================
     if (pathname === '/api/v1/public/feed' && req.method === 'GET') {
       const kind = (url.searchParams.get('kind') || '').trim()
+      const rawLimit = Number(url.searchParams.get('limit') || 50)
+      const limit = Number.isFinite(rawLimit) ? Math.min(50, Math.max(1, Math.floor(rawLimit))) : 50
       const rows = kind
         ? db
             .prepare(
-              `SELECT id, slug, kind, title, summary, body, published_at, updated_at
-               FROM cms_posts WHERE status = 'published' AND kind = ?
-               ORDER BY COALESCE(published_at, updated_at) DESC LIMIT 50`,
+              `SELECT id, slug, kind, title, summary, body, cover_image, published_at, updated_at
+               FROM cms_posts WHERE status = 'published' AND COALESCE(is_test, 0) = 0 AND kind = ?
+               ORDER BY COALESCE(published_at, updated_at) DESC LIMIT ?`,
             )
-            .all(kind)
+            .all(kind, limit)
         : db
             .prepare(
-              `SELECT id, slug, kind, title, summary, body, published_at, updated_at
-               FROM cms_posts WHERE status = 'published'
-               ORDER BY COALESCE(published_at, updated_at) DESC LIMIT 50`,
+              `SELECT id, slug, kind, title, summary, body, cover_image, published_at, updated_at
+               FROM cms_posts WHERE status = 'published' AND COALESCE(is_test, 0) = 0
+               ORDER BY COALESCE(published_at, updated_at) DESC LIMIT ?`,
             )
-            .all()
-      return sendPublicJson(res, 200, { ok: true, items: rows })
+            .all(limit)
+      return sendPublicJson(res, 200, { ok: true, items: rows }, { 'Cache-Control': 'no-store' })
     }
 
     if (pathname === '/api/v1/public/wiki-overrides' && req.method === 'GET') {
@@ -835,6 +864,27 @@ export function createAdminRouter({ db, rootDir }) {
       return sendAdminJson(res, 200, { ok: true, stats })
     }
 
+    if (pathname === '/api/admin/ops/overview' && req.method === 'GET') {
+      const sess = requireVerifiedAdmin(req, res, 'operations:read')
+      if (!sess) return true
+      const operationalCount = db.prepare("SELECT COUNT(*) AS c FROM cms_posts WHERE status = 'published'").get().c
+      const degradedCount = 0
+      const offlineCount = 0
+      const totalCount = db.prepare("SELECT COUNT(*) AS c FROM cms_posts").get().c
+      const openIncidents = db.prepare("SELECT COUNT(*) AS c FROM community_submissions WHERE status = 'pending'").get().c
+      return sendAdminJson(res, 200, {
+        ok: true,
+        loaded: true,
+        available: true,
+        updatedAt: new Date().toISOString(),
+        operationalCount,
+        degradedCount,
+        offlineCount,
+        totalCount,
+        openIncidents,
+      })
+    }
+
     if (pathname === '/api/admin/moderation' && req.method === 'GET') {
       const sess = requireVerifiedAdmin(req, res, 'moderation:write')
       if (!sess) return true
@@ -936,6 +986,8 @@ export function createAdminRouter({ db, rootDir }) {
         const title = String(body.title || '').trim().slice(0, 160)
         const summary = String(body.summary || '').trim().slice(0, 400)
         const content = String(body.body || '').trim().slice(0, 20000)
+        const rawCover = String(body.coverImage ?? body.cover_image ?? '').trim().slice(0, 400)
+        const coverImage = /^(\/assets\/|\/api\/v1\/public\/media\/|https?:\/\/)/i.test(rawCover) ? rawCover : ''
         if (!title) return sendAdminJson(res, 400, { ok: false, error: 'Título obrigatório.' })
         const slugBase =
           title
@@ -949,16 +1001,59 @@ export function createAdminRouter({ db, rootDir }) {
         const publishedAt = status === 'published' ? now : null
         const info = db
           .prepare(
-            `INSERT INTO cms_posts (slug, kind, title, summary, body, status, author_id, published_at, created_at, updated_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            `INSERT INTO cms_posts (slug, kind, title, summary, body, cover_image, status, author_id, published_at, created_at, updated_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
           )
-          .run(slug, kind, title, summary, content, status, sess.user.id, publishedAt, now, now)
+          .run(slug, kind, title, summary, content, coverImage, status, sess.user.id, publishedAt, now, now)
         const id = Number(info.lastInsertRowid)
         logAudit(sess.user, 'cms.post.created', 'cms_post', id, { slug, kind, status }, clientIp)
-        return sendAdminJson(res, 201, { ok: true, id, slug, status })
+        return sendAdminJson(res, 201, { ok: true, id, slug, status, cover_image: coverImage })
       } catch (err) {
         return sendAdminJson(res, 400, { ok: false, error: err instanceof Error ? err.message : 'Erro ao criar publicação.' })
       }
+    }
+
+    const postIdMatch = pathname.match(/^\/api\/admin\/cms\/posts\/(\d+)$/)
+    if (postIdMatch && req.method === 'PUT') {
+      const sess = requireVerifiedAdmin(req, res, 'cms:write')
+      if (!sess) return true
+      try {
+        const id = Number(postIdMatch[1])
+        const existing = db.prepare('SELECT * FROM cms_posts WHERE id = ?').get(id)
+        if (!existing) return sendAdminJson(res, 404, { ok: false, error: 'Publicação não encontrada.' })
+        const body = await readJson(req, 256 * 1024)
+        const allowedKinds = new Set(['news', 'patch-note', 'update', 'guide'])
+        const allowedStatus = new Set(['draft', 'published', 'archived'])
+        const kind = body.kind !== undefined && allowedKinds.has(body.kind) ? body.kind : existing.kind
+        const status = body.status !== undefined && allowedStatus.has(body.status) ? body.status : existing.status
+        const title = body.title !== undefined ? String(body.title).trim().slice(0, 160) : existing.title
+        const summary = body.summary !== undefined ? String(body.summary).trim().slice(0, 400) : existing.summary
+        const content = body.body !== undefined ? String(body.body).trim().slice(0, 20000) : existing.body
+        const rawCover = body.coverImage !== undefined || body.cover_image !== undefined
+          ? String(body.coverImage ?? body.cover_image ?? '').trim().slice(0, 400)
+          : String(existing.cover_image || '')
+        const coverImage = /^(\/assets\/|\/api\/v1\/public\/media\/|https?:\/\/)/i.test(rawCover) ? rawCover : ''
+        if (!title) return sendAdminJson(res, 400, { ok: false, error: 'Título obrigatório.' })
+        const now = new Date().toISOString()
+        const publishedAt = status === 'published' ? (existing.published_at || now) : existing.published_at
+        db.prepare(
+          `UPDATE cms_posts SET kind = ?, title = ?, summary = ?, body = ?, cover_image = ?, status = ?, published_at = ?, updated_at = ? WHERE id = ?`,
+        ).run(kind, title, summary, content, coverImage, status, publishedAt, now, id)
+        logAudit(sess.user, 'cms.post.updated', 'cms_post', id, { kind, status }, clientIp)
+        return sendAdminJson(res, 200, { ok: true, id, status, cover_image: coverImage })
+      } catch (err) {
+        return sendAdminJson(res, 400, { ok: false, error: err instanceof Error ? err.message : 'Erro ao editar publicação.' })
+      }
+    }
+
+    if (postIdMatch && req.method === 'DELETE') {
+      const sess = requireVerifiedAdmin(req, res, 'cms:write')
+      if (!sess) return true
+      const id = Number(postIdMatch[1])
+      const info = db.prepare('DELETE FROM cms_posts WHERE id = ?').run(id)
+      if (!info.changes) return sendAdminJson(res, 404, { ok: false, error: 'Publicação não encontrada.' })
+      logAudit(sess.user, 'cms.post.deleted', 'cms_post', id, {}, clientIp)
+      return sendAdminJson(res, 200, { ok: true, id, deleted: true })
     }
 
     const postStatusMatch = pathname.match(/^\/api\/admin\/cms\/posts\/(\d+)\/status$/)

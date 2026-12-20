@@ -42,7 +42,6 @@ import {
   type AuthProvidersStatus,
   type GoogleUserProfile,
 } from './lib/googleAuth'
-import { PortalHome } from './modules/portal/PortalHome'
 import { SEVEN_SIGNS_DATA } from './modules/knowledge/sevenSignsData'
 import { OLYMPIAD_HERO_DATA } from './modules/knowledge/olympiadHeroData'
 import { CLAN_HALL_DATA } from './modules/knowledge/clanHallData'
@@ -268,6 +267,24 @@ export default function App() {
   useEffect(() => {
     void fetchCurrentGoogleUser().then(setGoogleUser)
     void fetchAuthProvidersStatus().then(setAuthProvidersStatus)
+    try {
+      const params = new URLSearchParams(window.location.search)
+      const oauthErr = params.get('auth_error')
+      if (oauthErr) {
+        const msg =
+          oauthErr === 'access_denied'
+            ? 'Autenticação cancelada. Nenhum dado foi compartilhado — tente novamente quando desejar.'
+            : `Não foi possível concluir a autenticação (${oauthErr}). Tente novamente.`
+        setAuthError(msg)
+        setAuthModalOpen(true)
+        params.delete('auth_error')
+        const cleanQuery = params.toString()
+        const cleanUrl = `${window.location.pathname}${cleanQuery ? `?${cleanQuery}` : ''}${window.location.hash}`
+        window.history.replaceState({}, '', cleanUrl)
+      }
+    } catch {
+      // ignore URL parsing issues
+    }
   }, [])
 
   const openContextualGoogleAuth = (reason = '') => {
@@ -334,7 +351,7 @@ export default function App() {
   }, [route.module, route.slug])
 
   useEffect(() => {
-    if (route.pathname === '/portal' || route.pathname === '/portal-2') {
+    if (route.pathname === '/portal' || route.pathname === '/portal-2' || route.pathname === '/wiki') {
       navigate('/', { replace: true })
     }
   }, [navigate, route.pathname])
@@ -564,11 +581,10 @@ export default function App() {
             </div>
           }
         >
-        {route.module === 'portal' && (
+        {(route.module === 'portal' || route.module === 'wiki') && (
           <PortalTwo onNavigate={navigate} query={headerSearchQuery} setQuery={setHeaderSearchQuery}
             hits={headerSearchHits} loading={headerSearchLoading} />
         )}
-        {route.module === 'wiki' && <PortalHome onNavigate={navigate} />}
 
         {(route.module === 'encyclopedia' ||
           route.module === 'items' ||

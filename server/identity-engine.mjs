@@ -578,8 +578,8 @@ export function createIdentityRouter({ db, getLegacySession = () => null }) {
       const codeChallenge = base64url(crypto.createHash('sha256').update(codeVerifier).digest())
       const now = Date.now()
       db.prepare(
-        `INSERT INTO oauth_states (state, code_verifier, nonce, return_to, ip, created_at, expires_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO oauth_states (state, provider, code_verifier, nonce, return_to, ip, created_at, expires_at)
+         VALUES (?, 'google', ?, ?, ?, ?, ?, ?)`,
       ).run(state, codeVerifier, nonce, returnTo, clientIp, new Date(now).toISOString(), new Date(now + OAUTH_STATE_TTL_MS).toISOString())
 
       const authRedirect = new URL(cfg.authUrl)
@@ -606,7 +606,7 @@ export function createIdentityRouter({ db, getLegacySession = () => null }) {
       if (!code || !state) {
         return sendJson(res, 400, { ok: false, error: 'Parâmetros OAuth code/state ausentes.' })
       }
-      const saved = db.prepare('SELECT * FROM oauth_states WHERE state = ?').get(state)
+      const saved = db.prepare("SELECT * FROM oauth_states WHERE state = ? AND provider = 'google'").get(state)
       db.prepare('DELETE FROM oauth_states WHERE state = ?').run(state)
       if (!saved || Date.parse(saved.expires_at) < Date.now()) {
         return sendJson(res, 403, { ok: false, error: 'Estado OAuth inválido ou expirado (proteção CSRF).' })
@@ -641,7 +641,7 @@ export function createIdentityRouter({ db, getLegacySession = () => null }) {
         // Leader role is strictly validated against backend `authorized_leaders` hierarchy.)
         const nowIso = new Date().toISOString()
         const emailPrivate = String(claims.email || '').slice(0, 160)
-        const verifiedRole = resolveAuthorizedHierarchyRole(emailPrivate, 'member')
+        const verifiedRole = claims.email_verified === true ? resolveAuthorizedHierarchyRole(emailPrivate, 'member') : 'member'
         let user = db.prepare('SELECT * FROM users WHERE google_sub = ?').get(String(claims.sub))
         if (!user) {
           const id = `usr_${crypto.randomUUID()}`
