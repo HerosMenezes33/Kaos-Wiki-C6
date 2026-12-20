@@ -68,6 +68,7 @@ function buildCookieHeader(req, name, value, maxAgeSec) {
 }
 
 function sendJson(res, status, payload, extraHeaders = {}) {
+  if (res.headersSent || res.writableEnded) return true
   res.writeHead(status, {
     'Content-Type': 'application/json; charset=utf-8',
     'Cache-Control': 'no-store',
@@ -77,6 +78,7 @@ function sendJson(res, status, payload, extraHeaders = {}) {
     ...extraHeaders,
   })
   res.end(JSON.stringify(payload))
+  return true
 }
 
 function readJson(req, maxBytes = 64 * 1024) {

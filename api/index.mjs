@@ -15,12 +15,14 @@ const handleNeonIdentity = createNeonIdentityHandler()
 const handlePlayerHub = createPlayerHubHandler()
 
 function sendJson(res, status, payload, cacheControl = 'no-store') {
+  if (res.headersSent || res.writableEnded) return true
   res.writeHead(status, {
     'Content-Type': 'application/json; charset=utf-8',
     'X-Content-Type-Options': 'nosniff',
     'Cache-Control': cacheControl,
   })
   res.end(JSON.stringify(payload))
+  return true
 }
 
 export default async function handler(req, res) {
@@ -46,7 +48,7 @@ export default async function handler(req, res) {
   // isolated from the public host and are served only by the authenticated Admin backend.
   if (pathname.startsWith('/api/v1/public/forms') || pathname === '/api/v1/public/contributions') {
     const handled = await handleOperationalForms(req, res, pathname, urlObj)
-    if (handled) return
+    if (handled || res.headersSent || res.writableEnded) return
   }
 
   // 2. Public health & platform status
@@ -68,7 +70,7 @@ export default async function handler(req, res) {
   // 3. Official OAuth 2.0 (Google OIDC + Discord OAuth2) backed by Neon PostgreSQL
   if (pathname.startsWith('/api/auth/')) {
     const handled = await handleNeonIdentity(req, res, pathname, urlObj)
-    if (handled) return
+    if (handled || res.headersSent || res.writableEnded) return
   }
 
   // 3b. Player Hub 2.0 Persistent User, Character, Craft, Inventory, Quests, Goals, Clans & CPs (Neon)
@@ -79,7 +81,7 @@ export default async function handler(req, res) {
     pathname === '/api/v1/user/history'
   ) {
     const handled = await handlePlayerHub(req, res, pathname, urlObj)
-    if (handled) return
+    if (handled || res.headersSent || res.writableEnded) return
   }
   if (pathname === '/api/v1/public/supporters') {
     return sendJson(
@@ -102,13 +104,13 @@ export default async function handler(req, res) {
   // 4. Canonical Interlude C6 API v1 (/api/v1/interlude/*)
   if (pathname.startsWith('/api/v1/interlude')) {
     const handled = handleKaosApiV1(req, res, urlObj, sendJson)
-    if (handled) return
+    if (handled || res.headersSent || res.writableEnded) return
   }
 
   // 5. 3D Pilot Manifest & Assets (/api/3d-manifest/*, /api/3d-assets/*)
   if (pathname.startsWith('/api/3d-manifest') || pathname.startsWith('/api/3d-assets')) {
     const handled = handleModels3dRequest(req, res, urlObj)
-    if (handled) return
+    if (handled || res.headersSent || res.writableEnded) return
   }
 
   return sendJson(res, 404, { ok: false, error: `Endpoint não encontrado: ${pathname}` })
