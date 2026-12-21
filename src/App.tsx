@@ -22,6 +22,7 @@ import { filterRecipes, groupByGrade, type Filters } from './lib/catalog'
 import { buildDiscordAuthorizeUrl } from './lib/discordAuth'
 import { useI18n } from './lib/i18nContext'
 import { buildRoute, useRouter, type ModuleId } from './lib/router'
+import { applyRouteSeo } from './lib/seo'
 import { smartSearch } from './lib/smartSearch'
 import {
   classifyItemRolePt,
@@ -124,6 +125,10 @@ const navModules: Array<{ id: ModuleId; label: string; href: string }> = [
 export default function App() {
   const { locale, setLocale, t } = useI18n()
   const { route, navigate } = useRouter()
+
+  useEffect(() => {
+    applyRouteSeo(route, locale)
+  }, [route, locale])
   const [filters, setFilters] = useState(initialFilters)
   const [collected, setCollected] = useState(loadCollected)
   const [session, setSession] = useState<AuthSession>(loadAuthSession)

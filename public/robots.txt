@@ -1,4 +1,19 @@
 User-agent: *
 Allow: /
 
+# Private, authenticated, administrative, API and embedded surfaces
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/
+Disallow: /companion
+Disallow: /companion/
+Disallow: /profile
+Disallow: /profile/
+Disallow: /workspace
+Disallow: /workspace/
+Disallow: /clan
+Disallow: /clan/
+Disallow: /embed/
+Disallow: /search?
+
 Sitemap: https://wiki.kaoshub.com.br/sitemap.xml

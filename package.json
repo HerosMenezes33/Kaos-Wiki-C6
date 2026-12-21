@@ -44,6 +44,7 @@
     "forms:migrate:sqlite": "node scripts/migrate-sqlite-forms-to-neon.mjs",
     "test:forms": "node --test server/forms-*.test.mjs",
     "audit:deps": "npm audit --audit-level=high",
+    "seo:sitemap": "node scripts/generate-sitemap.mjs",
     "lighthouse": "node scripts/lighthouse.mjs"
   },
   "dependencies": {
