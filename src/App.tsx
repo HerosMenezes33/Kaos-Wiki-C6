@@ -361,38 +361,6 @@ export default function App() {
     }
   }, [navigate, route.pathname])
 
-  useEffect(() => {
-    const titles: Record<string, string> = {
-      portal: 'KAOS Atlas | Portal Oficial',
-      wiki: 'KAOS WIKI | Lineage II — Interlude C6',
-      search: 'KAOS WIKI | Smart Search & Knowledge Engine',
-      recipes: 'KAOS WIKI | Recipe Tracker',
-      quests: 'KAOS WIKI | Quest Atlas',
-      sets: 'KAOS WIKI | Armor Sets C6',
-      monsters: 'KAOS WIKI | Bestiário Interlude C6',
-      items: 'KAOS WIKI | Catálogo de Itens C6',
-      luxury: 'KAOS WIKI | Luxury Shop de Giran C6',
-      craft: 'KAOS WIKI | Teleport · Soul Crystal · Market',
-      workshop: 'KAOS WIKI | Craft Workshop & Grafo C6',
-      simulator: 'KAOS WIKI | Character Simulator C6',
-      farm: 'KAOS WIKI | Smart Farm C6',
-      skills: 'KAOS WIKI | Skills & Classes C6',
-      mechanics: 'KAOS WIKI | Mecânicas & Guias C6',
-      map: 'KAOS WIKI | Mapa de Aden C6',
-      graph: 'KAOS WIKI | Knowledge Graph C6',
-      raids: 'KAOS WIKI | Raid Boss Center C6',
-      servers: 'KAOS WIKI | Servidores Interlude C6',
-      community: 'KAOS WIKI | Feed, Patch Notes & Contribuições',
-      profile: 'KAOS WIKI | Meu Perfil & Privacidade LGPD',
-      companion: 'KAOS WIKI | Clan Tools · Player Hub & CP',
-      workspace: 'KAOS WIKI | Workspace',
-      clan: 'KAOS WIKI | Clan Tools · Discord Center',
-      admin: 'KAOS WIKI | Área Administrativa Isolada',
-      'not-found': 'KAOS WIKI | Página não encontrada',
-    }
-    document.title = titles[route.module] ?? 'KAOS WIKI | Lineage II — Interlude C6'
-  }, [route.module])
-
   const selected = database.recipes.find((recipe) => recipe.key === selectedKey) ?? database.recipes[0]
   const selectedMonster = selected.monsterId ? database.monsters[String(selected.monsterId)] : undefined
   const collectedCount = database.recipes.filter((recipe) => collected[recipe.key]).length
